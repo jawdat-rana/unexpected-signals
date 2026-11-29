@@ -1,0 +1,9 @@
+# Raw-data fetches for this dataset, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand: gh workflow run fetch -f name=migration
+
+[[fetch]]
+name = "migration"
+run = "python -u analysis/youth-migration/fetch_raw.py raw"
+watch = ["analysis/youth-migration/fetch_raw.py"]
+timeout = 30
+summary = "manifest.csv"
