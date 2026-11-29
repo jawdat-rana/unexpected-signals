@@ -1,0 +1,18 @@
+file,source,bytes,status
+wdi/BX.TRF.PWKR.CD.DT.csv,"Personal remittances, received (current US$)",292774,ok 7480 rows
+wdi/BX.TRF.PWKR.DT.GD.ZS.csv,"Personal remittances, received (% of GDP)",301859,ok 7365 rows
+wdi/BM.TRF.PWKR.CD.DT.csv,"Personal remittances, paid (current US$)",291481,ok 7419 rows
+wdi/BX.GSR.GNFS.CD.csv,"Exports of goods and services (BoP, current US$)",296303,ok 7548 rows
+wdi/BX.GSR.MRCH.CD.csv,"Goods exports (BoP, current US$)",294059,ok 7536 rows
+wdi/BX.KLT.DINV.CD.WD.csv,"Foreign direct investment, net inflows (BoP, current US$)",333464,ok 8642 rows
+wdi/DT.ODA.ODAT.CD.csv,Net official development assistance received (current US$),267701,ok 6486 rows
+wdi/NY.GDP.MKTP.CD.csv,GDP (current US$),366190,ok 9129 rows
+wdi/NY.GDP.PCAP.PP.KD.csv,"GDP per capita, PPP (constant 2021 international $)",352972,ok 8705 rows
+wdi/NY.GNP.PCAP.CD.csv,"GNI per capita, Atlas method (current US$)",268208,ok 8642 rows
+wdi/SP.POP.TOTL.csv,"Population, total",307605,ok 9540 rows
+wdi/SP.POP.0014.TO.ZS.csv,Population ages 0-14 (% of total),388179,ok 9540 rows
+wdi/SM.POP.TOTL.csv,"International migrant stock, total",64869,ok 2104 rows
+wdi/SL.UEM.1524.ZS.csv,"Unemployment, youth total (% of labor force ages 15-24, modeled ILO)",266623,ok 8211 rows
+wdi/countries.csv,World Bank country metadata,19824,ok
+undesa_ims_2024_origin_destination.xlsx,UN DESA International Migrant Stock 2024,6005287,ok https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx
+wpp2024_demographic_indicators.csv.gz,UN World Population Prospects 2024,16557272,ok https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz

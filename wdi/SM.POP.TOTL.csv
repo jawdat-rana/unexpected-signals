@@ -1,0 +1,2105 @@
+iso3,country,year,value
+AFE,Africa Eastern and Southern,2024,14970184
+AFE,Africa Eastern and Southern,2020,13059376
+AFE,Africa Eastern and Southern,2015,11457566
+AFE,Africa Eastern and Southern,2010,8185883
+AFE,Africa Eastern and Southern,2005,7851999
+AFE,Africa Eastern and Southern,2000,7841279
+AFE,Africa Eastern and Southern,1995,9277398
+AFE,Africa Eastern and Southern,1990,9866398
+AFW,Africa Western and Central,2024,11327779
+AFW,Africa Western and Central,2020,9997182
+AFW,Africa Western and Central,2015,9240994
+AFW,Africa Western and Central,2010,7921501
+AFW,Africa Western and Central,2005,7273041
+AFW,Africa Western and Central,2000,6235142
+AFW,Africa Western and Central,1995,6150843
+AFW,Africa Western and Central,1990,5144370
+ARB,Arab World,2024,44540617
+ARB,Arab World,2020,40035123
+ARB,Arab World,2015,37971563
+ARB,Arab World,2010,28174387
+ARB,Arab World,2005,18997733
+ARB,Arab World,2000,15836887
+ARB,Arab World,1995,14366026
+ARB,Arab World,1990,13621324
+CSS,Caribbean small states,2024,457843
+CSS,Caribbean small states,2020,383998
+CSS,Caribbean small states,2015,314125
+CSS,Caribbean small states,2010,292447
+CSS,Caribbean small states,2005,264279
+CSS,Caribbean small states,2000,232903
+CSS,Caribbean small states,1995,207743
+CSS,Caribbean small states,1990,185423
+CEB,Central Europe and the Baltics,2024,6174999
+CEB,Central Europe and the Baltics,2020,4113048
+CEB,Central Europe and the Baltics,2015,3756017
+CEB,Central Europe and the Baltics,2010,3668122
+CEB,Central Europe and the Baltics,2005,3701484
+CEB,Central Europe and the Baltics,2000,3746349
+CEB,Central Europe and the Baltics,1995,4028968
+CEB,Central Europe and the Baltics,1990,4146658
+EAR,Early-demographic dividend,2024,67209411
+EAR,Early-demographic dividend,2020,60477204
+EAR,Early-demographic dividend,2015,55103497
+EAR,Early-demographic dividend,2010,46794586
+EAR,Early-demographic dividend,2005,38794978
+EAR,Early-demographic dividend,2000,37230706
+EAR,Early-demographic dividend,1995,36804047
+EAR,Early-demographic dividend,1990,40983980
+EAS,East Asia & Pacific,2024,32481305
+EAS,East Asia & Pacific,2020,30415227
+EAS,East Asia & Pacific,2015,27029138
+EAS,East Asia & Pacific,2010,23178469
+EAS,East Asia & Pacific,2005,18737245
+EAS,East Asia & Pacific,2000,15896946
+EAS,East Asia & Pacific,1995,13288855
+EAS,East Asia & Pacific,1990,11526866
+EAP,East Asia & Pacific (excluding high income),2024,9848233
+EAP,East Asia & Pacific (excluding high income),2020,9095373
+EAP,East Asia & Pacific (excluding high income),2015,8325687
+EAP,East Asia & Pacific (excluding high income),2010,7444435
+EAP,East Asia & Pacific (excluding high income),2005,5418652
+EAP,East Asia & Pacific (excluding high income),2000,4021042
+EAP,East Asia & Pacific (excluding high income),1995,2893950
+EAP,East Asia & Pacific (excluding high income),1990,2460797
+TEA,East Asia & Pacific (IDA & IBRD countries),2024,9805554
+TEA,East Asia & Pacific (IDA & IBRD countries),2020,9053113
+TEA,East Asia & Pacific (IDA & IBRD countries),2015,8283999
+TEA,East Asia & Pacific (IDA & IBRD countries),2010,7406821
+TEA,East Asia & Pacific (IDA & IBRD countries),2005,5386851
+TEA,East Asia & Pacific (IDA & IBRD countries),2000,3993563
+TEA,East Asia & Pacific (IDA & IBRD countries),1995,2866161
+TEA,East Asia & Pacific (IDA & IBRD countries),1990,2432310
+EMU,Euro area,2024,56086062
+EMU,Euro area,2020,49310314
+EMU,Euro area,2015,42802955
+EMU,Euro area,2010,39883126
+EMU,Euro area,2005,34734261
+EMU,Euro area,2000,28657864
+EMU,Euro area,1995,25829579
+EMU,Euro area,1990,21576707
+ECS,Europe & Central Asia,2024,105627719
+ECS,Europe & Central Asia,2020,93940842
+ECS,Europe & Central Asia,2015,83850193
+ECS,Europe & Central Asia,2010,78412832
+ECS,Europe & Central Asia,2005,72070973
+ECS,Europe & Central Asia,2000,65764462
+ECS,Europe & Central Asia,1995,64003987
+ECS,Europe & Central Asia,1990,60102363
+ECA,Europe & Central Asia (excluding high income),2024,18911474
+ECA,Europe & Central Asia (excluding high income),2020,18049954
+ECA,Europe & Central Asia (excluding high income),2015,15200001
+ECA,Europe & Central Asia (excluding high income),2010,12985189
+ECA,Europe & Central Asia (excluding high income),2005,13897321
+ECA,Europe & Central Asia (excluding high income),2000,15194971
+ECA,Europe & Central Asia (excluding high income),1995,17088148
+ECA,Europe & Central Asia (excluding high income),1990,18630950
+TEC,Europe & Central Asia (IDA & IBRD countries),2024,29739659
+TEC,Europe & Central Asia (IDA & IBRD countries),2020,27136817
+TEC,Europe & Central Asia (IDA & IBRD countries),2015,25879349
+TEC,Europe & Central Asia (IDA & IBRD countries),2010,25631672
+TEC,Europe & Central Asia (IDA & IBRD countries),2005,27069573
+TEC,Europe & Central Asia (IDA & IBRD countries),2000,28680757
+TEC,Europe & Central Asia (IDA & IBRD countries),1995,30821593
+TEC,Europe & Central Asia (IDA & IBRD countries),1990,31915984
+EUU,European Union,2024,63315939
+EUU,European Union,2020,54404693
+EUU,European Union,2015,47117669
+EUU,European Union,2010,43690985
+EUU,European Union,2005,38186192
+EUU,European Union,2000,31944954
+EUU,European Union,1995,29023930
+EUU,European Union,1990,24649984
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2024,23256513
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2020,20393452
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2015,19091803
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2010,16086461
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2005,15056543
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2000,15168694
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1995,17552687
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1990,19216162
+HPC,Heavily indebted poor countries (HIPC),2024,18651850
+HPC,Heavily indebted poor countries (HIPC),2020,15573997
+HPC,Heavily indebted poor countries (HIPC),2015,13030190
+HPC,Heavily indebted poor countries (HIPC),2010,10669356
+HPC,Heavily indebted poor countries (HIPC),2005,10522889
+HPC,Heavily indebted poor countries (HIPC),2000,10524835
+HPC,Heavily indebted poor countries (HIPC),1995,12176581
+HPC,Heavily indebted poor countries (HIPC),1990,11737740
+,High income,2024,207141041
+,High income,2020,189435824
+,High income,2015,174779812
+,High income,2010,155004464
+,High income,2005,133375877
+,High income,2000,115944305
+,High income,1995,102452836
+,High income,1990,88751490
+IBD,IBRD only,2024,76347174
+IBD,IBRD only,2020,68054405
+IBD,IBRD only,2015,61032677
+IBD,IBRD only,2010,55510481
+IBD,IBRD only,2005,50967650
+IBD,IBRD only,2000,49824878
+IBD,IBRD only,1995,51034383
+IBD,IBRD only,1990,53218729
+IBT,IDA & IBRD total,2024,109826151
+IBT,IDA & IBRD total,2020,96657727
+IBT,IDA & IBRD total,2015,86513833
+IBT,IDA & IBRD total,2010,78990339
+IBT,IDA & IBRD total,2005,72737758
+IBT,IDA & IBRD total,2000,72157937
+IBT,IDA & IBRD total,1995,74556118
+IBT,IDA & IBRD total,1990,78606030
+IDB,IDA blend,2024,12318128
+IDB,IDA blend,2020,11181130
+IDB,IDA blend,2015,11138578
+IDB,IDA blend,2010,10900143
+IDB,IDA blend,2005,9742883
+IDB,IDA blend,2000,10068170
+IDB,IDA blend,1995,9301389
+IDB,IDA blend,1990,11672680
+IDX,IDA only,2024,21160849
+IDX,IDA only,2020,17422192
+IDX,IDA only,2015,14342578
+IDX,IDA only,2010,12579715
+IDX,IDA only,2005,12027225
+IDX,IDA only,2000,12264889
+IDX,IDA only,1995,14220346
+IDX,IDA only,1990,13714621
+IDA,IDA total,2024,33478977
+IDA,IDA total,2020,28603322
+IDA,IDA total,2015,25481156
+IDA,IDA total,2010,23479858
+IDA,IDA total,2005,21770108
+IDA,IDA total,2000,22333059
+IDA,IDA total,1995,23521735
+IDA,IDA total,1990,25387301
+LTE,Late-demographic dividend,2024,50867380
+LTE,Late-demographic dividend,2020,44332666
+LTE,Late-demographic dividend,2015,41234230
+LTE,Late-demographic dividend,2010,37189593
+LTE,Late-demographic dividend,2005,32258485
+LTE,Late-demographic dividend,2000,29961056
+LTE,Late-demographic dividend,1995,29287787
+LTE,Late-demographic dividend,1990,28893268
+LCN,Latin America & Caribbean,2024,17181477
+LCN,Latin America & Caribbean,2020,13974181
+LCN,Latin America & Caribbean,2015,8810718
+LCN,Latin America & Caribbean,2010,7996672
+LCN,Latin America & Caribbean,2005,6855176
+LCN,Latin America & Caribbean,2000,6354606
+LCN,Latin America & Caribbean,1995,6518104
+LCN,Latin America & Caribbean,1990,7066694
+LAC,Latin America & Caribbean (excluding high income),2024,13519706
+LAC,Latin America & Caribbean (excluding high income),2020,10789512
+LAC,Latin America & Caribbean (excluding high income),2015,6842864
+LAC,Latin America & Caribbean (excluding high income),2010,6302468
+LAC,Latin America & Caribbean (excluding high income),2005,5353830
+LAC,Latin America & Caribbean (excluding high income),2000,5010672
+LAC,Latin America & Caribbean (excluding high income),1995,5220421
+LAC,Latin America & Caribbean (excluding high income),1990,5789448
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2024,16563374
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2020,13386887
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2015,8240142
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2010,7419386
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2005,6251562
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2000,5749694
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1995,5948919
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1990,6527538
+LDC,Least developed countries: UN classification,2024,19617506
+LDC,Least developed countries: UN classification,2020,15971095
+LDC,Least developed countries: UN classification,2015,12991167
+LDC,Least developed countries: UN classification,2010,10058220
+LDC,Least developed countries: UN classification,2005,10098474
+LDC,Least developed countries: UN classification,2000,10417258
+LDC,Least developed countries: UN classification,1995,12029805
+LDC,Least developed countries: UN classification,1990,11417121
+LMY,Low & middle income,2024,96256197
+LMY,Low & middle income,2020,85275483
+LMY,Low & middle income,2015,74739267
+LMY,Low & middle income,2010,65526972
+LMY,Low & middle income,2005,58965098
+LMY,Low & middle income,2000,58229236
+LMY,Low & middle income,1995,60398583
+LMY,Low & middle income,1990,64896004
+,Low income,2024,14101623
+,Low income,2020,11381133
+,Low income,2015,9232298
+,Low income,2010,7730345
+,Low income,2005,6846410
+,Low income,2000,6700405
+,Low income,1995,8136525
+,Low income,1990,8645422
+,Lower middle income,2024,29108273
+,Lower middle income,2020,26755872
+,Lower middle income,2015,26233996
+,Lower middle income,2010,24382222
+,Lower middle income,2005,23244095
+,Lower middle income,2000,24204379
+,Lower middle income,1995,24335769
+,Lower middle income,1990,26039578
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2024,52262903
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2020,46804107
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2015,45779367
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2010,36164610
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2005,26078781
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2000,23534513
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1995,21666951
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1990,23809478
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2024,19347268
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2020,16600403
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2015,16345915
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2010,15028206
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2005,11356404
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2000,11736047
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1995,11223827
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1990,14409323
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2024,19074787
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2020,16327619
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2015,16072752
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2010,14754366
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2005,11081884
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2000,11460845
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1995,10942060
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1990,14120991
+MIC,Middle income,2024,82154574
+MIC,Middle income,2020,73894350
+MIC,Middle income,2015,65506969
+MIC,Middle income,2010,57796627
+MIC,Middle income,2005,52118688
+MIC,Middle income,2000,51528831
+MIC,Middle income,1995,52262058
+MIC,Middle income,1990,56250582
+NAC,North America,2024,61201057
+NAC,North America,2020,58823659
+NAC,North America,2015,56012072
+NAC,North America,2010,51000759
+NAC,North America,2005,45650912
+NAC,North America,2000,40349936
+NAC,North America,1995,33396137
+NAC,North America,1990,27532886
+OED,OECD members,2024,169275162
+OED,OECD members,2020,153776291
+OED,OECD members,2015,133996089
+OED,OECD members,2010,118770659
+OED,OECD members,2005,103591383
+OED,OECD members,2000,89056366
+OED,OECD members,1995,77518920
+OED,OECD members,1990,66283709
+OSS,Other small states,2024,1293093
+OSS,Other small states,2020,1115380
+OSS,Other small states,2015,982569
+OSS,Other small states,2010,973950
+OSS,Other small states,2005,863102
+OSS,Other small states,2000,796815
+OSS,Other small states,1995,802975
+OSS,Other small states,1990,875304
+PSS,Pacific island small states,2024,45081
+PSS,Pacific island small states,2020,44411
+PSS,Pacific island small states,2015,43690
+PSS,Pacific island small states,2010,44216
+PSS,Pacific island small states,2005,44866
+PSS,Pacific island small states,2000,45220
+PSS,Pacific island small states,1995,42270
+PSS,Pacific island small states,1990,39024
+PST,Post-demographic dividend,2024,162920236
+PST,Post-demographic dividend,2020,150421233
+PST,Post-demographic dividend,2015,136412241
+PST,Post-demographic dividend,2010,123388153
+PST,Post-demographic dividend,2005,108272691
+PST,Post-demographic dividend,2000,94497887
+PST,Post-demographic dividend,1995,83197613
+PST,Post-demographic dividend,1990,71681211
+PRE,Pre-demographic dividend,2024,20709728
+PRE,Pre-demographic dividend,2020,17913017
+PRE,Pre-demographic dividend,2015,15432498
+PRE,Pre-demographic dividend,2010,12115250
+PRE,Pre-demographic dividend,2005,12028239
+PRE,Pre-demographic dividend,2000,11612863
+PRE,Pre-demographic dividend,1995,12926933
+PRE,Pre-demographic dividend,1990,11659101
+SST,Small states,2024,1796017
+SST,Small states,2020,1543789
+SST,Small states,2015,1340384
+SST,Small states,2010,1310613
+SST,Small states,2005,1172247
+SST,Small states,2000,1074938
+SST,Small states,1995,1052988
+SST,Small states,1990,1099751
+SAS,South Asia,2024,8344814
+SAS,South Asia,2020,7696733
+SAS,South Asia,2015,7339031
+SAS,South Asia,2010,7670710
+SAS,South Asia,2005,7822848
+SAS,South Asia,2000,8196657
+SAS,South Asia,1995,8549144
+SAS,South Asia,1990,8598439
+TSA,South Asia (IDA & IBRD),2024,8344814
+TSA,South Asia (IDA & IBRD),2020,7696733
+TSA,South Asia (IDA & IBRD),2015,7339031
+TSA,South Asia (IDA & IBRD),2010,7670710
+TSA,South Asia (IDA & IBRD),2005,7822848
+TSA,South Asia (IDA & IBRD),2000,8196657
+TSA,South Asia (IDA & IBRD),1995,8549144
+TSA,South Asia (IDA & IBRD),1990,8598439
+SSF,Sub-Saharan Africa,2024,26297963
+SSF,Sub-Saharan Africa,2020,23056558
+SSF,Sub-Saharan Africa,2015,20698560
+SSF,Sub-Saharan Africa,2010,16107384
+SSF,Sub-Saharan Africa,2005,15125040
+SSF,Sub-Saharan Africa,2000,14076421
+SSF,Sub-Saharan Africa,1995,15428241
+SSF,Sub-Saharan Africa,1990,15010768
+SSA,Sub-Saharan Africa (excluding high income),2024,26284702
+SSA,Sub-Saharan Africa (excluding high income),2020,23043508
+SSA,Sub-Saharan Africa (excluding high income),2015,20685769
+SSA,Sub-Saharan Africa (excluding high income),2010,16095964
+SSA,Sub-Saharan Africa (excluding high income),2005,15116043
+SSA,Sub-Saharan Africa (excluding high income),2000,14069847
+SSA,Sub-Saharan Africa (excluding high income),1995,15423093
+SSA,Sub-Saharan Africa (excluding high income),1990,15007047
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2024,26297963
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2020,23056558
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2015,20698560
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2010,16107384
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2005,15125040
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2000,14076421
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1995,15428241
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1990,15010768
+,Upper middle income,2024,53046301
+,Upper middle income,2020,47138478
+,Upper middle income,2015,39272973
+,Upper middle income,2010,33414405
+,Upper middle income,2005,28874593
+,Upper middle income,2000,27324452
+,Upper middle income,1995,27926289
+,Upper middle income,1990,30211004
+WLD,World,2024,303397238
+WLD,World,2020,274711307
+WLD,World,2015,249519079
+WLD,World,2010,220531436
+WLD,World,2005,192340975
+WLD,World,2000,174173541
+WLD,World,1995,162851419
+WLD,World,1990,153647494
+AFG,Afghanistan,2024,98110
+AFG,Afghanistan,2020,144098
+AFG,Afghanistan,2015,339432
+AFG,Afghanistan,2010,102276
+AFG,Afghanistan,2005,87314
+AFG,Afghanistan,2000,75917
+AFG,Afghanistan,1995,71522
+AFG,Afghanistan,1990,57686
+ALB,Albania,2024,46377
+ALB,Albania,2020,48810
+ALB,Albania,2015,52031
+ALB,Albania,2010,52784
+ALB,Albania,2005,64739
+ALB,Albania,2000,76695
+ALB,Albania,1995,71354
+ALB,Albania,1990,66013
+DZA,Algeria,2024,259458
+DZA,Algeria,2020,250378
+DZA,Algeria,2015,239473
+DZA,Algeria,2010,217268
+DZA,Algeria,2005,197728
+DZA,Algeria,2000,250110
+DZA,Algeria,1995,262032
+DZA,Algeria,1990,273954
+ASM,American Samoa,2024,23684
+ASM,American Samoa,2020,23608
+ASM,American Samoa,2015,23513
+ASM,American Samoa,2010,23555
+ASM,American Samoa,2005,24233
+ASM,American Samoa,2000,24912
+ASM,American Samoa,1995,23098
+ASM,American Samoa,1990,21283
+AND,Andorra,2024,48408
+AND,Andorra,2020,45574
+AND,Andorra,2015,42264
+AND,Andorra,2010,52053
+AND,Andorra,2005,50298
+AND,Andorra,2000,42147
+AND,Andorra,1995,44206
+AND,Andorra,1990,38891
+AGO,Angola,2024,676507
+AGO,Angola,2020,656434
+AGO,Angola,2015,632178
+AGO,Angola,2010,336367
+AGO,Angola,2005,62331
+AGO,Angola,2000,46108
+AGO,Angola,1995,39813
+AGO,Angola,1990,33517
+ATG,Antigua and Barbuda,2024,30473
+ATG,Antigua and Barbuda,2020,29386
+ATG,Antigua and Barbuda,2015,28082
+ATG,Antigua and Barbuda,2010,26412
+ATG,Antigua and Barbuda,2005,24741
+ATG,Antigua and Barbuda,2000,23071
+ATG,Antigua and Barbuda,1995,17550
+ATG,Antigua and Barbuda,1990,12029
+ARG,Argentina,2024,1958039
+ARG,Argentina,2020,1912294
+ARG,Argentina,2015,1856613
+ARG,Argentina,2010,1799680
+ARG,Argentina,2005,1641560
+ARG,Argentina,2000,1543851
+ARG,Argentina,1995,1589660
+ARG,Argentina,1990,1647935
+ARM,Armenia,2024,274645
+ARM,Armenia,2020,207139
+ARM,Armenia,2015,190896
+ARM,Armenia,2010,210873
+ARM,Armenia,2005,476812
+ARM,Armenia,2000,588242
+ARM,Armenia,1995,622042
+ARM,Armenia,1990,433541
+ABW,Aruba,2024,73494
+ABW,Aruba,2020,53593
+ABW,Aruba,2015,36114
+ABW,Aruba,2010,34328
+ABW,Aruba,2005,32540
+ABW,Aruba,2000,30104
+ABW,Aruba,1995,22274
+ABW,Aruba,1990,14444
+AUS,Australia,2024,8111404
+AUS,Australia,2020,7604850
+AUS,Australia,2015,6733056
+AUS,Australia,2010,5879802
+AUS,Australia,2005,4880921
+AUS,Australia,2000,4389847
+AUS,Australia,1995,4215646
+AUS,Australia,1990,3991501
+AUT,Austria,2024,2327064
+AUT,Austria,2020,1781046
+AUT,Austria,2015,1540486
+AUT,Austria,2010,1285706
+AUT,Austria,2005,1174101
+AUT,Austria,2000,920045
+AUT,Austria,1995,764758
+AUT,Austria,1990,633753
+AZE,Azerbaijan,2024,218460
+AZE,Azerbaijan,2020,198894
+AZE,Azerbaijan,2015,224337
+AZE,Azerbaijan,2010,251417
+AZE,Azerbaijan,2005,301922
+AZE,Azerbaijan,2000,523518
+AZE,Azerbaijan,1995,588812
+AZE,Azerbaijan,1990,402177
+BHS,"Bahamas, The",2024,67285
+BHS,"Bahamas, The",2020,63583
+BHS,"Bahamas, The",2015,59241
+BHS,"Bahamas, The",2010,54745
+BHS,"Bahamas, The",2005,45531
+BHS,"Bahamas, The",2000,36454
+BHS,"Bahamas, The",1995,31654
+BHS,"Bahamas, The",1990,26855
+BHR,Bahrain,2024,840202
+BHR,Bahrain,2020,785983
+BHR,Bahrain,2015,721540
+BHR,Bahrain,2010,643007
+BHR,Bahrain,2005,387591
+BHR,Bahrain,2000,238924
+BHR,Bahrain,1995,213818
+BHR,Bahrain,1990,176972
+BGD,Bangladesh,2024,2906338
+BGD,Bangladesh,2020,2115408
+BGD,Bangladesh,2015,1422179
+BGD,Bangladesh,2010,1345546
+BGD,Bangladesh,2005,1062270
+BGD,Bangladesh,2000,987853
+BGD,Bangladesh,1995,934735
+BGD,Bangladesh,1990,881617
+BRB,Barbados,2024,35187
+BRB,Barbados,2020,34869
+BRB,Barbados,2015,34475
+BRB,Barbados,2010,32825
+BRB,Barbados,2005,30624
+BRB,Barbados,2000,28424
+BRB,Barbados,1995,26224
+BRB,Barbados,1990,24024
+BLR,Belarus,2024,1054604
+BLR,Belarus,2020,1067090
+BLR,Belarus,2015,1082905
+BLR,Belarus,2010,1090378
+BLR,Belarus,2005,1106982
+BLR,Belarus,2000,1123586
+BLR,Belarus,1995,1186282
+BLR,Belarus,1990,1248977
+BEL,Belgium,2024,2349032
+BEL,Belgium,2020,2046975
+BEL,Belgium,2015,1814949
+BEL,Belgium,2010,1567639
+BEL,Belgium,2005,1243352
+BEL,Belgium,2000,1076676
+BEL,Belgium,1995,1003834
+BEL,Belgium,1990,944340
+BLZ,Belize,2024,68706
+BLZ,Belize,2020,62043
+BLZ,Belize,2015,54615
+BLZ,Belize,2010,46390
+BLZ,Belize,2005,41438
+BLZ,Belize,2000,36488
+BLZ,Belize,1995,33446
+BLZ,Belize,1990,30404
+BEN,Benin,2024,418202
+BEN,Benin,2020,394276
+BEN,Benin,2015,366284
+BEN,Benin,2010,309225
+BEN,Benin,2005,248320
+BEN,Benin,2000,134655
+BEN,Benin,1995,105703
+BEN,Benin,1990,76751
+BMU,Bermuda,2024,20171
+BMU,Bermuda,2020,19739
+BMU,Bermuda,2015,19212
+BMU,Bermuda,2010,18547
+BMU,Bermuda,2005,18108
+BMU,Bermuda,2000,17684
+BMU,Bermuda,1995,16676
+BMU,Bermuda,1990,15683
+BTN,Bhutan,2024,55705
+BTN,Bhutan,2020,53612
+BTN,Bhutan,2015,51106
+BTN,Bhutan,2010,48420
+BTN,Bhutan,2005,40279
+BTN,Bhutan,2000,32137
+BTN,Bhutan,1995,27972
+BTN,Bhutan,1990,23807
+BOL,Bolivia,2024,183234
+BOL,Bolivia,2020,164121
+BOL,Bolivia,2015,143008
+BOL,Bolivia,2010,122846
+BOL,Bolivia,2005,107745
+BOL,Bolivia,2000,92658
+BOL,Bolivia,1995,83598
+BOL,Bolivia,1990,73758
+BIH,Bosnia and Herzegovina,2024,34120
+BIH,Bosnia and Herzegovina,2020,36042
+BIH,Bosnia and Herzegovina,2015,38597
+BIH,Bosnia and Herzegovina,2010,38945
+BIH,Bosnia and Herzegovina,2005,47287
+BIH,Bosnia and Herzegovina,2000,82952
+BIH,Bosnia and Herzegovina,1995,69476
+BIH,Bosnia and Herzegovina,1990,56000
+BWA,Botswana,2024,116402
+BWA,Botswana,2020,110268
+BWA,Botswana,2015,103053
+BWA,Botswana,2010,94863
+BWA,Botswana,2005,84661
+BWA,Botswana,2000,74934
+BWA,Botswana,1995,40168
+BWA,Botswana,1990,27510
+BRA,Brazil,2024,1406299
+BRA,Brazil,2020,1048866
+BRA,Brazil,2015,646540
+BRA,Brazil,2010,596859
+BRA,Brazil,2005,641029
+BRA,Brazil,2000,687362
+BRA,Brazil,1995,732622
+BRA,Brazil,1990,803218
+VGB,British Virgin Islands,2024,24520
+VGB,British Virgin Islands,2020,22164
+VGB,British Virgin Islands,2015,19535
+VGB,British Virgin Islands,2010,17076
+VGB,British Virgin Islands,2005,15016
+VGB,British Virgin Islands,2000,12958
+VGB,British Virgin Islands,1995,10046
+VGB,British Virgin Islands,1990,8035
+BRN,Brunei Darussalam,2024,119933
+BRN,Brunei Darussalam,2020,111959
+BRN,Brunei Darussalam,2015,102733
+BRN,Brunei Darussalam,2010,100587
+BRN,Brunei Darussalam,2005,98441
+BRN,Brunei Darussalam,2000,96296
+BRN,Brunei Darussalam,1995,84748
+BRN,Brunei Darussalam,1990,73200
+BGR,Bulgaria,2024,299100
+BGR,Bulgaria,2020,184363
+BGR,Bulgaria,2015,123803
+BGR,Bulgaria,2010,76287
+BGR,Bulgaria,2005,61074
+BGR,Bulgaria,2000,43360
+BGR,Bulgaria,1995,32435
+BGR,Bulgaria,1990,21510
+BFA,Burkina Faso,2024,739820
+BFA,Burkina Faso,2020,723989
+BFA,Burkina Faso,2015,704676
+BFA,Burkina Faso,2010,674438
+BFA,Burkina Faso,2005,597658
+BFA,Burkina Faso,2000,520363
+BFA,Burkina Faso,1995,464104
+BFA,Burkina Faso,1990,349652
+BDI,Burundi,2024,387101
+BDI,Burundi,2020,344767
+BDI,Burundi,2015,298299
+BDI,Burundi,2010,247321
+BDI,Burundi,2005,192774
+BDI,Burundi,2000,125628
+BDI,Burundi,1995,254853
+BDI,Burundi,1990,333110
+CPV,Cabo Verde,2024,16515
+CPV,Cabo Verde,2020,15788
+CPV,Cabo Verde,2015,14924
+CPV,Cabo Verde,2010,14373
+CPV,Cabo Verde,2005,12700
+CPV,Cabo Verde,2000,11027
+CPV,Cabo Verde,1995,9979
+CPV,Cabo Verde,1990,8931
+KHM,Cambodia,2024,83925
+KHM,Cambodia,2020,79341
+KHM,Cambodia,2015,73962
+KHM,Cambodia,2010,82028
+KHM,Cambodia,2005,114096
+KHM,Cambodia,2000,146085
+KHM,Cambodia,1995,92230
+KHM,Cambodia,1990,38375
+CMR,Cameroon,2024,642948
+CMR,Cameroon,2020,579209
+CMR,Cameroon,2015,508346
+CMR,Cameroon,2010,291474
+CMR,Cameroon,2005,265503
+CMR,Cameroon,2000,227242
+CMR,Cameroon,1995,244791
+CMR,Cameroon,1990,265967
+CAN,Canada,2024,8805839
+CAN,Canada,2020,8332892
+CAN,Canada,2015,8049874
+CAN,Canada,2010,7035001
+CAN,Canada,2005,6086976
+CAN,Canada,2000,5525404
+CAN,Canada,1995,4853738
+CAN,Canada,1990,4251056
+CYM,Cayman Islands,2024,31935
+CYM,Cayman Islands,2020,29242
+CYM,Cayman Islands,2015,26193
+CYM,Cayman Islands,2010,24062
+CYM,Cayman Islands,2005,20679
+CYM,Cayman Islands,2000,19176
+CYM,Cayman Islands,1995,12666
+CYM,Cayman Islands,1990,9315
+CAF,Central African Republic,2024,94556
+CAF,Central African Republic,2020,88546
+CAF,Central African Republic,2015,81568
+CAF,Central African Republic,2010,94685
+CAF,Central African Republic,2005,96409
+CAF,Central African Republic,2000,123529
+CAF,Central African Republic,1995,99712
+CAF,Central African Republic,1990,67234
+TCD,Chad,2024,1269673
+TCD,Chad,2020,547494
+TCD,Chad,2015,466968
+TCD,Chad,2010,417034
+TCD,Chad,2005,352130
+TCD,Chad,2000,104825
+TCD,Chad,1995,89584
+TCD,Chad,1990,74342
+CHI,Channel Islands,2024,85539
+CHI,Channel Islands,2020,84087
+CHI,Channel Islands,2015,82307
+CHI,Channel Islands,2010,77581
+CHI,Channel Islands,2005,70941
+CHI,Channel Islands,2000,64301
+CHI,Channel Islands,1995,60519
+CHI,Channel Islands,1990,61660
+CHL,Chile,2024,1538324
+CHL,Chile,2020,1476240
+CHL,Chile,2015,598039
+CHL,Chile,2010,361531
+CHL,Chile,2005,241522
+CHL,Chile,2000,166608
+CHL,Chile,1995,125754
+CHL,Chile,1990,100133
+CHN,China,2024,1638718
+CHN,China,2020,1415116
+CHN,China,2015,1196007
+CHN,China,2010,1010008
+CHN,China,2005,853360
+CHN,China,2000,720915
+CHN,China,1995,610608
+CHN,China,1990,518395
+COL,Colombia,2024,3063518
+COL,Colombia,2020,1932807
+COL,Colombia,2015,145504
+COL,Colombia,2010,126424
+COL,Colombia,2005,110495
+COL,Colombia,2000,109863
+COL,Colombia,1995,109550
+COL,Colombia,1990,100672
+COM,Comoros,2024,12449
+COM,Comoros,2020,12496
+COM,Comoros,2015,12555
+COM,Comoros,2010,12618
+COM,Comoros,2005,13209
+COM,Comoros,2000,13799
+COM,Comoros,1995,13939
+COM,Comoros,1990,14079
+COD,"Congo, Dem. Rep.",2024,1085090
+COD,"Congo, Dem. Rep.",2020,952871
+COD,"Congo, Dem. Rep.",2015,810018
+COD,"Congo, Dem. Rep.",2010,589882
+COD,"Congo, Dem. Rep.",2005,623009
+COD,"Congo, Dem. Rep.",2000,744387
+COD,"Congo, Dem. Rep.",1995,1816963
+COD,"Congo, Dem. Rep.",1990,754194
+COG,"Congo, Rep.",2024,385589
+COG,"Congo, Rep.",2020,387606
+COG,"Congo, Rep.",2015,390142
+COG,"Congo, Rep.",2010,425173
+COG,"Congo, Rep.",2005,318724
+COG,"Congo, Rep.",2000,305880
+COG,"Congo, Rep.",1995,191635
+COG,"Congo, Rep.",1990,129391
+CRI,Costa Rica,2024,628404
+CRI,Costa Rica,2020,520729
+CRI,Costa Rica,2015,411697
+CRI,Costa Rica,2010,405779
+CRI,Costa Rica,2005,358398
+CRI,Costa Rica,2000,310946
+CRI,Costa Rica,1995,364287
+CRI,Costa Rica,1990,417628
+CIV,Cote d'Ivoire,2024,2880839
+CIV,Cote d'Ivoire,2020,2760255
+CIV,Cote d'Ivoire,2015,2609525
+CIV,Cote d'Ivoire,2010,2458796
+CIV,Cote d'Ivoire,2005,2308068
+CIV,Cote d'Ivoire,2000,2157339
+CIV,Cote d'Ivoire,1995,1992981
+CIV,Cote d'Ivoire,1990,1822374
+HRV,Croatia,2024,527831
+HRV,Croatia,2020,528056
+HRV,Croatia,2015,561093
+HRV,Croatia,2010,573248
+HRV,Croatia,2005,579273
+HRV,Croatia,2000,585298
+HRV,Croatia,1995,674085
+HRV,Croatia,1990,475438
+CUB,Cuba,2024,2144
+CUB,Cuba,2020,3024
+CUB,Cuba,2015,4649
+CUB,Cuba,2010,7373
+CUB,Cuba,2005,11693
+CUB,Cuba,2000,18545
+CUB,Cuba,1995,26187
+CUB,Cuba,1990,34555
+CUW,Curacao,2024,80020
+CUW,Curacao,2020,57210
+CUW,Curacao,2015,37611
+CUW,Curacao,2010,34630
+CUW,Curacao,2005,43150
+CUW,Curacao,2000,43150
+CUW,Curacao,1995,43150
+CUW,Curacao,1990,43150
+CYP,Cyprus,2024,202062
+CYP,Cyprus,2020,190366
+CYP,Cyprus,2015,176693
+CYP,Cyprus,2010,188472
+CYP,Cyprus,2005,122849
+CYP,Cyprus,2000,80076
+CYP,Cyprus,1995,61941
+CYP,Cyprus,1990,43805
+CZE,Czechia,2024,1025199
+CZE,Czechia,2020,680221
+CZE,Czechia,2015,688047
+CZE,Czechia,2010,692197
+CZE,Czechia,2005,670689
+CZE,Czechia,2000,639018
+CZE,Czechia,1995,531039
+CZE,Czechia,1990,442428
+DNK,Denmark,2024,847475
+DNK,Denmark,2020,718856
+DNK,Denmark,2015,616741
+DNK,Denmark,2010,509751
+DNK,Denmark,2005,423167
+DNK,Denmark,2000,372128
+DNK,Denmark,1995,298278
+DNK,Denmark,1990,235918
+DJI,Djibouti,2024,125996
+DJI,Djibouti,2020,119738
+DJI,Djibouti,2015,112351
+DJI,Djibouti,2010,102307
+DJI,Djibouti,2005,92110
+DJI,Djibouti,2000,100507
+DJI,Djibouti,1995,99774
+DJI,Djibouti,1990,122221
+DMA,Dominica,2024,8440
+DMA,Dominica,2020,8284
+DMA,Dominica,2015,8093
+DMA,Dominica,2010,8110
+DMA,Dominica,2005,4744
+DMA,Dominica,2000,3723
+DMA,Dominica,1995,3121
+DMA,Dominica,1990,2519
+DOM,Dominican Republic,2024,738667
+DOM,Dominican Republic,2020,603794
+DOM,Dominican Republic,2015,549289
+DOM,Dominican Republic,2010,395479
+DOM,Dominican Republic,2005,375417
+DOM,Dominican Republic,2000,355611
+DOM,Dominican Republic,1995,323381
+DOM,Dominican Republic,1990,291151
+ECU,Ecuador,2024,747749
+ECU,Ecuador,2020,721560
+ECU,Ecuador,2015,332142
+ECU,Ecuador,2010,358874
+ECU,Ecuador,2005,144415
+ECU,Ecuador,2000,150585
+ECU,Ecuador,1995,145626
+ECU,Ecuador,1990,139204
+EGY,"Egypt, Arab Rep.",2024,1139820
+EGY,"Egypt, Arab Rep.",2020,602472
+EGY,"Egypt, Arab Rep.",2015,499292
+EGY,"Egypt, Arab Rep.",2010,323177
+EGY,"Egypt, Arab Rep.",2005,288944
+EGY,"Egypt, Arab Rep.",2000,179364
+EGY,"Egypt, Arab Rep.",1995,160802
+EGY,"Egypt, Arab Rep.",1990,144713
+SLV,El Salvador,2024,43342
+SLV,El Salvador,2020,42767
+SLV,El Salvador,2015,42059
+SLV,El Salvador,2010,40342
+SLV,El Salvador,2005,36029
+SLV,El Salvador,2000,31713
+SLV,El Salvador,1995,39537
+SLV,El Salvador,1990,47360
+GNQ,Equatorial Guinea,2024,248930
+GNQ,Equatorial Guinea,2020,230618
+GNQ,Equatorial Guinea,2015,209611
+GNQ,Equatorial Guinea,2010,8658
+GNQ,Equatorial Guinea,2005,6588
+GNQ,Equatorial Guinea,2000,4517
+GNQ,Equatorial Guinea,1995,3629
+GNQ,Equatorial Guinea,1990,2740
+ERI,Eritrea,2024,12512
+ERI,Eritrea,2020,13934
+ERI,Eritrea,2015,15941
+ERI,Eritrea,2010,15813
+ERI,Eritrea,2005,15905
+ERI,Eritrea,2000,12952
+ERI,Eritrea,1995,12400
+ERI,Eritrea,1990,11848
+EST,Estonia,2024,203046
+EST,Estonia,2020,199277
+EST,Estonia,2015,194664
+EST,Estonia,2010,217890
+EST,Estonia,2005,233701
+EST,Estonia,2000,249512
+EST,Estonia,1995,315755
+EST,Estonia,1990,381997
+SWZ,Eswatini,2024,33268
+SWZ,Eswatini,2020,32858
+SWZ,Eswatini,2015,32352
+SWZ,Eswatini,2010,32637
+SWZ,Eswatini,2005,33392
+SWZ,Eswatini,2000,34084
+SWZ,Eswatini,1995,35157
+SWZ,Eswatini,1990,74991
+ETH,Ethiopia,2024,1168455
+ETH,Ethiopia,2020,875170
+ETH,Ethiopia,2015,797374
+ETH,Ethiopia,2010,227078
+ETH,Ethiopia,2005,170773
+ETH,Ethiopia,2000,311441
+ETH,Ethiopia,1995,478712
+ETH,Ethiopia,1990,875325
+FRO,Faroe Islands,2024,8101
+FRO,Faroe Islands,2020,6812
+FRO,Faroe Islands,2015,5485
+FRO,Faroe Islands,2010,5096
+FRO,Faroe Islands,2005,4583
+FRO,Faroe Islands,2000,3593
+FRO,Faroe Islands,1995,2900
+FRO,Faroe Islands,1990,4285
+FJI,Fiji,2024,14362
+FJI,Fiji,2020,14087
+FJI,Fiji,2015,13751
+FJI,Fiji,2010,13357
+FJI,Fiji,2005,12434
+FJI,Fiji,2000,12719
+FJI,Fiji,1995,13001
+FJI,Fiji,1990,13283
+FIN,Finland,2024,514432
+FIN,Finland,2020,386052
+FIN,Finland,2015,314856
+FIN,Finland,2010,228481
+FIN,Finland,2005,192169
+FIN,Finland,2000,136203
+FIN,Finland,1995,99729
+FIN,Finland,1990,63255
+FRA,France,2024,9186757
+FRA,France,2020,8610719
+FRA,France,2015,7978076
+FRA,France,2010,7322210
+FRA,France,2005,6839877
+FRA,France,2000,6141350
+FRA,France,1995,5936326
+FRA,France,1990,5890023
+PYF,French Polynesia,2024,30099
+PYF,French Polynesia,2020,30081
+PYF,French Polynesia,2015,30058
+PYF,French Polynesia,2010,31640
+PYF,French Polynesia,2005,32286
+PYF,French Polynesia,2000,30329
+PYF,French Polynesia,1995,28360
+PYF,French Polynesia,1990,25830
+GAB,Gabon,2024,449746
+GAB,Gabon,2020,416651
+GAB,Gabon,2015,378686
+GAB,Gabon,2010,270829
+GAB,Gabon,2005,233824
+GAB,Gabon,2000,214431
+GAB,Gabon,1995,171427
+GAB,Gabon,1990,128188
+GMB,"Gambia, The",2024,236137
+GMB,"Gambia, The",2020,215659
+GMB,"Gambia, The",2015,192540
+GMB,"Gambia, The",2010,185837
+GMB,"Gambia, The",2005,181839
+GMB,"Gambia, The",2000,182514
+GMB,"Gambia, The",1995,150890
+GMB,"Gambia, The",1990,118123
+GEO,Georgia,2024,81582
+GEO,Georgia,2020,79368
+GEO,Georgia,2015,76685
+GEO,Georgia,2010,73078
+GEO,Georgia,2005,71296
+GEO,Georgia,2000,76117
+GEO,Georgia,1995,152235
+GEO,Georgia,1990,304470
+DEU,Germany,2024,16750084
+DEU,Germany,2020,15021300
+DEU,Germany,2015,12646813
+DEU,Germany,2010,11665950
+DEU,Germany,2005,11210590
+DEU,Germany,2000,10397459
+DEU,Germany,1995,9637208
+DEU,Germany,1990,6960112
+GHA,Ghana,2024,532286
+GHA,Ghana,2020,476412
+GHA,Ghana,2015,414744
+GHA,Ghana,2010,337766
+GHA,Ghana,2005,309932
+GHA,Ghana,2000,191601
+GHA,Ghana,1995,252879
+GHA,Ghana,1990,164851
+GIB,Gibraltar,2024,11291
+GIB,Gibraltar,2020,11190
+GIB,Gibraltar,2015,11065
+GIB,Gibraltar,2010,10369
+GIB,Gibraltar,2005,9211
+GIB,Gibraltar,2000,8054
+GIB,Gibraltar,1995,8381
+GIB,Gibraltar,1990,8709
+GRC,Greece,2024,1423964
+GRC,Greece,2020,1340456
+GRC,Greece,2015,1242924
+GRC,Greece,2010,1321149
+GRC,Greece,2005,1190707
+GRC,Greece,2000,1111665
+GRC,Greece,1995,857850
+GRC,Greece,1990,618139
+GRL,Greenland,2024,5812
+GRL,Greenland,2020,5899
+GRL,Greenland,2015,6009
+GRL,Greenland,2010,6091
+GRL,Greenland,2005,6556
+GRL,Greenland,2000,6601
+GRL,Greenland,1995,7121
+GRL,Greenland,1990,9282
+GRD,Grenada,2024,7340
+GRD,Grenada,2020,7213
+GRD,Grenada,2015,7057
+GRD,Grenada,2010,6980
+GRD,Grenada,2005,6902
+GRD,Grenada,2000,6825
+GRD,Grenada,1995,5544
+GRD,Grenada,1990,4263
+GUM,Guam,2024,84159
+GUM,Guam,2020,80472
+GUM,Guam,2015,76089
+GUM,Guam,2010,75416
+GUM,Guam,2005,74743
+GUM,Guam,2000,74070
+GUM,Guam,1995,71912
+GUM,Guam,1990,69755
+GTM,Guatemala,2024,92732
+GTM,Guatemala,2020,84311
+GTM,Guatemala,2015,74852
+GTM,Guatemala,2010,66386
+GTM,Guatemala,2005,57214
+GTM,Guatemala,2000,48119
+GTM,Guatemala,1995,156188
+GTM,Guatemala,1990,264257
+GIN,Guinea,2024,117416
+GIN,Guinea,2020,121437
+GIN,Guinea,2015,126657
+GIN,Guinea,2010,178762
+GIN,Guinea,2005,233419
+GIN,Guinea,2000,560075
+GIN,Guinea,1995,774505
+GIN,Guinea,1990,403621
+GNB,Guinea-Bissau,2024,15064
+GNB,Guinea-Bissau,2020,17945
+GNB,Guinea-Bissau,2015,22333
+GNB,Guinea-Bissau,2010,21391
+GNB,Guinea-Bissau,2005,20902
+GNB,Guinea-Bissau,2000,20450
+GNB,Guinea-Bissau,1995,27961
+GNB,Guinea-Bissau,1990,15368
+GUY,Guyana,2024,54175
+GUY,Guyana,2020,31169
+GUY,Guyana,2015,8661
+GUY,Guyana,2010,8182
+GUY,Guyana,2005,10868
+GUY,Guyana,2000,8610
+GUY,Guyana,1995,6352
+GUY,Guyana,1990,4095
+HTI,Haiti,2024,19581
+HTI,Haiti,2020,18884
+HTI,Haiti,2015,18047
+HTI,Haiti,2010,17182
+HTI,Haiti,2005,16360
+HTI,Haiti,2000,17222
+HTI,Haiti,1995,18129
+HTI,Haiti,1990,19084
+HND,Honduras,2024,39901
+HND,Honduras,2020,39195
+HND,Honduras,2015,38330
+HND,Honduras,2010,27288
+HND,Honduras,2005,27934
+HND,Honduras,2000,28461
+HND,Honduras,1995,149442
+HND,Honduras,1990,270423
+HKG,"Hong Kong SAR, China",2024,3063318
+HKG,"Hong Kong SAR, China",2020,2962492
+HKG,"Hong Kong SAR, China",2015,2841113
+HKG,"Hong Kong SAR, China",2010,2779950
+HKG,"Hong Kong SAR, China",2005,2721235
+HKG,"Hong Kong SAR, China",2000,2669122
+HKG,"Hong Kong SAR, China",1995,2443798
+HKG,"Hong Kong SAR, China",1990,2218473
+HUN,Hungary,2024,689565
+HUN,Hungary,2020,584567
+HUN,Hungary,2015,475508
+HUN,Hungary,2010,436616
+HUN,Hungary,2005,366787
+HUN,Hungary,2000,296957
+HUN,Hungary,1995,322234
+HUN,Hungary,1990,347510
+ISL,Iceland,2024,98818
+ISL,Iceland,2020,65424
+ISL,Iceland,2015,39072
+ISL,Iceland,2010,35091
+ISL,Iceland,2005,25492
+ISL,Iceland,2000,15892
+ISL,Iceland,1995,12738
+ISL,Iceland,1990,9584
+IND,India,2024,4796255
+IND,India,2020,4929816
+IND,India,2015,5252296
+IND,India,2010,5601237
+IND,India,2005,5954999
+IND,India,2000,6391543
+IND,India,1995,6836861
+IND,India,1990,7212791
+IDN,Indonesia,2024,445726
+IDN,Indonesia,2020,306702
+IDN,Indonesia,2015,192119
+IDN,Indonesia,2010,113288
+IDN,Indonesia,2005,87508
+IDN,Indonesia,2000,287645
+IDN,Indonesia,1995,114419
+IDN,Indonesia,1990,92058
+IRN,"Iran, Islamic Rep.",2024,3840654
+IRN,"Iran, Islamic Rep.",2020,2797235
+IRN,"Iran, Islamic Rep.",2015,2729939
+IRN,"Iran, Islamic Rep.",2010,2722397
+IRN,"Iran, Islamic Rep.",2005,2552206
+IRN,"Iran, Islamic Rep.",2000,2476469
+IRN,"Iran, Islamic Rep.",1995,2937668
+IRN,"Iran, Islamic Rep.",1990,4291601
+IRQ,Iraq,2024,370980
+IRQ,Iraq,2020,365766
+IRQ,Iraq,2015,359352
+IRQ,Iraq,2010,120466
+IRQ,Iraq,2005,134863
+IRQ,Iraq,2000,210525
+IRQ,Iraq,1995,199460
+IRQ,Iraq,1990,83638
+IRL,Ireland,2024,1216237
+IRL,Ireland,2020,951686
+IRL,Ireland,2015,802470
+IRL,Ireland,2010,751381
+IRL,Ireland,2005,620579
+IRL,Ireland,2000,376321
+IRL,Ireland,1995,247379
+IRL,Ireland,1990,227783
+IMN,Isle of Man,2024,43693
+IMN,Isle of Man,2020,43040
+IMN,Isle of Man,2015,42238
+IMN,Isle of Man,2010,43447
+IMN,Isle of Man,2005,41475
+IMN,Isle of Man,2000,39002
+IMN,Isle of Man,1995,36886
+IMN,Isle of Man,1990,34769
+ISR,Israel,2024,2091569
+ISR,Israel,2020,2068830
+ISR,Israel,2015,2019891
+ISR,Israel,2010,1953214
+ISR,Israel,2005,1881017
+ISR,Israel,2000,1838155
+ISR,Israel,1995,1781111
+ISR,Israel,1990,1622505
+ITA,Italy,2024,6553671
+ITA,Italy,2020,6223851
+ITA,Italy,2015,5506199
+ITA,Italy,2010,4719233
+ITA,Italy,2005,3285903
+ITA,Italy,2000,2143259
+ITA,Italy,1995,1810642
+ITA,Italy,1990,1529367
+JAM,Jamaica,2024,24007
+JAM,Jamaica,2020,23629
+JAM,Jamaica,2015,23165
+JAM,Jamaica,2010,23677
+JAM,Jamaica,2005,24284
+JAM,Jamaica,2000,24952
+JAM,Jamaica,1995,22713
+JAM,Jamaica,1990,20475
+JPN,Japan,2024,3409529
+JPN,Japan,2020,3289042
+JPN,Japan,2015,2577487
+JPN,Japan,2010,2161780
+JPN,Japan,2005,1976528
+JPN,Japan,2000,1651869
+JPN,Japan,1995,1331094
+JPN,Japan,1990,1050475
+JOR,Jordan,2024,5280168
+JOR,Jordan,2020,4940142
+JOR,Jordan,2015,4386976
+JOR,Jordan,2010,3723368
+JOR,Jordan,2005,2229368
+JOR,Jordan,2000,1834160
+JOR,Jordan,1995,1511664
+JOR,Jordan,1990,1131529
+KAZ,Kazakhstan,2024,2089797
+KAZ,Kazakhstan,2020,1990268
+KAZ,Kazakhstan,2015,1919920
+KAZ,Kazakhstan,2010,1856870
+KAZ,Kazakhstan,2005,1845637
+KAZ,Kazakhstan,2000,1733374
+KAZ,Kazakhstan,1995,2259955
+KAZ,Kazakhstan,1990,3289058
+KEN,Kenya,2024,992536
+KEN,Kenya,2020,1050147
+KEN,Kenya,2015,1126886
+KEN,Kenya,2010,954925
+KEN,Kenya,2005,773354
+KEN,Kenya,2000,707852
+KEN,Kenya,1995,618745
+KEN,Kenya,1990,298089
+KIR,Kiribati,2024,3302
+KIR,Kiribati,2020,3126
+KIR,Kiribati,2015,2919
+KIR,Kiribati,2010,2868
+KIR,Kiribati,2005,2487
+KIR,Kiribati,2000,2283
+KIR,Kiribati,1995,2223
+KIR,Kiribati,1990,2162
+PRK,"Korea, Dem. People's Rep.",2024,50439
+PRK,"Korea, Dem. People's Rep.",2020,49549
+PRK,"Korea, Dem. People's Rep.",2015,48458
+PRK,"Korea, Dem. People's Rep.",2010,44010
+PRK,"Korea, Dem. People's Rep.",2005,40097
+PRK,"Korea, Dem. People's Rep.",2000,36183
+PRK,"Korea, Dem. People's Rep.",1995,35143
+PRK,"Korea, Dem. People's Rep.",1990,34103
+KOR,"Korea, Rep.",2024,1811507
+KOR,"Korea, Rep.",2020,1723389
+KOR,"Korea, Rep.",2015,1312172
+KOR,"Korea, Rep.",2010,566098
+KOR,"Korea, Rep.",2005,231744
+KOR,"Korea, Rep.",2000,144426
+KOR,"Korea, Rep.",1995,52719
+KOR,"Korea, Rep.",1990,18499
+KWT,Kuwait,2024,3323191
+KWT,Kuwait,2020,3030731
+KWT,Kuwait,2015,2610785
+KWT,Kuwait,2010,1871827
+KWT,Kuwait,2005,1353949
+KWT,Kuwait,2000,1116932
+KWT,Kuwait,1995,935152
+KWT,Kuwait,1990,1056143
+KGZ,Kyrgyz Republic,2024,194816
+KGZ,Kyrgyz Republic,2020,199011
+KGZ,Kyrgyz Republic,2015,204382
+KGZ,Kyrgyz Republic,2010,232065
+KGZ,Kyrgyz Republic,2005,309399
+KGZ,Kyrgyz Republic,2000,389824
+KGZ,Kyrgyz Republic,1995,518338
+KGZ,Kyrgyz Republic,1990,623083
+LAO,Lao PDR,2024,51446
+LAO,Lao PDR,2020,48731
+LAO,Lao PDR,2015,45538
+LAO,Lao PDR,2010,32955
+LAO,Lao PDR,2005,20371
+LAO,Lao PDR,2000,21948
+LAO,Lao PDR,1995,23526
+LAO,Lao PDR,1990,22866
+LVA,Latvia,2024,220471
+LVA,Latvia,2020,239422
+LVA,Latvia,2015,265418
+LVA,Latvia,2010,313786
+LVA,Latvia,2005,376725
+LVA,Latvia,2000,430178
+LVA,Latvia,1995,538093
+LVA,Latvia,1990,646007
+LBN,Lebanon,2024,1422583
+LBN,Lebanon,2020,1586346
+LBN,Lebanon,2015,1763717
+LBN,Lebanon,2010,625884
+LBN,Lebanon,2005,553850
+LBN,Lebanon,2000,514836
+LBN,Lebanon,1995,466437
+LBN,Lebanon,1990,424488
+LSO,Lesotho,2024,15039
+LSO,Lesotho,2020,12060
+LSO,Lesotho,2015,9152
+LSO,Lesotho,2010,6414
+LSO,Lesotho,2005,6290
+LSO,Lesotho,2000,6167
+LSO,Lesotho,1995,7204
+LSO,Lesotho,1990,8240
+LBR,Liberia,2024,72423
+LBR,Liberia,2020,87947
+LBR,Liberia,2015,112111
+LBR,Liberia,2010,99165
+LBR,Liberia,2005,87217
+LBR,Liberia,2000,151868
+LBR,Liberia,1995,208563
+LBR,Liberia,1990,94964
+LBY,Libya,2024,897751
+LBY,Libya,2020,826537
+LBY,Libya,2015,771146
+LBY,Libya,2010,687192
+LBY,Libya,2005,625412
+LBY,Libya,2000,567436
+LBY,Libya,1995,508041
+LBY,Libya,1990,457075
+LIE,Liechtenstein,2024,27669
+LIE,Liechtenstein,2020,25877
+LIE,Liechtenstein,2015,23799
+LIE,Liechtenstein,2010,22342
+LIE,Liechtenstein,2005,18898
+LIE,Liechtenstein,2000,15483
+LIE,Liechtenstein,1995,13311
+LIE,Liechtenstein,1990,10906
+LTU,Lithuania,2024,175194
+LTU,Lithuania,2020,145184
+LTU,Lithuania,2015,136021
+LTU,Lithuania,2010,160772
+LTU,Lithuania,2005,201209
+LTU,Lithuania,2000,214311
+LTU,Lithuania,1995,273587
+LTU,Lithuania,1990,349258
+LUX,Luxembourg,2024,344309
+LUX,Luxembourg,2020,298062
+LUX,Luxembourg,2015,248888
+LUX,Luxembourg,2010,163142
+LUX,Luxembourg,2005,150618
+LUX,Luxembourg,2000,139750
+LUX,Luxembourg,1995,126106
+LUX,Luxembourg,1990,113795
+MAC,"Macao SAR, China",2024,426862
+MAC,"Macao SAR, China",2020,403490
+MAC,"Macao SAR, China",2015,376066
+MAC,"Macao SAR, China",2010,318506
+MAC,"Macao SAR, China",2005,279308
+MAC,"Macao SAR, China",2000,240791
+MAC,"Macao SAR, China",1995,224929
+MAC,"Macao SAR, China",1990,205047
+MDG,Madagascar,2024,38625
+MDG,Madagascar,2020,35563
+MDG,Madagascar,2015,32075
+MDG,Madagascar,2010,28905
+MDG,Madagascar,2005,26058
+MDG,Madagascar,2000,23541
+MDG,Madagascar,1995,21177
+MDG,Madagascar,1990,23917
+MWI,Malawi,2024,186719
+MWI,Malawi,2020,191362
+MWI,Malawi,2015,197328
+MWI,Malawi,2010,217722
+MWI,Malawi,2005,221661
+MWI,Malawi,2000,232620
+MWI,Malawi,1995,241624
+MWI,Malawi,1990,1127724
+MYS,Malaysia,2024,3806514
+MYS,Malaysia,2020,3718696
+MYS,Malaysia,2015,3513497
+MYS,Malaysia,2010,3086876
+MYS,Malaysia,2005,2174308
+MYS,Malaysia,2000,1613819
+MYS,Malaysia,1995,1312828
+MYS,Malaysia,1990,1027572
+MDV,Maldives,2024,75099
+MDV,Maldives,2020,70079
+MDV,Maldives,2015,64273
+MDV,Maldives,2010,54659
+MDV,Maldives,2005,45045
+MDV,Maldives,2000,27092
+MDV,Maldives,1995,18510
+MDV,Maldives,1990,8689
+MLI,Mali,2024,545323
+MLI,Mali,2020,485829
+MLI,Mali,2015,420504
+MLI,Mali,2010,341078
+MLI,Mali,2005,258630
+MLI,Mali,2000,189475
+MLI,Mali,1995,176187
+MLI,Mali,1990,160736
+MLT,Malta,2024,199466
+MLT,Malta,2020,114760
+MLT,Malta,2015,52642
+MLT,Malta,2010,33008
+MLT,Malta,2005,24560
+MLT,Malta,2000,21521
+MLT,Malta,1995,17740
+MLT,Malta,1990,15077
+MHL,Marshall Islands,2024,3309
+MHL,Marshall Islands,2020,3298
+MHL,Marshall Islands,2015,3284
+MHL,Marshall Islands,2010,3089
+MHL,Marshall Islands,2005,2417
+MHL,Marshall Islands,2000,1891
+MHL,Marshall Islands,1995,1480
+MHL,Marshall Islands,1990,1158
+MRT,Mauritania,2024,195937
+MRT,Mauritania,2020,182286
+MRT,Mauritania,2015,166552
+MRT,Mauritania,2010,84920
+MRT,Mauritania,2005,58211
+MRT,Mauritania,2000,57366
+MRT,Mauritania,1995,89562
+MRT,Mauritania,1990,111650
+MUS,Mauritius,2024,29142
+MUS,Mauritius,2020,28893
+MUS,Mauritius,2015,28585
+MUS,Mauritius,2010,24836
+MUS,Mauritius,2005,19647
+MUS,Mauritius,2000,15543
+MUS,Mauritius,1995,7493
+MUS,Mauritius,1990,3613
+MEX,Mexico,2024,1726089
+MEX,Mexico,2020,1335154
+MEX,Mexico,2015,1088731
+MEX,Mexico,2010,957593
+MEX,Mexico,2005,701803
+MEX,Mexico,2000,526172
+MEX,Mexico,1995,458051
+MEX,Mexico,1990,701513
+FSM,"Micronesia, Fed. Sts.",2024,2894
+FSM,"Micronesia, Fed. Sts.",2020,2832
+FSM,"Micronesia, Fed. Sts.",2015,2756
+FSM,"Micronesia, Fed. Sts.",2010,2806
+FSM,"Micronesia, Fed. Sts.",2005,2905
+FSM,"Micronesia, Fed. Sts.",2000,3116
+FSM,"Micronesia, Fed. Sts.",1995,3342
+FSM,"Micronesia, Fed. Sts.",1990,3685
+MDA,Moldova,2024,188207
+MDA,Moldova,2020,77291
+MDA,Moldova,2015,101730
+MDA,Moldova,2010,132386
+MDA,Moldova,2005,174263
+MDA,Moldova,2000,250134
+MDA,Moldova,1995,365099
+MDA,Moldova,1990,533397
+MCO,Monaco,2024,27106
+MCO,Monaco,2020,26601
+MCO,Monaco,2015,25983
+MCO,Monaco,2010,21132
+MCO,Monaco,2005,21312
+MCO,Monaco,2000,21787
+MCO,Monaco,1995,21060
+MCO,Monaco,1990,20359
+MNG,Mongolia,2024,22589
+MNG,Mongolia,2020,21345
+MNG,Mongolia,2015,19886
+MNG,Mongolia,2010,16062
+MNG,Mongolia,2005,11477
+MNG,Mongolia,2000,8206
+MNG,Mongolia,1995,7424
+MNG,Mongolia,1990,6718
+MNE,Montenegro,2024,92237
+MNE,Montenegro,2020,70999
+MNE,Montenegro,2015,71719
+MNE,Montenegro,2010,78512
+MNE,Montenegro,2005,73743
+MNE,Montenegro,2000,73743
+MNE,Montenegro,1995,73743
+MNE,Montenegro,1990,73743
+MAR,Morocco,2024,111069
+MAR,Morocco,2020,102358
+MAR,Morocco,2015,92424
+MAR,Morocco,2010,71189
+MAR,Morocco,2005,56222
+MAR,Morocco,2000,53034
+MAR,Morocco,1995,50360
+MAR,Morocco,1990,54895
+MOZ,Mozambique,2024,353143
+MOZ,Mozambique,2020,338850
+MOZ,Mozambique,2015,321794
+MOZ,Mozambique,2010,306471
+MOZ,Mozambique,2005,268694
+MOZ,Mozambique,2000,195702
+MOZ,Mozambique,1995,168256
+MOZ,Mozambique,1990,122332
+MMR,Myanmar,2024,79052
+MMR,Myanmar,2020,76446
+MMR,Myanmar,2015,73309
+MMR,Myanmar,2010,76414
+MMR,Myanmar,2005,83025
+MMR,Myanmar,2000,98011
+MMR,Myanmar,1995,113663
+MMR,Myanmar,1990,133545
+NAM,Namibia,2024,116035
+NAM,Namibia,2020,109391
+NAM,Namibia,2015,101618
+NAM,Namibia,2010,103826
+NAM,Namibia,2005,107347
+NAM,Namibia,2000,135547
+NAM,Namibia,1995,115372
+NAM,Namibia,1990,120641
+NRU,Naoero,2024,2548
+NRU,Naoero,2020,2201
+NRU,Naoero,2015,1833
+NRU,Naoero,2010,906
+NRU,Naoero,2005,2253
+NRU,Naoero,2000,2394
+NRU,Naoero,1995,2605
+NRU,Naoero,1990,2815
+NPL,Nepal,2024,470719
+NPL,Nepal,2020,487564
+NPL,Nepal,2015,509471
+NPL,Nepal,2010,581889
+NPL,Nepal,2005,680729
+NPL,Nepal,2000,717900
+NPL,Nepal,1995,690225
+NPL,Nepal,1990,429974
+NLD,Netherlands,2024,2956518
+NLD,Netherlands,2020,2425521
+NLD,Netherlands,2015,2024059
+NLD,Netherlands,2010,1850649
+NLD,Netherlands,2005,1735632
+NLD,Netherlands,2000,1584638
+NLD,Netherlands,1995,1397371
+NLD,Netherlands,1990,1194306
+NCL,New Caledonia,2024,76738
+NCL,New Caledonia,2020,73141
+NCL,New Caledonia,2015,68881
+NCL,New Caledonia,2010,61158
+NCL,New Caledonia,2005,55405
+NCL,New Caledonia,2000,49651
+NCL,New Caledonia,1995,43662
+NCL,New Caledonia,1990,37673
+NZL,New Zealand,2024,1467989
+NZL,New Zealand,2020,1343900
+NZL,New Zealand,2015,1132201
+NZL,New Zealand,2010,956982
+NZL,New Zealand,2005,855017
+NZL,New Zealand,2000,685966
+NZL,New Zealand,1995,594911
+NZL,New Zealand,1990,526369
+NIC,Nicaragua,2024,43757
+NIC,Nicaragua,2020,42167
+NIC,Nicaragua,2015,40261
+NIC,Nicaragua,2010,37345
+NIC,Nicaragua,2005,34919
+NIC,Nicaragua,2000,30389
+NIC,Nicaragua,1995,26619
+NIC,Nicaragua,1990,41421
+NER,Niger,2024,449236
+NER,Niger,2020,348056
+NER,Niger,2015,252998
+NER,Niger,2010,126482
+NER,Niger,2005,124509
+NER,Niger,2000,122260
+NER,Niger,1995,145999
+NER,Niger,1990,115464
+NGA,Nigeria,2024,1403281
+NGA,Nigeria,2020,1308568
+NGA,Nigeria,2015,1199115
+NGA,Nigeria,2010,990494
+NGA,Nigeria,2005,969714
+NGA,Nigeria,2000,487882
+NGA,Nigeria,1995,462999
+NGA,Nigeria,1990,456621
+MKD,North Macedonia,2024,150902
+MKD,North Macedonia,2020,131311
+MKD,North Macedonia,2015,130730
+MKD,North Macedonia,2010,129701
+MKD,North Macedonia,2005,127667
+MKD,North Macedonia,2000,125665
+MKD,North Macedonia,1995,109343
+MKD,North Macedonia,1990,95142
+MNP,Northern Mariana Islands,2024,22000
+MNP,Northern Mariana Islands,2020,21843
+MNP,Northern Mariana Islands,2015,21648
+MNP,Northern Mariana Islands,2010,24168
+MNP,Northern Mariana Islands,2005,37542
+MNP,Northern Mariana Islands,2000,40122
+MNP,Northern Mariana Islands,1995,32376
+MNP,Northern Mariana Islands,1990,26593
+NOR,Norway,2024,1012404
+NOR,Norway,2020,852238
+NOR,Norway,2015,746375
+NOR,Norway,2010,524601
+NOR,Norway,2005,361144
+NOR,Norway,2000,292440
+NOR,Norway,1995,233302
+NOR,Norway,1990,192587
+OMN,Oman,2024,2283366
+OMN,Oman,2020,1766142
+OMN,Oman,2015,1827972
+OMN,Oman,2010,803387
+OMN,Oman,2005,608416
+OMN,Oman,2000,550760
+OMN,Oman,1995,538639
+OMN,Oman,1990,526784
+PAK,Pakistan,2024,4175958
+PAK,Pakistan,2020,3276580
+PAK,Pakistan,2015,3506520
+PAK,Pakistan,2010,3943681
+PAK,Pakistan,2005,3174558
+PAK,Pakistan,2000,4181912
+PAK,Pakistan,1995,3669308
+PAK,Pakistan,1990,6208204
+PLW,Palau,2024,5212
+PLW,Palau,2020,5088
+PLW,Palau,2015,4937
+PLW,Palau,2010,5490
+PLW,Palau,2005,6043
+PLW,Palau,2000,6310
+PLW,Palau,1995,4749
+PLW,Palau,1990,2801
+PAN,Panama,2024,477749
+PAN,Panama,2020,313165
+PAN,Panama,2015,184710
+PAN,Panama,2010,157788
+PAN,Panama,2005,109461
+PAN,Panama,2000,83410
+PAN,Panama,1995,70848
+PAN,Panama,1990,62744
+PNG,Papua New Guinea,2024,31171
+PNG,Papua New Guinea,2020,31068
+PNG,Papua New Guinea,2015,30940
+PNG,Papua New Guinea,2010,30425
+PNG,Papua New Guinea,2005,29971
+PNG,Papua New Guinea,2000,26304
+PNG,Papua New Guinea,1995,33526
+PNG,Papua New Guinea,1990,33710
+PRY,Paraguay,2024,180837
+PRY,Paraguay,2020,169567
+PRY,Paraguay,2015,156462
+PRY,Paraguay,2010,160299
+PRY,Paraguay,2005,168243
+PRY,Paraguay,2000,176608
+PRY,Paraguay,1995,186570
+PRY,Paraguay,1990,195884
+PER,Peru,2024,1837219
+PER,Peru,2020,1184762
+PER,Peru,2015,152562
+PER,Peru,2010,102662
+PER,Peru,2005,77195
+PER,Peru,2000,66103
+PER,Peru,1995,56831
+PER,Peru,1990,48985
+PHL,Philippines,2024,87212
+PHL,Philippines,2020,87212
+PHL,Philippines,2015,131897
+PHL,Philippines,2010,178147
+PHL,Philippines,2005,168741
+PHL,Philippines,2000,157361
+PHL,Philippines,1995,145980
+PHL,Philippines,1990,134600
+POL,Poland,2024,1739901
+POL,Poland,2020,738099
+POL,Poland,2015,683663
+POL,Poland,2010,649114
+POL,Poland,2005,724887
+POL,Poland,2000,822627
+POL,Poland,1995,963028
+POL,Poland,1990,1127393
+PRT,Portugal,2024,1127184
+PRT,Portugal,2020,1001963
+PRT,Portugal,2015,864814
+PRT,Portugal,2010,762825
+PRT,Portugal,2005,771184
+PRT,Portugal,2000,651472
+PRT,Portugal,1995,532822
+PRT,Portugal,1990,435782
+PRI,Puerto Rico (US),2024,223323
+PRI,Puerto Rico (US),2020,247132
+PRI,Puerto Rico (US),2015,280494
+PRI,Puerto Rico (US),2010,304969
+PRI,Puerto Rico (US),2005,352144
+PRI,Puerto Rico (US),2000,355038
+PRI,Puerto Rico (US),1995,338067
+PRI,Puerto Rico (US),1990,321909
+QAT,Qatar,2024,2337000
+QAT,Qatar,2020,2182000
+QAT,Qatar,2015,2090000
+QAT,Qatar,2010,1409000
+QAT,Qatar,2005,643000
+QAT,Qatar,2000,439215
+QAT,Qatar,1995,307661
+QAT,Qatar,1990,215508
+ROU,Romania,2024,655579
+ROU,Romania,2020,338734
+ROU,Romania,2015,212560
+ROU,Romania,2010,148107
+ROU,Romania,2005,139430
+ROU,Romania,2000,134204
+ROU,Romania,1995,134970
+ROU,Romania,1990,135745
+RUS,Russian Federation,2024,7605774
+RUS,Russian Federation,2020,7297611
+RUS,Russian Federation,2015,9098229
+RUS,Russian Federation,2010,11199727
+RUS,Russian Federation,2005,11667588
+RUS,Russian Federation,2000,11900297
+RUS,Russian Federation,1995,11928927
+RUS,Russian Federation,1990,11524948
+RWA,Rwanda,2024,513316
+RWA,Rwanda,2020,513907
+RWA,Rwanda,2015,514647
+RWA,Rwanda,2010,426901
+RWA,Rwanda,2005,423187
+RWA,Rwanda,2000,347076
+RWA,Rwanda,1995,215735
+RWA,Rwanda,1990,160024
+WSM,Samoa,2024,3843
+WSM,Samoa,2020,4021
+WSM,Samoa,2015,4255
+WSM,Samoa,2010,5122
+WSM,Samoa,2005,5746
+WSM,Samoa,2000,5998
+WSM,Samoa,1995,4694
+WSM,Samoa,1990,3357
+SMR,San Marino,2024,5838
+SMR,San Marino,2020,5543
+SMR,San Marino,2015,5195
+SMR,San Marino,2010,4880
+SMR,San Marino,2005,4218
+SMR,San Marino,2000,4045
+SMR,San Marino,1995,3659
+SMR,San Marino,1990,3310
+STP,Sao Tome and Principe,2024,1955
+STP,Sao Tome and Principe,2020,2139
+STP,Sao Tome and Principe,2015,2394
+STP,Sao Tome and Principe,2010,2700
+STP,Sao Tome and Principe,2005,3433
+STP,Sao Tome and Principe,2000,4365
+STP,Sao Tome and Principe,1995,4936
+STP,Sao Tome and Principe,1990,5582
+SAU,Saudi Arabia,2024,13683841
+SAU,Saudi Arabia,2020,13071258
+SAU,Saudi Arabia,2015,13251622
+SAU,Saudi Arabia,2010,8976961
+SAU,Saudi Arabia,2005,6605114
+SAU,Saudi Arabia,2000,5219382
+SAU,Saudi Arabia,1995,4853489
+SAU,Saudi Arabia,1990,4484868
+SEN,Senegal,2024,281867
+SEN,Senegal,2020,274929
+SEN,Senegal,2015,266496
+SEN,Senegal,2010,256092
+SEN,Senegal,2005,238298
+SEN,Senegal,2000,231901
+SEN,Senegal,1995,287654
+SEN,Senegal,1990,270410
+SRB,Serbia,2024,712550
+SRB,Serbia,2020,733091
+SRB,Serbia,2015,797595
+SRB,Serbia,2010,901044
+SRB,Serbia,2005,1078633
+SRB,Serbia,2000,1419951
+SRB,Serbia,1995,1543744
+SRB,Serbia,1990,1064614
+SYC,Seychelles,2024,13261
+SYC,Seychelles,2020,13050
+SYC,Seychelles,2015,12791
+SYC,Seychelles,2010,11420
+SYC,Seychelles,2005,8997
+SYC,Seychelles,2000,6574
+SYC,Seychelles,1995,5148
+SYC,Seychelles,1990,3721
+SLE,Sierra Leone,2024,49997
+SLE,Sierra Leone,2020,53746
+SLE,Sierra Leone,2015,58830
+SLE,Sierra Leone,2010,79265
+SLE,Sierra Leone,2005,146227
+SLE,Sierra Leone,2000,97974
+SLE,Sierra Leone,1995,98516
+SLE,Sierra Leone,1990,222148
+SGP,Singapore,2024,2841665
+SGP,Singapore,2020,2589107
+SGP,Singapore,2015,2535340
+SGP,Singapore,2010,2160350
+SGP,Singapore,2005,1494527
+SGP,Singapore,2000,1319433
+SGP,Singapore,1995,993616
+SGP,Singapore,1990,729377
+SXM,Sint Maarten (Dutch part),2024,30148
+SXM,Sint Maarten (Dutch part),2020,28845
+SXM,Sint Maarten (Dutch part),2015,27295
+SXM,Sint Maarten (Dutch part),2010,26203
+SXM,Sint Maarten (Dutch part),2005,13099
+SXM,Sint Maarten (Dutch part),2000,23861
+SXM,Sint Maarten (Dutch part),1995,23861
+SXM,Sint Maarten (Dutch part),1990,23861
+SVK,Slovak Republic,2024,323991
+SVK,Slovak Republic,2020,197161
+SVK,Slovak Republic,2015,177624
+SVK,Slovak Republic,2010,146319
+SVK,Slovak Republic,2005,130491
+SVK,Slovak Republic,2000,116376
+SVK,Slovak Republic,1995,69323
+SVK,Slovak Republic,1990,41295
+SVN,Slovenia,2024,315122
+SVN,Slovenia,2020,277964
+SVN,Slovenia,2015,237616
+SVN,Slovenia,2010,253786
+SVN,Slovenia,2005,217218
+SVN,Slovenia,2000,214508
+SVN,Slovenia,1995,174419
+SVN,Slovenia,1990,178077
+SLB,Solomon Islands,2024,2469
+SLB,Solomon Islands,2020,2520
+SLB,Solomon Islands,2015,2585
+SLB,Solomon Islands,2010,2760
+SLB,Solomon Islands,2005,3271
+SLB,Solomon Islands,2000,3981
+SLB,Solomon Islands,1995,4178
+SLB,Solomon Islands,1990,4226
+SOM,"Somalia, Fed. Rep.",2024,77972
+SOM,"Somalia, Fed. Rep.",2020,58590
+SOM,"Somalia, Fed. Rep.",2015,40990
+SOM,"Somalia, Fed. Rep.",2010,48106
+SOM,"Somalia, Fed. Rep.",2005,20768
+SOM,"Somalia, Fed. Rep.",2000,20097
+SOM,"Somalia, Fed. Rep.",1995,19527
+SOM,"Somalia, Fed. Rep.",1990,478294
+ZAF,South Africa,2024,2631100
+ZAF,South Africa,2020,2639076
+ZAF,South Africa,2015,3162564
+ZAF,South Africa,2010,2274466
+ZAF,South Africa,2005,1513855
+ZAF,South Africa,2000,997703
+ZAF,South Africa,1995,1006597
+ZAF,South Africa,1990,1285707
+SSD,South Sudan,2024,914001
+SSD,South Sudan,2020,882252
+SSD,South Sudan,2015,844112
+SSD,South Sudan,2010,230732
+SSD,South Sudan,2005,652365
+SSD,South Sudan,2000,652365
+SSD,South Sudan,1995,652365
+SSD,South Sudan,1990,652365
+ESP,Spain,2024,8870527
+ESP,Spain,2020,7146130
+ESP,Spain,2015,5892847
+ESP,Spain,2010,6281193
+ESP,Spain,2005,4372449
+ESP,Spain,2000,2023886
+ESP,Spain,1995,1258176
+ESP,Spain,1990,813588
+LKA,Sri Lanka,2024,40698
+LKA,Sri Lanka,2020,40254
+LKA,Sri Lanka,2015,39706
+LKA,Sri Lanka,2010,38959
+LKA,Sri Lanka,2005,39526
+LKA,Sri Lanka,2000,40132
+LKA,Sri Lanka,1995,40841
+LKA,Sri Lanka,1990,41561
+KNA,St. Kitts and Nevis,2024,7958
+KNA,St. Kitts and Nevis,2020,7725
+KNA,St. Kitts and Nevis,2015,7443
+KNA,St. Kitts and Nevis,2010,7245
+KNA,St. Kitts and Nevis,2005,6682
+KNA,St. Kitts and Nevis,2000,5871
+KNA,St. Kitts and Nevis,1995,4248
+KNA,St. Kitts and Nevis,1990,3210
+LCA,St. Lucia,2024,8079
+LCA,St. Lucia,2020,8338
+LCA,St. Lucia,2015,8673
+LCA,St. Lucia,2010,9050
+LCA,St. Lucia,2005,9839
+LCA,St. Lucia,2000,9871
+LCA,St. Lucia,1995,7155
+LCA,St. Lucia,1990,5305
+VCT,St. Vincent and the Grenadines,2024,4820
+VCT,St. Vincent and the Grenadines,2020,4738
+VCT,St. Vincent and the Grenadines,2015,4637
+VCT,St. Vincent and the Grenadines,2010,4569
+VCT,St. Vincent and the Grenadines,2005,4436
+VCT,St. Vincent and the Grenadines,2000,4307
+VCT,St. Vincent and the Grenadines,1995,4135
+VCT,St. Vincent and the Grenadines,1990,3970
+SDN,Sudan,2024,2397113
+SDN,Sudan,2020,1379147
+SDN,Sudan,2015,620523
+SDN,Sudan,2010,618709
+SDN,Sudan,2005,546419
+SDN,Sudan,2000,805086
+SDN,Sudan,1995,1053396
+SDN,Sudan,1990,1402896
+SUR,Suriname,2024,51902
+SUR,Suriname,2020,47801
+SUR,Suriname,2015,43127
+SUR,Suriname,2010,39713
+SUR,Suriname,2005,33662
+SUR,Suriname,2000,27506
+SUR,Suriname,1995,22320
+SUR,Suriname,1990,18083
+SWE,Sweden,2024,2272158
+SWE,Sweden,2020,2033902
+SWE,Sweden,2015,1638195
+SWE,Sweden,2010,1372074
+SWE,Sweden,2005,1126971
+SWE,Sweden,2000,1022156
+SWE,Sweden,1995,944802
+SWE,Sweden,1990,784283
+CHE,Switzerland,2024,2773840
+CHE,Switzerland,2020,2610189
+CHE,Switzerland,2015,2385713
+CHE,Switzerland,2010,2053953
+CHE,Switzerland,2005,1740312
+CHE,Switzerland,2000,1484514
+CHE,Switzerland,1995,1363586
+CHE,Switzerland,1990,1252320
+SYR,Syrian Arab Republic,2024,896042
+SYR,Syrian Arab Republic,2020,868711
+SYR,Syrian Arab Republic,2015,835716
+SYR,Syrian Arab Republic,2010,1783595
+SYR,Syrian Arab Republic,2005,882398
+SYR,Syrian Arab Republic,2000,834916
+SYR,Syrian Arab Republic,1995,830610
+SYR,Syrian Arab Republic,1990,714140
+TJK,Tajikistan,2024,276777
+TJK,Tajikistan,2020,276031
+TJK,Tajikistan,2015,275101
+TJK,Tajikistan,2010,279808
+TJK,Tajikistan,2005,280466
+TJK,Tajikistan,2000,299499
+TJK,Tajikistan,1995,348347
+TJK,Tajikistan,1990,428900
+TZA,Tanzania,2024,462371
+TZA,Tanzania,2020,426017
+TZA,Tanzania,2015,384567
+TZA,Tanzania,2010,309847
+TZA,Tanzania,2005,771153
+TZA,Tanzania,2000,949600
+TZA,Tanzania,1995,1106043
+TZA,Tanzania,1990,574025
+THA,Thailand,2024,3179399
+THA,Thailand,2020,3015007
+THA,Thailand,2015,2853248
+THA,Thailand,2010,2640454
+THA,Thailand,2005,1705845
+THA,Thailand,2000,771234
+THA,Thailand,1995,271568
+THA,Thailand,1990,287933
+TLS,Timor-Leste,2024,8303
+TLS,Timor-Leste,2020,8399
+TLS,Timor-Leste,2015,8520
+TLS,Timor-Leste,2010,11540
+TLS,Timor-Leste,2005,11286
+TLS,Timor-Leste,2000,10602
+TLS,Timor-Leste,1995,9743
+TLS,Timor-Leste,1990,8954
+TGO,Togo,2024,281994
+TGO,Togo,2020,279936
+TGO,Togo,2015,277384
+TGO,Togo,2010,255564
+TGO,Togo,2005,204219
+TGO,Togo,2000,137968
+TGO,Togo,1995,101583
+TGO,Togo,1990,84844
+TON,Tonga,2024,3581
+TON,Tonga,2020,3742
+TON,Tonga,2015,3954
+TON,Tonga,2010,4607
+TON,Tonga,2005,4301
+TON,Tonga,2000,3684
+TON,Tonga,1995,3274
+TON,Tonga,1990,2911
+TTO,Trinidad and Tobago,2024,113478
+TTO,Trinidad and Tobago,2020,78849
+TTO,Trinidad and Tobago,2015,50021
+TTO,Trinidad and Tobago,2010,48226
+TTO,Trinidad and Tobago,2005,44812
+TTO,Trinidad and Tobago,2000,41753
+TTO,Trinidad and Tobago,1995,45994
+TTO,Trinidad and Tobago,1990,50666
+TUN,Tunisia,2024,63201
+TUN,Tunisia,2020,60145
+TUN,Tunisia,2015,56532
+TUN,Tunisia,2010,43172
+TUN,Tunisia,2005,35040
+TUN,Tunisia,2000,36719
+TUN,Tunisia,1995,37867
+TUN,Tunisia,1990,37984
+TUR,Turkiye,2024,7083501
+TUR,Turkiye,2020,6580295
+TUR,Turkiye,2015,3750982
+TUR,Turkiye,2010,1420433
+TUR,Turkiye,2005,1345188
+TUR,Turkiye,2000,1279019
+TUR,Turkiye,1995,1220898
+TUR,Turkiye,1990,1159415
+TKM,Turkmenistan,2024,193763
+TKM,Turkmenistan,2020,194920
+TKM,Turkmenistan,2015,196376
+TKM,Turkmenistan,2010,197979
+TKM,Turkmenistan,2005,213053
+TKM,Turkmenistan,2000,219067
+TKM,Turkmenistan,1995,273565
+TKM,Turkmenistan,1990,306500
+TCA,Turks and Caicos Islands,2024,28455
+TCA,Turks and Caicos Islands,2020,25748
+TCA,Turks and Caicos Islands,2015,22723
+TCA,Turks and Caicos Islands,2010,17216
+TCA,Turks and Caicos Islands,2005,13115
+TCA,Turks and Caicos Islands,2000,9015
+TCA,Turks and Caicos Islands,1995,7039
+TCA,Turks and Caicos Islands,1990,5062
+TUV,Tuvalu,2024,246
+TUV,Tuvalu,2020,239
+TUV,Tuvalu,2015,230
+TUV,Tuvalu,2010,220
+TUV,Tuvalu,2005,209
+TUV,Tuvalu,2000,218
+TUV,Tuvalu,1995,263
+TUV,Tuvalu,1990,318
+UGA,Uganda,2024,2057759
+UGA,Uganda,2020,1776038
+UGA,Uganda,2015,823181
+UGA,Uganda,2010,515055
+UGA,Uganda,2005,637596
+UGA,Uganda,2000,624296
+UGA,Uganda,1995,666211
+UGA,Uganda,1990,560570
+UKR,Ukraine,2024,5064173
+UKR,Ukraine,2020,4997387
+UKR,Ukraine,2015,4915142
+UKR,Ukraine,2010,4818767
+UKR,Ukraine,2005,5050302
+UKR,Ukraine,2000,5527087
+UKR,Ukraine,1995,6172338
+UKR,Ukraine,1990,6892920
+ARE,United Arab Emirates,2024,8157000
+ARE,United Arab Emirates,2020,7184000
+ARE,United Arab Emirates,2015,6859000
+ARE,United Arab Emirates,2010,5446000
+ARE,United Arab Emirates,2005,3218730
+ARE,United Arab Emirates,2000,2373577
+ARE,United Arab Emirates,1995,1795514
+ARE,United Arab Emirates,1990,1302298
+GBR,United Kingdom,2024,11845479
+GBR,United Kingdom,2020,10520870
+GBR,United Kingdom,2015,9071431
+GBR,United Kingdom,2010,7713303
+GBR,United Kingdom,2005,5989992
+GBR,United Kingdom,2000,4747902
+GBR,United Kingdom,1995,4173053
+GBR,United Kingdom,1990,3664896
+USA,United States,2024,52375047
+USA,United States,2020,50471028
+USA,United States,2015,47942986
+USA,United States,2010,43947211
+USA,United States,2005,39545828
+USA,United States,2000,34806848
+USA,United States,1995,28525723
+USA,United States,1990,23266147
+URY,Uruguay,2024,160064
+URY,Uruguay,2020,108267
+URY,Uruguay,2015,78799
+URY,Uruguay,2010,76303
+URY,Uruguay,2005,82317
+URY,Uruguay,2000,88874
+URY,Uruguay,1995,93428
+URY,Uruguay,1990,98116
+UZB,Uzbekistan,2024,1154963
+UZB,Uzbekistan,2020,1162007
+UZB,Uzbekistan,2015,1170873
+UZB,Uzbekistan,2010,1220149
+UZB,Uzbekistan,2005,1329932
+UZB,Uzbekistan,2000,1406498
+UZB,Uzbekistan,1995,1512577
+UZB,Uzbekistan,1990,1653000
+VUT,Vanuatu,2024,3315
+VUT,Vanuatu,2020,3257
+VUT,Vanuatu,2015,3186
+VUT,Vanuatu,2010,2991
+VUT,Vanuatu,2005,2800
+VUT,Vanuatu,2000,2626
+VUT,Vanuatu,1995,2461
+VUT,Vanuatu,1990,2308
+VEN,"Venezuela, RB",2024,1263304
+VEN,"Venezuela, RB",2020,1324193
+VEN,"Venezuela, RB",2015,1404448
+VEN,"Venezuela, RB",2010,1347347
+VEN,"Venezuela, RB",2005,1076474
+VEN,"Venezuela, RB",2000,1013738
+VEN,"Venezuela, RB",1995,1019996
+VEN,"Venezuela, RB",1990,1025009
+VNM,Viet Nam,2024,326418
+VNM,Viet Nam,2020,200639
+VNM,Viet Nam,2015,101386
+VNM,Viet Nam,2010,84408
+VNM,Viet Nam,2005,81997
+VNM,Viet Nam,2000,86213
+VNM,Viet Nam,1995,88376
+VNM,Viet Nam,1990,88560
+VIR,Virgin Islands (U.S.),2024,56779
+VIR,Virgin Islands (U.S.),2020,56753
+VIR,Virgin Islands (U.S.),2015,56721
+VIR,Virgin Islands (U.S.),2010,56684
+VIR,Virgin Islands (U.S.),2005,56647
+VIR,Virgin Islands (U.S.),2000,56611
+VIR,Virgin Islands (U.S.),1995,54241
+VIR,Virgin Islands (U.S.),1990,51970
+PSE,West Bank and Gaza,2024,272481
+PSE,West Bank and Gaza,2020,272784
+PSE,West Bank and Gaza,2015,273163
+PSE,West Bank and Gaza,2010,273840
+PSE,West Bank and Gaza,2005,274520
+PSE,West Bank and Gaza,2000,275202
+PSE,West Bank and Gaza,1995,281767
+PSE,West Bank and Gaza,1990,288332
+YEM,"Yemen, Rep.",2024,392997
+YEM,"Yemen, Rep.",2020,387113
+YEM,"Yemen, Rep.",2015,379882
+YEM,"Yemen, Rep.",2010,288394
+YEM,"Yemen, Rep.",2005,171871
+YEM,"Yemen, Rep.",2000,144940
+YEM,"Yemen, Rep.",1995,136515
+YEM,"Yemen, Rep.",1990,118863
+ZMB,Zambia,2024,249205
+ZMB,Zambia,2020,187955
+ZMB,Zambia,2015,132107
+ZMB,Zambia,2010,149962
+ZMB,Zambia,2005,252895
+ZMB,Zambia,2000,343703
+ZMB,Zambia,1995,244338
+ZMB,Zambia,1990,279463
+ZWE,Zimbabwe,2024,429108
+ZWE,Zimbabwe,2020,416141
+ZWE,Zimbabwe,2015,400482
+ZWE,Zimbabwe,2010,398307
+ZWE,Zimbabwe,2005,402226
+ZWE,Zimbabwe,2000,410109
+ZWE,Zimbabwe,1995,431226
+ZWE,Zimbabwe,1990,634621
