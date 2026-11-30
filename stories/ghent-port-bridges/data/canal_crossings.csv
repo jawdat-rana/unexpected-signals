@@ -1,0 +1,4 @@
+crossing,label,bridges,openings_per_day,minutes_open_per_bridge_per_day,median_minutes_open,weekday_rush_hour_openings_per_day,night_openings_per_day
+terneuzen_locks,Terneuzen locks,4,54.0,386,27.2,9.2,14.6
+sluiskil,Sluiskil,1,27.6,293,9.7,4.2,7.4
+sas_van_gent,Sas van Gent,1,24.7,234,9.0,4.2,6.1

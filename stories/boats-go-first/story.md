@@ -30,11 +30,11 @@ The boats really do go first in the rush hour, just less often than at other tim
 
 Back to where this started. Next to the Spijkenisserbrug, a traffic sensor on the Groene Kruisweg counts the vehicles going past. Put its readings next to the live openings and you can watch the bridge stop the road.
 
-Press play to run a whole day in about half a minute. When the bridge lifts, the count on the Groene Kruisweg drops, often to zero, and comes back once the deck is down. Between 6 in the morning and 8 at night, the sensor counted about 1,100 vehicles an hour while the bridge was open and 1,950 while it was down. In 38% of the snapshots with the bridge open it counted no traffic at all.
+Press play to run a whole day in about half a minute. When the bridge lifts, the count on the Groene Kruisweg drops, often to zero, and comes back once the deck is down. Between 6 in the morning and 8 at night, the sensor counted about 900 vehicles an hour while the bridge was open and 1,950 while it was down. In 42% of the snapshots with the bridge open it counted no traffic at all.
 
 {{ chart src="charts/replay.js" data="data/replay.csv" title="Watch the Spijkenisserbrug stop the Groene Kruisweg" subtitle="Vehicles an hour measured next to the Spijkenisserbrug and on the A15 at the Botlek, every 5 minutes, with live bridge openings in red. Monday 23 to Friday 27 November 2026." source="NDW open data, bridge openings and traffic speed (CC0)" note="Press play, or click or drag on the timeline to jump to a moment. Pick a day with the buttons." size="wide" }}
 
-The two bridges usually open together, because the ships that pass one pass the other a few minutes later: in 71% of the 5-minute steps when the Spijkenisserbrug was open, the Botlekbrug was open too. The A15 main road barely notices. Its sensors at the Botlek counted about the same traffic with the Botlekbrug open as with it down, about 6,000 vehicles an hour. The A15's main lanes cross the Oude Maas through the Botlektunnel, so the boats only hold up the roads that use the bridges.
+The two bridges usually open together, because the ships that pass one pass the other a few minutes later: in 69% of the 5-minute steps when the Spijkenisserbrug was open, the Botlekbrug was open too. The A15 main road barely notices. Its sensors at the Botlek counted about the same traffic with the Botlekbrug open as with it down, about 6,000 vehicles an hour. The A15's main lanes cross the Oude Maas through the Botlektunnel, so the boats only hold up the roads that use the bridges.
 
 ## What the data can't tell you
 
@@ -45,6 +45,7 @@ The two bridges usually open together, because the ships that pass one pass the 
 | One sensor at Spijkenisse | The replay rests on a single sensor on the Groene Kruisweg, and NDW doesn't say which direction it counts. A second sensor near the bridge reported no traffic at all and is left out. |
 | Traffic counted in snapshots | Each 5-minute snapshot holds the sensor's latest reading, not an average of the 5 minutes, so a short dip or peak between snapshots can be missed. |
 | Snapshots every 5 minutes | Openings are seen in snapshots taken every 5 minutes, so a very short opening between two snapshots can be missed. |
+| Stuck records | Now and then a live opening stays in NDW's feed for hours while traffic flows normally. The replay leaves out records seen open for more than an hour: one at each bridge on Monday 23 November. |
 | One week in late November | Summer brings recreational boats and many more openings on some waterways. |
 
 ## How I did it
