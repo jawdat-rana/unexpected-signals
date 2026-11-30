@@ -4,6 +4,10 @@ name: pages
 # Pull requests build too (with drafts), so a broken story fails before merge.
 # A daily run puts "ready" stories live on their date (see newsroom/build.py)
 # and writes the newsroom list to the run summary.
+# Every deploy also builds unlisted previews of stories that aren't live, at
+# preview/<slug>/: from main, then from each open pull request on this repo
+# (a pull request's version wins). Opening, updating or closing a pull request
+# redeploys, so its previews stay current.
 # One-time setup: Settings > Pages > Source: GitHub Actions.
 
 on:
@@ -11,6 +15,10 @@ on:
     branches: [main]
   pull_request:
     paths: ["stories/**", "templates/**", "newsroom/**", ".github/workflows/pages.yml"]
+  # Runs main's workflow and code (never the pull request's) to refresh previews.
+  pull_request_target:
+    types: [opened, synchronize, reopened, closed]
+    paths: ["stories/**"]
   schedule:
     # 05:17 UTC is 06:17 in Amsterdam in winter (07:17 in summer). GitHub can
     # start scheduled runs late, so this aims well before the morning.
@@ -21,16 +29,25 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  pull-requests: read
 
+# Pull request checks run per pull request; every deploy shares one group, and
+# a newer deploy replaces a waiting one (each builds the whole site).
 concurrency:
-  group: pages-${{ github.ref }}
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
   cancel-in-progress: true
 
 jobs:
   build:
+    # Previews only come from pull requests on this repo, never from forks.
+    if: >-
+      github.event_name != 'pull_request_target' ||
+      github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request_target' && github.event.repository.default_branch || '' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -42,6 +59,27 @@ jobs:
           else
             python newsroom/build.py build
           fi
+      - name: Previews
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python newsroom/build.py previews --out _site/preview
+          # Open pull requests from this repo, oldest first, so newer ones win.
+          gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100&sort=created&direction=asc" \
+            --jq '.[] | select(.head.repo.full_name == "${{ github.repository }}") | .number' > prs.txt
+          while read -r number; do
+            # Only the stories this pull request changes, so an older branch's
+            # copy of another story never replaces main's.
+            slugs=$(gh api "repos/${{ github.repository }}/pulls/$number/files?per_page=100" \
+              --jq '[.[].filename | select(startswith("stories/")) | split("/")[1]] | unique | join(",")')
+            [ -z "$slugs" ] && continue
+            git fetch -q --depth 1 origin "pull/$number/head:pr-$number" || continue
+            git worktree add -q "pr/$number" "pr-$number"
+            # Only story files are read from the pull request; main's build.py renders them.
+            python newsroom/build.py previews --stories "pr/$number/stories" --only "$slugs" \
+              --out _site/preview | sed "s/^/PR #$number: /" || echo "PR #$number: previews failed"
+          done < prs.txt
       - name: Newsroom list
         run: |
           {
@@ -54,7 +92,7 @@ jobs:
           path: _site
 
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && needs.build.result == 'success'
     needs: build
     runs-on: ubuntu-latest
     environment:
