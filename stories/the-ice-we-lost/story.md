@@ -1,16 +1,16 @@
-Every Dutch winter starts with the same question: will we skate this year? This year the question came early. On 23 November 2026 De Bilt had its first day with a mean temperature below zero, and KNMI's cold counter for this winter moved off zero, to 0.4. The first 23 days of November averaged 5.5 °C, two degrees below normal and the coldest start to November since 1998.
+Every Dutch winter starts with the same question: will we skate this year? This year the question came early. On 23 November 2026 De Bilt had its first day with a mean temperature below zero, and four more followed. By 27 November KNMI's cold counter for this winter stood at 5.6. The first 27 days of November averaged 4.5 °C, almost three degrees below normal. Whatever the last three days bring, this will be the coldest November since 1998.
 
 Does that mean a cold winter is coming? The 125 winters of KNMI data behind this story say it helps a little, and they show why the question has kept getting the same answer for almost 30 years.
 
 {{ signal value="29 winters" label="since De Bilt last had a cold winter, in 1997. Before that, the longest wait since 1902 was 10 winters." }}
 
-## This November: the coldest start since 1998
+## This November: the coldest since 1998
 
-{{ chart src="charts/november.js" data="data/debilt_november.csv" title="The coldest start to November since 1998" subtitle="Mean daily temperature in De Bilt from 1 to 23 November, every year since 1901. Red: 2026. Below the dashed line: colder than this year." source="KNMI daily data, De Bilt (CC0)" note="KNMI publishes daily data a few days late; 23 November is the latest day available. Hover or tap a dot for the winter that followed." size="wide" }}
+{{ chart src="charts/november.js" data="data/debilt_november.csv" title="The coldest November since 1998" subtitle="Mean daily temperature in De Bilt from 1 to 27 November, every year since 1901. Red: 2026. Below the dashed line: colder than this year." source="KNMI daily data, De Bilt (CC0)" note="KNMI publishes daily data a few days late; 27 November is the latest day available. Hover or tap a dot for the winter that followed." size="wide" }}
 
-Since 1990, only 1993 and 1998 started November colder. Over the whole record it's less special: 39 years since 1901 had a colder first three weeks, most of them before 1990. The five long-running stations from Den Helder to Maastricht tell the same story, with 1998 the last colder start.
+Since 1990, only 1993 and 1998 were colder over the same days. For the full month that won't change: to lose the title, 28 to 30 November would have to average around 14 °C. Beating 1998 would take an average below −3.5 °C over those three days. Over the whole record it's less special: 21 years since 1901 had a colder 1 to 27 November, most of them before 1970. The five long-running stations from Den Helder to Maastricht tell the same story, with 1998 the last colder November.
 
-A cold November is a weak signal for the winter. Of the 20 coldest starts to November since 1901, 9 were followed by a cold winter, against about 1 in 5 for all years. The two most recent ones didn't deliver: after November 1993 the winter scored 63, after November 1998 it scored 48. Both mild.
+A cold November is a weak signal for the winter. Of the 20 coldest Novembers since 1901 (counting the same 27 days), 8 were followed by a cold winter, against about 1 in 5 for all years. The two most recent ones didn't deliver: after November 1993 the winter scored 63, after November 1998 it scored 48. Both mild.
 
 ## How to measure a winter
 
