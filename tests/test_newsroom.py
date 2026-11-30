@@ -184,3 +184,32 @@ def test_site_pages_build_and_are_linked(tmp_path, monkeypatch):
     assert '<meta name="description" content="Yes, this site is made with AI' in page
     story = (out / "stories/money/index.html").read_text()
     assert '<a href="../../how-this-is-made/">How this is made</a></p>' in story
+
+
+def test_previews_build_unpublished_stories_with_noindex(tmp_path, monkeypatch):
+    import datetime as dt
+
+    stories = tmp_path / "stories"
+    _story(stories, "live", "2026-11-01", status="published")
+    _story(stories, "soon", "2026-12-08")
+    _story(stories, "drafty", "2026-12-10", status="draft")
+    monkeypatch.setattr(newsroom, "STORIES", stories)
+    out = tmp_path / "preview"
+
+    built = newsroom.build_previews(out, today=dt.date(2026, 11, 30))
+    assert sorted(s.slug for s in built) == ["drafty", "soon"]
+    page = (out / "soon" / "index.html").read_text()
+    assert '<meta name="robots" content="noindex, nofollow">' in page
+    assert not (out / "live").exists()
+
+    other = tmp_path / "pr" / "stories"
+    _story(other, "drafty", "2026-12-10", status="draft", body="Newer text.")
+    _story(other, "soon", "2026-12-08", body="Old copy.")
+    newsroom.build_previews(out, stories_dir=other, only={"drafty"})
+    assert "Newer text." in (out / "drafty" / "index.html").read_text()
+    assert "Old copy." not in (out / "soon" / "index.html").read_text()
+    assert newsroom.STORIES == stories
+
+    listing = newsroom.schedule(dt.date(2026, 11, 30))
+    assert "[preview](https://jawdat-rana.github.io/unexpected-signals/preview/soon/)" in listing
+    assert "[page](https://jawdat-rana.github.io/unexpected-signals/stories/live/)" in listing
