@@ -5,8 +5,7 @@ dek = "De Bilt hasn't had a cold winter in 29 years. Before 1997 the longest wai
 date = 2026-12-01
 section = "Winter"
 series = ""
-status = "draft"
-open = ["Data runs to 27 Nov. Optional: refresh with the full month once KNMI publishes 30 Nov (about 2 or 3 Dec): run fetch -f name=ice, then prepare.py, then update the numbers in the November section"]
+status = "ready"
 tags = ["knmi", "climate", "skating", "elfstedentocht", "maps"]
 image = ""
 analysis = "analysis/natural-ice"
