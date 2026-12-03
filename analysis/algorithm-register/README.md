@@ -18,6 +18,8 @@ site says its content may be reused; please credit the register.
 | `output/archi-csv/` | The same model in Archi's CSV import format (`elements.csv`, `relations.csv`, `properties.csv`). Opens in Excel too. |
 | `output/algorithms.csv` | One row per algorithm with English column names and derived flags. For people without an EA tool. |
 | `output/summary.md` | The counts behind the headline numbers. |
+| `simple_export.py`, `output/by-type/` | The model split into one file per object type and relation, for tools that import type by type (objects first, then relations). Text fields stay under 900 characters. |
+| `answer-key.md` | Five questions to ask a tool loaded with this model, with the answers to check it against. |
 
 ## How the register maps to ArchiMate
 

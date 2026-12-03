@@ -1,0 +1,409 @@
+﻿Name,Description
+ABG-organisatie,Government. Type: Regionaal samenwerkingsorgaan.
+ACI Scanacar,Vendor. Type: Company.
+Adviescollege Openbaarheid en Informatiehuishouding (ACOI),Government. Type: Adviescollege. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+Asiel en Migratie,Government. Type: Ministerie.
+Autoriteit Consument en Markt,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Economische Zaken.
+Autoriteit Persoonsgegevens,Government. Type: Adviescollege;Zelfstandig bestuursorgaan. Falls under: Ministerie van Justitie en Veiligheid.
+Belastingdienst,Government. Type: Organisatieonderdeel.
+Belastingsamenwerking West-Brabant,Government. Type: Regionaal samenwerkingsorgaan.
+Brickyard,Vendor. Type: Company.
+CIBG,"Government. Type: Agentschap. Falls under: Ministerie van Volksgezondheid, Welzijn en Sport."
+CIZ Centrum Indicatiestelling Zorg,"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Volksgezondheid, Welzijn en Sport."
+Centraal Bureau Rijvaardigheidsbewijzen,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Infrastructuur en Waterstaat.
+Centraal Bureau voor de Statistiek,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Economische Zaken.
+Centraal Justitieel Incassobureau,Government. Type: Agentschap. Falls under: Ministerie van Justitie en Veiligheid.
+Centraal Orgaan opvang asielzoekers,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Justitie en Veiligheid.
+Centric,Vendor. Type: Company.
+Chatlayer (Sinch),Vendor. Type: Company.
+Cognitec,Vendor. Type: Company.
+College van Toezicht Auteursrechten (CvTA),Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Justitie en Veiligheid.
+Commissariaat voor de Media (CvdM),"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Onderwijs, Cultuur en Wetenschap."
+DCMR Milieudienst Rijnmond,Government. Type: Regionaal samenwerkingsorgaan.
+DGMR,Vendor. Type: Company.
+DataMask,Vendor. Type: Company.
+Debatrijk,Vendor. Type: Company.
+Decos,Vendor. Type: Company.
+Dienst Dommelvallei,Government. Type: Regionaal samenwerkingsorgaan.
+Dienst Justitiële Inrichtingen,Government. Type: Agentschap. Falls under: Ministerie van Justitie en Veiligheid.
+Dienst Sociale Zaken en Werkgelegenheid Noardwest Fryslân,Government. Type: Regionaal samenwerkingsorgaan.
+Dienst Terugkeer en Vertrek,Government. Type: Organisatieonderdeel.
+Dienst Toeslagen,Government. Type: Organisatieonderdeel. Falls under: Ministerie van Financiën.
+Dienst Uitvoering Onderwijs,"Government. Type: Agentschap. Falls under: Ministerie van Onderwijs, Cultuur en Wetenschap."
+Dienst Uitvoering Subsidies aan Instellingen (DUS-I),Government. Type: Organisatieonderdeel.
+Digeplan,Vendor. Type: Company.
+Douane,Government. Type: Organisatieonderdeel.
+Fryske Utfieringstsjinst Miljeu en Omjouwing (FUMO),Government. Type: Regionaal samenwerkingsorgaan.
+GGD IJsselland,Government. Type: Regionaal samenwerkingsorgaan.
+Gemeenschappelijke regeling BEL Combinatie,Government. Type: Gemeenschappelijke regeling.
+Gemeenschappelijke regeling Regionale ICT-dienst Utrecht,Government. Type: Gemeenschappelijke regeling.
+Gemeenschappelijke regeling Zeeuws archief,Government. Type: Gemeenschappelijke regeling.
+Gemeente 's-Hertogenbosch,Government. Type: Gemeente.
+Gemeente Aa en Hunze,Government. Type: Gemeente.
+Gemeente Aalsmeer,Government. Type: Gemeente.
+Gemeente Aalten,Government. Type: Gemeente.
+Gemeente Achtkarspelen,Government. Type: Gemeente.
+Gemeente Almelo,Government. Type: Gemeente.
+Gemeente Almere,Government. Type: Gemeente.
+Gemeente Alphen-Chaam,Government. Type: Gemeente.
+Gemeente Altena,Government. Type: Gemeente.
+Gemeente Ameland,Government. Type: Gemeente.
+Gemeente Amersfoort,Government. Type: Gemeente.
+Gemeente Amstelveen,Government. Type: Gemeente.
+Gemeente Amsterdam,Government. Type: Gemeente.
+Gemeente Apeldoorn,Government. Type: Gemeente.
+Gemeente Arnhem,Government. Type: Gemeente.
+Gemeente Assen,Government. Type: Gemeente.
+Gemeente Asten,Government. Type: Gemeente.
+Gemeente Baarle-Nassau,Government. Type: Gemeente.
+Gemeente Beek,Government. Type: Gemeente.
+Gemeente Beekdaelen,Government. Type: Gemeente.
+Gemeente Beesel,Government. Type: Gemeente.
+Gemeente Berg en Dal,Government. Type: Gemeente.
+Gemeente Bergeijk,Government. Type: Gemeente.
+Gemeente Bergen (L),Government. Type: Gemeente.
+Gemeente Bergen op Zoom,Government. Type: Gemeente.
+Gemeente Berkelland,Government. Type: Gemeente.
+Gemeente Best,Government. Type: Gemeente.
+Gemeente Beuningen,Government. Type: Gemeente.
+Gemeente Beverwijk,Government. Type: Gemeente.
+Gemeente Bladel,Government. Type: Gemeente.
+Gemeente Blaricum,Government. Type: Gemeente.
+Gemeente Bodegraven-Reeuwijk,Government. Type: Gemeente.
+Gemeente Borne,Government. Type: Gemeente.
+Gemeente Borsele,Government. Type: Gemeente.
+Gemeente Breda,Government. Type: Gemeente.
+Gemeente Bronckhorst,Government. Type: Gemeente.
+Gemeente Brunssum,Government. Type: Gemeente.
+Gemeente Bunschoten,Government. Type: Gemeente.
+Gemeente Buren,Government. Type: Gemeente.
+Gemeente Capelle aan den IJssel,Government. Type: Gemeente.
+Gemeente Coevorden,Government. Type: Gemeente.
+Gemeente Culemborg,Government. Type: Gemeente.
+Gemeente Dalfsen,Government. Type: Gemeente.
+Gemeente Dantumadiel,Government. Type: Gemeente.
+Gemeente De Bilt,Government. Type: Gemeente.
+Gemeente De Fryske Marren,Government. Type: Gemeente.
+Gemeente Delft,Government. Type: Gemeente.
+Gemeente Den Haag,Government. Type: Gemeente.
+Gemeente Den Helder,Government. Type: Gemeente.
+Gemeente Deurne,Government. Type: Gemeente.
+Gemeente Deventer,Government. Type: Gemeente.
+Gemeente Dijk en Waard,Government. Type: Gemeente.
+Gemeente Dinkelland,Government. Type: Gemeente.
+Gemeente Doesburg,Government. Type: Gemeente.
+Gemeente Doetinchem,Government. Type: Gemeente.
+Gemeente Dongen,Government. Type: Gemeente.
+Gemeente Drimmelen,Government. Type: Gemeente.
+Gemeente Druten,Government. Type: Gemeente.
+Gemeente Edam-Volendam,Government. Type: Gemeente.
+Gemeente Ede,Government. Type: Gemeente.
+Gemeente Eemnes,Government. Type: Gemeente.
+Gemeente Eersel,Government. Type: Gemeente.
+Gemeente Eindhoven,Government. Type: Gemeente.
+Gemeente Emmen,Government. Type: Gemeente.
+Gemeente Enschede,Government. Type: Gemeente.
+Gemeente Epe,Government. Type: Gemeente.
+Gemeente Etten-Leur,Government. Type: Gemeente.
+Gemeente Geldrop-Mierlo,Government. Type: Gemeente.
+Gemeente Gemert-Bakel,Government. Type: Gemeente.
+Gemeente Gennep,Government. Type: Gemeente.
+Gemeente Gilze en Rijen,Government. Type: Gemeente.
+Gemeente Goeree-Overflakkee,Government. Type: Gemeente.
+Gemeente Goes,Government. Type: Gemeente.
+Gemeente Gooise Meren,Government. Type: Gemeente.
+Gemeente Gorinchem,Government. Type: Gemeente.
+Gemeente Gouda,Government. Type: Gemeente.
+Gemeente Groningen,Government. Type: Gemeente.
+Gemeente Gulpen-Wittem,Government. Type: Gemeente.
+Gemeente Haarlem,Government. Type: Gemeente.
+Gemeente Haarlemmermeer,Government. Type: Gemeente.
+Gemeente Halderberge,Government. Type: Gemeente.
+Gemeente Hardenberg,Government. Type: Gemeente.
+Gemeente Harlingen,Government. Type: Gemeente.
+Gemeente Hattem,Government. Type: Gemeente.
+Gemeente Heemskerk,Government. Type: Gemeente.
+Gemeente Heerde,Government. Type: Gemeente.
+Gemeente Heerenveen,Government. Type: Gemeente.
+Gemeente Hellendoorn,Government. Type: Gemeente.
+Gemeente Het Hogeland,Government. Type: Gemeente.
+Gemeente Heumen,Government. Type: Gemeente.
+Gemeente Heusden,Government. Type: Gemeente.
+Gemeente Hillegom,Government. Type: Gemeente.
+Gemeente Hilvarenbeek,Government. Type: Gemeente.
+Gemeente Hilversum,Government. Type: Gemeente.
+Gemeente Hoeksche Waard,Government. Type: Gemeente.
+Gemeente Hof van Twente,Government. Type: Gemeente.
+Gemeente Hollands Kroon,Government. Type: Gemeente.
+Gemeente Hoorn,Government. Type: Gemeente.
+Gemeente Houten,Government. Type: Gemeente.
+Gemeente Huizen,Government. Type: Gemeente.
+Gemeente IJsselstein,Government. Type: Gemeente.
+Gemeente Kampen,Government. Type: Gemeente.
+Gemeente Kapelle,Government. Type: Gemeente.
+Gemeente Kerkrade,Government. Type: Gemeente.
+Gemeente Koggenland,Government. Type: Gemeente.
+Gemeente Krimpen aan den IJssel,Government. Type: Gemeente.
+Gemeente Laarbeek,Government. Type: Gemeente.
+Gemeente Landgraaf,Government. Type: Gemeente.
+Gemeente Landsmeer,Government. Type: Gemeente.
+Gemeente Lansingerland,Government. Type: Gemeente.
+Gemeente Laren,Government. Type: Gemeente.
+Gemeente Leeuwarden,Government. Type: Gemeente.
+Gemeente Leiden,Government. Type: Gemeente.
+Gemeente Leiderdorp,Government. Type: Gemeente.
+Gemeente Lelystad,Government. Type: Gemeente.
+Gemeente Leudal,Government. Type: Gemeente.
+Gemeente Leusden,Government. Type: Gemeente.
+Gemeente Lingewaard,Government. Type: Gemeente.
+Gemeente Lisse,Government. Type: Gemeente.
+Gemeente Lochem,Government. Type: Gemeente.
+Gemeente Lopik,Government. Type: Gemeente.
+Gemeente Losser,Government. Type: Gemeente.
+Gemeente Maasdriel,Government. Type: Gemeente.
+Gemeente Maashorst,Government. Type: Gemeente.
+Gemeente Maassluis,Government. Type: Gemeente.
+Gemeente Maastricht,Government. Type: Gemeente.
+Gemeente Meerssen,Government. Type: Gemeente.
+Gemeente Meierijstad,Government. Type: Gemeente.
+Gemeente Meppel,Government. Type: Gemeente.
+Gemeente Midden-Delfland,Government. Type: Gemeente.
+Gemeente Midden-Drenthe,Government. Type: Gemeente.
+Gemeente Midden-Groningen,Government. Type: Gemeente.
+Gemeente Montferland,Government. Type: Gemeente.
+Gemeente Montfoort,Government. Type: Gemeente.
+Gemeente Mook en Middelaar,Government. Type: Gemeente.
+Gemeente Nijmegen,Government. Type: Gemeente.
+Gemeente Nissewaard,Government. Type: Gemeente.
+Gemeente Noardeast Fryslân,Government. Type: Gemeente.
+Gemeente Noord-Beveland,Government. Type: Gemeente.
+Gemeente Noordenveld,Government. Type: Gemeente.
+Gemeente Noordoostpolder,Government. Type: Gemeente.
+Gemeente Noordwijk,Government. Type: Gemeente.
+"Gemeente Nuenen, Gerwen en Nederwetten",Government. Type: Gemeente.
+Gemeente Oegstgeest,Government. Type: Gemeente.
+Gemeente Oirschot,Government. Type: Gemeente.
+Gemeente Oldambt,Government. Type: Gemeente.
+Gemeente Oldebroek,Government. Type: Gemeente.
+Gemeente Olst-Wijhe,Government. Type: Gemeente.
+Gemeente Ommen,Government. Type: Gemeente.
+Gemeente Oosterhout,Government. Type: Gemeente.
+Gemeente Oostzaan,Government. Type: Gemeente.
+Gemeente Opmeer,Government. Type: Gemeente.
+Gemeente Oss,Government. Type: Gemeente.
+Gemeente Peel en Maas,Government. Type: Gemeente.
+Gemeente Pekela,Government. Type: Gemeente.
+Gemeente Pijnacker-Nootdorp,Government. Type: Gemeente.
+Gemeente Purmerend,Government. Type: Gemeente.
+Gemeente Raalte,Government. Type: Gemeente.
+Gemeente Reimerswaal,Government. Type: Gemeente.
+Gemeente Reusel-de Mierden,Government. Type: Gemeente.
+Gemeente Rhenen,Government. Type: Gemeente.
+Gemeente Rijswijk,Government. Type: Gemeente.
+Gemeente Roermond,Government. Type: Gemeente.
+Gemeente Roosendaal,Government. Type: Gemeente.
+Gemeente Rotterdam,Government. Type: Gemeente.
+Gemeente Rucphen,Government. Type: Gemeente.
+Gemeente Schagen,Government. Type: Gemeente.
+Gemeente Schiermonnikoog,Government. Type: Gemeente.
+Gemeente Schouwen-Duiveland,Government. Type: Gemeente.
+Gemeente Sittard-Geleen,Government. Type: Gemeente.
+Gemeente Smallingerland,Government. Type: Gemeente.
+Gemeente Someren,Government. Type: Gemeente.
+Gemeente Son en Breugel,Government. Type: Gemeente.
+Gemeente Stadskanaal,Government. Type: Gemeente.
+Gemeente Staphorst,Government. Type: Gemeente.
+Gemeente Steenwijkerland,Government. Type: Gemeente.
+Gemeente Stein,Government. Type: Gemeente.
+Gemeente Stichtse Vecht,Government. Type: Gemeente.
+Gemeente Súdwest-Fryslân,Government. Type: Gemeente.
+Gemeente Terneuzen,Government. Type: Gemeente.
+Gemeente Terschelling,Government. Type: Gemeente.
+Gemeente Texel,Government. Type: Gemeente.
+Gemeente Teylingen,Government. Type: Gemeente.
+Gemeente Tiel,Government. Type: Gemeente.
+Gemeente Tilburg,Government. Type: Gemeente.
+Gemeente Tubbergen,Government. Type: Gemeente.
+Gemeente Twenterand,Government. Type: Gemeente.
+Gemeente Tytsjerksteradiel,Government. Type: Gemeente.
+Gemeente Urk,Government. Type: Gemeente.
+Gemeente Utrecht,Government. Type: Gemeente.
+Gemeente Vaals,Government. Type: Gemeente.
+Gemeente Veenendaal,Government. Type: Gemeente.
+Gemeente Veere,Government. Type: Gemeente.
+Gemeente Velsen,Government. Type: Gemeente.
+Gemeente Venlo,Government. Type: Gemeente.
+Gemeente Vijfheerenlanden,Government. Type: Gemeente.
+Gemeente Vlieland,Government. Type: Gemeente.
+Gemeente Voerendaal,Government. Type: Gemeente.
+Gemeente Voorst,Government. Type: Gemeente.
+Gemeente Waadhoeke,Government. Type: Gemeente.
+Gemeente Waalre,Government. Type: Gemeente.
+Gemeente Waalwijk,Government. Type: Gemeente.
+Gemeente Waddinxveen,Government. Type: Gemeente.
+Gemeente Wageningen,Government. Type: Gemeente.
+Gemeente Wassenaar,Government. Type: Gemeente.
+Gemeente Waterland,Government. Type: Gemeente.
+Gemeente Weert,Government. Type: Gemeente.
+Gemeente West Betuwe,Government. Type: Gemeente.
+Gemeente Westerkwartier,Government. Type: Gemeente.
+Gemeente Wijchen,Government. Type: Gemeente.
+Gemeente Wijk bij Duurstede,Government. Type: Gemeente.
+Gemeente Woensdrecht,Government. Type: Gemeente.
+Gemeente Wormerland,Government. Type: Gemeente.
+Gemeente Woudenberg,Government. Type: Gemeente.
+Gemeente Zaanstad,Government. Type: Gemeente.
+Gemeente Zaltbommel,Government. Type: Gemeente.
+Gemeente Zandvoort,Government. Type: Gemeente.
+Gemeente Zeist,Government. Type: Gemeente.
+Gemeente Zoeterwoude,Government. Type: Gemeente.
+Gemeente Zundert,Government. Type: Gemeente.
+Gemeente Zutphen,Government. Type: Gemeente.
+Gemeente Zwartewaterland,Government. Type: Gemeente.
+Gemeente Zwolle,Government. Type: Gemeente.
+Geronimo.AI,Vendor. Type: Company.
+Google,Vendor. Type: Company.
+GouwIT,Vendor. Type: Company.
+HDSR Hoogheemraadschap De Stichtse Rijnlanden,Government. Type: Waterschap.
+Hoogheemraadschap Hollands Noorderkwartier,Government. Type: Waterschap.
+Hoogheemraadschap van Delfland,Government. Type: Waterschap.
+ICTU,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+IND,Government. Type: Agentschap. Falls under: Ministerie van Asiel en Migratie.
+Inlichtingenbureau,Vendor. Type: Company.
+Inspectie Gezondheidszorg en Jeugd,"Government. Type: Inspectie. Falls under: Ministerie van Volksgezondheid, Welzijn en Sport."
+Inspectie Leefomgeving en Transport (ILT),Government. Type: Inspectie. Falls under: Ministerie van Infrastructuur en Waterstaat.
+Inspectie van het Onderwijs (OCW),"Government. Type: Inspectie. Falls under: Ministerie van Onderwijs, Cultuur en Wetenschap."
+Instituut Mijnbouwschade Groningen,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Economische Zaken.
+Justis,Government. Type: Agentschap. Falls under: Ministerie van Justitie en Veiligheid.
+Justitiële Informatiedienst,Government. Type: Agentschap. Falls under: Ministerie van Justitie en Veiligheid.
+Kadaster,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Volkshuisvesting en Ruimtelijke Ordening.
+Kamer van Koophandel,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Economische Zaken.
+Koninklijk Nederlands Meteorologisch Instituut,Government. Type: Agentschap. Falls under: Ministerie van Infrastructuur en Waterstaat.
+Liander N.V.,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Economische Zaken en Klimaat.
+Logius,Government. Type: Agentschap. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+Microsoft,Vendor. Type: Company.
+Ministerie van Algemene Zaken,Government. Type: Ministerie.
+Ministerie van Asiel en Migratie,Government. Type: Ministerie.
+Ministerie van Binnenlandse Zaken en Koninkrijksrelaties,Government. Type: Ministerie.
+Ministerie van Buitenlandse Zaken,Government. Type: Ministerie.
+Ministerie van Defensie,Government. Type: Ministerie.
+Ministerie van Economische Zaken en Klimaat,Government. Type: Ministerie.
+Ministerie van Financiën,Government. Type: Ministerie.
+Ministerie van Infrastructuur en Waterstaat,Government. Type: Ministerie.
+Ministerie van Justitie en Veiligheid,Government. Type: Ministerie.
+"Ministerie van Landbouw, Natuur en Voedselkwaliteit",Government. Type: Ministerie.
+"Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",Government. Type: Ministerie.
+"Ministerie van Onderwijs, Cultuur en Wetenschap",Government. Type: Ministerie.
+Ministerie van Sociale Zaken en Werkgelegenheid,Government. Type: Ministerie.
+"Ministerie van Volksgezondheid, Welzijn en Sport",Government. Type: Ministerie.
+Ministerie van Volkshuisvesting en Ruimtelijke Ordening,Government. Type: Ministerie.
+Modulaire gemeenschappelijke regeling Rijk van Nijmegen,Government. Type: Regionaal samenwerkingsorgaan.
+NEO,Vendor. Type: Company.
+Nationaal Archief,"Government. Type: Agentschap. Falls under: Ministerie van Onderwijs, Cultuur en Wetenschap."
+Nationaal Coördinator Groningen,Government. Type: Organisatieonderdeel.
+Nationaal Cyber Security Centrum,Government. Type: Organisatieonderdeel.
+Nederlands Forensisch Instituut,Government. Type: Agentschap. Falls under: Ministerie van Justitie en Veiligheid.
+Nederlands Instituut Publieke Veiligheid,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Justitie en Veiligheid.
+Nederlandse Arbeidsinspectie,Government. Type: Inspectie. Falls under: Ministerie van Sociale Zaken en Werkgelegenheid.
+Nederlandse Voedsel- en Warenautoriteit (NVWA),"Government. Type: Agentschap;Inspectie. Falls under: Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur."
+Nederlandse Zorgautoriteit (NZa),"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Volksgezondheid, Welzijn en Sport."
+Nederlandse organisatie voor toegepast-natuurwetenschappelijk onderzoek (TNO),Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Economische Zaken.
+Nelen & Schuurmans,Vendor. Type: Company.
+NewDawn,Vendor. Type: Company.
+OVER-gemeenten,Government. Type: Regionaal samenwerkingsorgaan.
+Octobox,Vendor. Type: Company.
+Omgevingsdienst Brabant Noord,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Drenthe,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Flevoland & Gooi en Vechtstreek,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Haaglanden,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst IJmond,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst IJsselland,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Midden-Holland,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Noordzeekanaalgebied,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst Zuid-Holland Zuid,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst de Vallei,Government. Type: Regionaal samenwerkingsorgaan.
+Omgevingsdienst regio Utrecht,Government. Type: Regionaal samenwerkingsorgaan.
+OpenAI,Vendor. Type: Company.
+Oribi,Vendor. Type: Company.
+PinkRoccade Local Government,Vendor. Type: Company.
+Politie,Government. Type: Politie. Falls under: Ministerie van Justitie en Veiligheid.
+Progresity,Vendor. Type: Company.
+Provincie Drenthe,Government. Type: Provincie.
+Provincie Flevoland,Government. Type: Provincie.
+Provincie Fryslân,Government. Type: Provincie.
+Provincie Gelderland,Government. Type: Provincie.
+Provincie Groningen,Government. Type: Provincie.
+Provincie Limburg,Government. Type: Provincie.
+Provincie Noord-Brabant,Government. Type: Provincie.
+Provincie Noord-Holland,Government. Type: Provincie.
+Provincie Overijssel,Government. Type: Provincie.
+Provincie Utrecht,Government. Type: Provincie.
+Provincie Zeeland,Government. Type: Provincie.
+Provincie Zuid-Holland,Government. Type: Provincie.
+RDW,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Infrastructuur en Waterstaat.
+RUD Zeeland,Government. Type: Regionaal samenwerkingsorgaan.
+Raad voor Rechtsbijstand,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Justitie en Veiligheid.
+Raad voor de Kinderbescherming,Government. Type: Organisatieonderdeel. Falls under: Ministerie van Justitie en Veiligheid.
+ReadSpeaker,Vendor. Type: Company.
+Reclassering Nederland,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Justitie en Veiligheid.
+Regionale Dienst Werk en Inkomen Kromme Rijn Heuvelrug,Government. Type: Regionaal samenwerkingsorgaan.
+Regionale uitvoeringsdienst Utrecht 2.0,Government. Type: Regionaal samenwerkingsorgaan.
+Rijksdienst voor Identiteitsgegevens,Government. Type: Agentschap. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+Rijksdienst voor Ondernemend Nederland,Government. Type: Agentschap. Falls under: Ministerie van Economische Zaken.
+Rijksinspectie Digitale Infrastructuur (RDI),Government. Type: Agentschap;Inspectie. Falls under: Ministerie van Economische Zaken.
+Rijksinstituut voor Volksgezondheid en Milieu,"Government. Type: Agentschap. Falls under: Ministerie van Volksgezondheid, Welzijn en Sport."
+Rijksvastgoedbedrijf,Government. Type: Agentschap. Falls under: Ministerie van Volkshuisvesting en Ruimtelijke Ordening.
+Rijkswaterstaat,Government. Type: Agentschap. Falls under: Ministerie van Infrastructuur en Waterstaat.
+Royal HaskoningDHV,Vendor. Type: Company.
+"SED Organisatie (Gemeente Stede Broec, Enkhuizen, Drechterland)",Government. Type: Regionaal samenwerkingsorgaan.
+SSC-ICT,Government. Type: Agentschap. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+SafeGPT,Vendor. Type: Company.
+Samenwerking Kempengemeenten,Government. Type: Regionaal samenwerkingsorgaan.
+Sigmax,Vendor. Type: Company.
+SmartLockr,Vendor. Type: Company.
+Sociale Verzekeringsbank,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Sociale Zaken en Werkgelegenheid.
+Spotler,Vendor. Type: Company.
+Staatsbosbeheer,"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur."
+Stichting Bureau Informatiediensten Nederland,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Sociale Zaken en Werkgelegenheid.
+Stichting Geonovum,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties.
+Stichting Groene Erkenningen,"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur."
+Stichting Halt,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Justitie en Veiligheid.
+Stichting Leger des Heils Jeugdbescherming & Reclassering,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Justitie en Veiligheid.
+Stichting Skal Biocontrole,"Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur."
+Stichting Verslavingsreclassering GGZ,Government. Type: Organisatie met overheidsbemoeienis. Falls under: Ministerie van Justitie en Veiligheid.
+Struck.build,Vendor. Type: Company.
+TNO,Vendor. Type: Company.
+Thales,Vendor. Type: Company.
+Tolkie,Vendor. Type: Company.
+Transkribus,Vendor. Type: Company.
+Tygron,Vendor. Type: Company.
+UiPath,Vendor. Type: Company.
+Uitvoeringsinstituut Werknemersverzekeringen,Government. Type: Zelfstandig bestuursorgaan. Falls under: Ministerie van Sociale Zaken en Werkgelegenheid.
+Veiligheids- en Gezondheidsregio Gelderland-Midden,Government. Type: Regionaal samenwerkingsorgaan.
+Veiligheidsregio Amsterdam-Amstelland,Government. Type: Regionaal samenwerkingsorgaan.
+Veiligheidsregio Noord- en Oost-Gelderland,Government. Type: Regionaal samenwerkingsorgaan.
+Veiligheidsregio Twente,Government. Type: Regionaal samenwerkingsorgaan.
+Veiligheidsregio Zaanstreek-Waterland,Government. Type: Regionaal samenwerkingsorgaan.
+Veiligheidsregio Zuid-Holland Zuid,Government. Type: Regionaal samenwerkingsorgaan.
+Verticai,Vendor. Type: Company.
+Visma,Vendor. Type: Company.
+Watermelon.ai,Vendor. Type: Company.
+Waterschap Aa en Maas,Government. Type: Waterschap.
+"Waterschap Amstel, Gooi en Vecht",Government. Type: Waterschap.
+Waterschap Brabantse Delta,Government. Type: Waterschap.
+Waterschap Drents Overijsselse Delta,Government. Type: Waterschap.
+Waterschap Hollandse Delta,Government. Type: Waterschap.
+Waterschap Limburg,Government. Type: Waterschap.
+Waterschap Scheldestromen,Government. Type: Waterschap.
+Waterschap Vechtstromen,Government. Type: Waterschap.
+Waterschap Zuiderzeeland,Government. Type: Waterschap.
+Weglot,Vendor. Type: Company.
+Werkom,Government. Type: regionaal_samenwerkingsorgaan.
+Wetterskip Fryslân,Government. Type: Waterschap.
+Wigo4IT,Vendor. Type: Company.
+Wolters Kluwer,Vendor. Type: Company.
+Xxllnc,Vendor. Type: Company.
+Zepcam,Vendor. Type: Company.
+Zivver,Vendor. Type: Company.
+ZyLAB,Vendor. Type: Company.
+eData,Vendor. Type: Company.
