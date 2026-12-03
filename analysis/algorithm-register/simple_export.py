@@ -6,10 +6,11 @@ Usage: python simple_export.py OUTPUT_DIR
 Reads OUTPUT_DIR/algorithms.csv (made by build_model.py) and writes OUTPUT_DIR/by-type/:
 
   1-organizations       government organisations, ministries and vendors
-  2-applications        one per algorithm, with its register fields as attributes
-  3-relations-org-uses-application
-  4-relations-vendor-supplies-application
-  5-relations-ministry-owns-organization
+  2-applications        one per algorithm. Unify's Application only has fixed attributes,
+                        so the register fields go into the description as a facts line,
+                        plus Risk profile (mapped, see RISK_PROFILE) and Ownership.
+  3-relations-org-depends-on-application
+  4-relations-vendor-enables-application
 
 Each is written as .csv, and as .xlsx too when openpyxl is installed.
 Algorithm names repeat across organisations ("Zivver", "Anonimiseren"), so each
@@ -19,6 +20,10 @@ application is named "<algorithm> (<organisation>)" to keep names unique.
 import csv
 import sys
 from pathlib import Path
+
+# Unify's Application has a fixed "Risk profile" enum. This mapping is ours, not the
+# register's: the register's own category is kept in the description.
+RISK_PROFILE = {"High-risk AI system": "Very high", "Impactful": "High", "Other": "Low"}
 
 
 def unique_names(rows):
@@ -72,57 +77,55 @@ def main():
     for v in vendors:
         orgs.setdefault(v, ("Vendor", "Company", ""))
 
+    def org_description(name, role, kind, ministry):
+        text = f"{role}. Type: {kind}." if kind else f"{role}."
+        return text + (f" Falls under: Ministerie van {ministry}." if ministry else "")
+
     write(
         dest / "1-organizations",
-        ["Name", "Description", "Role", "Organisation type", "Ministry"],
-        [
-            [n, f"{role}: {kind}", role, kind, ministry]
-            for n, (role, kind, ministry) in sorted(orgs.items())
-        ],
+        ["Name", "Description"],
+        [[n, org_description(n, *v)] for n, v in sorted(orgs.items())],
     )
 
-    attrs = [
-        ("Organisation", "organisation"),
-        ("Status", "status"),
-        ("Risk category", "risk_category"),
-        ("High-risk or impactful", "high_or_impactful"),
-        ("Policy area", "policy_area"),
-        ("Impact assessment listed", "impact_assessment_listed"),
-        ("Assessment types", "assessment_types"),
-        ("IAMA listed", "iama_listed"),
-        ("Sourcing", "sourcing"),
-        ("Vendors", "vendors"),
-        ("Laws", "laws"),
-        ("Begin date", "begin_date"),
-        ("End date", "end_date"),
-        ("Last published", "last_published"),
-        ("Register ID", "algorithm_id"),
-        ("Organisation page", "organisation_page"),
-    ]
+    def facts(r):
+        sourcing = r["sourcing"] + (f" ({r['vendors']})" if r["vendors"] else "")
+        return (
+            f"Status: {r['status']}. Risk category: {r['risk_category']}. "
+            f"Impact assessment listed: {r['impact_assessment_listed']}. "
+            f"Assessment types: {r['assessment_types'] or 'none'}. "
+            f"IAMA listed: {r['iama_listed']}. Sourcing: {sourcing}. "
+            f"Policy area: {r['policy_area'] or 'not stated'}. "
+            f"Laws: {r['laws'] or 'not stated'}. Register ID: {r['algorithm_id']}. Description: "
+            + r["description"]
+        )
+
     write(
         dest / "2-applications",
-        ["Name", "Description"] + [a for a, _ in attrs],
-        [[names[r["algorithm_id"]], r["description"]] + [r[k] for _, k in attrs] for r in rows],
+        ["Name", "Description", "Risk profile", "Ownership"],
+        [
+            [
+                names[r["algorithm_id"]],
+                facts(r),
+                RISK_PROFILE[r["risk_category"]],
+                r["organisation"],
+            ]
+            for r in rows
+        ],
     )
     write(
-        dest / "3-relations-org-uses-application",
+        dest / "3-relations-org-depends-on-application",
         ["Source (Organization)", "Relation", "Target (Application)"],
-        [[r["organisation"], "uses", names[r["algorithm_id"]]] for r in rows],
+        [[r["organisation"], "Depends on", names[r["algorithm_id"]]] for r in rows],
     )
     write(
-        dest / "4-relations-vendor-supplies-application",
+        dest / "4-relations-vendor-enables-application",
         ["Source (Organization)", "Relation", "Target (Application)"],
         [
-            [v, "supplies", names[r["algorithm_id"]]]
+            [v, "Enables", names[r["algorithm_id"]]]
             for r in rows
             for v in r["vendors"].split("; ")
             if v
         ],
-    )
-    write(
-        dest / "5-relations-ministry-owns-organization",
-        ["Source (Organization)", "Relation", "Target (Organization)"],
-        [[m, "owns", o] for o, m in sorted(ministries.items())],
     )
     for p in sorted(dest.glob("*.csv")):
         print(p.name, sum(1 for _ in open(p, encoding="utf-8-sig")) - 1, "rows")
