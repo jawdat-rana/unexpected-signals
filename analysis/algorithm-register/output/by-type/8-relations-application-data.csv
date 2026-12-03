@@ -1,0 +1,1058 @@
+﻿Source (Application),Relation,Target (Data)
+Integrity - Bibob documentanalyse (Gemeente Den Haag),uses,Trade register (KvK)
+eDiensten Burgerzaken (Gemeente Noardeast Fryslân),uses,BRP (personal records)
+eDiensten Burgerzaken (Gemeente Bunschoten),uses,BRP (personal records)
+Werkcentrum Haaglanden (Gemeente Den Haag),uses,UWV / Suwinet income data
+Tolkie Leeshulp (Gemeente Pekela),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Berg en Dal),uses,Driving licence register (CRB)
+Gebruik van selectielijsten ten behoeve van toezicht (Nederlandse Arbeidsinspectie),uses,Trade register (KvK)
+Smart Twin (Gemeente Waddinxveen),uses,BAG (addresses and buildings)
+Smart Twin (Gemeente Waddinxveen),uses,Geodata (BGT and PDOK)
+Smart Twin (Gemeente Waddinxveen),uses,Satellite and aerial images
+Premie Differentiatie Individueel (PDI)-applicatie (Uitvoeringsinstituut Werknemersverzekeringen),uses,Tax returns (Belastingdienst)
+Premie Differentiatie Individueel (PDI)-applicatie (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+RISC Preventief (DCMR Milieudienst Rijnmond),uses,BAG (addresses and buildings)
+RISC Preventief (DCMR Milieudienst Rijnmond),uses,Trade register (KvK)
+eDiensten Burgerzaken (Gemeente Eindhoven),uses,BRP (personal records)
+Struck (omgevingsplantoetsing) (Gemeente Olst-Wijhe),uses,BAG (addresses and buildings)
+Struck (omgevingsplantoetsing) (Gemeente Olst-Wijhe),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Olst-Wijhe),uses,Driving licence register (CRB)
+Automatisch samenvatten van telefoongesprekken (Klantcontactcentrum) (Gemeente Noordwijk),uses,BRP (personal records)
+Struck (omgevingsplantoetsing) (Gemeente Raalte),uses,BAG (addresses and buildings)
+Struck (omgevingsplantoetsing) (Gemeente Raalte),uses,Kadaster (BRK)
+Kentekencamerahandhaving vrachtwagenverbod (Gemeente Drimmelen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Drimmelen),uses,Driving licence register (CRB)
+RPA -Verwerken RIEC informatieverzoeken (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+RPA -Verwerken RIEC informatieverzoeken (Gemeente Amsterdam),uses,Trade register (KvK)
+eDiensten Burgerzaken (Gemeente Nissewaard),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Vaals),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Vaals),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Vaals),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Vaals),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Vaals),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Vaals),uses,Driving licence register (CRB)
+Teruggave Dividendbelasting (TDI) bedrijfsregels voor bepalen recht op teruggaaf dividendbelasting (Belastingdienst),uses,BRP (personal records)
+Teruggave Dividendbelasting (TDI) bedrijfsregels voor bepalen recht op teruggaaf dividendbelasting (Belastingdienst),uses,Trade register (KvK)
+WOZ taxatiemodellen (Gemeente Emmen),uses,WOZ values
+eDiensten Burgerzaken (Gemeente Emmen),uses,BRP (personal records)
+Scanauto: handheld op wielen (Gemeente Leeuwarden),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Rijswijk),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Rijswijk),uses,National Parking Register (NPR)
+Scanauto (Gemeente Breda),uses,National Parking Register (NPR)
+I-Burgerzaken (Gemeente Roermond),uses,BRP (personal records)
+I-Burgerzaken (Gemeente Roermond),uses,BAG (addresses and buildings)
+I-Burgerzaken (Gemeente Roermond),uses,Trade register (KvK)
+I-Burgerzaken (Gemeente Roermond),uses,Kadaster (BRK)
+I-Burgerzaken (Gemeente Roermond),uses,RDW vehicle register
+I-Burgerzaken (Gemeente Roermond),uses,Driving licence register (CRB)
+Parkeercontrole (Gemeente Gouda),uses,National Parking Register (NPR)
+Foto’s in WOZ-bezwaren anonimiseren (Gemeente Meierijstad),uses,WOZ values
+Scanauto (Gemeente Roermond),uses,RDW vehicle register
+Scanauto (Gemeente Roermond),uses,National Parking Register (NPR)
+Signaleren aanmaningen voor overdracht CJIB (Dienst Uitvoering Onderwijs),uses,BRP (personal records)
+Toekennen of afwijzen recht aflossing naar draagkracht (Dienst Uitvoering Onderwijs),uses,BRP (personal records)
+Parkeerhandhaving door middel van een scanauto (Gemeente Delft),uses,RDW vehicle register
+Parkeerhandhaving door middel van een scanauto (Gemeente Delft),uses,National Parking Register (NPR)
+E-Diensten voor aanvragen (Gemeente Venlo),uses,BRP (personal records)
+Kentekencamerahandhaving scanauto parkeren (Gemeente Deventer),uses,RDW vehicle register
+Kentekencamerahandhaving scanauto parkeren (Gemeente Deventer),uses,National Parking Register (NPR)
+Struck (Gemeente Meppel),uses,BAG (addresses and buildings)
+Struck (Gemeente Meppel),uses,Kadaster (BRK)
+Struck (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+Struck (Gemeente Amsterdam),uses,Kadaster (BRK)
+Parkeercontrole met scanauto (Gemeente Maastricht),uses,RDW vehicle register
+Parkeercontrole met scanauto (Gemeente Maastricht),uses,National Parking Register (NPR)
+AiBezwaar (Gemeente Heusden),uses,WOZ values
+Dashboard opkoopbescherming (Gemeente Zaanstad),uses,BRP (personal records)
+Dashboard opkoopbescherming (Gemeente Zaanstad),uses,Trade register (KvK)
+Dashboard opkoopbescherming (Gemeente Zaanstad),uses,Kadaster (BRK)
+Dashboard opkoopbescherming (Gemeente Zaanstad),uses,WOZ values
+Telecomaanbieders (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Trade register (KvK)
+Frequentieplanningstools (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Geodata (BGT and PDOK)
+ITU Database Analyse (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Satellite and aerial images
+Scanauto (Gemeente Apeldoorn),uses,National Parking Register (NPR)
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,BRP (personal records)
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,BAG (addresses and buildings)
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,Trade register (KvK)
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,Kadaster (BRK)
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,RDW vehicle register
+e-Diensten iBurgerzaken (Gemeente Apeldoorn),uses,Driving licence register (CRB)
+Parkeercontrole (Gemeente Purmerend),uses,National Parking Register (NPR)
+CompetentNL skillsdetectie (Centraal Bureau voor de Statistiek),uses,UWV / Suwinet income data
+Experiment Vroegsignalering WGS1 (Dienst Toeslagen),uses,BRP (personal records)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Coevorden),uses,BAG (addresses and buildings)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Coevorden),uses,Kadaster (BRK)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Coevorden),uses,WOZ values
+i-burgerzaken (Gemeente Enschede),uses,BRP (personal records)
+i-burgerzaken (Gemeente Enschede),uses,Trade register (KvK)
+i-burgerzaken (Gemeente Enschede),uses,Driving licence register (CRB)
+Factuurverwerking (Gemeente Meerssen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Zeist),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Zeist),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Zeist),uses,Driving licence register (CRB)
+Monitoring verkeersveiligheid Tunnels (Rijkswaterstaat),uses,Camera images
+Selectiemodule Opgaaf Werkelijk Rendement (selectiemodule OWR) (Belastingdienst),uses,BRP (personal records)
+Selectiemodule Opgaaf Werkelijk Rendement (selectiemodule OWR) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Vegetatiemonitor (Rijkswaterstaat),uses,Satellite and aerial images
+e-Diensten voor aanvragen (Gemeente Apeldoorn),uses,BRP (personal records)
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,BRP (personal records)
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,Trade register (KvK)
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,Kadaster (BRK)
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,RDW vehicle register
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Stichtingen en Verenigingen (HSTV) (Belastingdienst),uses,WOZ values
+Startende Ondernemers (STS) (Belastingdienst),uses,BRP (personal records)
+Startende Ondernemers (STS) (Belastingdienst),uses,Trade register (KvK)
+Startende Ondernemers (STS) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicogericht Prioriteren (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+Buurtstraatquote bepaling (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+Buurtstraatquote bepaling (Gemeente Amsterdam),uses,WOZ values
+Modelleringssoftware Hittestress (Gemeente Breda),uses,BAG (addresses and buildings)
+Modelleringssoftware Hittestress (Gemeente Breda),uses,Geodata (BGT and PDOK)
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Oostzaan),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Oostzaan),uses,National Parking Register (NPR)
+Experiment Vroegsignalering WGS1 (Belastingdienst),uses,BRP (personal records)
+Crowd monitoring (Gemeente Rotterdam),uses,BAG (addresses and buildings)
+Crowd monitoring (Gemeente Rotterdam),uses,Geodata (BGT and PDOK)
+Microsoft CoPilot (Gemeente Oss),uses,BRP (personal records)
+Stemgerechtigde (Gemeente Oss),uses,BRP (personal records)
+Kentekencamerahandhaving Zero Emissie Zone (Gemeente Eindhoven),uses,RDW vehicle register
+Kentekencamerahandhaving Zero Emissie Zone (Gemeente Eindhoven),uses,National Parking Register (NPR)
+Automatische controle inkomsten op Bijstandsuitkering (Gemeente Den Haag),uses,UWV / Suwinet income data
+Automatische controle inkomsten op Bijstandsuitkering (Gemeente Den Haag),uses,Inlichtingenbureau
+Risicomodel prioritering milieutoezicht (Omgevingsdienst Brabant Noord),uses,BAG (addresses and buildings)
+Risicomodel prioritering milieutoezicht (Omgevingsdienst Brabant Noord),uses,Trade register (KvK)
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Vijfheerenlanden),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Vijfheerenlanden),uses,National Parking Register (NPR)
+Landelijke Aanpak Adreskwaliteit (Gemeente Eindhoven),uses,BRP (personal records)
+Landelijke Aanpak Adreskwaliteit (Gemeente Eindhoven),uses,BAG (addresses and buildings)
+Changemapp – Signaleren mutaties buitenruimte (Gemeente Rijswijk),uses,BAG (addresses and buildings)
+Changemapp – Signaleren mutaties buitenruimte (Gemeente Rijswijk),uses,Geodata (BGT and PDOK)
+Changemapp – Signaleren mutaties buitenruimte (Gemeente Rijswijk),uses,Satellite and aerial images
+Uitrekenen WOZ-waarde (Gemeente Rijswijk),uses,BAG (addresses and buildings)
+Uitrekenen WOZ-waarde (Gemeente Rijswijk),uses,Kadaster (BRK)
+Uitrekenen WOZ-waarde (Gemeente Rijswijk),uses,WOZ values
+Aibezwaar (Gemeente Waalwijk),uses,WOZ values
+Kentekencamerahandhaving Promenadegebied (Gemeente Waalwijk),uses,RDW vehicle register
+Kentekencamerahandhaving Promenadegebied (Gemeente Waalwijk),uses,National Parking Register (NPR)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Arnhem),uses,BRP (personal records)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Arnhem),uses,BAG (addresses and buildings)
+Selectiemodule Teruggaaf Milieubelasting (Belastingdienst),uses,BRP (personal records)
+Microsoft Copilot (Gemeente Bergen op Zoom),uses,BRP (personal records)
+Bepaling inkomensklasse t.b.v. Armoedevoorzieningen (Gemeente Amsterdam),uses,UWV / Suwinet income data
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Kerkrade),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (ABG-organisatie),uses,BRP (personal records)
+iBurgerzaken e-diensten (ABG-organisatie),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (ABG-organisatie),uses,Trade register (KvK)
+iBurgerzaken e-diensten (ABG-organisatie),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (ABG-organisatie),uses,RDW vehicle register
+iBurgerzaken e-diensten (ABG-organisatie),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Gilze en Rijen),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Baarle-Nassau),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Alphen-Chaam),uses,Driving licence register (CRB)
+Vroegsignaleren van schulden (Gemeente Eindhoven),uses,BRP (personal records)
+Algoritme beschrijving ‘Startende verklaringhouders geen privé gebruik (bestel-)auto’ (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme beschrijving ‘Startende verklaringhouders geen privé gebruik (bestel-)auto’ (Belastingdienst),uses,UWV / Suwinet income data
+Algoritme Overschrijvers en Uitval (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Eigenrisicodragerschap WGA (Belastingdienst),uses,Tax returns (Belastingdienst)
+Premiedifferentiatie Werkloosheidswet (PDWW) (Belastingdienst),uses,UWV / Suwinet income data
+Ambtshalve teruggaaf Zorgverzekeringswet (zeevarende) (Belastingdienst),uses,BRP (personal records)
+Ambtshalve teruggaaf bijdrage zorgverzekeringswet (Belastingdienst),uses,BRP (personal records)
+Ambtshalve teruggaaf zorgverzekeringswet (verdragsgerechtigden) (Belastingdienst),uses,BRP (personal records)
+Ambtshalve teruggaaf zorgverzekeringswet (verdragsgerechtigden) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Ondersteuning en Automatische Inkomstenverrekening Bijstand (OIB-AIV) (Gemeente Rotterdam),uses,Inlichtingenbureau
+Microsoft 365 Copilot (Gemeente Arnhem),uses,BRP (personal records)
+Factuurverwerking (Gemeente Asten),uses,Trade register (KvK)
+Bouwactiviteit Omgevingsplan (Gemeente Asten),uses,BRP (personal records)
+Bouwactiviteit Omgevingsplan (Gemeente Asten),uses,BAG (addresses and buildings)
+Bouwactiviteit Omgevingsplan (Gemeente Asten),uses,Trade register (KvK)
+Bouwactiviteit Omgevingsplan (Gemeente Asten),uses,Kadaster (BRK)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Asten),uses,BRP (personal records)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Asten),uses,BAG (addresses and buildings)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Asten),uses,Kadaster (BRK)
+Kiesgerechtigden (Gemeente Asten),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Asten),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Asten),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Asten),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Asten),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Asten),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Asten),uses,Driving licence register (CRB)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Rijswijk),uses,BAG (addresses and buildings)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Rijswijk),uses,WOZ values
+Proces Kennis Ondersteuning – Sociaal Domein (Gemeente Rijswijk),uses,BRP (personal records)
+VIA-Tool (Omgevingsdienst Haaglanden),uses,BAG (addresses and buildings)
+VIA-Tool (Omgevingsdienst Haaglanden),uses,Trade register (KvK)
+Robotic Process Automation HR Services (Gemeente Den Haag),uses,UWV / Suwinet income data
+Kentekenherkenning voor digitale handhaving milieu- & zero-emissie-zones (Gemeente Den Haag),uses,RDW vehicle register
+Kentekenherkenning voor digitale handhaving milieu- & zero-emissie-zones (Gemeente Den Haag),uses,Camera images
+iBurgerzaken e-diensten (Gemeente Hilversum),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Hilversum),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Hilversum),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Hilversum),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Hilversum),uses,Driving licence register (CRB)
+Selecteren kiesgerechtigden (Gemeente Noordwijk),uses,BRP (personal records)
+LKS-signaal re-integratie (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+Signaalmodel Overdrachtsbelasting voor aangiftes (OVB) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel Overdrachtsbelasting voor aangiftes (OVB) (Belastingdienst),uses,BAG (addresses and buildings)
+Signaalmodel Overdrachtsbelasting voor aangiftes (OVB) (Belastingdienst),uses,Kadaster (BRK)
+Signaalmodel Overdrachtsbelasting voor aangiftes (OVB) (Belastingdienst),uses,WOZ values
+Modelsysteem voor de Dagelijkse Weersverwachting voor Nederland (Koninklijk Nederlands Meteorologisch Instituut),uses,Satellite and aerial images
+Risicoselectie van posten met kentekengegevens ten behoeve van de ANPR-actie (Belastingdienst),uses,RDW vehicle register
+Trekken Steekproef Ondernemingen (Belastingdienst),uses,BRP (personal records)
+Trekken Steekproef Ondernemingen (Belastingdienst),uses,Tax returns (Belastingdienst)
+Trekken Steekproef Ondernemingen (Belastingdienst),uses,UWV / Suwinet income data
+Selectie boekenonderzoeken voor duaalstudenten van de Nederlandse beroepsorganisatie van accountants (Belastingdienst),uses,Tax returns (Belastingdienst)
+Berekening Beslagvrije Voet (Ministerie van Sociale Zaken en Werkgelegenheid),uses,UWV / Suwinet income data
+AiBezwaar (Belastingen) (Gemeente Hollands Kroon),uses,WOZ values
+Geluidsensoren evenementlocaties (Gemeente Almere),uses,Camera images
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Zutphen),uses,Driving licence register (CRB)
+Verkeersveiligheidsmodel (Provincie Utrecht),uses,Kadaster (BRK)
+Verkeersveiligheidsmodel (Provincie Utrecht),uses,Geodata (BGT and PDOK)
+Netwerkanalyse Verkeersveiligheid (Provincie Utrecht),uses,Kadaster (BRK)
+Netwerkanalyse Verkeersveiligheid (Provincie Utrecht),uses,Geodata (BGT and PDOK)
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Mook en Middelaar),uses,Driving licence register (CRB)
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Delft),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Delft),uses,National Parking Register (NPR)
+Verhuisaangiftes (Gemeente Utrecht),uses,BRP (personal records)
+Kentekencamerahandhaving Voetgangersgebieden (Gemeente Oosterhout),uses,RDW vehicle register
+Kentekencamerahandhaving Voetgangersgebieden (Gemeente Oosterhout),uses,National Parking Register (NPR)
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Oosterhout),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Oosterhout),uses,National Parking Register (NPR)
+Kentekencamerahandhaving Milieuzone (Gemeente Rijswijk),uses,RDW vehicle register
+Kentekencamerahandhaving Milieuzone (Gemeente Rijswijk),uses,National Parking Register (NPR)
+Homogeniteit algoritme (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Homogeniteit algoritme (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Homogeniteit algoritme (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Groenbedekking algoritme (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Groenbedekking algoritme (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Groenbedekking algoritme (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Oogst algoritme (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Oogst algoritme (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Oogst algoritme (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Ploeg algoritme (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Ploeg algoritme (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Ploeg algoritme (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Maai algoritme (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Maai algoritme (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Maai algoritme (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Gewasclassificatie (Rijksdienst voor Ondernemend Nederland),uses,BRP (personal records)
+Gewasclassificatie (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Gewasclassificatie (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+Kentekencamerahandhaving Zero Emissie Zone (Gemeente Delft),uses,RDW vehicle register
+Kentekencamerahandhaving Zero Emissie Zone (Gemeente Delft),uses,National Parking Register (NPR)
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Heerenveen),uses,RDW vehicle register
+Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Heerenveen),uses,National Parking Register (NPR)
+Algoritme Nihilaangevers (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Poortcontroles (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Juistheid premie werknemersverzekeringen en Zorgverzekeringswet (Belastingdienst),uses,Tax returns (Belastingdienst)
+Ambtshalve voorschot en teruggave Bijdrage Zorgverzekeringswet (Belastingdienst),uses,BRP (personal records)
+Algoritme Polisverschillen (Belastingdienst),uses,Tax returns (Belastingdienst)
+Voorregistratie pasfoto en handtekening (DAR) (RDW),uses,RDW vehicle register
+Voorregistratie pasfoto en handtekening (DAR) (RDW),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Dijk en Waard),uses,Driving licence register (CRB)
+Metrologie KW (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Geodata (BGT and PDOK)
+WIBON (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Kadaster (BRK)
+WIBON (Rijksinspectie Digitale Infrastructuur (RDI)),uses,Geodata (BGT and PDOK)
+Signaalmodel 'Common reporting standard / Foreign Account Tax Compliance Act (CRS/FATCA) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel 'Common reporting standard / Foreign Account Tax Compliance Act (CRS/FATCA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Rechtmatigheid Studietoeslag (Stichting Bureau Informatiediensten Nederland),uses,Tax returns (Belastingdienst)
+Rechtmatigheid Studietoeslag (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+Externe databank voor financiële informatie (Belastingdienst),uses,Geodata (BGT and PDOK)
+Inkomens- & vermogenstoets categoriale bijzondere bijstand (Stichting Bureau Informatiediensten Nederland),uses,BRP (personal records)
+Inkomens- & vermogenstoets categoriale bijzondere bijstand (Stichting Bureau Informatiediensten Nederland),uses,RDW vehicle register
+Inkomens- & vermogenstoets categoriale bijzondere bijstand (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+Water berekeningen maken (Gemeente Almere),uses,Geodata (BGT and PDOK)
+"Weging opgave wereldinkomen, niet in Nederland belastbaar inkomen (NINBI) (Belastingdienst)",uses,BRP (personal records)
+"Weging opgave wereldinkomen, niet in Nederland belastbaar inkomen (NINBI) (Belastingdienst)",uses,Tax returns (Belastingdienst)
+Optimale verdeling tussen fiscale partners (Belastingdienst),uses,BRP (personal records)
+Optimale verdeling tussen fiscale partners (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algolia AI Search - Ophalen zoekresultaten website(s) (Gemeente Arnhem),uses,BRP (personal records)
+Weegmodule verzoek voorlopige aanslag (VVA) en bedrijfsregels eerste voorlopige aanslag (EVA) (Belastingdienst),uses,BRP (personal records)
+Weegmodule verzoek voorlopige aanslag (VVA) en bedrijfsregels eerste voorlopige aanslag (EVA) (Belastingdienst),uses,Kadaster (BRK)
+Weegmodule verzoek voorlopige aanslag (VVA) en bedrijfsregels eerste voorlopige aanslag (EVA) (Belastingdienst),uses,WOZ values
+Selectiemodule Inkomensheffing (selectiemodule IH) en risicotool aanvullingen (RTA) (Belastingdienst),uses,BRP (personal records)
+Selectiemodule Inkomensheffing (selectiemodule IH) en risicotool aanvullingen (RTA) (Belastingdienst),uses,Trade register (KvK)
+Selectiemodule Inkomensheffing (selectiemodule IH) en risicotool aanvullingen (RTA) (Belastingdienst),uses,Kadaster (BRK)
+Selectiemodule Inkomensheffing (selectiemodule IH) en risicotool aanvullingen (RTA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Selectiemodule Inkomensheffing (selectiemodule IH) en risicotool aanvullingen (RTA) (Belastingdienst),uses,WOZ values
+Parkeercontrole (Gemeente Veenendaal),uses,Geodata (BGT and PDOK)
+Parkeercontrole (Gemeente Veenendaal),uses,Camera images
+Digitale tweeling simulator (Stichting Geonovum),uses,Geodata (BGT and PDOK)
+Integraal Watermodel (Stichting Geonovum),uses,Geodata (BGT and PDOK)
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Het Hogeland),uses,Driving licence register (CRB)
+Detecteren risico’s in douaneaangiften op binnenbrengen en invoer van producten (Douane),uses,Customs declarations
+Detecteren risico's op onjuistheden in douaneaangiften voor Kernenergie zendingen (Douane),uses,Customs declarations
+"Detecteren risico’s in douaneaangiften op binnenbrengen, in- en uitvoer van verse groenten en fruit (Douane)",uses,Customs declarations
+Detecteren risico’s in douaneaangiften op invoer van producten met gewasbeschermingsmiddelen (Douane),uses,Customs declarations
+Detecteren risico’s in aangiften op invoer van producten die onder fytosanitaire wetgeving vallen (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften bij de invoer van houtproducten zonder geldige vergunning (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften op producten die onder de biologische wetgeving vallen (Douane),uses,Customs declarations
+Analyse aan de Poort (bij aangiften inkomstenbelasting) (Belastingdienst),uses,BRP (personal records)
+Analyse aan de Poort (bij aangiften inkomstenbelasting) (Belastingdienst),uses,Trade register (KvK)
+Analyse aan de Poort (bij aangiften inkomstenbelasting) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Geldteruggaafbrieven (GTB) (Belastingdienst),uses,BRP (personal records)
+Geldteruggaafbrieven (GTB) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Uitnodigen tot het doen van aangifte Inkomstenbelasting (IH) (Belastingdienst),uses,BRP (personal records)
+Uitnodigen tot het doen van aangifte Inkomstenbelasting (IH) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Selectiemodule Inkomensheffing (selectiemodule IH) (Belastingdienst),uses,BRP (personal records)
+Selectiemodule Inkomensheffing (selectiemodule IH) (Belastingdienst),uses,Trade register (KvK)
+Selectiemodule Inkomensheffing (selectiemodule IH) (Belastingdienst),uses,Kadaster (BRK)
+Selectiemodule Inkomensheffing (selectiemodule IH) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Selectiemodule Inkomensheffing (selectiemodule IH) (Belastingdienst),uses,WOZ values
+Berekening financiële indicator- en dimensiescores Zicht op Zorgaanbieders (Nederlandse Zorgautoriteit (NZa)),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Midden-Drenthe),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Woensdrecht),uses,Driving licence register (CRB)
+Parkeercontrole (Gemeente Leiden),uses,National Parking Register (NPR)
+Algoritme Overschrijvers (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Afdrachtsverschillen (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Meerverzuim (Belastingdienst),uses,Tax returns (Belastingdienst)
+Algoritme Ondersteuning Kantoor Afhandeling (Belastingdienst),uses,Tax returns (Belastingdienst)
+Cameratoezicht verkeersmaatregelen (Gemeente Leiden),uses,RDW vehicle register
+Algoritme Speur- en Ontwikkelingswerk (Belastingdienst),uses,Tax returns (Belastingdienst)
+Duisternismonitor (Provincie Groningen),uses,Satellite and aerial images
+Controle Weggebruik (MRB) (Belastingdienst),uses,BRP (personal records)
+Controle Weggebruik (MRB) (Belastingdienst),uses,RDW vehicle register
+Signaalmodel OB Balansschulden (BAS) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel OB Balansschulden (BAS) (Belastingdienst),uses,Trade register (KvK)
+Signaalmodel OB Balansschulden (BAS) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Omzetbelasting Verzuimpreventie en Verzuimaanpak (OBV) (Belastingdienst),uses,BRP (personal records)
+Omzetbelasting Verzuimpreventie en Verzuimaanpak (OBV) (Belastingdienst),uses,Trade register (KvK)
+Omzetbelasting Verzuimpreventie en Verzuimaanpak (OBV) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Signaalmodel kantoortoets OB (OBN) (Belastingdienst),uses,Trade register (KvK)
+Signaalmodel kantoortoets OB (OBN) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Signaalmodel OB Carrouselfraude (OBCF) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel OB Carrouselfraude (OBCF) (Belastingdienst),uses,Trade register (KvK)
+Signaalmodel OB Carrouselfraude (OBCF) (Belastingdienst),uses,RDW vehicle register
+Signaalmodel OB Carrouselfraude (OBCF) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Indicatie soort collegegeld hoger onderwijs (Dienst Uitvoering Onderwijs),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Gemert-Bakel),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Laarbeek),uses,Driving licence register (CRB)
+Detecteren risico’s in douaneaangiften: binnenbrengen en invoer van niet-dierlijke levensmiddelen (Douane),uses,Customs declarations
+Detectie van productveiligheid risico’s in douaneaangiften op binnenbrengen en invoer van producten (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor toelating van niet-commerciële gezelschapsdieren (Douane),uses,Customs declarations
+Detecteren risico’s op werkzame stoffen van diergeneesmiddelen zonder registratie in douaneaangiften (Douane),uses,Customs declarations
+Detecteren risico's in douaneaangiften: naleving vergunningsplicht voor ozonlaagafbrekende stoffen (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor toelating van levende dieren en veterinaire producten (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften op goederen die inbreuk maken op de Omgevingswet (Douane),uses,Customs declarations
+"Detecteren risico’s in douaneaangiften op niet-veterinaire diervoeders, voedermiddelen en additieven (Douane)",uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving vergunningsplicht diergeneesmiddelen (Douane),uses,Customs declarations
+Detecteren risico's op onjuistheden in douaneaangiften voor Vuurwerk (Douane),uses,Customs declarations
+Detecteren risico's in douaneaangiften voor naleving procedures voor vervoer van gevaarlijke stoffen (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor vergunningsplicht op gevaarlijke stoffen in apparatuur (Douane),uses,Customs declarations
+Detecteren risico's in douaneaangiften voor naleving vergunningsplicht van chemicaliën (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften bij naleving in- en uitvoerprocedures van chemische stoffen (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving in- en uitvoerverbod van de Kwik-Verordening (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften verordening overbrenging afvalstoffen (Douane),uses,Customs declarations
+Detecteren risico's in douaneaangiften voor naleving vergunningsplicht voor broeikasgasproducten (Douane),uses,Customs declarations
+Camerahandhaving geslotenverklaringen (Gemeente Rotterdam),uses,RDW vehicle register
+Signaalmodel OB Afgifte OB-nummer (ABN) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel OB Afgifte OB-nummer (ABN) (Belastingdienst),uses,Trade register (KvK)
+AiBezwaar (Belastingen) (Gemeente Aa en Hunze),uses,WOZ values
+ChangeMapp - verandering in de buitenruimte (Provincie Zuid-Holland),uses,Geodata (BGT and PDOK)
+ChangeMapp - verandering in de buitenruimte (Provincie Zuid-Holland),uses,Satellite and aerial images
+NACE SBI Classifier (Kamer van Koophandel),uses,Trade register (KvK)
+Mutatieherkenning op landbouwpercelen (Rijksdienst voor Ondernemend Nederland),uses,Geodata (BGT and PDOK)
+Mutatieherkenning op landbouwpercelen (Rijksdienst voor Ondernemend Nederland),uses,Satellite and aerial images
+pMIEK Tool (Provincie Zuid-Holland),uses,Geodata (BGT and PDOK)
+Incasso-ondersteuning Bijstandsdebiteuren (Stichting Bureau Informatiediensten Nederland),uses,RDW vehicle register
+Incasso-ondersteuning Bijstandsdebiteuren (Stichting Bureau Informatiediensten Nederland),uses,Tax returns (Belastingdienst)
+Incasso-ondersteuning Bijstandsdebiteuren (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Dalfsen),uses,Driving licence register (CRB)
+Risicomodel Schenkbelasting (RMS) (Belastingdienst),uses,BRP (personal records)
+Risicomodel Schenkbelasting (RMS) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicomodel Erfbelasting (RME) (Belastingdienst),uses,BRP (personal records)
+Risicomodel Erfbelasting (RME) (Belastingdienst),uses,Kadaster (BRK)
+Risicomodel Erfbelasting (RME) (Belastingdienst),uses,RDW vehicle register
+Risicomodel Erfbelasting (RME) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicomodel Erfbelasting (RME) (Belastingdienst),uses,WOZ values
+Massaal Corrigeren aangifte inkomensheffing (MC) (Belastingdienst),uses,BRP (personal records)
+Massaal Corrigeren aangifte inkomensheffing (MC) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Doelgroepbepaling verkorte aangifte inkomensheffing (VKA) (Belastingdienst),uses,BRP (personal records)
+Doelgroepbepaling verkorte aangifte inkomensheffing (VKA) (Belastingdienst),uses,Trade register (KvK)
+Doelgroepbepaling verkorte aangifte inkomensheffing (VKA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+RISM-inspectie (Provincie Groningen),uses,Camera images
+Opsporen dempingen in watergangen (Wetterskip Fryslân),uses,Geodata (BGT and PDOK)
+Opsporen dempingen in watergangen (Wetterskip Fryslân),uses,Satellite and aerial images
+CROW - wegbeheersystematiek (Provincie Groningen),uses,Geodata (BGT and PDOK)
+Werkstroom controle werknemersgegevens (Belastingdienst),uses,BRP (personal records)
+Werkstroom controle werknemersgegevens (Belastingdienst),uses,Trade register (KvK)
+Werkstroom controle werknemersgegevens (Belastingdienst),uses,Tax returns (Belastingdienst)
+Toezicht verklaring privégebruik auto (VPGA) (Belastingdienst),uses,BRP (personal records)
+Toezicht verklaring privégebruik auto (VPGA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Toezicht verklaring privégebruik auto (VPGA) (Belastingdienst),uses,UWV / Suwinet income data
+Signaal voertuigbezit (Stichting Bureau Informatiediensten Nederland),uses,RDW vehicle register
+Startende buitenlandse ondernemingen voor loonheffingen (Belastingdienst),uses,BRP (personal records)
+Startende buitenlandse ondernemingen voor loonheffingen (Belastingdienst),uses,Trade register (KvK)
+Startende buitenlandse ondernemingen voor loonheffingen (Belastingdienst),uses,Tax returns (Belastingdienst)
+iBurgerzaken e-diensten (Gemeente Leudal),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Leudal),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Leudal),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Leudal),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Leudal),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Leudal),uses,Driving licence register (CRB)
+Bouwactiviteit Omgevingsplan (Gemeente Beekdaelen),uses,BRP (personal records)
+Bouwactiviteit Omgevingsplan (Gemeente Beekdaelen),uses,BAG (addresses and buildings)
+Bouwactiviteit Omgevingsplan (Gemeente Beekdaelen),uses,Trade register (KvK)
+Bouwactiviteit Omgevingsplan (Gemeente Beekdaelen),uses,Kadaster (BRK)
+Bouwactiviteit technisch (Gemeente Beekdaelen),uses,BRP (personal records)
+Bouwactiviteit technisch (Gemeente Beekdaelen),uses,BAG (addresses and buildings)
+Bouwactiviteit technisch (Gemeente Beekdaelen),uses,Trade register (KvK)
+Bouwactiviteit technisch (Gemeente Beekdaelen),uses,Kadaster (BRK)
+Boomkap of houtopstand vellen (Gemeente Beekdaelen),uses,BRP (personal records)
+Boomkap of houtopstand vellen (Gemeente Beekdaelen),uses,BAG (addresses and buildings)
+Boomkap of houtopstand vellen (Gemeente Beekdaelen),uses,Trade register (KvK)
+Boomkap of houtopstand vellen (Gemeente Beekdaelen),uses,Kadaster (BRK)
+Afwijken van de regels uit het Omgevingsplan (Gemeente Beekdaelen),uses,BRP (personal records)
+Afwijken van de regels uit het Omgevingsplan (Gemeente Beekdaelen),uses,BAG (addresses and buildings)
+Afwijken van de regels uit het Omgevingsplan (Gemeente Beekdaelen),uses,Trade register (KvK)
+Afwijken van de regels uit het Omgevingsplan (Gemeente Beekdaelen),uses,Kadaster (BRK)
+BghU Leges lijst (Gemeente Zeist),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Heusden),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Heusden),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Heusden),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Heusden),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Heusden),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Heusden),uses,Driving licence register (CRB)
+i-Burgerzaken (Gemeente Midden-Groningen),uses,BRP (personal records)
+i-Burgerzaken (Gemeente Midden-Groningen),uses,BAG (addresses and buildings)
+i-Burgerzaken (Gemeente Midden-Groningen),uses,Kadaster (BRK)
+i-Burgerzaken (Gemeente Midden-Groningen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Bodegraven-Reeuwijk),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Bergen (L)),uses,Driving licence register (CRB)
+Signaalmodel Omzetbelasting Buitenland (OBB) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel Omzetbelasting Buitenland (OBB) (Belastingdienst),uses,Tax returns (Belastingdienst)
+ChangeMapp (Gemeente Den Haag),uses,BAG (addresses and buildings)
+ChangeMapp (Gemeente Den Haag),uses,Geodata (BGT and PDOK)
+ChangeMapp (Gemeente Den Haag),uses,Satellite and aerial images
+SafeSpend - controle betaalbestanden (Gemeente Den Haag),uses,Trade register (KvK)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Amsterdam),uses,BRP (personal records)
+Landelijke Aanpak Adreskwaliteit (LAA) (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,BRP (personal records)
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,BAG (addresses and buildings)
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,Trade register (KvK)
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,Kadaster (BRK)
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,RDW vehicle register
+I-Burgerzaken en e-diensten (Gemeente Deurne),uses,Driving licence register (CRB)
+Factuurverwerking (Gemeente Deurne),uses,Trade register (KvK)
+Signaal vermogen saldo/rente (Stichting Bureau Informatiediensten Nederland),uses,Inlichtingenbureau
+Matchen op vacatures (Gemeente Gennep),uses,UWV / Suwinet income data
+Detecteren risico’s op naleving vergunningsplicht precursoren voor explosieven door particulieren (Douane),uses,Customs declarations
+Detecteren risico’s op goederen die inbreuk maken op intellectuele eigendomsrechten (Douane),uses,Customs declarations
+Detecteren risico’s voor naleving vergunningsplicht voor de uitvoer sanctiemaatregelen (Douane),uses,Customs declarations
+"Detecteren risico’s in de douaneaangifte tbv vergunningsplicht in, uit- en doorvoer folterwerktuigen (Douane)",uses,Customs declarations
+Detecteren fiscale risico's onjuistheden in douaneaangiften mbt herkomst en oorsprong van goederen (Douane),uses,Customs declarations
+Detecteren fiscale risico's in de douaneaangiften mbt heffing en inning van omzetbelasting (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften op naleving vergunningsplicht van cultuurgoederen (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften op invoer van GPS- en GSM-Jammers (Douane),uses,Customs declarations
+Detecteren fiscale risico's in de douaneaangiften met betrekking tot GLB verplichtingen (Douane),uses,Customs declarations
+Belasting van personenauto's en motorrijwielen - Wegenrisico’s (BPM - Wegenrisico’s) (Belastingdienst),uses,RDW vehicle register
+Belasting van personenauto's en motorrijwielen - Wegenrisico’s (BPM - Wegenrisico’s) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicocontrole SDE++ subsidieaanvragen (Rijksdienst voor Ondernemend Nederland),uses,Trade register (KvK)
+Ongevalrisico (Provincie Limburg),uses,Geodata (BGT and PDOK)
+Inzet scanauto t.b.v. parkeercontroles (Gemeente Almere),uses,BRP (personal records)
+Inzet scanauto t.b.v. parkeercontroles (Gemeente Almere),uses,RDW vehicle register
+Signaalmodel Omzetbelasting Grote Ondernemingen (SOB GO) (Belastingdienst),uses,BRP (personal records)
+Signaalmodel Omzetbelasting Grote Ondernemingen (SOB GO) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicomodel Loonheffingen – Toezicht op buitenlandse dienstverrichters voor de loonheffingen (TBD) (Belastingdienst),uses,BRP (personal records)
+Risicomodel Loonheffingen – Toezicht op buitenlandse dienstverrichters voor de loonheffingen (TBD) (Belastingdienst),uses,Trade register (KvK)
+Risicomodel Loonheffingen – Toezicht op buitenlandse dienstverrichters voor de loonheffingen (TBD) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Risicomodel Loonheffingen – Toezicht op buitenlandse dienstverrichters voor de loonheffingen (TBD) (Belastingdienst),uses,UWV / Suwinet income data
+Nalevingsmodel Varkenswelzijn (Nederlandse Voedsel- en Warenautoriteit (NVWA)),uses,BAG (addresses and buildings)
+Nalevingsmodel Varkenswelzijn (Nederlandse Voedsel- en Warenautoriteit (NVWA)),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Smallingerland),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Noordwijk),uses,Driving licence register (CRB)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Nijmegen),uses,BAG (addresses and buildings)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Nijmegen),uses,Kadaster (BRK)
+WOZ taxatie met modelmatige waardebepaling (Gemeente Nijmegen),uses,WOZ values
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Oosterhout),uses,Driving licence register (CRB)
+Wegen en bepalen behandelwijze aangifte vennootschapsbelasting (Vpb) (Belastingdienst),uses,BRP (personal records)
+Wegen en bepalen behandelwijze aangifte vennootschapsbelasting (Vpb) (Belastingdienst),uses,Trade register (KvK)
+Wegen en bepalen behandelwijze aangifte vennootschapsbelasting (Vpb) (Belastingdienst),uses,Tax returns (Belastingdienst)
+WOZ taxatiemodel (Gemeente Achtkarspelen),uses,Kadaster (BRK)
+WOZ taxatiemodel (Gemeente Tytsjerksteradiel),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Tytsjerksteradiel),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Achtkarspelen),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Gennep),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Gennep),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Gennep),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Gennep),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Gennep),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Gennep),uses,Driving licence register (CRB)
+Algoritme (Intelligente) Verkeersregel Installatie (I-VRI) bij verkeerslichten (Gemeente Venlo),uses,Camera images
+Risicomodel Loonheffingen – Toezicht op juiste kwalificatie arbeidsrelaties (TKA) (Belastingdienst),uses,BRP (personal records)
+Risicomodel Loonheffingen – Toezicht op juiste kwalificatie arbeidsrelaties (TKA) (Belastingdienst),uses,Trade register (KvK)
+Risicomodel Loonheffingen – Toezicht op juiste kwalificatie arbeidsrelaties (TKA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+iBurgerzaken e-diensten (Gemeente Bladel),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Bladel),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Bladel),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Bladel),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Bladel),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Bladel),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Heumen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Heumen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Heumen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Heumen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Heumen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Heumen),uses,Driving licence register (CRB)
+De informatievraag Bewoning in de BRP API Bewoning (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Aantal bewoners op adres (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Gezag in de BRP API Personen (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Naamgebruik in de BRP API Personen (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Aanschrijfwijze in de BRP API Personen (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Aanhef in de BRP API Personen (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+De informatievraag Leeftijd in de BRP API Personen (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+IPA risicomodel (Nederlandse Arbeidsinspectie),uses,Trade register (KvK)
+IPA risicomodel (Nederlandse Arbeidsinspectie),uses,UWV / Suwinet income data
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Westerkwartier),uses,Driving licence register (CRB)
+Dashboard evaluatie cameratoezicht (Gemeente Amsterdam),uses,Camera images
+Overstapportaal Erfpacht (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+Overstapportaal Erfpacht (Gemeente Amsterdam),uses,Trade register (KvK)
+Overstapportaal Erfpacht (Gemeente Amsterdam),uses,Kadaster (BRK)
+Overstapportaal Erfpacht (Gemeente Amsterdam),uses,WOZ values
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Edam-Volendam),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Beek),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Beek),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Beek),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Beek),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Beek),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Beek),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Opmeer),uses,Driving licence register (CRB)
+Automatische controle verhuizingen (Gemeente Nijmegen),uses,BRP (personal records)
+Automatische controle verhuizingen (Gemeente Nijmegen),uses,BAG (addresses and buildings)
+Automatische controle verhuizingen (Gemeente Nijmegen),uses,Kadaster (BRK)
+Controleren van subsidieaanvragers (Dienst Uitvoering Subsidies aan Instellingen (DUS-I)),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Lingewaard),uses,Driving licence register (CRB)
+Signaal ondersteuning inkomstenverrekening bijstand (Stichting Bureau Informatiediensten Nederland),uses,Tax returns (Belastingdienst)
+Signaal ondersteuning inkomstenverrekening bijstand (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+Signaal start inkomstenverhouding (Stichting Bureau Informatiediensten Nederland),uses,Tax returns (Belastingdienst)
+Signaal start inkomstenverhouding (Stichting Bureau Informatiediensten Nederland),uses,UWV / Suwinet income data
+Signaal Kostendelers (Stichting Bureau Informatiediensten Nederland),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Stichtse Vecht),uses,Driving licence register (CRB)
+Kwetsbaarheidstoekenning Gebouwen en Lokaties (Ministerie van Infrastructuur en Waterstaat),uses,BAG (addresses and buildings)
+Kwetsbaarheidstoekenning Gebouwen en Lokaties (Ministerie van Infrastructuur en Waterstaat),uses,Trade register (KvK)
+Kwetsbaarheidstoekenning Gebouwen en Lokaties (Ministerie van Infrastructuur en Waterstaat),uses,Kadaster (BRK)
+Analyse grootschalige vestigingen (Provincie Noord-Brabant),uses,BAG (addresses and buildings)
+Analyse grootschalige vestigingen (Provincie Noord-Brabant),uses,Trade register (KvK)
+Analyse grootschalige vestigingen (Provincie Noord-Brabant),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Roosendaal),uses,Driving licence register (CRB)
+Sociaal Domein: eDiensten voor aanvragen (Gemeente De Fryske Marren),uses,BRP (personal records)
+Scanauto (Gemeente Zandvoort),uses,National Parking Register (NPR)
+Scanauto (Gemeente Haarlem),uses,National Parking Register (NPR)
+Parkeervergunning (Gemeente Utrecht),uses,RDW vehicle register
+Inzicht in toekomstige piekmomenten bij de balies van Burgerzaken (Gemeente Groningen),uses,RDW vehicle register
+Betalingsregeling Burger (BrB) (Belastingdienst),uses,BRP (personal records)
+Betalingsregeling Burger (BrB) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Wet Keten Aansprakelijkheid (WKA) (Belastingdienst),uses,BRP (personal records)
+Wet Keten Aansprakelijkheid (WKA) (Belastingdienst),uses,Trade register (KvK)
+Wet Keten Aansprakelijkheid (WKA) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Camera-identificatie (Nederlands Forensisch Instituut),uses,Camera images
+Automatische gezichtsbeeldvergelijking (Nederlands Forensisch Instituut),uses,Camera images
+Sociaal Domein: eDiensten voor aanvragen (Gemeente Goeree-Overflakkee),uses,BRP (personal records)
+Sociaal Domein: eDiensten voor aanvragen (Gemeente Goeree-Overflakkee),uses,Inlichtingenbureau
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Gooise Meren),uses,Driving licence register (CRB)
+Dynamisch Kabelmodel (Liander N.V.),uses,Satellite and aerial images
+Burgerzaken: eDiensten (Gemeente Tubbergen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Raalte),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Raalte),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Raalte),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Raalte),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Raalte),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Raalte),uses,Driving licence register (CRB)
+Scanauto (Gemeente Haarlemmermeer),uses,National Parking Register (NPR)
+Geautomatiseerde handhaving milieuzone centrum ring Arnhem (Gemeente Arnhem),uses,RDW vehicle register
+Risicoprioriteringsinstrument (RPI) (Omgevingsdienst IJsselland),uses,BAG (addresses and buildings)
+Risicoprioriteringsinstrument (RPI) (Omgevingsdienst IJsselland),uses,Trade register (KvK)
+Cameratoezicht verkeersmaatregel (geslotenverklaring) (Gemeente Haarlemmermeer),uses,RDW vehicle register
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,BRP (personal records)
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,BAG (addresses and buildings)
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,Trade register (KvK)
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,Kadaster (BRK)
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,RDW vehicle register
+Burgerzaken e-diensten (Gemeente Beekdaelen),uses,Driving licence register (CRB)
+Filtering op signaal vermogen handhaving inkomensondersteuning (Gemeente Groningen),uses,Inlichtingenbureau
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Haarlemmermeer),uses,Driving licence register (CRB)
+Burgerzaken: eDiensten (Gemeente Dinkelland),uses,BRP (personal records)
+Wet Opkoopbescherming (Gemeente Den Haag),uses,BRP (personal records)
+Wet Opkoopbescherming (Gemeente Den Haag),uses,BAG (addresses and buildings)
+Wet Opkoopbescherming (Gemeente Den Haag),uses,Kadaster (BRK)
+Wet Opkoopbescherming (Gemeente Den Haag),uses,WOZ values
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Hardenberg),uses,Driving licence register (CRB)
+Burgerzaken e-diensten (Gemeente Velsen),uses,BRP (personal records)
+Burgerzaken e-diensten (Gemeente Velsen),uses,BAG (addresses and buildings)
+Burgerzaken e-diensten (Gemeente Velsen),uses,Trade register (KvK)
+Burgerzaken e-diensten (Gemeente Velsen),uses,Kadaster (BRK)
+Burgerzaken e-diensten (Gemeente Velsen),uses,RDW vehicle register
+Burgerzaken e-diensten (Gemeente Velsen),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Zundert),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Zundert),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Zundert),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Zundert),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Zundert),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Zundert),uses,Driving licence register (CRB)
+Detecteren risico's op onjuistheden in douaneaangiften voor verbruiksbelasting (Douane),uses,Customs declarations
+Detecteren fiscale risico's in de douaneaangiften mbt ingestelde antidump- en compenserende rechten (Douane),uses,Customs declarations
+Detecteren risico's in douaneaangiften voor naleving vergunningsplicht van chemicaliën (Douane) #94829280,uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving opiumwetontheffing (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving vergunningsplicht geneesmiddelen (Douane),uses,Customs declarations
+Detecteren risico’s op werkzame stoffen van geneesmiddelen zonder registratie in douaneaangiften (Douane),uses,Customs declarations
+Detecteren risico’s op witwassen en terrorismefinanciering met liquide middelen in douaneaangiften (Douane),uses,Customs declarations
+Detecteren risico’s op voertuigcriminaliteit in douaneaangiften (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving vergunningsplicht wapens en munitie (Douane),uses,Customs declarations
+Detecteren risico’s in douaneaangiften voor naleving vergunningplicht strategische goederen (Douane),uses,Customs declarations
+Detecteren fiscale risico’s in douaneaangiften met betrekking tot douanevrijstellingen (Douane),uses,Customs declarations
+Detecteren fiscale risico's in douaneaangiften met betrekking tot de douanewaarde (Douane),uses,Customs declarations
+Detecteren fiscale risico's in douaneaangiften met betrekking tot het tarief (Douane),uses,Customs declarations
+Detecteren fiscale risico's in douaneaangiften tot plaatsing onder een bijzondere regeling (Douane),uses,Customs declarations
+iBurgerzaken e-diensten (Gemeente Weert),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Weert),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Weert),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Weert),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Weert),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Weert),uses,Driving licence register (CRB)
+Directive on Administrative Coorperation-6 (DAC6) (Belastingdienst),uses,BRP (personal records)
+Directive on Administrative Coorperation-6 (DAC6) (Belastingdienst),uses,Trade register (KvK)
+Directive on Administrative Coorperation-6 (DAC6) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Belastingen: WOZ taxatiemodellen (Gemeente Doesburg),uses,Kadaster (BRK)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Doesburg),uses,BRP (personal records)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Doesburg),uses,BAG (addresses and buildings)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Doesburg),uses,Trade register (KvK)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Doesburg),uses,Kadaster (BRK)
+Belastingen: Berekening belastingbedrag lokale heffingen (Gemeente Doesburg),uses,WOZ values
+DiDo (Ministerie van Binnenlandse Zaken en Koninkrijksrelaties),uses,UWV / Suwinet income data
+iBurgerzaken e-diensten (Gemeente Kampen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Kampen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Kampen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Kampen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Kampen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Kampen),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Culemborg),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Tiel),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Tiel),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Tiel),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Tiel),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Tiel),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Tiel),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente West Betuwe),uses,Driving licence register (CRB)
+Automatische kwijtschelding (Hoogheemraadschap Hollands Noorderkwartier),uses,BRP (personal records)
+Automatische kwijtschelding (Hoogheemraadschap Hollands Noorderkwartier),uses,RDW vehicle register
+Automatische kwijtschelding (Hoogheemraadschap Hollands Noorderkwartier),uses,UWV / Suwinet income data
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Beuningen),uses,Driving licence register (CRB)
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,BRP (personal records)
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,BAG (addresses and buildings)
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,Trade register (KvK)
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,Kadaster (BRK)
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,RDW vehicle register
+Digitale aanvragen burgerzaken (Gemeente Wijchen),uses,Driving licence register (CRB)
+Risicomodel prioritering milieutoezicht (Omgevingsdienst de Vallei),uses,BAG (addresses and buildings)
+Risicomodel prioritering milieutoezicht (Omgevingsdienst de Vallei),uses,Trade register (KvK)
+Geautomatiseerde voorselectie bij controle op rechtspersonen (Justis),uses,BRP (personal records)
+Geautomatiseerde voorselectie bij controle op rechtspersonen (Justis),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Heemskerk),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Koggenland),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Coevorden),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Oldambt),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Waalwijk),uses,Driving licence register (CRB)
+Teeltplan controle agrarische gronden (Rijksvastgoedbedrijf),uses,Satellite and aerial images
+Lokaliseren van lantaarnpalen (Gemeente Amsterdam),uses,Geodata (BGT and PDOK)
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Noord-Beveland),uses,Driving licence register (CRB)
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Staphorst),uses,Driving licence register (CRB)
+Sociaal Domein: PKO Kennissystemen (Gemeente Doesburg),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Stein),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Stein),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Stein),uses,Driving licence register (CRB)
+Burgerzaken: eDiensten (Gemeente Goeree-Overflakkee),uses,BRP (personal records)
+Ondersteuning Inkomstenverrekening Bijstand (OIB) (Gemeente Amsterdam),uses,Tax returns (Belastingdienst)
+Ondersteuning Inkomstenverrekening Bijstand (OIB) (Gemeente Amsterdam),uses,UWV / Suwinet income data
+Ondersteuning Inkomstenverrekening Bijstand (OIB) (Gemeente Amsterdam),uses,Inlichtingenbureau
+Matchen op vacatures (Gemeente Amsterdam),uses,UWV / Suwinet income data
+Verbeterde doorstroming fietsverkeer (Gemeente Delft),uses,Camera images
+Factuurverwerking (Gemeente Someren),uses,Trade register (KvK)
+IBurgerzaken e-diensten (Gemeente Someren),uses,BRP (personal records)
+IBurgerzaken e-diensten (Gemeente Someren),uses,BAG (addresses and buildings)
+IBurgerzaken e-diensten (Gemeente Someren),uses,Trade register (KvK)
+IBurgerzaken e-diensten (Gemeente Someren),uses,Kadaster (BRK)
+IBurgerzaken e-diensten (Gemeente Someren),uses,RDW vehicle register
+IBurgerzaken e-diensten (Gemeente Someren),uses,Driving licence register (CRB)
+Toekenning Individuele Inkomenstoeslag (Gemeente Arnhem),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Urk),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Urk),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Urk),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Urk),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Urk),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Urk),uses,Driving licence register (CRB)
+Kentekenherkenning voor handhaving laad- en lostijden (Gemeente Groningen),uses,Camera images
+Tellen zonnepanelen op daken (Gemeente Groningen),uses,Satellite and aerial images
+Risicomodel omzetdaling NOW (Ministerie van Sociale Zaken en Werkgelegenheid),uses,Trade register (KvK)
+Detecteren risico's op onjuistheden in douaneaangiften voor accijns (Douane),uses,Customs declarations
+Selectie voor scanbussen (Gemeente Rotterdam),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Meerssen),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Meerssen),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Meerssen),uses,Driving licence register (CRB)
+Berekening belastingbedrag lokale heffingen (Gemeente Noordoostpolder),uses,BRP (personal records)
+Berekening belastingbedrag lokale heffingen (Gemeente Noordoostpolder),uses,BAG (addresses and buildings)
+Berekening belastingbedrag lokale heffingen (Gemeente Noordoostpolder),uses,Trade register (KvK)
+Berekening belastingbedrag lokale heffingen (Gemeente Noordoostpolder),uses,Kadaster (BRK)
+Berekening belastingbedrag lokale heffingen (Gemeente Noordoostpolder),uses,WOZ values
+WOZ taxatiemodellen (Gemeente Noordoostpolder),uses,BRP (personal records)
+WOZ taxatiemodellen (Gemeente Noordoostpolder),uses,BAG (addresses and buildings)
+WOZ taxatiemodellen (Gemeente Noordoostpolder),uses,Trade register (KvK)
+WOZ taxatiemodellen (Gemeente Noordoostpolder),uses,Kadaster (BRK)
+WOZ taxatiemodellen (Gemeente Noordoostpolder),uses,WOZ values
+WOZ Taxatie - Woningen (Gemeente Capelle aan den IJssel),uses,Kadaster (BRK)
+WOZ Taxatie - Woningen (Gemeente Capelle aan den IJssel),uses,WOZ values
+iBurgerzaken e-diensten (Gemeente Noordoostpolder),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Noordoostpolder),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Noordoostpolder),uses,Driving licence register (CRB)
+Sollicitatiescan WW (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+Blurring as a Service (Gemeente Amsterdam),uses,Camera images
+Werkverkenner (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+IBurgerzaken e-diensten (Gemeente Kapelle),uses,BRP (personal records)
+IBurgerzaken e-diensten (Gemeente Kapelle),uses,Trade register (KvK)
+IBurgerzaken e-diensten (Gemeente Kapelle),uses,Driving licence register (CRB)
+Groslijst Systematiek Werken Flevoland (Provincie Flevoland),uses,Trade register (KvK)
+Huurprijscalculator (Gemeente Rotterdam),uses,BAG (addresses and buildings)
+Huurprijscalculator (Gemeente Rotterdam),uses,WOZ values
+Inkomensverklaring (Raad voor Rechtsbijstand),uses,BRP (personal records)
+PKO Kennissystemen (Gemeente Noordoostpolder),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Lochem),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Lochem),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Lochem),uses,Driving licence register (CRB)
+Dynamisch Monitoren (Belastingdienst),uses,BRP (personal records)
+Dynamisch Monitoren (Belastingdienst),uses,Trade register (KvK)
+Dynamisch Monitoren (Belastingdienst),uses,Kadaster (BRK)
+Dynamisch Monitoren (Belastingdienst),uses,RDW vehicle register
+Dynamisch Monitoren (Belastingdienst),uses,Tax returns (Belastingdienst)
+Dynamisch Monitoren (Belastingdienst),uses,UWV / Suwinet income data
+Scanauto kentekenherkenning (Gemeente Bergen op Zoom),uses,BRP (personal records)
+Scanauto kentekenherkenning (Gemeente Bergen op Zoom),uses,RDW vehicle register
+Sociaal domein: eDienst aanvragen levensonderhoud (Gemeente Arnhem),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Ede),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Ede),uses,BAG (addresses and buildings)
+iBurgerzaken e-diensten (Gemeente Ede),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Ede),uses,Kadaster (BRK)
+iBurgerzaken e-diensten (Gemeente Ede),uses,RDW vehicle register
+iBurgerzaken e-diensten (Gemeente Ede),uses,Driving licence register (CRB)
+Maatwerkscan (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+Centric: belastingen (Gemeente Oirschot),uses,BRP (personal records)
+Centric: belastingen (Gemeente Oirschot),uses,BAG (addresses and buildings)
+Centric: belastingen (Gemeente Oirschot),uses,Trade register (KvK)
+Centric: belastingen (Gemeente Oirschot),uses,Kadaster (BRK)
+Centric: belastingen (Gemeente Oirschot),uses,WOZ values
+Signalering Misbruik en Oneigenlijk gebruik Wmo & Jeugdwet (Gemeente Den Haag),uses,BRP (personal records)
+Signalering Misbruik en Oneigenlijk gebruik Wmo & Jeugdwet (Gemeente Den Haag),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Eersel),uses,BRP (personal records)
+iBurgerzaken e-diensten (Gemeente Eersel),uses,Trade register (KvK)
+iBurgerzaken e-diensten (Gemeente Eersel),uses,Driving licence register (CRB)
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,BRP (personal records)
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,BAG (addresses and buildings)
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,Trade register (KvK)
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,Kadaster (BRK)
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,RDW vehicle register
+Digitale aanvragen burgerzaken (Gemeente Druten),uses,Driving licence register (CRB)
+Wijkaanpak (Gemeente Assen),uses,Kadaster (BRK)
+Berekening belastingbedrag lokale heffingen (Gemeente Emmen),uses,BRP (personal records)
+Berekening belastingbedrag lokale heffingen (Gemeente Emmen),uses,BAG (addresses and buildings)
+Berekening belastingbedrag lokale heffingen (Gemeente Emmen),uses,Trade register (KvK)
+Berekening belastingbedrag lokale heffingen (Gemeente Emmen),uses,Kadaster (BRK)
+Berekening belastingbedrag lokale heffingen (Gemeente Emmen),uses,WOZ values
+Algoritme subsidieregeling Tegemoetkoming Energiekosten (TEK) (Rijksdienst voor Ondernemend Nederland),uses,Trade register (KvK)
+Automatische kwijtschelding (Gemeente Rotterdam),uses,BRP (personal records)
+Automatische kwijtschelding (Gemeente Rotterdam),uses,RDW vehicle register
+Automatische kwijtschelding (Gemeente Rotterdam),uses,UWV / Suwinet income data
+PKO Kennissystemen (Gemeente Goeree-Overflakkee),uses,BRP (personal records)
+WOZ taxatie - woningen (Gemeente Rotterdam),uses,Kadaster (BRK)
+WOZ taxatie - woningen (Gemeente Rotterdam),uses,WOZ values
+Schouwbrievengenerator (Waterschap Hollandse Delta),uses,Trade register (KvK)
+Schouwbrievengenerator (Waterschap Hollandse Delta),uses,Kadaster (BRK)
+Digitale schouw B-watergangen (Waterschap Drents Overijsselse Delta),uses,Geodata (BGT and PDOK)
+Digitale schouw B-watergangen (Waterschap Drents Overijsselse Delta),uses,Satellite and aerial images
+(Intelligente) Verkeersregelinstallatie (I-VRI) (Provincie Zuid-Holland),uses,Camera images
+Geautomatiseerde handhaving op basis van kenteken (Gemeente Amsterdam),uses,RDW vehicle register
+Geautomatiseerde handhaving op basis van kenteken (Gemeente Amsterdam),uses,Camera images
+CSR Manager (Gemeente Amsterdam),uses,BAG (addresses and buildings)
+Onderzoekswaardigheid: Slimme check levensonderhoud (Gemeente Amsterdam),uses,BRP (personal records)
+Waarderen WOZ-objecten Amsterdam (Gemeente Amsterdam),uses,WOZ values
+Game Based Assessment (GBA) bij selectie Rijksbrede traineeships (Ministerie van Binnenlandse Zaken en Koninkrijksrelaties),uses,BRP (personal records)
+Maaidata (Provincie Noord-Holland),uses,Satellite and aerial images
+Bepalen WOZ-waarde (Gemeente Hilversum),uses,WOZ values
+Selecteren kiesgerechtigden (Gemeente Eindhoven),uses,BRP (personal records)
+Profiel (CJIB) Onbestelbaar retour (OBR) Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel (CJIB) Onbestelbaar retour (OBR) Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Ondersteuning bij de beoordeling van de rijgeschiktheid (Centraal Bureau Rijvaardigheidsbewijzen),uses,BRP (personal records)
+Ondersteuning bij de beoordeling van de rijgeschiktheid (Centraal Bureau Rijvaardigheidsbewijzen),uses,Driving licence register (CRB)
+Inschrijven Strafrechtketendatabank (Justitiële Informatiedienst),uses,BRP (personal records)
+Signaalmodel erfbelasting (UDA-Erf) (Belastingdienst),uses,Tax returns (Belastingdienst)
+Remote Sensing gebiedsclassificatie op basis van AI beeldherkenning (Provincie Zuid-Holland),uses,Satellite and aerial images
+AIO-aanvulling (Sociale Verzekeringsbank),uses,RDW vehicle register
+AIO-aanvulling (Sociale Verzekeringsbank),uses,UWV / Suwinet income data
+Claim beoordelings- en borgingsysteem (CBBS) (Uitvoeringsinstituut Werknemersverzekeringen),uses,UWV / Suwinet income data
+Loki (Kadaster),uses,BAG (addresses and buildings)
+Loki (Kadaster),uses,Kadaster (BRK)
+Loki (Kadaster),uses,WOZ values
+Loki (Kadaster),uses,Geodata (BGT and PDOK)
+Profiel Veelverhuizers Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Veelverhuizers Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Profiel Samenwoners Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Samenwoners Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Profiel Herinschrijvingen B Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Herinschrijvingen B Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Profiel Herinschrijvingen A Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Herinschrijvingen A Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Profiel Doorgangsadres Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Doorgangsadres Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Profiel Bewoningsgraad Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Profiel Bewoningsgraad Landelijke Aanpak Adreskwaliteit (LAA) (Rijksdienst voor Identiteitsgegevens),uses,BAG (addresses and buildings)
+Bestands Controle Module (BCM) Basisregistratie Personen (BRP) (Rijksdienst voor Identiteitsgegevens),uses,BRP (personal records)
+Aardgasvrij (Gemeente Rotterdam),uses,BAG (addresses and buildings)
+Parkeercontrole (Gemeente Rotterdam),uses,National Parking Register (NPR)
+Kiesgerechtigden (Gemeente Utrecht),uses,BRP (personal records)
+Risico-indicatoren jonge aanwas in de drugscriminaliteit (Gemeente Utrecht),uses,BRP (personal records)
+Risico-indicatoren jonge aanwas in de drugscriminaliteit (Gemeente Utrecht),uses,BAG (addresses and buildings)
+Risico-indicatoren jonge aanwas in de drugscriminaliteit (Gemeente Utrecht),uses,UWV / Suwinet income data
+Risico-indicatoren witwassen panden (Gemeente Utrecht),uses,Kadaster (BRK)
+Risico-indicatoren drugspanden (Gemeente Utrecht),uses,WOZ values
+Fraudebestrijding (Gemeente Utrecht),uses,Inlichtingenbureau
+Scanauto's parkeerhandhaving (Gemeente Utrecht),uses,RDW vehicle register
+Druktemeting - blurren van het beeld (Gemeente Den Haag),uses,Camera images
+Druktemeting - groepsdynamiek inschatting (Gemeente Den Haag),uses,Camera images
+Druktemeting - personen tellen (Gemeente Den Haag),uses,Camera images
+Left luggage detection (Gemeente Den Haag),uses,Camera images
+Ondersteuning berekening uitkering (Gemeente Den Haag),uses,BRP (personal records)
+Ondersteuning berekening uitkering (Gemeente Den Haag),uses,UWV / Suwinet income data
+Aanvraag uitkering Bijstand /Bbz Levensonderhoud (Gemeente Den Haag),uses,BRP (personal records)
+Aanvraag uitkering Bijstand /Bbz Levensonderhoud (Gemeente Den Haag),uses,Trade register (KvK)
+Aanvraag uitkering Bijstand /Bbz Levensonderhoud (Gemeente Den Haag),uses,RDW vehicle register
+Aanvraag uitkering Bijstand /Bbz Levensonderhoud (Gemeente Den Haag),uses,UWV / Suwinet income data
+Uitrekenen WOZ-waarde (Gemeente Den Haag),uses,BRP (personal records)
+Uitrekenen WOZ-waarde (Gemeente Den Haag),uses,BAG (addresses and buildings)
+Uitrekenen WOZ-waarde (Gemeente Den Haag),uses,Trade register (KvK)
+Uitrekenen WOZ-waarde (Gemeente Den Haag),uses,Kadaster (BRK)
+Uitrekenen WOZ-waarde (Gemeente Den Haag),uses,WOZ values
+Algoritme datakwaliteit (Gemeente Den Haag),uses,Kadaster (BRK)
+PDF naar 3D-objecten (Vector-data) (Gemeente Den Haag),uses,BAG (addresses and buildings)
+PDF naar 3D-objecten (Vector-data) (Gemeente Den Haag),uses,Kadaster (BRK)
+PDF naar 3D-objecten (Vector-data) (Gemeente Den Haag),uses,WOZ values
+PDF naar 3D-objecten (Vector-data) (Gemeente Den Haag),uses,Geodata (BGT and PDOK)
+Voorspellen en voorkomen verkeersongevallen (Gemeente Den Haag),uses,Geodata (BGT and PDOK)
+Zicht op ondermijning (Gemeente Den Haag),uses,BRP (personal records)
+Zicht op ondermijning (Gemeente Den Haag),uses,BAG (addresses and buildings)
+Zicht op ondermijning (Gemeente Den Haag),uses,Kadaster (BRK)
+Zicht op ondermijning (Gemeente Den Haag),uses,WOZ values
+Public Eye (Gemeente Amsterdam),uses,Camera images
+Beeldherkenning reclamebelasting (Gemeente Amsterdam),uses,WOZ values
+Beeldherkenning reclamebelasting (Gemeente Amsterdam),uses,Geodata (BGT and PDOK)
+Beeldherkenning reclamebelasting (Gemeente Amsterdam),uses,Camera images
+Fiscaal handhaven: Parkeercontrole (Gemeente Amsterdam),uses,RDW vehicle register
+Fiscaal handhaven: Parkeercontrole (Gemeente Amsterdam),uses,National Parking Register (NPR)
+Handhaving illegale vakantieverhuur (Gemeente Amsterdam),uses,BRP (personal records)
+Handhaving illegale vakantieverhuur (Gemeente Amsterdam),uses,BAG (addresses and buildings)

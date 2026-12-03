@@ -1,0 +1,13 @@
+capability,pattern,description
+Document anonymisation,anonimi|anonymi|datamask|lakken|redact,"Removing personal data from documents before publication, mostly for the Woo (open government act)"
+Secure communication,zivver|veilig mailen|smartlockr|beveiligd mailen|e-mail,"Checking and protecting outgoing email and file transfer"
+Identity verification,gezichtsvergelijking|identiteitsvaststelling|documentscanner|reisdocument|biometri|gezichtsherkenning|paspoort|rijbewijs|echtheidskenmerk|oribi,"Confirming that a person is who they say they are, at the desk or online"
+Reading and language support,readspeaker|voorlees|leeshulp|vertaal|weglot|tolkie|schrijf simpel|taalniveau|begrijpelijke taal|ondertitel|slimtaal|klinkende taal|b1,"Making information readable or audible: read-aloud, translation, plain language"
+Social domain decision support,bijstand|participatiewet|uitkering|levensonderhoud|kennissysteem|pko|vroegsignalering|schuld|jeugd|wmo|zorgaanbieder|re-integratie|werkzoekend|toeslag|matching|skills|arbeidsmarkt,"Supporting decisions on benefits, debt help, youth care and social support"
+Valuation and tax calculation,woz|taxatie|leges|belastingbedrag|heffing|kwijtschelding|aanslag|waardebepaling|waardedaling|precariobelasting|toeristenbelasting,"Calculating property values, local taxes, fees and remissions"
+Enforcement and inspection,handhaving|parkeer|kenteken|scanauto|toezicht|inspectie|naleving|controle,"Checking compliance with rules, from parking to permits and inspections"
+Risk and fraud detection,risico|signaal|fraude|ondermijning|zicht op|selectie|profiel|detecteren|afwijking|onjuistheid,"Selecting cases for closer checks based on risk models or signals"
+Traffic and public space,^signalen|meldingen openbare ruimte|verkeer|verkeerslicht|kruispunt|openbare ruimte|vegetatie|afval|riool|water|bomen|leefomgeving|drukte|asfalt|wegdek|asbest,"Managing roads, traffic lights, waste, water and reports about public space"
+Citizen services and chat,chatbot|virtuele|ediensten|e-diensten|iburgerzaken|burgerzaken|website|zoekfunctie|klantcontact|aanvra,"Online services and chat for residents and businesses"
+Workplace AI and automation,copilot|safegpt|gpt|rpa|robot|automatiser|transcri|notul|tekstanalyse|assistent|assistant|samenvat|dashboard|power bi|debatrijk|vergader|canva,"General AI assistants, transcription, robotic process automation and analytics for staff"
+Document and records processing,factuur|archie|tekstherkenning|routering|classificatie|openbaarmaking|zylab|postex|poststuk|inkomende post|scannen|digitaliser|zoeken|documenten,"Reading, routing, archiving and searching incoming documents and invoices"
