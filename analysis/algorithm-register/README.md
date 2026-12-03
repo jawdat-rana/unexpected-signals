@@ -19,6 +19,7 @@ site says its content may be reused; please credit the register.
 | `output/algorithms.csv` | One row per algorithm with English column names and derived flags. For people without an EA tool. |
 | `output/summary.md` | The counts behind the headline numbers. |
 | `simple_export.py`, `output/by-type/` | The model split into one file per object type and relation, for tools that import type by type (objects first, then relations). Text fields stay under 900 characters. |
+| `story_export.py`, `capabilities.csv`, `data_sources.csv` | Adds capabilities (our keyword classification of each algorithm) and the key registers each algorithm names as a source (BRP, BAG, KvK, ...), as files 5 to 8 in `output/by-type/`. Edit the CSVs to change the classification. |
 | `answer-key.md` | Five questions to ask a tool loaded with this model, with the answers to check it against. |
 
 ## How the register maps to ArchiMate

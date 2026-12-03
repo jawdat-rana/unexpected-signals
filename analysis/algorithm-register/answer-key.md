@@ -21,3 +21,21 @@ assessment; 11 high-risk AI systems in use list none.
 Common mistakes to watch for: counting linked algorithms instead of distinct
 organisations (question 3), forgetting the "in use" filter (questions 4 and 5), and
 counting records that were already in the tool before the import.
+
+## Capabilities and data sources
+
+These need files 5 to 8 from `story_export.py`. Capabilities are our keyword
+classification (`capabilities.csv`), not the register's. "Linked" means the
+application-to-capability or application-to-data relation.
+
+| # | Question | Expected answer |
+|---|---|---|
+| 6 | Per capability: in use, high-risk or impactful, and how many of those list no assessment? | Citizen services and chat 109 of 127, Risk and fraud detection 48 of 90, Valuation and tax calculation 40 of 58, Enforcement and inspection 39 of 116, Social domain decision support 26 of 100, Traffic and public space 20 of 36, Identity verification 17 of 26 |
+| 7 | Which products and vendors are behind the Citizen services and chat gap? | Mostly one product line: iBurgerzaken e-diensten 60 and Burgerzaken: eDiensten 21. Vendors: PinkRoccade Local Government 65, Centric 28 |
+| 8 | How many applications support Document anonymisation, at how many organisations? | 244 at 229 organisations. Vendors: Xxllnc 73, DataMask 66, eData 47, Octobox 31; 15 organisations run two |
+| 9 | Which data sources are linked to the most applications? | BRP 210, KvK 137, BAG 125, Kadaster 116, RDW 112 |
+| 10 | Of the applications using BRP, how many are in use, high-risk or impactful, with no assessment listed? | 116 of 210 (at 112 organisations); 97 of the 210 are citizen services |
+
+Tools with a fixed risk list (such as the EU AI Act levels) need the register's
+categories mapped onto it at import. Ask with the values the tool shows, not the
+register's words, or the filter stays empty and the count comes back as 0.
