@@ -23,7 +23,7 @@ from pathlib import Path
 
 # Unify's Application has a fixed "Risk profile" enum. This mapping is ours, not the
 # register's: the register's own category is kept in the description.
-MAX_TEXT = 1000  # Unify rejects strings longer than this
+MAX_TEXT = 900  # Unify rejects strings over 1,000 characters; keep a margin
 RISK_PROFILE = {"High-risk AI system": "Very high", "Impactful": "High", "Other": "Low"}
 
 
