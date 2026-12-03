@@ -23,6 +23,7 @@ from pathlib import Path
 
 # Unify's Application has a fixed "Risk profile" enum. This mapping is ours, not the
 # register's: the register's own category is kept in the description.
+MAX_TEXT = 1000  # Unify rejects strings longer than this
 RISK_PROFILE = {"High-risk AI system": "Very high", "Impactful": "High", "Other": "Low"}
 
 
@@ -88,6 +89,12 @@ def main():
     )
 
     def facts(r):
+        """Facts first, then the register's text, cut to Unify's 1,000-character limit."""
+        text = _facts(r)
+        return text if len(text) <= MAX_TEXT else text[: MAX_TEXT - 1].rstrip() + "…"
+
+    def _facts(r):
+        laws = r["laws"] if len(r["laws"]) <= 200 else r["laws"][:199].rstrip() + "…"
         sourcing = r["sourcing"] + (f" ({r['vendors']})" if r["vendors"] else "")
         return (
             f"Status: {r['status']}. Risk category: {r['risk_category']}. "
@@ -95,7 +102,7 @@ def main():
             f"Assessment types: {r['assessment_types'] or 'none'}. "
             f"IAMA listed: {r['iama_listed']}. Sourcing: {sourcing}. "
             f"Policy area: {r['policy_area'] or 'not stated'}. "
-            f"Laws: {r['laws'] or 'not stated'}. Register ID: {r['algorithm_id']}. Description: "
+            f"Laws: {laws or 'not stated'}. Register ID: {r['algorithm_id']}. Description: "
             + r["description"]
         )
 
