@@ -42,7 +42,11 @@ EN_CATEGORY = {
     "Impactvolle algoritmes": "Impactful",
     "Overige algoritmes": "Other",
 }
-EN_STATUS = {"In gebruik": "In use", "In ontwikkeling": "In development", "Buiten gebruik": "Retired"}
+EN_STATUS = {
+    "In gebruik": "In use",
+    "In ontwikkeling": "In development",
+    "Buiten gebruik": "Retired",
+}
 
 # Impact assessment types, matched in order on the structured field
 ASSESSMENTS = [
@@ -51,7 +55,11 @@ ASSESSMENTS = [
     ("deda", r"\bdeda\b|ethische data assistent", "DEDA (data ethics decision aid)"),
     ("uthiek", r"uthiek", "Utrecht Uthiek assessment"),
     ("prescan", r"pre-?scan|quick ?scan|privacyscan", "Privacy pre-scan / quickscan"),
-    ("dpia", r"dpia|data protection impact|gegevensbeschermingseffect", "DPIA (data protection impact assessment)"),
+    (
+        "dpia",
+        r"dpia|data protection impact|gegevensbeschermingseffect",
+        "DPIA (data protection impact assessment)",
+    ),
     ("other", r".", "Other assessment"),
 ]
 IN_HOUSE = re.compile(
@@ -84,7 +92,9 @@ class Model:
 
     def element(self, ident, etype, name, folder, doc="", props=None):
         if ident not in self.elements:
-            self.elements[ident] = dict(type=etype, name=name, doc=doc, props=props or {}, folder=folder)
+            self.elements[ident] = dict(
+                type=etype, name=name, doc=doc, props=props or {}, folder=folder
+            )
         return ident
 
     def relate(self, rtype, source, target, name=""):
@@ -94,7 +104,10 @@ class Model:
 
 def load_vendors():
     with open(HERE / "vendors.csv", newline="", encoding="utf-8") as f:
-        return [(re.compile(r"\b" + re.escape(r["pattern"]) + r"\b", re.I), r["vendor"]) for r in csv.DictReader(f)]
+        return [
+            (re.compile(r"\b" + re.escape(r["pattern"]) + r"\b", re.I), r["vendor"])
+            for r in csv.DictReader(f)
+        ]
 
 
 def build(raw):
@@ -113,7 +126,10 @@ def build(raw):
     def org_element(oid):
         o = orgs[oid]
         ident = m.element(
-            f"id-org-{slug(oid)}", "BusinessActor", o["name"], "Organisations",
+            f"id-org-{slug(oid)}",
+            "BusinessActor",
+            o["name"],
+            "Organisations",
             props={
                 "Organisation type": o.get("roo_type") or o.get("type") or "",
                 "Organisation code": o.get("organisation_code") or oid,
@@ -123,14 +139,19 @@ def build(raw):
         )
         ministry = o.get("relation_with_ministry")
         if ministry:
-            mname = next((n for n in ministries if ministry.lower() in n.lower()), f"Ministerie van {ministry}")
-            mid = (f"id-org-{slug(ministries[mname])}" if mname in ministries else f"id-org-min-{slug(ministry)}")
-            m.element(mid, "BusinessActor", mname, "Organisations", props={"Organisation type": "Ministerie"})
+            match = [n for n in ministries if ministry.lower() in n.lower()]
+            mname = match[0] if match else f"Ministerie van {ministry}"
+            if mname in ministries:
+                mid = f"id-org-{slug(ministries[mname])}"
+            else:
+                mid = f"id-org-min-{slug(ministry)}"
+            props = {"Organisation type": "Ministerie"}
+            m.element(mid, "BusinessActor", mname, "Organisations", props=props)
             m.relate("Aggregation", mid, ident, "falls under")
         return ident
 
-    m.element("id-vendor-datamask", "BusinessActor", "DataMask", "Vendors",
-              doc="Register entries describe it as 'Xxllnc Anonimiseren, previously known as DataMask'.")
+    note = "Register entries describe it as 'Xxllnc Anonimiseren, previously known as DataMask'."
+    m.element("id-vendor-datamask", "BusinessActor", "DataMask", "Vendors", doc=note)
     m.element("id-vendor-xxllnc", "BusinessActor", "Xxllnc", "Vendors")
     m.relate("Aggregation", "id-vendor-xxllnc", "id-vendor-datamask", "now part of")
 
@@ -141,7 +162,7 @@ def build(raw):
         # Impact assessments (structured field only; free text is kept as a flag)
         kinds = []
         for item in split_items(r["impacttoetsen_grouping"]):
-            for key, pattern, label in ASSESSMENTS:
+            for key, pattern, _label in ASSESSMENTS:
                 if re.search(pattern, item, re.I):
                     if key not in kinds:
                         kinds.append(key)
@@ -188,8 +209,14 @@ def build(raw):
             "Last published": r["publication_dt"][:10],
             "Organisation's page": r["url"],
         }
-        m.element(aid, "ApplicationComponent", clean(r["name"]), "Algorithms",
-                  doc=clean(r["description_short"]), props=props)
+        m.element(
+            aid,
+            "ApplicationComponent",
+            clean(r["name"]),
+            "Algorithms",
+            doc=clean(r["description_short"]),
+            props=props,
+        )
         m.relate("Serving", aid, oid, "used by")
 
         for key in kinds:
@@ -207,29 +234,31 @@ def build(raw):
             m.relate("Aggregation", gid, aid, "includes")
 
         o = orgs[r["org_id"]]
-        flat.append({
-            "algorithm_id": r["algorithm_id"],
-            "name": clean(r["name"]),
-            "organisation": o["name"],
-            "organisation_type": o.get("roo_type") or o.get("type") or "",
-            "ministry": o.get("relation_with_ministry") or "",
-            "status": props["Status"],
-            "risk_category": props["Risk category"],
-            "high_or_impactful": "yes" if r["publication_category"] in HIGH else "no",
-            "policy_area": props["Policy area"],
-            "impact_assessment_listed": props["Impact assessment listed"],
-            "assessment_types": props["Assessment types"],
-            "iama_listed": props["IAMA listed"],
-            "sourcing": sourcing,
-            "vendors": "; ".join(vendors),
-            "provider_as_published": provider[:500],
-            "laws": "; ".join(n for _, n in laws),
-            "begin_date": r["begin_date"],
-            "end_date": r["end_date"],
-            "last_published": props["Last published"],
-            "description": clean(r["description_short"]),
-            "organisation_page": r["url"],
-        })
+        flat.append(
+            {
+                "algorithm_id": r["algorithm_id"],
+                "name": clean(r["name"]),
+                "organisation": o["name"],
+                "organisation_type": o.get("roo_type") or o.get("type") or "",
+                "ministry": o.get("relation_with_ministry") or "",
+                "status": props["Status"],
+                "risk_category": props["Risk category"],
+                "high_or_impactful": "yes" if r["publication_category"] in HIGH else "no",
+                "policy_area": props["Policy area"],
+                "impact_assessment_listed": props["Impact assessment listed"],
+                "assessment_types": props["Assessment types"],
+                "iama_listed": props["IAMA listed"],
+                "sourcing": sourcing,
+                "vendors": "; ".join(vendors),
+                "provider_as_published": provider[:500],
+                "laws": "; ".join(n for _, n in laws),
+                "begin_date": r["begin_date"],
+                "end_date": r["end_date"],
+                "last_published": props["Last published"],
+                "description": clean(r["description_short"]),
+                "organisation_page": r["url"],
+            }
+        )
     return m, flat
 
 
@@ -241,11 +270,17 @@ XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 def write_exchange(m, path, fetched_at):
     ET.register_namespace("", NS)
     ET.register_namespace("xsi", XSI)
-    q = lambda tag: f"{{{NS}}}{tag}"
-    root = ET.Element(q("model"), {
-        "identifier": "id-algorithm-register",
-        f"{{{XSI}}}schemaLocation": f"{NS} http://www.opengroup.org/xsd/archimate/3.1/archimate3_Diagram.xsd",
-    })
+
+    def q(tag):
+        return f"{{{NS}}}{tag}"
+
+    root = ET.Element(
+        q("model"),
+        {
+            "identifier": "id-algorithm-register",
+            f"{{{XSI}}}schemaLocation": f"{NS} http://www.opengroup.org/xsd/archimate/3.1/archimate3_Diagram.xsd",
+        },
+    )
 
     def text(parent, tag, value, lang="en"):
         el = ET.SubElement(parent, q(tag), {XML_LANG: lang} if lang else {})
@@ -253,10 +288,13 @@ def write_exchange(m, path, fetched_at):
         return el
 
     text(root, "name", "Dutch Algorithm Register (algoritmes.overheid.nl)")
-    text(root, "documentation",
-         f"Built from the public download of algoritmes.overheid.nl, fetched {fetched_at}. "
-         "Source: Algoritmeregister, Ministerie van BZK. Model by unexpected-signals "
-         "(github.com/jawdat-rana/unexpected-signals, analysis/algorithm-register).")
+    text(
+        root,
+        "documentation",
+        f"Built from the public download of algoritmes.overheid.nl, fetched {fetched_at}. "
+        "Source: Algoritmeregister, Ministerie van BZK. Model by unexpected-signals "
+        "(github.com/jawdat-rana/unexpected-signals, analysis/algorithm-register).",
+    )
 
     keys = sorted({k for e in m.elements.values() for k in e["props"]})
     pdef = {k: f"pd-{i}" for i, k in enumerate(keys, 1)}
@@ -276,9 +314,16 @@ def write_exchange(m, path, fetched_at):
 
     rels = ET.SubElement(root, q("relationships"))
     for ident, r in m.relations.items():
-        el = ET.SubElement(rels, q("relationship"), {
-            "identifier": ident, "source": r["source"], "target": r["target"], f"{{{XSI}}}type": r["type"],
-        })
+        el = ET.SubElement(
+            rels,
+            q("relationship"),
+            {
+                "identifier": ident,
+                "source": r["source"],
+                "target": r["target"],
+                f"{{{XSI}}}type": r["type"],
+            },
+        )
         if r["name"]:
             text(el, "name", r["name"])
 
@@ -306,8 +351,11 @@ def write_exchange(m, path, fetched_at):
     ET.ElementTree(root).write(path, encoding="utf-8", xml_declaration=True)
 
 
-ARCHI_REL = {"Serving": "ServingRelationship", "Association": "AssociationRelationship",
-             "Aggregation": "AggregationRelationship"}
+ARCHI_REL = {
+    "Serving": "ServingRelationship",
+    "Association": "AssociationRelationship",
+    "Aggregation": "AggregationRelationship",
+}
 
 
 def write_archi_csv(m, out, fetched_at):
@@ -315,8 +363,15 @@ def write_archi_csv(m, out, fetched_at):
     with open(out / "elements.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["ID", "Type", "Name", "Documentation", "Specialization"])
-        w.writerow(["id-algorithm-register", "ArchimateModel", "Dutch Algorithm Register",
-                    f"Built from algoritmes.overheid.nl, fetched {fetched_at}", ""])
+        w.writerow(
+            [
+                "id-algorithm-register",
+                "ArchimateModel",
+                "Dutch Algorithm Register",
+                f"Built from algoritmes.overheid.nl, fetched {fetched_at}",
+                "",
+            ]
+        )
         for ident, e in m.elements.items():
             w.writerow([ident, e["type"], e["name"], e["doc"], ""])
     with open(out / "relations.csv", "w", newline="", encoding="utf-8") as f:
@@ -345,36 +400,50 @@ def summary(flat, m):
         for v in filter(None, r["vendors"].split("; ")):
             vend[v].add(r["organisation"])
             vend_n[v] += 1
-    lines = [
-        "# Algorithm register: summary",
-        "",
-        f"- Algorithms: {len(flat)} from {len({r['organisation'] for r in flat})} organisations",
-        f"- Model: {len(m.elements)} elements, {len(m.relations)} relations",
-        f"- In use: {len(inuse)}; of which high-risk AI or impactful: {len(hi)}",
-        f"- High-risk/impactful in use with no impact assessment listed: {len(none)} "
-        f"({len(none) / len(hi):.0%})",
-        f"- High-risk/impactful in use with an IAMA listed: {sum(r['iama_listed'] == 'yes' for r in hi)}",
-        f"- Sourcing of high-risk/impactful in use: {dict(Counter(r['sourcing'] for r in hi).most_common())}",
-        "",
-        "## Organisations with the most high-risk/impactful algorithms in use without an assessment listed",
-        "",
-        "| Organisation | None listed | High-risk/impactful in use |",
-        "|---|---:|---:|",
-    ] + [f"| {o} | {n} | {tot_org[o]} |" for o, n in by_org.most_common(15)] + [
-        "",
-        "## Vendors by number of organisations using their algorithms",
-        "",
-        "| Vendor | Organisations | Algorithms |",
-        "|---|---:|---:|",
-    ] + [f"| {v} | {len(vend[v])} | {vend_n[v]} |"
-         for v in sorted(vend, key=lambda v: -len(vend[v]))[:15]]
+    n_orgs = len({r["organisation"] for r in flat})
+    n_iama = sum(r["iama_listed"] == "yes" for r in hi)
+    sourcing = dict(Counter(r["sourcing"] for r in hi).most_common())
+    lines = (
+        [
+            "# Algorithm register: summary",
+            "",
+            f"- Algorithms: {len(flat)} from {n_orgs} organisations",
+            f"- Model: {len(m.elements)} elements, {len(m.relations)} relations",
+            f"- In use: {len(inuse)}; of which high-risk AI or impactful: {len(hi)}",
+            f"- High-risk/impactful in use with no impact assessment listed: {len(none)} "
+            f"({len(none) / len(hi):.0%})",
+            f"- High-risk/impactful in use with an IAMA listed: {n_iama}",
+            f"- Sourcing of high-risk/impactful in use: {sourcing}",
+            "",
+            "## Most high-risk/impactful algorithms in use without an assessment listed",
+            "",
+            "| Organisation | None listed | High-risk/impactful in use |",
+            "|---|---:|---:|",
+        ]
+        + [f"| {o} | {n} | {tot_org[o]} |" for o, n in by_org.most_common(15)]
+        + [
+            "",
+            "## Vendors by number of organisations using their algorithms",
+            "",
+            "| Vendor | Organisations | Algorithms |",
+            "|---|---:|---:|",
+        ]
+        + [
+            f"| {v} | {len(vend[v])} | {vend_n[v]} |"
+            for v in sorted(vend, key=lambda v: -len(vend[v]))[:15]
+        ]
+    )
     return "\n".join(lines) + "\n"
 
 
 def main():
     raw, out = Path(sys.argv[1]), Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
-    fetched_at = (raw / "fetched_at.txt").read_text().strip() if (raw / "fetched_at.txt").exists() else "unknown"
+    fetched_at = (
+        (raw / "fetched_at.txt").read_text().strip()
+        if (raw / "fetched_at.txt").exists()
+        else "unknown"
+    )
     m, flat = build(raw)
     write_exchange(m, out / "algorithm-register.xml", fetched_at)
     write_archi_csv(m, out / "archi-csv", fetched_at)

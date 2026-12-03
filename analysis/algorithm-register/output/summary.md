@@ -7,7 +7,7 @@
 - High-risk/impactful in use with an IAMA listed: 35
 - Sourcing of high-risk/impactful in use: {'Vendor': 293, 'In-house': 156, 'Not stated': 141, 'Other (see provider text)': 110}
 
-## Organisations with the most high-risk/impactful algorithms in use without an assessment listed
+## Most high-risk/impactful algorithms in use without an assessment listed
 
 | Organisation | None listed | High-risk/impactful in use |
 |---|---:|---:|
