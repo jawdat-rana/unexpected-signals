@@ -339,7 +339,7 @@ Meldingen openbare ruimte (Gemeente Eemnes),supports,Traffic and public space
 Meldingen openbare ruimte (Gemeente Blaricum),supports,Traffic and public space
 Gezichtsvergelijkingsalgoritme Self Service Passport Control (SSPC) (Asiel en Migratie),supports,Identity verification
 KiM Explorer (Ministerie van Infrastructuur en Waterstaat),supports,Citizen services and chat
-Videoanalyse tool (Politie),supports,Document and records processing
+Videoanalyse tool (Politie),supports,Forensic and investigation
 Matchen justitiabele aan forensische zorglocatie - IFZO (Reclassering Nederland),supports,Social domain decision support
 Matchen justitiabele aan forensische zorglocatie - IFZO (Stichting Leger des Heils Jeugdbescherming & Reclassering),supports,Social domain decision support
 OxRec (Oxford Risk of Recidivism Tool) (Reclassering Nederland),supports,Risk and fraud detection
@@ -351,7 +351,7 @@ textmetrics (Provincie Flevoland),supports,Enforcement and inspection
 ReadSpeaker (Gemeente Beuningen),supports,Reading and language support
 Tekstanalyse (Gemeente Oegstgeest),supports,Workplace AI and automation
 Anonimiseren (Gemeente Oegstgeest),supports,Document anonymisation
-Threat-to-life model (Politie),supports,Document and records processing
+Threat-to-life model (Politie),supports,Forensic and investigation
 GitHub Copilot (Gemeente Amsterdam),supports,Workplace AI and automation
 Microsoft 365 Copilot (Gemeente Breda),supports,Workplace AI and automation
 Kentekencamerahandhaving Autoluwe Binnenstad (Gemeente Oostzaan),supports,Enforcement and inspection
@@ -361,8 +361,8 @@ Notuleren van raadsvergaderingen (Gemeente Rotterdam),supports,Workplace AI and 
 RPA voor het automatiseren van de verwerking binnenkomende facturen (Gemeente Bronckhorst),supports,Workplace AI and automation
 DeepL (Gemeente Terneuzen),supports,Citizen services and chat
 Vuurwerkverkenner (Nederlands Forensisch Instituut),supports,Document and records processing
-DNAxs (Nederlands Forensisch Instituut),supports,Risk and fraud detection
-Hansken (Nederlands Forensisch Instituut),supports,Document and records processing
+DNAxs (Nederlands Forensisch Instituut),supports,Forensic and investigation
+Hansken (Nederlands Forensisch Instituut),supports,Forensic and investigation
 Slimme verwerking van WOZ Bezwaren (Gemeente Rotterdam),supports,Valuation and tax calculation
 Zivver (Gemeente Oss),supports,Secure communication
 Verkeersregelinstallatie (Gemeente Terneuzen),supports,Traffic and public space
@@ -398,6 +398,7 @@ Microsoft CoPilot (Gemeente Bergen (L)),supports,Workplace AI and automation
 Microsoft Copilot (Gemeente Bergen op Zoom),supports,Workplace AI and automation
 Stravem Verkeersmodel (Provincie Utrecht),supports,Traffic and public space
 Subsidie-buddy (Rijksdienst voor Ondernemend Nederland),supports,Citizen services and chat
+CATCH (Centrale Automatische TeChnologie voor Herkenning van personen) (Politie),supports,Forensic and investigation
 Halt-signaleringsinstrument (Stichting Halt),supports,Valuation and tax calculation
 ReadSpeaker (Gemeente Gilze en Rijen),supports,Reading and language support
 ReadSpeaker (Gemeente Baarle-Nassau),supports,Reading and language support
@@ -776,8 +777,10 @@ Virtuele gemeente assistent Gem (Gemeente Hillegom),supports,Citizen services an
 Anonimiseren (Gemeente Hillegom),supports,Document anonymisation
 Burgerzaken: eDiensten (Gemeente Hillegom),supports,Citizen services and chat
 Meldingen openbare ruimte (Gemeente Oss),supports,Traffic and public space
+HAVANK (Politie),supports,Forensic and investigation
 Anonimiseren (Gemeente Heemskerk),supports,Document anonymisation
 Chatbot Wout (Politie),supports,Citizen services and chat
+Tiresias (Politie),supports,Forensic and investigation
 Toezicht verklaring privégebruik auto (VPGA) (Belastingdienst),supports,Enforcement and inspection
 Signaal Hogeschool / Universiteit (Stichting Bureau Informatiediensten Nederland),supports,Risk and fraud detection
 DataMask (Fryske Utfieringstsjinst Miljeu en Omjouwing (FUMO)),supports,Document anonymisation
@@ -1042,6 +1045,8 @@ Anonimiseringstool (Gemeente Eersel),supports,Document anonymisation
 Betalingsregeling Burger (BrB) (Belastingdienst),supports,Document and records processing
 Wet Keten Aansprakelijkheid (WKA) (Belastingdienst),supports,Citizen services and chat
 "Informatie-extractie uit, en classificatie van, notariële akten (DNI) (Belastingdienst)",supports,Document and records processing
+Camera-identificatie (Nederlands Forensisch Instituut),supports,Forensic and investigation
+Automatische gezichtsbeeldvergelijking (Nederlands Forensisch Instituut),supports,Identity verification
 Anonimiseringssoftware (Gemeente Oirschot),supports,Document anonymisation
 Geautomatiseerde gezichtsvergelijking (Gemeente Gooise Meren),supports,Identity verification
 Anonimiseringssoftware (Gemeente Stichtse Vecht),supports,Document anonymisation
@@ -1211,7 +1216,7 @@ Burgerzaken: eDiensten (Gemeente Goeree-Overflakkee),supports,Citizen services a
 Ondersteuning Inkomstenverrekening Bijstand (OIB) (Gemeente Amsterdam),supports,Social domain decision support
 Matchen op vacatures (Gemeente Amsterdam),supports,Social domain decision support
 Rapportage AOW-ers met AIO (Stichting Bureau Informatiediensten Nederland),supports,Social domain decision support
-Geautomatiseerde documentcheck en gezichtsvergelijker. (Gemeente 's-Hertogenbosch),supports,Risk and fraud detection
+Geautomatiseerde documentcheck en gezichtsvergelijker. (Gemeente 's-Hertogenbosch),supports,Identity verification
 Anonimiseringssoftware (Gemeente Vlieland),supports,Document anonymisation
 Anonimiseringssoftware (Gemeente Terschelling),supports,Document anonymisation
 Anonimiseringssoftware (Gemeente Schiermonnikoog),supports,Document anonymisation
@@ -1371,7 +1376,7 @@ Berekenen Huurtoeslag (Dienst Toeslagen),supports,Social domain decision support
 Berekenen Kindgebonden Budget (Dienst Toeslagen),supports,Social domain decision support
 Berekenen Kinderopvangtoeslag (Dienst Toeslagen),supports,Social domain decision support
 Berekenen Zorgtoeslag (Dienst Toeslagen),supports,Social domain decision support
-Snelle ID lijn (Nederlands Forensisch Instituut),supports,Risk and fraud detection
+Snelle ID lijn (Nederlands Forensisch Instituut),supports,Forensic and investigation
 Telefonisch Innen (Wahv) (Centraal Justitieel Incassobureau),supports,Traffic and public space
 Signaalmodel erfbelasting (UDA-Erf) (Belastingdienst),supports,Risk and fraud detection
 Anonimiseringstool (Gemeente Amersfoort),supports,Document anonymisation
