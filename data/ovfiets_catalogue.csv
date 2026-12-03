@@ -31,8 +31,8 @@ Mth002,MTH,Martenshoek,Martenshoek,53.160543,6.740036
 Ns001,NS,Nunspeet,Nunspeet,52.37102,5.784352
 Ot001,OT,Oisterwijk,Oisterwijk,51.582096,5.194357
 Ow002,BSLC,Uden,Uden,51.660336,5.617622
-Rtd003,BSLC,Rotterdam Fietspunt Wilhelminakade Prinsendam,Rotterdam,51.907233,4.490302
-Rtd004,BSLC,Rotterdam Fietspunt Marconiplein,Rotterdam,51.913304,4.432742
+Rtd003,BSLC,Rotterdam Wilhelminakade Prinsendam,Rotterdam,51.907233,4.490302
+Rtd004,BSLC,Rotterdam Marconiplein,Rotterdam,51.913304,4.432742
 Rtn002,RTN,Rotterdam Noord,Rotterdam Noord,51.942494,4.481715
 Rtn003,RTN,Rotterdam Noord Pop up,Rotterdam,51.94156,4.481287
 Rvs001,RVS,Ravenstein,Ravenstein,51.79464,5.637462
@@ -265,7 +265,7 @@ ut901,BSLC,IJsselstijn UT,IJsselstein,52.01661,5.03918
 ut903,BSLC,Utrecht Rijnsweerd,Utrecht,52.092506,5.152792
 ut904,BSLC,Utrecht P+R Papendorp,Utrecht,52.07164,5.07869
 ut905,BSLC,Vianen  ,Vianen,51.9891,5.08497
-ut906,BSLC,P + R Utrecht Science Park (De Uithof),Utrecht,52.08481,5.17314
+ut906,BSLC,P+R Utrecht Science Park ,Utrecht,52.08481,5.17314
 utg001,UTG,Uitgeest,Uitgeest,52.521939,4.702788
 utl001,UTLN,Utrecht Lunetten,Utrecht,52.06604,5.143176
 utlr001,UTLR,Utrecht Leidsche Rijn,Utrecht,52.09918,5.06476
