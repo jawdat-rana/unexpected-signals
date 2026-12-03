@@ -23,7 +23,7 @@ Gp001,GP,Geldrop,Geldrop,51.420056,5.550968
 HRN002,HRN,Haren,Haren,53.175165,6.617819
 Hde001,HDE,'t Harde,'t Harde,52.408791,5.89185
 Hgz001,HGZ,Hoogezand Sappemeer,Hoogezand,53.159868,6.770894
-Hno002,HNO,OV-fiets Heino,Heino,52.426648,6.222831
+Hno002,HNO,Heino,Heino,52.426648,6.222831
 Hto001,HTO,'s-Hertogenbosch Oost,'s-Hertogenbosch,51.700711,5.318865
 Kpnz002,KPNZ,Kampen Zuid,Kampen,52.533439,5.913045
 Mmlh002,MMLH,Mook-Molenhoek,Mook-Molenhoek,51.766328,5.879019
@@ -139,7 +139,7 @@ etn001,ETN,Etten-Leur,Etten-Leur,51.574939,4.636251
 gd001,GD,Gouda,Gouda,52.01803,4.705
 gdg001,GDG,Gouda Goverwelle,Gouda,52.014613,4.742138
 gdm001,GDM,Geldermalsen,Gelderrmalsen,51.881767,5.270973
-gerp002,GERP,Openbare fietsenstalling gemeente Groningen : Fietsenstalling Europapark,Groningen,53.20479,6.58617
+gerp002,GERP,Groningen Europapark,Groningen,53.20479,6.58617
 gn001,GN,Groningen,Groningen,53.21155,6.5665
 gn004,GN,OV-ebike Groningen,Groningen,53.21155,6.5666
 go001,GO,Goor,Goor,52.23042,6.583929
@@ -162,7 +162,7 @@ hgv003,HGV,Hoogeveen,Hoogeveen,52.73309,6.47358
 hil001,HIL,Hillegom,Hillegom,52.302857,4.566106
 hk001,HK,Heemskerk,Heemskerk,52.494358,4.685522
 hks001,HKS,Hoogkarspel,Hoogkarspel,52.690376,5.182278
-hlm002,HLM,OV-fiets Haarlem Fiets Inn,Haarlem,52.38763,4.63832
+hlm002,HLM,Haarlem Fiets Inn,Haarlem,52.38763,4.63832
 hlms001,HLMS,Haarlem Spaarnwoude,Haarlem,52.38213,4.670836
 hlo001,HLO,Heiloo,Heiloo,52.600105,4.700795
 hm001,HM,Helmond,Helmond,51.4761,5.661
@@ -202,7 +202,7 @@ mdb002,MDB,Middelburg,Middelburg,51.49517,3.61768
 mes001,MES,Meerssen,Meerssen,50.882753,5.750357
 mp002,MP,Meppel,Meppel,52.69232,6.19411
 mss001,BSLC,Maassluis,Maassluis,51.9168,4.2534
-mt001,MT,OV-fiets - Maastricht,Maastricht,50.8497,5.7046
+mt001,MT,Maastricht,Maastricht,50.8497,5.7046
 mt003,MT,OV-ebike Maastricht,Maastricht,50.8497,5.7045
 mtn001,MTN,Maastricht Noord,Maastricht,50.871155,5.717754
 mtr001,MTR,Maastricht Randwyck,Maastricht,50.837552,5.718918
