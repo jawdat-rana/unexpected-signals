@@ -37,6 +37,11 @@ GROENE_KRUISWEG = "GRT02_MORO_2092_2"
 A15 = ("RWS01_MONIBAS_0151hrl0466ra", "RWS01_MONIBAS_0151hrr0466ra")
 # Half a step either side of a snapshot.
 HALF_STEP = timedelta(minutes=2, seconds=30)
+# A few live records never get a closing update and stay in the feed for hours
+# while traffic flows normally (e.g. both bridges on Monday 23 November 2026,
+# about 2 and 3 hours). Openings here take 10 to 15 minutes, so a record seen
+# open for longer than this is treated as stuck and left out.
+MAX_OPEN = timedelta(minutes=60)
 
 
 def utc(stamp: str) -> datetime | None:
@@ -62,7 +67,13 @@ def openings(data: Path, days: list[date]) -> dict[str, list[tuple[datetime, dat
                         start, end = utc(row["start_time"]), utc(row["last_seen"])
                         if start and end:
                             found[name].add((start, max(start, end)))
-    return {name: sorted(spans) for name, spans in found.items()}
+    stuck = {name: [s for s in spans if s[1] - s[0] > MAX_OPEN] for name, spans in found.items()}
+    for name, spans in stuck.items():
+        for s, e in spans:
+            print(f"{name}: left out a record seen open {s:%d %b %H:%M}Z to {e:%H:%M}Z")
+    return {
+        name: sorted(s for s in spans if s[1] - s[0] <= MAX_OPEN) for name, spans in found.items()
+    }
 
 
 def is_open(spans: list[tuple[datetime, datetime]], at: datetime) -> int:
