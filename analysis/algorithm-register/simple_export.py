@@ -1,14 +1,16 @@
 """Split algorithms.csv into one file per object type and per relation, for tools
-(like Bizzdesign Unify) that import objects and relations type by type instead of
+(common in EA and portfolio tools) that import objects and relations type by type instead of
 reading an ArchiMate exchange file.
 
 Usage: python simple_export.py OUTPUT_DIR
 Reads OUTPUT_DIR/algorithms.csv (made by build_model.py) and writes OUTPUT_DIR/by-type/:
 
   1-organizations       government organisations, ministries and vendors
-  2-applications        one per algorithm. Unify's Application only has fixed attributes,
+  2-applications        one per algorithm. Many tools give an Application only fixed attributes,
                         so the register fields go into the description as a facts line,
-                        plus Risk profile (mapped, see RISK_PROFILE) and Ownership.
+                        plus Risk profile (mapped, see RISK_PROFILE), Ownership, and the
+                        register's own risk category, status and "impact assessment listed"
+                        as AI Risk, Lifecycle and Impact (values mapped during import).
   3-relations-org-depends-on-application
   4-relations-vendor-enables-application
 
@@ -21,9 +23,9 @@ import csv
 import sys
 from pathlib import Path
 
-# Unify's Application has a fixed "Risk profile" enum. This mapping is ours, not the
+# Many tools have a fixed "Risk profile" enum. This mapping is ours, not the
 # register's: the register's own category is kept in the description.
-MAX_TEXT = 900  # Unify rejects strings over 1,000 characters; keep a margin
+MAX_TEXT = 900  # some tools reject text over 1,000 characters; keep a margin
 RISK_PROFILE = {"High-risk AI system": "Very high", "Impactful": "High", "Other": "Low"}
 
 
@@ -89,7 +91,7 @@ def main():
     )
 
     def facts(r):
-        """Facts first, then the register's text, cut to Unify's 1,000-character limit."""
+        """Facts first, then the register's text, cut to a 1,000-character limit."""
         text = _facts(r)
         return text if len(text) <= MAX_TEXT else text[: MAX_TEXT - 1].rstrip() + "…"
 
@@ -108,13 +110,16 @@ def main():
 
     write(
         dest / "2-applications",
-        ["Name", "Description", "Risk profile", "Ownership"],
+        ["Name", "Description", "Risk profile", "Ownership", "AI Risk", "Lifecycle", "Impact"],
         [
             [
                 names[r["algorithm_id"]],
                 facts(r),
                 RISK_PROFILE[r["risk_category"]],
                 r["organisation"],
+                r["risk_category"],
+                r["status"],
+                r["impact_assessment_listed"],
             ]
             for r in rows
         ],
