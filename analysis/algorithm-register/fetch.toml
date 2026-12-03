@@ -1,0 +1,9 @@
+# Raw-data fetches for this dataset, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand: gh workflow run fetch -f name=algorithm-register
+
+[[fetch]]
+name = "algorithm-register"
+run = "bash analysis/algorithm-register/fetch.sh raw"
+watch = ["analysis/algorithm-register/fetch.sh", "analysis/algorithm-register/fetch.toml"]
+keep = true
+timeout = 15
