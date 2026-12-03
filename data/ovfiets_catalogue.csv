@@ -14,7 +14,7 @@ Bd003,BD,Breda Centrum,Breda,51.59502,4.779437
 Bmr001,BMR,Boxmeer,Boxmeer,51.645239,5.938698
 Btl003,BSLC,Veghel,Veghel,51.614573,5.545731
 Co002,CO,Coevorden,Coevorden,52.663203,6.736003
-Cps003,CPS,OV-fiets Capelle Schollevaar,Capelle aan den IJssel,51.954338,4.584497
+Cps003,CPS,Capelle Schollevaar,Capelle aan den IJssel,51.954338,4.584497
 DRON001,DRON,Dronten,Dronten,52.534775,5.721272
 Dz001,DZ,Delfzijl,Delfzijl,53.333643,6.923376
 GR002 ,BSLC,Sleeuwijk Tol West,,51.80099,4.930693
@@ -172,7 +172,7 @@ hmh001,HMH,Helmond 't Hout,Helmond,51.468092,5.630949
 hn001,HN,Hoorn,Hoorn,52.64469,5.05501
 hnk001,HNK,Hoorn Kersenboogerd,Hoorn,52.653593,5.085789
 hon001,HON,Holten,Holten,52.283957,6.420916
-hor001,HOR,Hollandse Rading OV-fiets ,Hollandsche Rading,52.17815,5.17915
+hor001,HOR,Hollandse Rading,Hollandsche Rading,52.17815,5.17915
 hr002,HR,Heerenveen,Heerenveen,52.96098,5.91617
 hrl002,HRL,Heerlen,Heerlen,50.890641,5.973457
 hrt001,HRT,Horst Sevenum,Sevenum,51.4276,6.0408
@@ -264,7 +264,7 @@ ut021,UT,Utrecht Centraal Knoop,Utrecht,52.087374,5.109469
 ut901,BSLC,IJsselstijn UT,IJsselstein,52.01661,5.03918
 ut903,BSLC,Utrecht Rijnsweerd,Utrecht,52.092506,5.152792
 ut904,BSLC,Utrecht P+R Papendorp,Utrecht,52.07164,5.07869
-ut905,BSLC,OV-fiets - Vianen  ,Vianen,51.9891,5.08497
+ut905,BSLC,Vianen  ,Vianen,51.9891,5.08497
 ut906,BSLC,P + R Utrecht Science Park (De Uithof),Utrecht,52.08481,5.17314
 utg001,UTG,Uitgeest,Uitgeest,52.521939,4.702788
 utl001,UTLN,Utrecht Lunetten,Utrecht,52.06604,5.143176
@@ -298,7 +298,7 @@ ws001,WS,Winschoten,Winschoten,53.139314,7.035409
 wt003,WT,Weert,Weert,51.2493,5.70558
 wtv001,WTV,Westervoort,Westervoort,51.962695,5.969124
 ww001,WW,Winterswijk,Winterswijk,51.968415,6.714602
-ypb001,YPB,OV-fiets Den Haag Ypenburg,Den Haag Ypenburg,52.055471,4.389355
+ypb001,YPB,Den Haag Ypenburg,Den Haag Ypenburg,52.055471,4.389355
 zbm002,ZBM,Zaltbommel,Zaltbommel,51.80812,5.26288
 zl003,ZL,Zwolle Hanzeland,Zwolle,52.503322,6.089361
 zl004,ZL,Zwolle,Zwolle,52.505809,6.090895
