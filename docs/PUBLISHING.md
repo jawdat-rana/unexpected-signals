@@ -68,8 +68,19 @@ To see it locally:
 
 ```bash
 python newsroom/build.py schedule                    # what goes live when, and what blocks it
+python newsroom/build.py previews --out _site/preview  # unlisted previews of what isn't live
 python newsroom/build.py build --today 2026-12-01    # the site as it will look on that day
 ```
+
+### Previews
+
+Every story that isn't live has an unlisted preview at
+`https://jawdat-rana.github.io/unexpected-signals/preview/<slug>/`, also in
+the last column of the newsroom list. Each deploy builds them from `main`, then
+from every open pull request on this repo for the stories that pull request
+changes, so a draft can be read before it's merged. Opening, updating or
+closing a pull request redeploys. Previews carry `noindex` and aren't linked
+from the site, but anyone with the link can read them.
 
 ## Updating a published story
 

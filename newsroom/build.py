@@ -9,6 +9,7 @@ This script turns them into a static site in ``_site/``, ready for GitHub Pages.
     python newsroom/build.py build --drafts   # include drafts, for previewing
     python newsroom/build.py serve            # build with drafts and serve on localhost:8000
     python newsroom/build.py schedule         # the newsroom list: dates and blockers
+    python newsroom/build.py previews --out _site/preview   # unlisted pages for unpublished stories
 
 A story goes live when ``status = "published"``, or when ``status = "ready"``, its
 ``date`` has come and nothing blocks it (see ``blockers``). A daily scheduled run
@@ -535,12 +536,69 @@ def build(out: Path = OUT, drafts: bool = False, today: dt.date | None = None) -
 # --- Schedule -----------------------------------------------------------------
 
 
+def preview_url(config: dict, story: Story) -> str:
+    """Where a story can be read: its page when live, else its unlisted preview."""
+    base_url = config["base_url"].rstrip("/") + "/"
+    if story.status == "published":
+        return base_url + story.url
+    return f"{base_url}preview/{story.slug}/"
+
+
+def build_previews(
+    out: Path,
+    stories_dir: Path | None = None,
+    today: dt.date | None = None,
+    only: set[str] | None = None,
+) -> list:
+    """Build every story that isn't live into ``out/<slug>/``, for reading before
+    it goes out. The pages carry noindex and aren't linked from the site, but
+    anyone with the link can open them. ``stories_dir`` builds another checkout's
+    stories, such as an open pull request's, with this checkout's theme; ``only``
+    limits it to those slugs, such as the stories that pull request changed."""
+    global STORIES
+    config = tomllib.loads((NEWSROOM / "site.toml").read_text(encoding="utf-8"))
+    saved = STORIES
+    if stories_dir is not None:
+        STORIES = stories_dir
+    try:
+        stories = [
+            s
+            for s in load_stories(today)
+            if s.status != "published" and (only is None or s.slug in only)
+        ]
+    finally:
+        STORIES = saved
+    for story in stories:
+        target = out / story.slug
+        if target.exists():
+            shutil.rmtree(target)
+        target.mkdir(parents=True)
+        copy_assets(story.folder, target)
+        html_text = page(
+            config,
+            root="../../",
+            title=f"Preview: {story.title} · {config['title']}",
+            description=story.dek,
+            body=story_html(config, story, root="../../"),
+            path=f"preview/{story.slug}/",
+        )
+        html_text = html_text.replace(
+            "<head>", '<head>\n<meta name="robots" content="noindex, nofollow">', 1
+        )
+        (target / "index.html").write_text(html_text, encoding="utf-8")
+    return stories
+
+
 def schedule(today: dt.date | None = None) -> str:
     """The newsroom list as a Markdown table, soonest first."""
     today = today or dt.date.today()
+    config = tomllib.loads((NEWSROOM / "site.toml").read_text(encoding="utf-8"))
     stories = load_stories(today)
     live = {s.slug for s in stories if s.status == "published"}
-    rows = ["| Date | Story | Status | What's left |", "| --- | --- | --- | --- |"]
+    rows = [
+        "| Date | Story | Status | What's left | Read it |",
+        "| --- | --- | --- | --- | --- |",
+    ]
     for s in sorted(stories, key=lambda s: (s.status == "published", s.date)):
         left = blockers(s, live) if s.status != "published" else []
         if s.status == "draft":
@@ -549,7 +607,8 @@ def schedule(today: dt.date | None = None) -> str:
             left = [f"goes live on {long_date(s.date)}"]
         status = "live" if s.status == "published" else s.status
         title = s.title.replace("|", "\\|")
-        rows.append(f"| {s.date.isoformat()} | {title} | {status} | {'; '.join(left)} |")
+        link = f"[{'page' if s.status == 'published' else 'preview'}]({preview_url(config, s)})"
+        rows.append(f"| {s.date.isoformat()} | {title} | {status} | {'; '.join(left)} | {link} |")
     return "\n".join(rows) + "\n"
 
 
@@ -596,6 +655,10 @@ def main(argv: list[str] | None = None) -> int:
     b = commands.add_parser("build", help="build the site into _site/")
     b.add_argument("--drafts", action="store_true", help="include draft stories")
     b.add_argument("--today", type=dt.date.fromisoformat, help="pretend it's this date")
+    pv = commands.add_parser("previews", help="build unlisted previews of unpublished stories")
+    pv.add_argument("--out", type=Path, required=True)
+    pv.add_argument("--stories", type=Path, help="stories folder of another checkout")
+    pv.add_argument("--only", help="comma-separated slugs to build, default all")
     sc = commands.add_parser("schedule", help="list stories, publish dates and blockers")
     sc.add_argument("--today", type=dt.date.fromisoformat, help="pretend it's this date")
     s = commands.add_parser("serve", help="build with drafts and serve locally")
@@ -612,6 +675,10 @@ def main(argv: list[str] | None = None) -> int:
     elif args.command == "build":
         shown = build(drafts=args.drafts, today=args.today)
         print(f"Built {len(shown)} stories into {OUT.relative_to(ROOT)}/")
+    elif args.command == "previews":
+        only = {slug for slug in args.only.split(",") if slug} if args.only is not None else None
+        built = build_previews(args.out, args.stories, only=only)
+        print(f"Built {len(built)} previews into {args.out}/: {', '.join(s.slug for s in built)}")
     elif args.command == "schedule":
         print(schedule(args.today), end="")
     else:
