@@ -32,7 +32,13 @@ HERE = Path(__file__).parent
 OUT = HERE.parent.parent / "stories" / "searched-but-not-for-ai" / "data"
 
 FIRST = date(2026, 11, 23)  # first whole day with every feed
-COUNTRIES = {"NL": "Netherlands", "BE": "Belgium", "DE": "Germany", "GB": "United Kingdom", "US": "United States"}
+COUNTRIES = {
+    "NL": "Netherlands",
+    "BE": "Belgium",
+    "DE": "Germany",
+    "GB": "United Kingdom",
+    "US": "United States",
+}
 
 # Assistants as they are named in the App Store.
 ASSISTANTS = {
@@ -45,26 +51,31 @@ ASSISTANTS = {
 }
 
 # A search that names an AI assistant, model or lab, or AI itself.
-AI_WORDS = (r"ai|ki|ia|chatgpt|openai|open ai|anthropic|claude code|claude ai|opus \d[\d.]*|gemini ai|gemini \d|"
-            r"copilot|grok|perplexity|deepseek|mistral ai|chatbot|vibe coding|sam altman|dario amodei|"
-            r"andrej karpathy|muse ai")
+AI_WORDS = (
+    r"ai|ki|ia|chatgpt|openai|open ai|anthropic|claude code|claude ai|opus \d[\d.]*|"
+    r"gemini ai|gemini \d|"
+    r"copilot|grok|perplexity|deepseek|mistral ai|chatbot|vibe coding|sam altman|dario amodei|"
+    r"andrej karpathy|muse ai"
+)
 AI_QUERY = re.compile(rf"(?:^|[\s-])(?:{AI_WORDS})(?:$|[\s-])", re.I)
 # Searches that only look like AI: a German actor, a meteor shower.
 NOT_AI = re.compile(r"claude[- ]oliver|geminid", re.I)
 # Meta's agent "Muse": the bare word trends for the band too, so only count it
 # when the headline says AI.
 MUSE = re.compile(r"^(what is )?muse( ai| charm)?$", re.I)
-# A news headline about AI.
-AI_HEADLINE_SHORT = re.compile(r"\b(AI|KI|IA|A\.I\.)\b")  # capitals only: "ai" is Italian, "j'ai" French
+# A news headline about AI. Short words in capitals only: "ai" is Italian, "j'ai" French.
+AI_HEADLINE_SHORT = re.compile(r"\b(AI|KI|IA|A\.I\.)\b")
 AI_HEADLINE_LONG = re.compile(
-    r"\b(artificial intelligence|kunstmatige intelligentie|künstliche intelligenz|intelligence artificielle|"
-    r"chatbots?|ChatGPT|OpenAI|Anthropic|Claude|Gemini \d|Copilot|Grok|Perplexity|DeepSeek|agentic)\b", re.I)
+    r"\b(artificial intelligence|kunstmatige intelligentie|künstliche intelligenz|"
+    r"intelligence artificielle|chatbots?|ChatGPT|OpenAI|Anthropic|Claude|Gemini \d|Copilot|"
+    r"Grok|Perplexity|DeepSeek|agentic)\b",
+    re.I,
+)
 
 
-class AI_HEADLINE:  # noqa: N801 - reads like the patterns above
-    @staticmethod
-    def search(text: str) -> bool:
-        return bool(AI_HEADLINE_SHORT.search(text) or AI_HEADLINE_LONG.search(text))
+def ai_headline(text: str) -> bool:
+    """True when a news headline is about AI."""
+    return bool(AI_HEADLINE_SHORT.search(text) or AI_HEADLINE_LONG.search(text))
 
 
 NVIDIA = re.compile(r"nvidia|jensen huang|alice huang", re.I)
@@ -87,9 +98,9 @@ def trending(data: Path) -> None:
     def kind(query: str, headline: str) -> str:
         if NOT_AI.search(query):
             return "other"
-        if AI_QUERY.search(query) or (MUSE.match(query) and AI_HEADLINE.search(headline)):
+        if AI_QUERY.search(query) or (MUSE.match(query) and ai_headline(headline)):
             return "names_ai"
-        if AI_HEADLINE.search(headline):
+        if ai_headline(headline):
             return "ai_news"
         if NVIDIA.search(query + " " + headline):
             return "nvidia"
@@ -106,16 +117,31 @@ def trending(data: Path) -> None:
         traffic[geo][k] += t
         traffic[geo]["all"] += t
         if k == "names_ai":
-            listed.append({"country": COUNTRIES[geo], "query": query, "traffic": r["approx_traffic"],
-                           "traffic_min": t, "started": r["started"][:10], "headline": r["news_title"]})
+            listed.append(
+                {
+                    "country": COUNTRIES[geo],
+                    "query": query,
+                    "traffic": r["approx_traffic"],
+                    "traffic_min": t,
+                    "started": r["started"][:10],
+                    "headline": r["news_title"],
+                }
+            )
 
     with (OUT / "trending.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["country", "kind", "searches", "share", "traffic_share"])
         for geo, name in COUNTRIES.items():
             for k in ["names_ai", "ai_news", "nvidia", "other"]:
-                w.writerow([name, k, totals[geo][k], round(totals[geo][k] / totals[geo]["all"], 4),
-                            round(traffic[geo][k] / traffic[geo]["all"], 4)])
+                w.writerow(
+                    [
+                        name,
+                        k,
+                        totals[geo][k],
+                        round(totals[geo][k] / totals[geo]["all"], 4),
+                        round(traffic[geo][k] / traffic[geo]["all"], 4),
+                    ]
+                )
     listed.sort(key=lambda d: (-d["traffic_min"], d["country"], d["query"]))
     with (OUT / "ai_searches.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(listed[0]))
@@ -125,10 +151,16 @@ def trending(data: Path) -> None:
     all_ = sum(t["all"] for t in totals.values())
     named = sum(t["names_ai"] for t in totals.values())
     news = sum(t["ai_news"] for t in totals.values())
-    print(f"trending: {all_} searches, {named} name AI ({named/all_:.1%}), {news} more with AI news ({news/all_:.1%})")
+    print(
+        f"trending: {all_} searches, {named} name AI ({named / all_:.1%}), "
+        f"{news} more with AI news ({news / all_:.1%})"
+    )
     for geo in COUNTRIES:
         t = totals[geo]
-        print(f"  {geo}: {t['all']} searches, names AI {t['names_ai']}, AI news {t['ai_news']}, nvidia {t['nvidia']}")
+        print(
+            f"  {geo}: {t['all']} searches, names AI {t['names_ai']}, "
+            f"AI news {t['ai_news']}, nvidia {t['nvidia']}"
+        )
 
 
 def apps(data: Path) -> None:
@@ -154,12 +186,23 @@ def apps(data: Path) -> None:
         for (country, app, day), v in sorted(ranks.items()):
             w.writerow([COUNTRIES[country], app, day, statistics.median(v), min(v), max(v), len(v)])
 
-    print("app store: median rank over the whole period (and share of snapshots with an assistant in the top 10)")
+    print(
+        "app store: median rank over the whole period "
+        "(and share of snapshots with an assistant in the top 10)"
+    )
     for country in COUNTRIES:
-        med = {app: statistics.median(sum((v for (c, a, _), v in ranks.items() if c == country and a == app), []) or [0])
-               for app in ASSISTANTS}
+        med = {
+            app: statistics.median(
+                sum((v for (c, a, _), v in ranks.items() if c == country and a == app), []) or [0]
+            )
+            for app in ASSISTANTS
+        }
         share = len(top10[country]) / len(snapshots[country])
-        print(f"  {country}: " + ", ".join(f"{a} {m:g}" for a, m in med.items() if m) + f"; top 10: {share:.0%}")
+        print(
+            f"  {country}: "
+            + ", ".join(f"{a} {m:g}" for a, m in med.items() if m)
+            + f"; top 10: {share:.0%}"
+        )
 
 
 def main() -> None:
