@@ -111,6 +111,10 @@ and attribution is appreciated. The code is MIT licensed.
   readers, so it is not collected. Shazam stands in: people Shazam songs they
   hear elsewhere, often in TikTok videos. Shazam's chart has no open licence;
   quote ranks with a credit.
+- The Dutch Algorithm Register ([algoritmes.overheid.nl](https://algoritmes.overheid.nl))
+  says its content may be reused; credit the register (Ministerie van BZK). It is a
+  one-off fetch on the `raw-algorithm-register` branch, turned into an ArchiMate model
+  in `analysis/algorithm-register` (see its README for caveats).
 
 ### How big does the data get?
 

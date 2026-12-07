@@ -10,7 +10,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   const rush = new Set([7, 8, 16, 17]);
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
-    .attr("role", "img").attr("aria-label", "Bar chart of bridge openings by hour of the day. Openings continue through the rush hours and into the night.");
+    .attr("role", "img").attr("aria-label", "Bar chart of bridge openings by hour of the day. Openings peak in the late morning, dip in the rush hours but don't stop, and continue into the night.");
   svg.append("g").attr("class", "grid").attr("transform", `translate(${m.left},0)`)
     .call(d3.axisLeft(y).ticks(4).tickSize(-(width - m.left - m.right)).tickFormat(""));
   svg.append("g").attr("class", "axis").attr("transform", `translate(${m.left},0)`)
