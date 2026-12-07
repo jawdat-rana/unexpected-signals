@@ -2,8 +2,8 @@
 
 Reads the raw download (see fetch.sh) and writes, into OUT_DIR:
 
-  algorithm-register.xml   ArchiMate 3.1 Open Exchange Format (Unify, Archi, BiZZdesign,
-                           Sparx and most EA tools import this)
+  algorithm-register.xml   ArchiMate 3.1 Open Exchange Format (Archi, Sparx and most
+                           EA tools import this)
   archi-csv/               Archi's CSV import format: elements.csv, relations.csv,
                            properties.csv. Also readable in Excel.
   algorithms.csv           one row per algorithm, English column names and derived

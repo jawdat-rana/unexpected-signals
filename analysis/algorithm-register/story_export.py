@@ -10,6 +10,8 @@ OUTPUT_DIR/by-type/:
   7-relations-application-capability each algorithm to its capability
   8-relations-application-data        each algorithm to the data sources it names
 
+and OUTPUT_DIR/capabilities-summary.md with the counts behind the capability findings.
+
 Capabilities are our classification, not the register's: each algorithm gets the first
 capability whose pattern matches its name, or failing that its description. Algorithms
 that match nothing are left without a capability. Data sources are matched in the
@@ -76,10 +78,49 @@ def main():
         ["Source (Application)", "Relation", "Target (Data)"],
         links_data,
     )
+    summarise(out, rows, names, links_cap, links_data)
     print(f"{len(links_cap)} of {len(rows)} algorithms have a capability")
     print(Counter(c for _, _, c in links_cap).most_common())
     print(f"{len({a for a, _, _ in links_data})} algorithms name at least one data source")
     print(Counter(d for _, _, d in links_data).most_common())
+
+
+def summarise(out, rows, names, links_cap, links_data):
+    """Write capabilities-summary.md: per capability and data source, how many algorithms
+    are in use and high-risk or impactful, and how many of those list no assessment."""
+    by_name = {names[r["algorithm_id"]]: r for r in rows}
+
+    def flagged(r):
+        return r["status"] == "In use" and r["high_or_impactful"] == "yes"
+
+    def gap(rs):
+        return sum(flagged(r) and r["impact_assessment_listed"] == "no" for r in rs)
+
+    def table(links, label):
+        groups = {}
+        for app, _, target in links:
+            groups.setdefault(target, []).append(by_name[app])
+        lines = [
+            f"| {label} | Algorithms | Organisations | In use, high-risk or impactful | "
+            "Of those, no assessment listed |",
+            "|---|---:|---:|---:|---:|",
+        ]
+        for target, rs in sorted(groups.items(), key=lambda kv: -gap(kv[1])):
+            hit = sum(flagged(r) for r in rs)
+            orgs = len({r["organisation"] for r in rs})
+            lines.append(f"| {target} | {len(rs)} | {orgs} | {hit} | {gap(rs)} |")
+        return "\n".join(lines)
+
+    text = (
+        "# Algorithm register: capabilities and data sources\n\n"
+        "Capabilities are our keyword classification (capabilities.csv), not the register's. "
+        "Data sources are matched in the register's source data fields (data_sources.csv).\n\n"
+        f"{len(links_cap)} of {len(rows)} algorithms have a capability; "
+        f"{len({a for a, _, _ in links_data})} name at least one data source.\n\n"
+        "## By capability\n\n" + table(links_cap, "Capability") + "\n\n"
+        "## By data source\n\n" + table(links_data, "Data source") + "\n"
+    )
+    (out / "capabilities-summary.md").write_text(text, encoding="utf-8")
 
 
 if __name__ == "__main__":

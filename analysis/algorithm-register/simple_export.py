@@ -14,7 +14,9 @@ Reads OUTPUT_DIR/algorithms.csv (made by build_model.py) and writes OUTPUT_DIR/b
   3-relations-org-depends-on-application
   4-relations-vendor-enables-application
 
-Each is written as .csv, and as .xlsx too when openpyxl is installed.
+Each is written as .csv, and as .xlsx too when openpyxl is installed. Relation files
+over PART_ROWS rows are also split into by-type/parts/*-partN.xlsx, because some tools
+fail on large relation imports.
 Algorithm names repeat across organisations ("Zivver", "Anonimiseren"), so each
 application is named "<algorithm> (<organisation>)" to keep names unique.
 """
@@ -26,6 +28,7 @@ from pathlib import Path
 # Many tools have a fixed "Risk profile" enum. This mapping is ours, not the
 # register's: the register's own category is kept in the description.
 MAX_TEXT = 900  # some tools reject text over 1,000 characters; keep a margin
+PART_ROWS = 400  # rows per relation part file
 RISK_PROFILE = {"High-risk AI system": "Very high", "Impactful": "High", "Other": "Low"}
 
 
@@ -56,6 +59,19 @@ def write(path, header, rows):
     for row in rows:
         ws.append(row)
     wb.save(path.with_suffix(".xlsx"))
+    if "relations" in path.stem and len(rows) > PART_ROWS:
+        parts = path.parent / "parts"
+        parts.mkdir(exist_ok=True)
+        for old in parts.glob(f"{path.stem}-part*.xlsx"):
+            old.unlink()
+        for i in range(0, len(rows), PART_ROWS):
+            wb = Workbook()
+            ws = wb.active
+            ws.title = f"part{i // PART_ROWS + 1}"
+            ws.append(header)
+            for row in rows[i : i + PART_ROWS]:
+                ws.append(row)
+            wb.save(parts / f"{path.stem}-part{i // PART_ROWS + 1}.xlsx")
 
 
 def main():
