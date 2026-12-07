@@ -5,10 +5,8 @@ dek = "For 35 years, three in four UN resolutions passed without a vote. In the 
 date = 2026-12-10
 section = "UN votes"
 series = "UN votes, part 1"
-status = "draft"
-open = [
-  "Jawdat: pick the publish date (10 Dec is a placeholder)",
-]
+status = "ready"
+open = []
 after = ""
 tags = ["united-nations", "general-assembly", "voting", "united-states"]
 image = ""
