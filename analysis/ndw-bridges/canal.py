@@ -9,7 +9,7 @@ chart CSVs.
 
     git fetch origin data
     git worktree add data-branch origin/data
-    python analysis/ndw-bridges/canal.py data-branch/data 2026-11-23 2026-11-29 2026-11-26
+    python analysis/ndw-bridges/canal.py data-branch/data 2026-11-23 2026-12-06 2026-11-24
 
 The last argument is the day drawn in the one-day chart. An opening runs from
 its start time to the collector's last sighting of it, which can be up to one
