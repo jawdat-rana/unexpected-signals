@@ -99,7 +99,7 @@ facility_id,name,city,province,latitude,longitude,capacity,usage,operator,limite
 483561f2-4a3c-4ae3-817f-cd47fb67746c,P6 - Parkeerterrein BK,Delft,,52.00584,4.372022,192,Parkeren,TU Delft,False
 48383bbe-e212-4903-bfd2-440846d80059,Garage Meent,Rotterdam,Zuid-Holland,51.924172,4.482425,548,Garage parkeren,Rotterdam,False
 4988115d-7c6e-4a4a-bd9d-5605e692c2cb,Garage Oude Haven,Rotterdam,Zuid-Holland,51.920983,4.492877,229,Garage parkeren,Rotterdam,False
-4a9684bf-f532-4248-9f43-1334233dc5d5,P+R VUmc (Amsterdam),Amsterdam,Noord-Holland,52.3366,4.861061,450,P+R,Amsterdam,False
+4a9684bf-f532-4248-9f43-1334233dc5d5,P+R Weekend VUmc (Amsterdam),Amsterdam,Noord-Holland,52.3366,4.861061,450,P+R,Amsterdam,False
 4e593474-6add-44a1-b0b8-c53f2aac44ad,Urcagarage (Almere Buiten),Almere Buiten,Flevoland,52.394855,5.280122,301,Garage parkeren,P1,False
 4fe55834-166f-4651-8371-d68807490125,P + R station Breukelen W P3,Breukelen,,52.169823,4.988606,202,P+R,Nederlandse Spoorwegen,False
 500f53b7-d700-4f9d-818b-72951caf4d40,Garage Liga (Roosendaal),Roosendaal,Noord-Brabant,51.530499,4.45237,150,Garage parkeren,Roosendaal,False
@@ -142,7 +142,7 @@ facility_id,name,city,province,latitude,longitude,capacity,usage,operator,limite
 6b50b2e9-1d84-444d-a1d4-d09b0421a226,Parkeergarage P2 VUmc ACTA (Amsterdam),Amsterdam,,52.336628,4.860764,455,Garage parkeren,Amsterdam,False
 6c81e5ad-4b7e-4061-84a5-1f9b8aa3d3c2,P4 Lang Parkeren,,,,,,Terreinparkeren,Rotterdam The Hague Airport,False
 6f411bd5-e76b-449b-a390-bb7e5d7e1c0e,Garage Strand (Den Haag),Den Haag,Zuid-Holland,52.10151,4.259281,2030,Garage parkeren,BKS Parking,False
-7035fbb3-74a2-43e9-b873-e8d7ddb03fd3,P+R ArenA (Amsterdam),Amsterdam,Noord-Holland,52.314024,4.940788,500,P+R,Amsterdam,False
+7035fbb3-74a2-43e9-b873-e8d7ddb03fd3,P+R P1 ArenA (Amsterdam),Amsterdam,Noord-Holland,52.314024,4.940788,500,P+R,Amsterdam,False
 707242b6-6564-43ed-b272-fab1b406a3bb,Floridagarage (Almere Buiten),Almere Buiten,Flevoland,52.393521,5.276422,415,Garage parkeren,P1,False
 70abd541-a025-4b29-b99c-0a96a6f23a06,Garage P6 Rijnkade (Utrecht),Utrecht,Utrecht,52.090173,5.11464,368,Garage parkeren,Interparking,False
 73f63588-e4c1-4f4c-aeae-d204e2ef5b1f,Garage Damplein (Leidschendam-Voorburg),Leidschendam,Zuid-Holland,52.081003,4.397197,225,Garage parkeren,Leidschendam-Voorburg,False
