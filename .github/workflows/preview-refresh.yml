@@ -1,0 +1,27 @@
+name: preview-refresh
+
+# When a pull request that changes a story is opened, updated or closed, start
+# a pages deploy from main so its unlisted preview at preview/<slug>/ is added,
+# refreshed or removed. The deploy runs main's workflow and code, never the
+# pull request's. This replaces pages.yml's old pull_request_target trigger,
+# which GitHub blocks by default in public repositories since 2 Dec 2026.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+    paths: ["stories/**"]
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    # Previews only come from pull requests on this repo, never from forks
+    # (their token can't start workflows anyway).
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start pages deploy from main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref "${{ github.event.repository.default_branch }}"
