@@ -1,0 +1,41 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Ships bound for Ghent open two Dutch road bridges about 50 times a day"
+dek = "The canal from the Western Scheldt to the Belgian port of Ghent runs straight through Zeeuws-Vlaanderen. A week of live data shows how often its bridges swing open, at any hour."
+date = 2026-12-15
+section = "Bridges"
+series = "Bridges and roads"
+status = "draft"
+after = "canal-bridges"
+open = [
+  "Re-run analysis/ndw-bridges/canal.py with two weeks (23 November to 6 December) and update the numbers",
+  "Check with Rijkswaterstaat how the Sluiskil and Sas van Gent bridges are operated today, and whether NDW's open records include the swing time",
+]
+tags = ["ndw", "bridges", "shipping", "zeeland", "belgium", "borders"]
+image = ""
+analysis = "analysis/ndw-bridges"
+
+[[sources]]
+name = "NDW open data: bridge openings"
+url = "https://opendata.ndw.nu/"
+licence = "CC0"
+
+[[sources]]
+name = "NOS: 'Zeeuwse zucht van verlichting: Sluiskil heeft zijn tunnel' (19 May 2015)"
+url = "https://nos.nl/artikel/2036468-zeeuwse-zucht-van-verlichting-sluiskil-heeft-zijn-tunnel"
+licence = "Quoted with attribution"
+
+[[sources]]
+name = "Rijkswaterstaat: Brug Sluiskil en brug bij Sas van Gent dicht (31 October 2024)"
+url = "https://www.rijkswaterstaat.nl/nieuws/archief/2024/10/brug-sluiskil-en-brug-bij-sas-van-gent-dicht-2-en-11-november-2024"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Rijkswaterstaat: Noordzeesluizen Terneuzen"
+url = "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/waterkeringen/dammen-sluizen-en-stuwen/sluizencomplex-terneuzen"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Stad Gent: 'Nieuwe Sluis' in Terneuzen geopend (9 October 2024)"
+url = "https://stad.gent/nl/gentse-kanaaldorpen-en-zone/nieuws-evenementen/nieuwe-sluis-terneuzen-geopend-en-dat-betekent-meer-schepen-en-meer-jobs-gent"
+licence = "Facts cited with attribution"

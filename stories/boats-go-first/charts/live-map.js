@@ -28,9 +28,19 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
       + `<span class="muted">${d.night_openings} between 23:00 and 06:00</span>`))
     .on("pointerleave", () => tooltip.hide());
 
-  // Label the busiest bridge per place, at most five places.
+  // Label the busiest bridge per place, at most five places, skipping any label
+  // that would overlap one already placed (the northern canals are crowded).
   const seen = new Set();
-  const top = sorted.filter((d) => (seen.has(d.place) ? false : seen.add(d.place))).slice(0, narrow ? 3 : 5);
+  const boxes = [];
+  const top = sorted.filter((d) => {
+    if (seen.has(d.place)) return false;
+    seen.add(d.place);
+    const [px, py] = xy(d);
+    const box = [px, py - 16, px + r(d.openings_per_day) + 10 + d.place.length * 7.5, py + 16];
+    if (boxes.some((b) => box[0] < b[2] && b[0] < box[2] && box[1] < b[3] && b[1] < box[3])) return false;
+    boxes.push(box);
+    return true;
+  }).slice(0, narrow ? 3 : 5);
   svg.append("g").attr("class", "annotation").style("pointer-events", "none")
     .selectAll("text").data(top).join("text")
     .attr("x", (d) => xy(d)[0] + r(d.openings_per_day) + 4).attr("y", (d) => xy(d)[1]).attr("dy", "0.35em")
