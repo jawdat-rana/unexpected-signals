@@ -1,18 +1,18 @@
-<!-- DRAFT. Numbers are from one week (23 to 29 November 2026). Re-run analysis/ndw-bridges/canal.py with two weeks before this goes live. -->
+<!-- DRAFT. Numbers are from two weeks (23 November to 6 December 2026). Waiting for Jawdat's sign-off. -->
 
 Zeeuws-Vlaanderen is the strip of the Netherlands south of the Western Scheldt, and a canal cuts it in two. The Gent–Terneuzen canal runs from the sea locks at Terneuzen to the Belgian port of Ghent, about 32 kilometres south. Sea ships for Ghent's steelworks and car plants sail through Dutch land on the way, and two Dutch road bridges have to swing open for them: one at Sluiskil and one at Sas van Gent, near the border.
 
-{{ signal value="52" label="Openings a day at the Sluiskil and Sas van Gent bridges together, in the week of 23 to 29 November 2026." }}
+{{ signal value="52" label="Openings a day at the Sluiskil and Sas van Gent bridges together, from 23 November to 6 December 2026." }}
 
 ## About once an hour, day and night
 
-NDW, the national road traffic data portal, publishes bridge openings live. In the last week of November the Sluiskil bridge opened about 28 times a day and the Sas van Gent bridge about 25 times. Together that's 52 openings a day. The bridges over the locks in Terneuzen opened another 54 times a day between them, but a lock has a bridge at each end, so the road can usually cross at one while the other is up.
+NDW, the national road traffic data portal, publishes bridge openings live. Over two weeks from 23 November to 6 December the Sluiskil bridge opened about 28 times a day and the Sas van Gent bridge about 24 times. Together that's 52 openings a day. The bridges over the locks in Terneuzen opened another 52 times a day between them, but a lock has a bridge at each end, so the road can usually cross at one while the other is up.
 
 {{ chart src="charts/day.js" data="data/canal_day.csv" title="On the canal to Ghent, the bridges open at any hour" subtitle="Live openings on Tuesday 24 November 2026, from NDW's opening report to its closing report." source="NDW open data, bridge openings (CC0)" note="Hover or tap an opening." size="wide" }}
 
-Most Dutch bridges open less in the rush hour. Across the country, there are about a third fewer openings between 7 and 9 and between 4 and 6 than in the middle of the day. On this canal they don't. Sea ships run on tides, lock times and berth slots, not on commuters' hours, so both bridges open about once an hour around the clock: about 4 times in each weekday's rush hours and 6 to 7 times a night.
+Most Dutch bridges open less in the rush hour. Across the country, there are about a third fewer openings between 7 and 9 and between 4 and 6 than in the middle of the day. On this canal they don't. Sea ships run on tides, lock times and berth slots, not on commuters' hours, so both bridges open about once an hour around the clock: about 4 times in each weekday's rush hours and 5 to 7 times a night.
 
-{{ chart src="charts/hours.js" data="data/canal_hours.csv" title="No quiet rush hour on the canal" subtitle="Live openings per hour of the day, average of 23 to 29 November 2026." source="NDW open data, bridge openings (CC0)" }}
+{{ chart src="charts/hours.js" data="data/canal_hours.csv" title="No quiet rush hour on the canal" subtitle="Live openings per hour of the day, average of 23 November to 6 December 2026." source="NDW open data, bridge openings (CC0)" }}
 
 ## Five hours a day
 
@@ -30,9 +30,9 @@ The canal is one of the few places where a foreign port sets the rhythm of Dutch
 
 | Limit | What it means here |
 | --- | --- |
-| One week of data | These numbers cover 23 to 29 November 2026. Shipping varies with the season and the tides. |
+| Two weeks of data | These numbers cover 23 November to 6 December 2026. Shipping varies with the season and the tides. |
 | Opening time is an estimate | An opening runs from NDW's opening report to its closing report, or to the last 5-minute snapshot that still showed it when no closing report came. It may include the time the bridge needs to swing. |
-| Stuck records | Six records stayed in the feed for hours, including four that "opened" just before noon on 24 November and stayed until the next day. They are left out. |
+| Stuck records | Ten records stayed in the feed for hours, including four that "opened" just before noon on 24 November and stayed until the next day. They are left out. |
 | Openings, not delay | The feed doesn't say how many drivers waited or for how long. The one traffic sensor this collection keeps near Sluiskil is on the N61 along the canal, not on the bridge road. |
 | Dutch bridges only | The Belgian bridge and tunnel at Zelzate are not in NDW's feed. |
 

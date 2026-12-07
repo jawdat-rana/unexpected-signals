@@ -1,14 +1,13 @@
 # Story metadata. The build reads this file; it is not published.
 
 title = "Ships bound for Ghent open two Dutch road bridges about 50 times a day"
-dek = "The canal from the Western Scheldt to the Belgian port of Ghent runs straight through Zeeuws-Vlaanderen. A week of live data shows how often its bridges swing open, at any hour."
+dek = "The canal from the Western Scheldt to the Belgian port of Ghent runs straight through Zeeuws-Vlaanderen. Two weeks of live data show how often its bridges swing open, at any hour."
 date = 2026-12-15
 section = "Bridges"
 series = "Bridges and roads"
 status = "draft"
 after = "canal-bridges"
 open = [
-  "Re-run analysis/ndw-bridges/canal.py with two weeks (23 November to 6 December) and update the numbers",
   "Check with Rijkswaterstaat how the Sluiskil and Sas van Gent bridges are operated today, and whether NDW's open records include the swing time",
 ]
 tags = ["ndw", "bridges", "shipping", "zeeland", "belgium", "borders"]
