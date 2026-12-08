@@ -1,0 +1,11 @@
+# Post-quantum readiness scan, run by the `fetch` workflow (see .github/scripts/fetch_plan.py).
+# Re-run by hand: gh workflow run fetch -f name=pq-readiness
+# keep = true keeps every scan in the branch history, so readiness can be tracked over time.
+
+[[fetch]]
+name = "pq-readiness"
+run = "bash analysis/pq-readiness/fetch.sh raw"
+watch = ["analysis/pq-readiness/fetch.sh", "analysis/pq-readiness/fetch.toml", "analysis/pq-readiness/scan/main.go", "analysis/pq-readiness/domains.csv", "analysis/pq-readiness/comparison.csv"]
+keep = true
+timeout = 20
+summary = "summary.md"

@@ -1,0 +1,23 @@
+domain,organisation,org_id,group
+google.com,Google (control: known to support PQ),,Control
+cloudflare.com,Cloudflare (control: known to support PQ),,Control
+rijksoverheid.nl,Rijksoverheid (central government portal),,National / other
+overheid.nl,Overheid.nl,,National / other
+digid.nl,DigiD,,National / other
+mijnoverheid.nl,MijnOverheid,,National / other
+ing.nl,ING,,Bank
+rabobank.nl,Rabobank,,Bank
+abnamro.nl,ABN AMRO,,Bank
+asnbank.nl,ASN Bank,,Bank
+bunq.com,bunq,,Bank
+dnb.nl,De Nederlandsche Bank,,Bank
+kpn.com,KPN,,Company
+odido.nl,Odido,,Company
+ns.nl,NS,,Company
+bol.com,bol,,Company
+ah.nl,Albert Heijn,,Company
+coolblue.nl,Coolblue,,Company
+nu.nl,NU.nl,,Company
+nos.nl,NOS,,Company
+tweakers.net,Tweakers,,Company
+thuisarts.nl,Thuisarts,,Company
