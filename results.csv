@@ -1,0 +1,647 @@
+domain,host,organisation,org_id,group,pq_key_exchange,tls_version,cert_key,cert_issuer,ip,asn,as_name,pq_error
+aaenhunze.nl,aaenhunze.nl,Gemeente Aa en Hunze,gm1680,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+aaenmaas.nl,aaenmaas.nl,Waterschap Aa en Maas,ws0654,Waterschap,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+aalten.nl,aalten.nl,Gemeente Aalten,gm0197,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,,,handshake failure
+abg.nl,abg.nl,ABG-organisatie,so0854,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.140,,,handshake failure
+abnamro.nl,abnamro.nl,ABN AMRO,,Bank,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.41.4.82,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+achtkarspelen.nl,achtkarspelen.nl,Gemeente Achtkarspelen,gm0059,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,,,handshake failure
+acm.nl,acm.nl,Autoriteit Consument en Markt,zb000217,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,93.92.103.66,,,handshake failure
+acoi.nl,acoi.nl,Adviescollege Openbaarheid en Informatiehuishouding (ACOI),oorg10236,National / other,yes,TLS 1.3,RSA-2048,Let's Encrypt,45.79.250.224,,,
+ah.nl,ah.nl,Albert Heijn,,Company,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.59.88.228,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+alliander.com,alliander.com,Liander N.V.,9104351,National / other,yes,TLS 1.3,RSA-2048,DigiCert Inc,20.105.216.42,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+almelo.nl,almelo.nl,Gemeente Almelo,gm0141,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,31.7.5.115,,,handshake failure
+almere.nl,almere.nl,Gemeente Almere,gm0034,Gemeente,no,TLS 1.3,RSA-4096,Trust Provider B.V.,185.71.62.135,201191,,handshake failure
+alphen-chaam.nl,alphen-chaam.nl,Gemeente Alphen-Chaam,gm1723,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.140,,,handshake failure
+ameland.nl,ameland.nl,Gemeente Ameland,gm0060,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,,,handshake failure
+amersfoort.nl,amersfoort.nl,Gemeente Amersfoort,gm0307,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,185.135.13.16,,,
+amsterdam.nl,amsterdam.nl,Gemeente Amsterdam,gm0363,Gemeente,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,185.135.13.252,,,
+apeldoorn.nl,apeldoorn.nl,Gemeente Apeldoorn,gm0200,Gemeente,no,TLS 1.3,ECDSA-P-256,"DigiCert, Inc.",31.7.1.83,,,handshake failure
+arnhem.nl,arnhem.nl,Gemeente Arnhem,gm0202,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,87.233.198.46,,,handshake failure
+asnbank.nl,asnbank.nl,ASN Bank,,Bank,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.80,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+assen.nl,assen.nl,Gemeente Assen,gm0106,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,,,
+asten.nl,asten.nl,Gemeente Asten,gm0743,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.25,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+autoriteitpersoonsgegevens.nl,autoriteitpersoonsgegevens.nl,Autoriteit Persoonsgegevens,zb000215,National / other,no,TLS 1.3,ECDSA-P-384,DigiCert Ireland Limited,159.46.210.20,29311,,handshake failure
+baarle-nassau.nl,baarle-nassau.nl,Gemeente Baarle-Nassau,gm0744,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.140,,,handshake failure
+beekdaelen.nl,beekdaelen.nl,Gemeente Beekdaelen,gm1954,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,,,handshake failure
+beesel.nl,beesel.nl,Gemeente Beesel,gm0889,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,,handshake failure
+belastingdienst.nl,belastingdienst.nl,Belastingdienst,189378,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.33,,,handshake failure
+belcombinatie.nl,belcombinatie.nl,Gemeenschappelijke regeling BEL Combinatie,738590,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,,,handshake failure
+bergeijk.nl,bergeijk.nl,Gemeente Bergeijk,gm1724,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,,,handshake failure
+bergen.nl,bergen.nl,Gemeente Bergen (L),gm0893,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,,,handshake failure
+bergendal.nl,bergendal.nl,Gemeente Berg en Dal,gm1945,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,52.51.241.7,16509,,handshake failure
+beuningen.nl,beuningen.nl,Gemeente Beuningen,gm0209,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,,handshake failure
+beverwijk.nl,beverwijk.nl,Gemeente Beverwijk,gm0375,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,52.51.241.7,16509,,handshake failure
+bigregister.nl,bigregister.nl,CIBG,oorg10112,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.10,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+bladel.nl,bladel.nl,Gemeente Bladel,gm1728,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+bodegraven-reeuwijk.nl,bodegraven-reeuwijk.nl,Gemeente Bodegraven-Reeuwijk,gm1901,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+bol.com,bol.com,bol,,Company,yes,TLS 1.3,RSA-2048,Let's Encrypt,79.170.100.62,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+bommelerwaard.nl,bommelerwaard.nl,Gemeente Maasdriel,gm0263,Gemeente,unreachable,,,,,,,no DNS
+borne.nl,borne.nl,Gemeente Borne,gm0147,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+borsele.nl,borsele.nl,Gemeente Borsele,gm0654,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+brabant.nl,brabant.nl,Provincie Noord-Brabant,pv30,Provincie,yes,TLS 1.3,RSA-4096,DigiCert Inc,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+brabantsedelta.nl,brabantsedelta.nl,Waterschap Brabantse Delta,ws0652,Waterschap,no,TLS 1.3,RSA-4096,Sectigo Limited,178.22.63.229,12859,"NL-BIT - BIT BV, NL",handshake failure
+bronckhorst.nl,bronckhorst.nl,Gemeente Bronckhorst,gm1876,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,,handshake failure
+brunssum.nl,brunssum.nl,Gemeente Brunssum,gm0899,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+bunq.com,bunq.com,bunq,,Bank,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,31.43.160.6,16509,"AMAZON-02 - Amazon.com, Inc., US",
+buren.nl,buren.nl,Gemeente Buren,gm0214,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+bvowb.nl,bvowb.nl,Gemeente Culemborg,gm0216,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+bwbrabant.nl,bwbrabant.nl,Belastingsamenwerking West-Brabant,so0760,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,185.133.88.67,,,handshake failure
+capelleaandenijssel.nl,capelleaandenijssel.nl,Gemeente Capelle aan den IJssel,gm0502,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,52.51.241.7,16509,,handshake failure
+cbr.nl,cbr.nl,Centraal Bureau Rijvaardigheidsbewijzen,zb000209,National / other,unreachable,,,,,,,timeout
+cloudflare.com,cloudflare.com,Cloudflare (control: known to support PQ),,Control,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,104.16.132.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+coevorden.nl,coevorden.nl,Gemeente Coevorden,gm0109,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+competentnl.nl,competentnl.nl,Centraal Bureau voor de Statistiek,zb000193,National / other,yes,TLS 1.3,RSA-2048,Let's Encrypt,147.181.6.36,,,
+coolblue.nl,coolblue.nl,Coolblue,,Company,yes,TLS 1.3,RSA-2048,Amazon,18.172.170.18,16509,"AMAZON-02 - Amazon.com, Inc., US",
+cvdm.nl,cvdm.nl,Commissariaat voor de Media (CvdM),zb000197,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,86.105.246.68,,,handshake failure
+cvta.nl,cvta.nl,College van Toezicht Auteursrechten (CvTA),zb000202,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.189,,,handshake failure
+dalfsen.nl,dalfsen.nl,Gemeente Dalfsen,gm0148,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+dantumadiel.frl,dantumadiel.frl,Gemeente Dantumadiel,gm1891,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Inc,185.135.13.119,34762,"COMBELL-AS - Combell NV, BE",
+dcmr.nl,dcmr.nl,DCMR Milieudienst Rijnmond,so0335,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.6.80,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+debilt.nl,debilt.nl,Gemeente De Bilt,gm0310,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.83,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dedienst.nl,dedienst.nl,Dienst Sociale Zaken en Werkgelegenheid Noardwest Fryslân,so0435,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.6.150,,,handshake failure
+defryskemarren.nl,defryskemarren.nl,Gemeente De Fryske Marren,gm1940,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+delft.nl,delft.nl,Gemeente Delft,gm0503,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.93,34762,"COMBELL-AS - Combell NV, BE",
+denhaag.nl,denhaag.nl,Gemeente Den Haag,gm0518,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,95.101.74.17,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+deurne.nl,deurne.nl,Gemeente Deurne,gm0762,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+deventer.nl,deventer.nl,Gemeente Deventer,gm0150,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.205,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dienstdommelvallei.nl,dienstdommelvallei.nl,Dienst Dommelvallei,so0723,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,,,handshake failure
+digid.nl,digid.nl,DigiD,,National / other,yes,TLS 1.3,RSA-2048,CERTSIGN SA,144.43.243.208,212157,"LOGIUS-AZ-1 - baten-lastendienst Logius, NL",
+dijkenwaard.nl,dijkenwaard.nl,Gemeente Dijk en Waard,gm1980,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,185.71.61.122,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dinkelland.nl,dinkelland.nl,Gemeente Dinkelland,gm1774,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.110,34762,"COMBELL-AS - Combell NV, BE",
+dnb.nl,dnb.nl,De Nederlandsche Bank,,Bank,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,23.216.145.71,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+doesburg.nl,doesburg.nl,Gemeente Doesburg,gm0221,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+doetinchem.nl,doetinchem.nl,Gemeente Doetinchem,gm0222,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+dongen.nl,dongen.nl,Gemeente Dongen,gm0766,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.188,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+douane.nl,douane.nl,Douane,184120,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.34,,,handshake failure
+drentsparlement.nl,drentsparlement.nl,Provincie Drenthe,pv22,Provincie,no,TLS 1.3,RSA-4096,Sectigo Limited,77.74.55.132,8312,"ZYLON-AS - Bas Smit trading as Zylon, NL",handshake failure
+drimmelen.nl,drimmelen.nl,Gemeente Drimmelen,gm1719,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,85.10.150.130,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+druten.nl,druten.nl,Gemeente Druten,gm0225,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+dtv.minvenj.nl,dtv.minvenj.nl,Dienst Terugkeer en Vertrek,198769,National / other,unreachable,,,,,,,no DNS
+duo.nl,duo.nl,Dienst Uitvoering Onderwijs,oorg10148,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,194.171.77.135,,,connection reset by peer
+edam-volendam.nl,edam-volendam.nl,Gemeente Edam-Volendam,gm0385,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,185.135.12.198,34762,"COMBELL-AS - Combell NV, BE",
+ede.nl,ede.nl,Gemeente Ede,gm0228,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.74,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+eersel.nl,eersel.nl,Gemeente Eersel,gm0770,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+emmen.nl,emmen.nl,Gemeente Emmen,gm0114,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.127.145,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+enkhuizen.nl,enkhuizen.nl,"SED Organisatie (Gemeente Stede Broec, Enkhuizen, Drechterland)",so0833,National / other,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+enschede.nl,enschede.nl,Gemeente Enschede,gm0153,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+epe.nl,epe.nl,Gemeente Epe,gm0232,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.14,34762,"COMBELL-AS - Combell NV, BE",
+etten-leur.nl,etten-leur.nl,Gemeente Etten-Leur,gm0777,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.14,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+flevoland.nl,flevoland.nl,Provincie Flevoland,pv24,Provincie,no,TLS 1.2,RSA-4096,Sectigo Limited,37.97.148.44,20857,"TRANSIP-AS - Signet B.V., NL",connection reset by peer
+fryslan.frl,fryslan.frl,Provincie Fryslân,pv21,Provincie,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+gelderland.nl,gelderland.nl,Provincie Gelderland,pv25,Provincie,no,TLS 1.3,RSA-4096,DigiCert Inc,52.223.51.112,16509,"AMAZON-02 - Amazon.com, Inc., US",EOF
+gemeente-oldambt.nl,gemeente-oldambt.nl,Gemeente Oldambt,gm1895,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.106,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+gemeentealtena.nl,gemeentealtena.nl,Gemeente Altena,gm1959,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.139,,,handshake failure
+gemeentebeek.nl,gemeentebeek.nl,Gemeente Beek,gm0888,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,,,handshake failure
+gemeenteberkelland.nl,gemeenteberkelland.nl,Gemeente Berkelland,gm1859,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gemeentebest.nl,gemeentebest.nl,Gemeente Best,gm0753,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,,handshake failure
+gemeentehw.nl,gemeentehw.nl,Gemeente Hoeksche Waard,gm1963,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gemeentestein.nl,gemeentestein.nl,Gemeente Stein,gm0971,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+gemert-bakel.nl,gemert-bakel.nl,Gemeente Gemert-Bakel,gm1652,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+gennep.nl,gennep.nl,Gemeente Gennep,gm0907,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.119,34762,"COMBELL-AS - Combell NV, BE",
+geonovum.nl,geonovum.nl,Stichting Geonovum,32122905,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.7,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+ggdijsselland.nl,ggdijsselland.nl,GGD IJsselland,so0670,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,185.71.62.76,201191,,handshake failure
+gilzerijen.nl,gilzerijen.nl,Gemeente Gilze en Rijen,gm0784,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.140,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+goeree-overflakkee.nl,goeree-overflakkee.nl,Gemeente Goeree-Overflakkee,gm1924,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+goes.nl,goes.nl,Gemeente Goes,gm0664,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+google.com,google.com,Google (control: known to support PQ),,Control,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,142.251.34.206,15169,"GOOGLE - Google LLC, US",
+gooisemeren.nl,gooisemeren.nl,Gemeente Gooise Meren,gm1942,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,185.71.63.130,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+gorinchem.nl,gorinchem.nl,Gemeente Gorinchem,gm0512,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gouda.nl,gouda.nl,Gemeente Gouda,gm0513,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+groningen.nl,groningen.nl,Gemeente Groningen,gm0014,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,185.37.124.48,43366,"OSSO - OSSO B.V., NL",
+gulpen-wittem.nl,gulpen-wittem.nl,Gemeente Gulpen-Wittem,gm1729,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+haarlem.nl,haarlem.nl,Gemeente Haarlem,gm0392,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.12,34762,"COMBELL-AS - Combell NV, BE",
+haarlemmermeer.nl,haarlemmermeer.nl,Gemeente Haarlemmermeer,gm0394,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,37.97.148.28,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+halderberge.nl,halderberge.nl,Gemeente Halderberge,gm1655,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+halt.nl,halt.nl,Stichting Halt,41131575,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,185.233.175.190,204983,"Cyberfusion - Cyberfusion B.V., NL",handshake failure
+hardenberg.nl,hardenberg.nl,Gemeente Hardenberg,gm0160,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,90.145.213.31,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+harlingen.nl,harlingen.nl,Gemeente Harlingen,gm0072,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+hattem.nl,hattem.nl,Gemeente Hattem,gm0244,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+hdsr.nl,hdsr.nl,HDSR Hoogheemraadschap De Stichtse Rijnlanden,ws0636,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,185.38.232.188,34427,"RelianceIT - Reliance B.V., NL",EOF
+heemskerk.nl,heemskerk.nl,Gemeente Heemskerk,gm0396,Gemeente,no,TLS 1.3,RSA-3072,DigiCert Inc,185.71.62.147,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+heerde.nl,heerde.nl,Gemeente Heerde,gm0246,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+heerenveen.nl,heerenveen.nl,Gemeente Heerenveen,gm0074,Gemeente,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.3.82,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hellendoorn.nl,hellendoorn.nl,Gemeente Hellendoorn,gm0163,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hethogeland.nl,hethogeland.nl,Gemeente Het Hogeland,gm1966,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,90.145.221.254,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+heumen.nl,heumen.nl,Gemeente Heumen,gm0252,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+heusden.nl,heusden.nl,Gemeente Heusden,gm0797,Gemeente,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,104.21.59.80,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+hhdelfland.nl,hhdelfland.nl,Hoogheemraadschap van Delfland,ws0372,Waterschap,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+hhnk.nl,hhnk.nl,Hoogheemraadschap Hollands Noorderkwartier,ws0651,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+hilvarenbeek.nl,hilvarenbeek.nl,Gemeente Hilvarenbeek,gm0798,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.239,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+hilversum.nl,hilversum.nl,Gemeente Hilversum,gm0402,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,149.210.166.254,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+hltsamen.nl,hltsamen.nl,Gemeente Hillegom,gm0534,Gemeente,unreachable,,,,,,,no DNS
+hofvantwente.nl,hofvantwente.nl,Gemeente Hof van Twente,gm1735,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hoorn.nl,hoorn.nl,Gemeente Hoorn,gm0405,Gemeente,no,TLS 1.2,RSA-4096,Trust Provider B.V.,195.72.120.106,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+houten.nl,houten.nl,Gemeente Houten,gm0321,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.170,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+huizen.nl,huizen.nl,Gemeente Huizen,gm0406,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+ictu.nl,ictu.nl,ICTU,27198742,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,87.236.96.151,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+igj.nl,igj.nl,Inspectie Gezondheidszorg en Jeugd,oorg12354,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.10,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+ijsselstein.nl,ijsselstein.nl,Gemeente IJsselstein,gm0353,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+ind.nl,ind.nl,IND,oorg10222,National / other,no,TLS 1.3,RSA-4096,QuoVadis Trustlink B.V.,93.92.103.89,24586,"NL-INTERMAX - Intermax Group B.V., NL",handshake failure
+ing.nl,ing.nl,ING,,Bank,yes,TLS 1.3,RSA-2048,IdenTrust,23.60.56.231,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",
+justid.nl,justid.nl,Justitiële Informatiedienst,oorg10249,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.10,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+justis.nl,justis.nl,Justis,oorg10104,National / other,unreachable,,,,,,,timeout
+kampen.nl,kampen.nl,Gemeente Kampen,gm0166,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+kapelle.nl,kapelle.nl,Gemeente Kapelle,gm0678,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+kempengemeenten.nl,kempengemeenten.nl,Samenwerking Kempengemeenten,so0665,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+kerkrade.nl,kerkrade.nl,Gemeente Kerkrade,gm0928,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+knmi.nl,knmi.nl,Koninklijk Nederlands Meteorologisch Instituut,oorg10116,National / other,no,TLS 1.3,RSA-2048,Amazon,76.223.116.179,16509,"AMAZON-02 - Amazon.com, Inc., US",EOF
+koggenland.nl,koggenland.nl,Gemeente Koggenland,gm1598,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+kpn.com,kpn.com,KPN,,Company,no,TLS 1.3,RSA-2048,Sectigo Limited,99.83.136.155,16509,"AMAZON-02 - Amazon.com, Inc., US",EOF
+krimpenaandenijssel.nl,krimpenaandenijssel.nl,Gemeente Krimpen aan den IJssel,gm0542,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,178.22.63.101,12859,"NL-BIT - BIT BV, NL",handshake failure
+kvk.nl,kvk.nl,Kamer van Koophandel,zb000184,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,176.117.57.71,13127,"Odido - Odido Netherlands B.V., NL",
+laarbeek.nl,laarbeek.nl,Gemeente Laarbeek,gm1659,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+landgraaf.nl,landgraaf.nl,Gemeente Landgraaf,gm0882,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+landsmeer.nl,landsmeer.nl,Gemeente Landsmeer,gm0415,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,77.74.55.132,8312,"ZYLON-AS - Bas Smit trading as Zylon, NL",handshake failure
+lansingerland.nl,lansingerland.nl,Gemeente Lansingerland,gm1621,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+leeuwarden.nl,leeuwarden.nl,Gemeente Leeuwarden,gm0080,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,212.114.120.5,12859,"NL-BIT - BIT BV, NL",handshake failure
+legerdesheils.nl,legerdesheils.nl,Stichting Leger des Heils Jeugdbescherming & Reclassering,63300664,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,95.215.185.184,51758,"Procolix - ProcoliX B.V., NL",handshake failure
+leidse-regio.nl,leidse-regio.nl,Gemeente Leiden,gm0546,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,194.126.206.252,8560,"IONOS-AS - IONOS SE, DE",handshake failure
+lelystad.nl,lelystad.nl,Gemeente Lelystad,gm0995,Gemeente,yes,TLS 1.3,RSA-4096,Let's Encrypt,79.125.126.131,16509,"AMAZON-02 - Amazon.com, Inc., US",
+leudal.nl,leudal.nl,Gemeente Leudal,gm1640,Gemeente,unreachable,,,,,,,handshake failure
+leusden.nl,leusden.nl,Gemeente Leusden,gm0327,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.183,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+lingewaard.nl,lingewaard.nl,Gemeente Lingewaard,gm1705,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+lochem.nl,lochem.nl,Gemeente Lochem,gm0262,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.18,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+logius.nl,logius.nl,Logius,oorg10117,National / other,yes,TLS 1.3,RSA-4096,CERTSIGN SA,93.92.102.31,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+lopik.nl,lopik.nl,Gemeente Lopik,gm0331,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+losser.nl,losser.nl,Gemeente Losser,gm0168,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+maassluis.nl,maassluis.nl,Gemeente Maassluis,gm0556,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+meerssen.nl,meerssen.nl,Gemeente Meerssen,gm0938,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.178,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+meierijstad.nl,meierijstad.nl,Gemeente Meierijstad,gm1948,Gemeente,no,TLS 1.3,RSA-2048,Trust Provider B.V.,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+meppel.nl,meppel.nl,Gemeente Meppel,gm0119,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+midden-groningen.nl,midden-groningen.nl,Gemeente Midden-Groningen,gm1952,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.12.48,34762,"COMBELL-AS - Combell NV, BE",
+middendelfland.nl,middendelfland.nl,Gemeente Midden-Delfland,gm1842,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+middendrenthe.nl,middendrenthe.nl,Gemeente Midden-Drenthe,gm1731,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.177,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+mijnoverheid.nl,mijnoverheid.nl,MijnOverheid,,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,147.181.2.57,212157,"LOGIUS-AZ-1 - baten-lastendienst Logius, NL",
+minbuza.nl,minbuza.nl,Ministerie van Buitenlandse Zaken,mnre1013,National / other,no,TLS 1.2,RSA-4096,DigiCert Ireland Limited,168.63.5.231,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+minbzk.nl,minbzk.nl,Ministerie van Binnenlandse Zaken en Koninkrijksrelaties,mnre1034,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minezk.nl,minezk.nl,Ministerie van Economische Zaken en Klimaat,mnre1045,National / other,unreachable,,,,,,,connection reset by peer
+minfin.nl,minfin.nl,Ministerie van Financiën,mnre1090,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minienw.nl,minienw.nl,Ministerie van Infrastructuur en Waterstaat,mnre1130,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minjenv.nl,minjenv.nl,Asiel en Migratie,mnre1162,National / other,no,TLS 1.3,ECDSA-P-384,QuoVadis Trustlink B.V.,159.46.223.44,,,handshake failure
+minocw.nl,minocw.nl,"Ministerie van Onderwijs, Cultuur en Wetenschap",mnre1109,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,217.26.125.210,35260,"IU-Net - Bizway BV, NL",handshake failure
+minvws.nl,minvws.nl,Dienst Uitvoering Subsidies aan Instellingen (DUS-I),988964,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,,,connection reset by peer
+montferland.info,montferland.info,Gemeente Montferland,gm1955,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.195,34762,"COMBELL-AS - Combell NV, BE",
+montfoort.nl,montfoort.nl,Gemeente Montfoort,gm0335,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+mookenmiddelaar.nl,mookenmiddelaar.nl,Gemeente Mook en Middelaar,gm0944,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+nationaalarchief.nl,nationaalarchief.nl,Nationaal Archief,oorg10118,National / other,no,TLS 1.3,ECDSA-P-384,Hellenic Academic and Research Institutions CA,195.169.53.72,1103,"SURFNET-NL - SURF B.V., NL",EOF
+nationaalcoordinatorgroningen.nl,nationaalcoordinatorgroningen.nl,Nationaal Coördinator Groningen,243087,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.11,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+ncsc.nl,ncsc.nl,Nationaal Cyber Security Centrum,860512,National / other,yes,TLS 1.3,ECDSA-P-384,DigiCert Ireland Limited,46.22.190.38,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+nfi.nl,nfi.nl,Nederlands Forensisch Instituut,oorg10101,National / other,yes,TLS 1.3,RSA-4096,Hellenic Academic and Research Institutions CA,46.22.190.35,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+nijmegen.nl,nijmegen.nl,Gemeente Nijmegen,gm0268,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.62.154,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+nipv.nl,nipv.nl,Nederlands Instituut Publieke Veiligheid,zb000185,National / other,yes,TLS 1.3,ECDSA-P-384,Let's Encrypt,185.99.205.202,39371,"acknowledge-bc - Acknowledge Benelux B.V., NL",
+nissewaard.nl,nissewaard.nl,Gemeente Nissewaard,gm1930,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,185.71.61.196,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+nlarbeidsinspectie.nl,nlarbeidsinspectie.nl,Nederlandse Arbeidsinspectie,oorg12349,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.11,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+noardeast-fryslan.nl,noardeast-fryslan.nl,Gemeente Noardeast Fryslân,gm1970,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.121,34762,"COMBELL-AS - Combell NV, BE",
+noord-beveland.nl,noord-beveland.nl,Gemeente Noord-Beveland,gm1695,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+noord-holland.nl,noord-holland.nl,Provincie Noord-Holland,pv27,Provincie,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,195.72.120.27,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+noordenveld.nl,noordenveld.nl,Gemeente Noordenveld,gm1699,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.18,34762,"COMBELL-AS - Combell NV, BE",
+noordoostpolder.nl,noordoostpolder.nl,Gemeente Noordoostpolder,gm0171,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+noordwijk.nl,noordwijk.nl,Gemeente Noordwijk,gm0575,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+nos.nl,nos.nl,NOS,,Company,yes,TLS 1.3,RSA-2048,Sectigo Limited,3.165.160.66,16509,"AMAZON-02 - Amazon.com, Inc., US",
+ns.nl,ns.nl,NS,,Company,yes,TLS 1.3,RSA-2048,DigiCert Inc,184.24.192.132,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",
+nu.nl,nu.nl,NU.nl,,Company,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.90,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+odbn.nl,odbn.nl,Omgevingsdienst Brabant Noord,so0439,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,5.134.7.3,34762,"COMBELL-AS - Combell NV, BE",handshake failure
+oddevallei.nl,oddevallei.nl,Omgevingsdienst de Vallei,so0787,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.83.35,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+oddrenthe.nl,oddrenthe.nl,Omgevingsdienst Drenthe,so0821,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,45.152.250.89,205876,"HOASTED - Hoasted B.V., NL",
+odh.nl,odh.nl,Omgevingsdienst Haaglanden,so0700,National / other,no,TLS 1.3,ECDSA-P-256,Sectigo Limited,94.228.136.166,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+odido.nl,odido.nl,Odido,,Company,no,TLS 1.2,RSA-4096,DigiCert Ireland Limited,20.56.240.229,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+odijmond.nl,odijmond.nl,Omgevingsdienst IJmond,so0504,National / other,no,TLS 1.3,RSA-8192,DigiCert Inc,185.38.232.184,34427,"RelianceIT - Reliance B.V., NL",EOF
+odijsselland.nl,odijsselland.nl,Omgevingsdienst IJsselland,so0881,National / other,no,TLS 1.3,ECDSA-P-384,PerfectSSL,31.7.2.155,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+odmh.nl,odmh.nl,Omgevingsdienst Midden-Holland,so0713,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,185.38.232.173,34427,"RelianceIT - Reliance B.V., NL",EOF
+ofgv.nl,ofgv.nl,Omgevingsdienst Flevoland & Gooi en Vechtstreek,so0696,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,185.38.232.174,34427,"RelianceIT - Reliance B.V., NL",EOF
+oirschot.nl,oirschot.nl,Gemeente Oirschot,gm0823,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+oldebroek.nl,oldebroek.nl,Gemeente Oldebroek,gm0269,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+olst-wijhe.nl,olst-wijhe.nl,Gemeente Olst-Wijhe,gm1773,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,178.22.57.66,12859,"NL-BIT - BIT BV, NL",handshake failure
+ommen.nl,ommen.nl,Gemeente Ommen,gm0175,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+oosterhout.nl,oosterhout.nl,Gemeente Oosterhout,gm0826,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.17,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+oostzaan.nl,oostzaan.nl,Gemeente Oostzaan,gm0431,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,85.10.150.163,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+opmeer.nl,opmeer.nl,Gemeente Opmeer,gm0432,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+oss.nl,oss.nl,Gemeente Oss,gm0828,Gemeente,no,TLS 1.2,RSA-4096,Sectigo Limited,54.93.191.204,16509,"AMAZON-02 - Amazon.com, Inc., US",protocol version not supported
+over-gemeenten.nl,over-gemeenten.nl,Gemeente Wormerland,gm0880,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,185.104.29.108,206281,"AS-ZXCS - Stichting DIGI NL, NL",handshake failure
+overheid.nl,overheid.nl,Overheid.nl,,National / other,yes,TLS 1.3,RSA-4096,CERTSIGN SA,147.181.37.238,202553,"ODCN-NL-AS - Dienst Uitvoering Onderwijs, NL",
+overijssel.nl,overijssel.nl,Provincie Overijssel,pv23,Provincie,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,194.104.99.202,33915,"TNF-AS - Vodafone Libertel B.V., NL",
+passportforwork.nl,passportforwork.nl,Gemeente Eindhoven,gm0772,Gemeente,yes,TLS 1.3,RSA-4096,Let's Encrypt,74.234.168.216,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+peelenmaas.nl,peelenmaas.nl,Gemeente Peel en Maas,gm1894,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+pekela.nl,pekela.nl,Gemeente Pekela,gm0765,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+pijnacker-nootdorp.nl,pijnacker-nootdorp.nl,Gemeente Pijnacker-Nootdorp,gm1926,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+provincie-utrecht.nl,provincie-utrecht.nl,Provincie Utrecht,pv26,Provincie,yes,TLS 1.3,RSA-4096,Trust Provider B.V.,185.135.13.10,34762,"COMBELL-AS - Combell NV, BE",
+provinciegroningen.nl,provinciegroningen.nl,Provincie Groningen,pv20,Provincie,no,TLS 1.2,RSA-2048,DigiCert Inc,194.13.8.26,31477,"DUOCAST-AS - Duocast B.V., NL",handshake failure
+prvlimburg.nl,prvlimburg.nl,Provincie Limburg,pv31,Provincie,no,TLS 1.2,RSA-4096,Sectigo Limited,93.95.251.67,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",connection reset by peer
+purmerend.nl,purmerend.nl,Gemeente Purmerend,gm0439,Gemeente,no,TLS 1.3,RSA-2048,GlobalSign nv-sa,37.48.84.195,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+pzh.nl,pzh.nl,Provincie Zuid-Holland,pv28,Provincie,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,185.38.232.231,34427,"RelianceIT - Reliance B.V., NL",EOF
+raalte.nl,raalte.nl,Gemeente Raalte,gm0177,Gemeente,yes,TLS 1.3,RSA-2048,Sectigo Limited,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+rabobank.nl,rabobank.nl,Rabobank,,Bank,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.216.145.79,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+rdw.nl,rdw.nl,RDW,zb000149,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,104.40.151.59,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+reclassering.nl,reclassering.nl,Reclassering Nederland,41085610,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.46,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+reimerswaal.nl,reimerswaal.nl,Gemeente Reimerswaal,gm0703,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+reuseldemierden.nl,reuseldemierden.nl,Gemeente Reusel-de Mierden,gm1667,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+rid-utrecht.nl,rid-utrecht.nl,Gemeenschappelijke regeling Regionale ICT-dienst Utrecht,324564,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,62.221.215.225,48635,,
+rijksoverheid.nl,rijksoverheid.nl,Rijksvastgoedbedrijf,oorg10124,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.8,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+rijksoverheid.nl,rijksoverheid.nl,Rijksoverheid (central government portal),,National / other,no,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,178.22.85.8,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+rijswijk.nl,rijswijk.nl,Gemeente Rijswijk,gm0603,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.56,34762,"COMBELL-AS - Combell NV, BE",
+roermond.nl,roermond.nl,Gemeente Roermond,gm0957,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+roosendaal.nl,roosendaal.nl,Gemeente Roosendaal,gm1674,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+rotterdam.nl,rotterdam.nl,Gemeente Rotterdam,gm0599,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.30,34762,"COMBELL-AS - Combell NV, BE",
+rsdkrh.nl,rsdkrh.nl,Regionale Dienst Werk en Inkomen Kromme Rijn Heuvelrug,so0710,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+rucphen.nl,rucphen.nl,Gemeente Rucphen,gm0840,Gemeente,no,TLS 1.2,RSA-2048,Sectigo Limited,195.72.120.30,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+rud-zeeland.nl,rud-zeeland.nl,RUD Zeeland,so0820,National / other,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,162.159.135.42,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+rudutrecht.nl,rudutrecht.nl,Regionale uitvoeringsdienst Utrecht 2.0,so0843,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.176,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+rvdk.nl,rvdk.nl,Raad voor de Kinderbescherming,537490,National / other,unreachable,,,,,,,timeout
+rvig.nl,rvig.nl,Rijksdienst voor Identiteitsgegevens,oorg10103,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,93.92.103.107,24586,"NL-INTERMAX - Intermax Group B.V., NL",handshake failure
+rvr.org,rvr.org,Raad voor Rechtsbijstand,zb000150,National / other,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,185.38.232.226,34427,"RelianceIT - Reliance B.V., NL",EOF
+rws.nl,rws.nl,Rijkswaterstaat,oorg10004,National / other,no,TLS 1.2,RSA-2048,DigiCert Ireland Limited,20.31.127.131,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+schadedoormijnbouw.nl,schadedoormijnbouw.nl,Instituut Mijnbouwschade Groningen,zb000312,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,20.105.232.47,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+schagen.nl,schagen.nl,Gemeente Schagen,gm0441,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.12.121,34762,"COMBELL-AS - Combell NV, BE",
+scheldestromen.nl,scheldestromen.nl,Waterschap Scheldestromen,ws0661,Waterschap,yes,TLS 1.3,RSA-2048,Google Trust Services,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+schiermonnikoog.nl,schiermonnikoog.nl,Gemeente Schiermonnikoog,gm0088,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+sgerkenningen.nl,sgerkenningen.nl,Stichting Groene Erkenningen,zb000334,National / other,no,TLS 1.3,RSA-2048,Let's Encrypt,136.144.212.83,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+sittard-geleen.nl,sittard-geleen.nl,Gemeente Sittard-Geleen,gm1883,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,31.7.1.145,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+skal.nl,skal.nl,Stichting Skal Biocontrole,zb000126,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,108.143.215.108,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+smallingerland.nl,smallingerland.nl,Gemeente Smallingerland,gm0090,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+someren.nl,someren.nl,Gemeente Someren,gm0847,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.170,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+staatsbosbeheer.nl,staatsbosbeheer.nl,Staatsbosbeheer,zb000142,National / other,yes,TLS 1.3,RSA-4096,Sectigo Limited,20.105.224.11,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+stadskanaal.nl,stadskanaal.nl,Gemeente Stadskanaal,gm0037,Gemeente,no,TLS 1.3,RSA-3072,Trust Provider B.V.,90.145.221.243,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+staphorst.nl,staphorst.nl,Gemeente Staphorst,gm0180,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+steenwijkerland.nl,steenwijkerland.nl,Gemeente Steenwijkerland,gm1708,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+stichtsevecht.nl,stichtsevecht.nl,Gemeente Stichtse Vecht,gm1904,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.215,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+sudwestfryslan.nl,sudwestfryslan.nl,Gemeente Súdwest-Fryslân,gm1900,Gemeente,yes,TLS 1.3,RSA-4096,Let's Encrypt,62.221.214.28,48635,"CLDIN-NL - Your Hosting B.V., NL",
+svb.nl,svb.nl,Sociale Verzekeringsbank,zb000143,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,145.83.4.32,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+svg.reclassering.nl,svg.reclassering.nl,Stichting Verslavingsreclassering GGZ,41187265,National / other,unreachable,,,,,,,no DNS
+t-diel.nl,t-diel.nl,Gemeente Tytsjerksteradiel,gm0737,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+terneuzen.nl,terneuzen.nl,Gemeente Terneuzen,gm0715,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+terschelling.nl,terschelling.nl,Gemeente Terschelling,gm0093,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+texel.nl,texel.nl,Gemeente Texel,gm0448,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+thuisarts.nl,thuisarts.nl,Thuisarts,,Company,no,TLS 1.3,ECDSA-P-256,Sectigo Limited,94.228.137.160,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+tilburg.nl,tilburg.nl,Gemeente Tilburg,gm0855,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.62.88,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+toeslagen.nl,toeslagen.nl,Dienst Toeslagen,117418,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.39,,,handshake failure
+tubbergen.nl,tubbergen.nl,Gemeente Tubbergen,gm0183,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.110,34762,"COMBELL-AS - Combell NV, BE",
+tweakers.net,tweakers.net,Tweakers,,Company,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.89,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+twenterand.nl,twenterand.nl,Gemeente Twenterand,gm1700,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+tygron.com,tygron.com,Gemeente Breda,gm0758,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,31.43.161.6,16509,"AMAZON-02 - Amazon.com, Inc., US",
+urk.nl,urk.nl,Gemeente Urk,gm0184,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+utrecht.nl,utrecht.nl,Gemeente Utrecht,gm0344,Gemeente,no,TLS 1.3,ECDSA-P-256,GlobalSign nv-sa,94.228.136.150,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+vaals.nl,vaals.nl,Gemeente Vaals,gm0981,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+vechtstromen.nl,vechtstromen.nl,Waterschap Vechtstromen,ws0663,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,185.38.232.195,34427,"RelianceIT - Reliance B.V., NL",EOF
+veenendaal.nl,veenendaal.nl,Gemeente Veenendaal,gm0345,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.60.91,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+veere.nl,veere.nl,Gemeente Veere,gm0717,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+veiligheidsregioaa.nl,veiligheidsregioaa.nl,Veiligheidsregio Amsterdam-Amstelland,so0636,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+velsen.nl,velsen.nl,Gemeente Velsen,gm0453,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+venlo.nl,venlo.nl,Gemeente Venlo,gm0983,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.55,34762,"COMBELL-AS - Combell NV, BE",
+vggm.nl,vggm.nl,Veiligheids- en Gezondheidsregio Gelderland-Midden,so0476,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,167.99.222.193,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",handshake failure
+vijfheerenlanden.nl,vijfheerenlanden.nl,Gemeente Vijfheerenlanden,gm1961,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+vlieland.nl,vlieland.nl,Gemeente Vlieland,gm0096,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+vnog.nl,vnog.nl,Veiligheidsregio Noord- en Oost-Gelderland,so0525,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,185.73.34.3,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+voerendaal.nl,voerendaal.nl,Gemeente Voerendaal,gm0986,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.42,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+voorst.nl,voorst.nl,Gemeente Voorst,gm0285,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.127.152,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+vrtwente.nl,vrtwente.nl,Veiligheidsregio Twente,so0679,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+vrzhz.nl,vrzhz.nl,Veiligheidsregio Zuid-Holland Zuid,so0660,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,3.74.54.211,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+vrzw.nl,vrzw.nl,Veiligheidsregio Zaanstreek-Waterland,so0624,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,90.145.213.7,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+waadhoeke.nl,waadhoeke.nl,Gemeente Waadhoeke,gm1949,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.217,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+waalre.nl,waalre.nl,Gemeente Waalre,gm0866,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+waalwijk.nl,waalwijk.nl,Gemeente Waalwijk,gm0867,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+waddinxveen.nl,waddinxveen.nl,Gemeente Waddinxveen,gm0627,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+wageningen.nl,wageningen.nl,Gemeente Wageningen,gm0289,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,212.114.120.19,12859,"NL-BIT - BIT BV, NL",handshake failure
+wassenaar.nl,wassenaar.nl,Gemeente Wassenaar,gm0629,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+waterland.nl,waterland.nl,Gemeente Waterland,gm0852,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,20.56.66.61,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+waterschaplimburg.nl,waterschaplimburg.nl,Waterschap Limburg,ws0665,Waterschap,no,TLS 1.3,RSA-4096,Sectigo Limited,185.38.232.235,34427,"RelianceIT - Reliance B.V., NL",EOF
+wbrn.nl,wbrn.nl,Modulaire gemeenschappelijke regeling Rijk van Nijmegen,so0840,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,5.75.231.247,24940,"HETZNER-AS - Hetzner Online GmbH, DE",handshake failure
+wdodelta.nl,wdodelta.nl,Waterschap Drents Overijsselse Delta,ws0664,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,52.51.241.7,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+weert.nl,weert.nl,Gemeente Weert,gm0988,Gemeente,no,TLS 1.2,RSA-2048,Sectigo Limited,195.72.120.107,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+werkom.nl,werkom.nl,Werkom,716734,National / other,no,TLS 1.3,RSA-2048,Let's Encrypt,37.46.140.26,25151,"CYSO-AS - Cyso Group B.V., NL",handshake failure
+westerkwartier.nl,westerkwartier.nl,Gemeente Westerkwartier,gm1969,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+wetterskipfryslan.nl,wetterskipfryslan.nl,Wetterskip Fryslân,ws0653,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.104.249.168,63949,"AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",
+wijchen.nl,wijchen.nl,Gemeente Wijchen,gm0296,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+wijkbijduurstede.nl,wijkbijduurstede.nl,Gemeente Wijk bij Duurstede,gm0352,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.173,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+woensdrecht.nl,woensdrecht.nl,Gemeente Woensdrecht,gm0873,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.84.243,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+woudenberg.nl,woudenberg.nl,Gemeente Woudenberg,gm0351,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.60.96,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+wshd.nl,wshd.nl,Waterschap Hollandse Delta,ws0655,Waterschap,no,TLS 1.3,RSA-4096,Let's Encrypt,188.208.37.10,34762,"COMBELL-AS - Combell NV, BE",handshake failure
+aaenhunze.nl,www.aaenhunze.nl,Gemeente Aa en Hunze,gm1680,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+aaenmaas.nl,www.aaenmaas.nl,Waterschap Aa en Maas,ws0654,Waterschap,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+aalten.nl,www.aalten.nl,Gemeente Aalten,gm0197,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,,handshake failure
+abg.nl,www.abg.nl,ABG-organisatie,so0854,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.140,,,handshake failure
+abnamro.nl,www.abnamro.nl,ABN AMRO,,Bank,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.216.145.89,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+achtkarspelen.nl,www.achtkarspelen.nl,Gemeente Achtkarspelen,gm0059,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.195,,,handshake failure
+acm.nl,www.acm.nl,Autoriteit Consument en Markt,zb000217,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,93.92.103.66,,,handshake failure
+acoi.nl,www.acoi.nl,Adviescollege Openbaarheid en Informatiehuishouding (ACOI),oorg10236,National / other,yes,TLS 1.3,RSA-2048,Let's Encrypt,207.154.192.198,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",
+ah.nl,www.ah.nl,Albert Heijn,,Company,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.59.88.231,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+alliander.com,www.alliander.com,Liander N.V.,9104351,National / other,yes,TLS 1.3,RSA-2048,GlobalSign nv-sa,150.171.110.148,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+almelo.nl,www.almelo.nl,Gemeente Almelo,gm0141,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,31.7.5.115,,,handshake failure
+almere.nl,www.almere.nl,Gemeente Almere,gm0034,Gemeente,no,TLS 1.3,RSA-4096,Trust Provider B.V.,185.71.62.135,201191,,handshake failure
+alphen-chaam.nl,www.alphen-chaam.nl,Gemeente Alphen-Chaam,gm1723,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.140,,,handshake failure
+ameland.nl,www.ameland.nl,Gemeente Ameland,gm0060,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,,handshake failure
+amersfoort.nl,www.amersfoort.nl,Gemeente Amersfoort,gm0307,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,185.135.13.16,34762,,
+amsterdam.nl,www.amsterdam.nl,Gemeente Amsterdam,gm0363,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,172.66.151.202,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+apeldoorn.nl,www.apeldoorn.nl,Gemeente Apeldoorn,gm0200,Gemeente,no,TLS 1.3,ECDSA-P-256,"DigiCert, Inc.",31.7.1.83,,,handshake failure
+arnhem.nl,www.arnhem.nl,Gemeente Arnhem,gm0202,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,87.233.198.46,,,handshake failure
+asnbank.nl,www.asnbank.nl,ASN Bank,,Bank,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.87,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+assen.nl,www.assen.nl,Gemeente Assen,gm0106,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.101,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+asten.nl,www.asten.nl,Gemeente Asten,gm0743,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.25,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+autoriteitpersoonsgegevens.nl,www.autoriteitpersoonsgegevens.nl,Autoriteit Persoonsgegevens,zb000215,National / other,no,TLS 1.3,ECDSA-P-384,DigiCert Ireland Limited,159.46.210.20,29311,,handshake failure
+baarle-nassau.nl,www.baarle-nassau.nl,Gemeente Baarle-Nassau,gm0744,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.140,,,handshake failure
+beekdaelen.nl,www.beekdaelen.nl,Gemeente Beekdaelen,gm1954,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.185,16509,,handshake failure
+beesel.nl,www.beesel.nl,Gemeente Beesel,gm0889,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,,handshake failure
+belastingdienst.nl,www.belastingdienst.nl,Belastingdienst,189378,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.33,,,handshake failure
+belcombinatie.nl,www.belcombinatie.nl,Gemeenschappelijke regeling BEL Combinatie,738590,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.86,16509,,handshake failure
+bergeijk.nl,www.bergeijk.nl,Gemeente Bergeijk,gm1724,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.18,16509,,handshake failure
+bergen.nl,www.bergen.nl,Gemeente Bergen (L),gm0893,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.156,16509,,handshake failure
+bergendal.nl,www.bergendal.nl,Gemeente Berg en Dal,gm1945,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.156,16509,,handshake failure
+beuningen.nl,www.beuningen.nl,Gemeente Beuningen,gm0209,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.188,,,handshake failure
+beverwijk.nl,www.beverwijk.nl,Gemeente Beverwijk,gm0375,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.195,16509,,handshake failure
+bigregister.nl,www.bigregister.nl,CIBG,oorg10112,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.41.4.83,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+bladel.nl,www.bladel.nl,Gemeente Bladel,gm1728,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.164,16509,,handshake failure
+bodegraven-reeuwijk.nl,www.bodegraven-reeuwijk.nl,Gemeente Bodegraven-Reeuwijk,gm1901,Gemeente,yes,TLS 1.3,RSA-4096,CERTSIGN SA,150.171.109.101,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+bol.com,www.bol.com,bol,,Company,yes,TLS 1.3,RSA-2048,Let's Encrypt,23.46.228.176,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+bommelerwaard.nl,www.bommelerwaard.nl,Gemeente Maasdriel,gm0263,Gemeente,unreachable,,,,,,,no DNS
+borne.nl,www.borne.nl,Gemeente Borne,gm0147,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+borsele.nl,www.borsele.nl,Gemeente Borsele,gm0654,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+brabant.nl,www.brabant.nl,Provincie Noord-Brabant,pv30,Provincie,yes,TLS 1.3,RSA-4096,DigiCert Inc,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+brabantsedelta.nl,www.brabantsedelta.nl,Waterschap Brabantse Delta,ws0652,Waterschap,no,TLS 1.3,RSA-4096,Sectigo Limited,178.22.63.229,12859,"NL-BIT - BIT BV, NL",handshake failure
+bronckhorst.nl,www.bronckhorst.nl,Gemeente Bronckhorst,gm1876,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.229,16509,,handshake failure
+brunssum.nl,www.brunssum.nl,Gemeente Brunssum,gm0899,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+bunq.com,www.bunq.com,bunq,,Bank,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,31.43.160.6,16509,"AMAZON-02 - Amazon.com, Inc., US",
+buren.nl,www.buren.nl,Gemeente Buren,gm0214,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+bvowb.nl,www.bvowb.nl,Gemeente Culemborg,gm0216,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+bwbrabant.nl,www.bwbrabant.nl,Belastingsamenwerking West-Brabant,so0760,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,185.133.88.67,,,handshake failure
+capelleaandenijssel.nl,www.capelleaandenijssel.nl,Gemeente Capelle aan den IJssel,gm0502,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.189,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+cbr.nl,www.cbr.nl,Centraal Bureau Rijvaardigheidsbewijzen,zb000209,National / other,unreachable,,,,,,,timeout
+cloudflare.com,www.cloudflare.com,Cloudflare (control: known to support PQ),,Control,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,104.16.124.96,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+coevorden.nl,www.coevorden.nl,Gemeente Coevorden,gm0109,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+competentnl.nl,www.competentnl.nl,Centraal Bureau voor de Statistiek,zb000193,National / other,yes,TLS 1.3,RSA-2048,Let's Encrypt,147.181.6.36,,,
+coolblue.nl,www.coolblue.nl,Coolblue,,Company,yes,TLS 1.3,RSA-2048,Amazon,18.161.6.88,16509,"AMAZON-02 - Amazon.com, Inc., US",
+cvdm.nl,www.cvdm.nl,Commissariaat voor de Media (CvdM),zb000197,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,86.105.246.68,,,handshake failure
+cvta.nl,www.cvta.nl,College van Toezicht Auteursrechten (CvTA),zb000202,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.189,,,handshake failure
+dalfsen.nl,www.dalfsen.nl,Gemeente Dalfsen,gm0148,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,3.175.34.89,16509,"AMAZON-02 - Amazon.com, Inc., US",
+dantumadiel.frl,www.dantumadiel.frl,Gemeente Dantumadiel,gm1891,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Inc,185.135.13.119,34762,"COMBELL-AS - Combell NV, BE",
+dcmr.nl,www.dcmr.nl,DCMR Milieudienst Rijnmond,so0335,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.6.80,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+debilt.nl,www.debilt.nl,Gemeente De Bilt,gm0310,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.83,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dedienst.nl,www.dedienst.nl,Dienst Sociale Zaken en Werkgelegenheid Noardwest Fryslân,so0435,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.6.150,,,handshake failure
+defryskemarren.nl,www.defryskemarren.nl,Gemeente De Fryske Marren,gm1940,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+delft.nl,www.delft.nl,Gemeente Delft,gm0503,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.93,34762,"COMBELL-AS - Combell NV, BE",
+denhaag.nl,www.denhaag.nl,Gemeente Den Haag,gm0518,Gemeente,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,2.19.176.179,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+deurne.nl,www.deurne.nl,Gemeente Deurne,gm0762,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.195,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+deventer.nl,www.deventer.nl,Gemeente Deventer,gm0150,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.205,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dienstdommelvallei.nl,www.dienstdommelvallei.nl,Dienst Dommelvallei,so0723,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.245,16509,,handshake failure
+digid.nl,www.digid.nl,DigiD,,National / other,yes,TLS 1.3,RSA-4096,CERTSIGN SA,46.22.190.53,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+dijkenwaard.nl,www.dijkenwaard.nl,Gemeente Dijk en Waard,gm1980,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,185.71.61.122,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+dinkelland.nl,www.dinkelland.nl,Gemeente Dinkelland,gm1774,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.110,34762,"COMBELL-AS - Combell NV, BE",
+dnb.nl,www.dnb.nl,De Nederlandsche Bank,,Bank,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,23.41.4.72,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+doesburg.nl,www.doesburg.nl,Gemeente Doesburg,gm0221,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,3.169.173.72,16509,"AMAZON-02 - Amazon.com, Inc., US",
+doetinchem.nl,www.doetinchem.nl,Gemeente Doetinchem,gm0222,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.195,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+dongen.nl,www.dongen.nl,Gemeente Dongen,gm0766,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.188,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+douane.nl,www.douane.nl,Douane,184120,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.34,,,handshake failure
+drentsparlement.nl,www.drentsparlement.nl,Provincie Drenthe,pv22,Provincie,no,TLS 1.3,RSA-4096,Sectigo Limited,77.74.55.239,8312,"ZYLON-AS - Bas Smit trading as Zylon, NL",handshake failure
+drimmelen.nl,www.drimmelen.nl,Gemeente Drimmelen,gm1719,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,85.10.150.130,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+druten.nl,www.druten.nl,Gemeente Druten,gm0225,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+dtv.minvenj.nl,www.dtv.minvenj.nl,Dienst Terugkeer en Vertrek,198769,National / other,unreachable,,,,,,,no DNS
+duo.nl,www.duo.nl,Dienst Uitvoering Onderwijs,oorg10148,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,194.171.77.135,,,connection reset by peer
+edam-volendam.nl,www.edam-volendam.nl,Gemeente Edam-Volendam,gm0385,Gemeente,yes,TLS 1.3,RSA-4096,DigiCert Inc,185.135.12.198,34762,"COMBELL-AS - Combell NV, BE",
+ede.nl,www.ede.nl,Gemeente Ede,gm0228,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.74,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+eersel.nl,www.eersel.nl,Gemeente Eersel,gm0770,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.86,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+emmen.nl,www.emmen.nl,Gemeente Emmen,gm0114,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.127.145,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+enkhuizen.nl,www.enkhuizen.nl,"SED Organisatie (Gemeente Stede Broec, Enkhuizen, Drechterland)",so0833,National / other,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+enschede.nl,www.enschede.nl,Gemeente Enschede,gm0153,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+epe.nl,www.epe.nl,Gemeente Epe,gm0232,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.14,34762,"COMBELL-AS - Combell NV, BE",
+etten-leur.nl,www.etten-leur.nl,Gemeente Etten-Leur,gm0777,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.14,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+flevoland.nl,www.flevoland.nl,Provincie Flevoland,pv24,Provincie,no,TLS 1.2,RSA-4096,Sectigo Limited,37.97.148.44,20857,"TRANSIP-AS - Signet B.V., NL",connection reset by peer
+fryslan.frl,www.fryslan.frl,Provincie Fryslân,pv21,Provincie,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.46,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+gelderland.nl,www.gelderland.nl,Provincie Gelderland,pv25,Provincie,no,TLS 1.3,RSA-4096,DigiCert Inc,35.71.165.93,16509,"AMAZON-02 - Amazon.com, Inc., US",EOF
+gemeente-oldambt.nl,www.gemeente-oldambt.nl,Gemeente Oldambt,gm1895,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+gemeentealtena.nl,www.gemeentealtena.nl,Gemeente Altena,gm1959,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.139,,,handshake failure
+gemeentebeek.nl,www.gemeentebeek.nl,Gemeente Beek,gm0888,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.76,16509,,handshake failure
+gemeenteberkelland.nl,www.gemeenteberkelland.nl,Gemeente Berkelland,gm1859,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gemeentebest.nl,www.gemeentebest.nl,Gemeente Best,gm0753,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,,handshake failure
+gemeentehw.nl,www.gemeentehw.nl,Gemeente Hoeksche Waard,gm1963,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gemeentestein.nl,www.gemeentestein.nl,Gemeente Stein,gm0971,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+gemert-bakel.nl,www.gemert-bakel.nl,Gemeente Gemert-Bakel,gm1652,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.101,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+gennep.nl,www.gennep.nl,Gemeente Gennep,gm0907,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.119,34762,"COMBELL-AS - Combell NV, BE",
+geonovum.nl,www.geonovum.nl,Stichting Geonovum,32122905,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.7,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+ggdijsselland.nl,www.ggdijsselland.nl,GGD IJsselland,so0670,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,185.71.62.76,201191,,handshake failure
+gilzerijen.nl,www.gilzerijen.nl,Gemeente Gilze en Rijen,gm0784,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.140,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+goeree-overflakkee.nl,www.goeree-overflakkee.nl,Gemeente Goeree-Overflakkee,gm1924,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.86,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+goes.nl,www.goes.nl,Gemeente Goes,gm0664,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+google.com,www.google.com,Google (control: known to support PQ),,Control,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,142.251.153.119,15169,"GOOGLE - Google LLC, US",
+gooisemeren.nl,www.gooisemeren.nl,Gemeente Gooise Meren,gm1942,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,185.71.63.130,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+gorinchem.nl,www.gorinchem.nl,Gemeente Gorinchem,gm0512,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+gouda.nl,www.gouda.nl,Gemeente Gouda,gm0513,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+groningen.nl,www.groningen.nl,Gemeente Groningen,gm0014,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,185.37.124.48,43366,"OSSO - OSSO B.V., NL",
+gulpen-wittem.nl,www.gulpen-wittem.nl,Gemeente Gulpen-Wittem,gm1729,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+haarlem.nl,www.haarlem.nl,Gemeente Haarlem,gm0392,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.12,34762,"COMBELL-AS - Combell NV, BE",
+haarlemmermeer.nl,www.haarlemmermeer.nl,Gemeente Haarlemmermeer,gm0394,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,37.97.148.28,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+halderberge.nl,www.halderberge.nl,Gemeente Halderberge,gm1655,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.29,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+halt.nl,www.halt.nl,Stichting Halt,41131575,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,185.233.175.190,204983,"Cyberfusion - Cyberfusion B.V., NL",handshake failure
+hardenberg.nl,www.hardenberg.nl,Gemeente Hardenberg,gm0160,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,90.145.213.31,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+harlingen.nl,www.harlingen.nl,Gemeente Harlingen,gm0072,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.185,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+hattem.nl,www.hattem.nl,Gemeente Hattem,gm0244,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+hdsr.nl,www.hdsr.nl,HDSR Hoogheemraadschap De Stichtse Rijnlanden,ws0636,Waterschap,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+heemskerk.nl,www.heemskerk.nl,Gemeente Heemskerk,gm0396,Gemeente,no,TLS 1.3,RSA-3072,DigiCert Inc,185.71.62.147,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+heerde.nl,www.heerde.nl,Gemeente Heerde,gm0246,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+heerenveen.nl,www.heerenveen.nl,Gemeente Heerenveen,gm0074,Gemeente,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.3.82,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hellendoorn.nl,www.hellendoorn.nl,Gemeente Hellendoorn,gm0163,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hethogeland.nl,www.hethogeland.nl,Gemeente Het Hogeland,gm1966,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,90.145.221.254,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+heumen.nl,www.heumen.nl,Gemeente Heumen,gm0252,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.185,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+heusden.nl,www.heusden.nl,Gemeente Heusden,gm0797,Gemeente,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,172.67.219.26,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+hhdelfland.nl,www.hhdelfland.nl,Hoogheemraadschap van Delfland,ws0372,Waterschap,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+hhnk.nl,www.hhnk.nl,Hoogheemraadschap Hollands Noorderkwartier,ws0651,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+hilvarenbeek.nl,www.hilvarenbeek.nl,Gemeente Hilvarenbeek,gm0798,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.239,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+hilversum.nl,www.hilversum.nl,Gemeente Hilversum,gm0402,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,149.210.166.254,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+hltsamen.nl,www.hltsamen.nl,Gemeente Hillegom,gm0534,Gemeente,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,31.7.1.92,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hofvantwente.nl,www.hofvantwente.nl,Gemeente Hof van Twente,gm1735,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+hoorn.nl,www.hoorn.nl,Gemeente Hoorn,gm0405,Gemeente,no,TLS 1.2,RSA-4096,Trust Provider B.V.,195.72.120.106,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+houten.nl,www.houten.nl,Gemeente Houten,gm0321,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.170,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+huizen.nl,www.huizen.nl,Gemeente Huizen,gm0406,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.76,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+ictu.nl,www.ictu.nl,ICTU,27198742,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,87.236.96.151,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+igj.nl,www.igj.nl,Inspectie Gezondheidszorg en Jeugd,oorg12354,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.91,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+ijsselstein.nl,www.ijsselstein.nl,Gemeente IJsselstein,gm0353,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.29,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+ind.nl,www.ind.nl,IND,oorg10222,National / other,no,TLS 1.3,RSA-4096,QuoVadis Trustlink B.V.,93.92.103.89,24586,"NL-INTERMAX - Intermax Group B.V., NL",handshake failure
+ing.nl,www.ing.nl,ING,,Bank,yes,TLS 1.3,RSA-2048,IdenTrust,184.24.192.138,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",
+justid.nl,www.justid.nl,Justitiële Informatiedienst,oorg10249,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.72,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+justis.nl,www.justis.nl,Justis,oorg10104,National / other,unreachable,,,,,,,timeout
+kampen.nl,www.kampen.nl,Gemeente Kampen,gm0166,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+kapelle.nl,www.kapelle.nl,Gemeente Kapelle,gm0678,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+kempengemeenten.nl,www.kempengemeenten.nl,Samenwerking Kempengemeenten,so0665,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+kerkrade.nl,www.kerkrade.nl,Gemeente Kerkrade,gm0928,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.76,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+knmi.nl,www.knmi.nl,Koninklijk Nederlands Meteorologisch Instituut,oorg10116,National / other,yes,TLS 1.3,RSA-2048,Amazon,52.85.129.95,16509,"AMAZON-02 - Amazon.com, Inc., US",
+koggenland.nl,www.koggenland.nl,Gemeente Koggenland,gm1598,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.189,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+kpn.com,www.kpn.com,KPN,,Company,yes,TLS 1.3,RSA-2048,Sectigo Limited,3.169.173.15,16509,"AMAZON-02 - Amazon.com, Inc., US",
+krimpenaandenijssel.nl,www.krimpenaandenijssel.nl,Gemeente Krimpen aan den IJssel,gm0542,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,178.22.63.101,12859,"NL-BIT - BIT BV, NL",handshake failure
+kvk.nl,www.kvk.nl,Kamer van Koophandel,zb000184,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,176.117.57.71,13127,"Odido - Odido Netherlands B.V., NL",
+laarbeek.nl,www.laarbeek.nl,Gemeente Laarbeek,gm1659,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+landgraaf.nl,www.landgraaf.nl,Gemeente Landgraaf,gm0882,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.46,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+landsmeer.nl,www.landsmeer.nl,Gemeente Landsmeer,gm0415,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,77.74.55.239,8312,"ZYLON-AS - Bas Smit trading as Zylon, NL",handshake failure
+lansingerland.nl,www.lansingerland.nl,Gemeente Lansingerland,gm1621,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+leeuwarden.nl,www.leeuwarden.nl,Gemeente Leeuwarden,gm0080,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,212.114.120.5,12859,"NL-BIT - BIT BV, NL",handshake failure
+legerdesheils.nl,www.legerdesheils.nl,Stichting Leger des Heils Jeugdbescherming & Reclassering,63300664,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,95.215.185.184,51758,"Procolix - ProcoliX B.V., NL",handshake failure
+leidse-regio.nl,www.leidse-regio.nl,Gemeente Leiden,gm0546,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,194.126.206.252,8560,"IONOS-AS - IONOS SE, DE",handshake failure
+lelystad.nl,www.lelystad.nl,Gemeente Lelystad,gm0995,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,34.90.88.141,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",handshake failure
+leudal.nl,www.leudal.nl,Gemeente Leudal,gm1640,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.164,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+leusden.nl,www.leusden.nl,Gemeente Leusden,gm0327,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.183,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+lingewaard.nl,www.lingewaard.nl,Gemeente Lingewaard,gm1705,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.164,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+lochem.nl,www.lochem.nl,Gemeente Lochem,gm0262,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.18,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+logius.nl,www.logius.nl,Logius,oorg10117,National / other,yes,TLS 1.3,RSA-4096,CERTSIGN SA,93.92.102.31,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+lopik.nl,www.lopik.nl,Gemeente Lopik,gm0331,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.18,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+losser.nl,www.losser.nl,Gemeente Losser,gm0168,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+maassluis.nl,www.maassluis.nl,Gemeente Maassluis,gm0556,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.195,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+meerssen.nl,www.meerssen.nl,Gemeente Meerssen,gm0938,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.178,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+meierijstad.nl,www.meierijstad.nl,Gemeente Meierijstad,gm1948,Gemeente,no,TLS 1.3,RSA-2048,Trust Provider B.V.,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+meppel.nl,www.meppel.nl,Gemeente Meppel,gm0119,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+midden-groningen.nl,www.midden-groningen.nl,Gemeente Midden-Groningen,gm1952,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.12.48,34762,"COMBELL-AS - Combell NV, BE",
+middendelfland.nl,www.middendelfland.nl,Gemeente Midden-Delfland,gm1842,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.76,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+middendrenthe.nl,www.middendrenthe.nl,Gemeente Midden-Drenthe,gm1731,Gemeente,no,TLS 1.3,RSA-3072,Sectigo Limited,90.145.221.177,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+mijnoverheid.nl,www.mijnoverheid.nl,MijnOverheid,,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,147.181.2.57,212157,"LOGIUS-AZ-1 - baten-lastendienst Logius, NL",
+minbuza.nl,www.minbuza.nl,Ministerie van Buitenlandse Zaken,mnre1013,National / other,no,TLS 1.2,RSA-4096,DigiCert Ireland Limited,168.63.5.231,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+minbzk.nl,www.minbzk.nl,Ministerie van Binnenlandse Zaken en Koninkrijksrelaties,mnre1034,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minezk.nl,www.minezk.nl,Ministerie van Economische Zaken en Klimaat,mnre1045,National / other,unreachable,,,,,,,connection reset by peer
+minfin.nl,www.minfin.nl,Ministerie van Financiën,mnre1090,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minienw.nl,www.minienw.nl,Ministerie van Infrastructuur en Waterstaat,mnre1130,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,48037,"SSO-ICT - SSC-ICT Haaglanden, NL",connection reset by peer
+minjenv.nl,www.minjenv.nl,Asiel en Migratie,mnre1162,National / other,no,TLS 1.3,ECDSA-P-384,QuoVadis Trustlink B.V.,159.46.223.44,,,handshake failure
+minocw.nl,www.minocw.nl,"Ministerie van Onderwijs, Cultuur en Wetenschap",mnre1109,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,217.26.125.210,35260,"IU-Net - Bizway BV, NL",handshake failure
+minvws.nl,www.minvws.nl,Dienst Uitvoering Subsidies aan Instellingen (DUS-I),988964,National / other,no,TLS 1.2,RSA-3072,DigiCert Ireland Limited,147.181.98.150,,,connection reset by peer
+montferland.info,www.montferland.info,Gemeente Montferland,gm1955,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.12.195,34762,"COMBELL-AS - Combell NV, BE",
+montfoort.nl,www.montfoort.nl,Gemeente Montfoort,gm0335,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+mookenmiddelaar.nl,www.mookenmiddelaar.nl,Gemeente Mook en Middelaar,gm0944,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+nationaalarchief.nl,www.nationaalarchief.nl,Nationaal Archief,oorg10118,National / other,no,TLS 1.3,ECDSA-P-384,Hellenic Academic and Research Institutions CA,195.169.53.72,1103,"SURFNET-NL - SURF B.V., NL",EOF
+nationaalcoordinatorgroningen.nl,www.nationaalcoordinatorgroningen.nl,Nationaal Coördinator Groningen,243087,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.72,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+ncsc.nl,www.ncsc.nl,Nationaal Cyber Security Centrum,860512,National / other,yes,TLS 1.3,ECDSA-P-384,DigiCert Ireland Limited,46.22.190.38,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+nfi.nl,www.nfi.nl,Nederlands Forensisch Instituut,oorg10101,National / other,yes,TLS 1.3,RSA-4096,Hellenic Academic and Research Institutions CA,46.22.190.35,24586,"NL-INTERMAX - Intermax Group B.V., NL",
+nijmegen.nl,www.nijmegen.nl,Gemeente Nijmegen,gm0268,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.62.154,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+nipv.nl,www.nipv.nl,Nederlands Instituut Publieke Veiligheid,zb000185,National / other,yes,TLS 1.3,ECDSA-P-384,Let's Encrypt,185.99.205.201,39371,"acknowledge-bc - Acknowledge Benelux B.V., NL",
+nissewaard.nl,www.nissewaard.nl,Gemeente Nissewaard,gm1930,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,185.71.61.196,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+nlarbeidsinspectie.nl,www.nlarbeidsinspectie.nl,Nederlandse Arbeidsinspectie,oorg12349,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.69,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+noardeast-fryslan.nl,www.noardeast-fryslan.nl,Gemeente Noardeast Fryslân,gm1970,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.121,34762,"COMBELL-AS - Combell NV, BE",
+noord-beveland.nl,www.noord-beveland.nl,Gemeente Noord-Beveland,gm1695,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+noord-holland.nl,www.noord-holland.nl,Provincie Noord-Holland,pv27,Provincie,no,TLS 1.3,RSA-2048,DigiCert Ireland Limited,195.72.120.27,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+noordenveld.nl,www.noordenveld.nl,Gemeente Noordenveld,gm1699,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.18,34762,"COMBELL-AS - Combell NV, BE",
+noordoostpolder.nl,www.noordoostpolder.nl,Gemeente Noordoostpolder,gm0171,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+noordwijk.nl,www.noordwijk.nl,Gemeente Noordwijk,gm0575,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+nos.nl,www.nos.nl,NOS,,Company,yes,TLS 1.3,RSA-2048,Amazon,3.169.173.59,16509,"AMAZON-02 - Amazon.com, Inc., US",
+ns.nl,www.ns.nl,NS,,Company,yes,TLS 1.3,RSA-2048,DigiCert Inc,184.24.192.132,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",
+nu.nl,www.nu.nl,NU.nl,,Company,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.90,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+odbn.nl,www.odbn.nl,Omgevingsdienst Brabant Noord,so0439,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,5.134.7.3,34762,"COMBELL-AS - Combell NV, BE",handshake failure
+oddevallei.nl,www.oddevallei.nl,Omgevingsdienst de Vallei,so0787,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.83.35,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+oddrenthe.nl,www.oddrenthe.nl,Omgevingsdienst Drenthe,so0821,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,45.152.250.89,205876,"HOASTED - Hoasted B.V., NL",
+odh.nl,www.odh.nl,Omgevingsdienst Haaglanden,so0700,National / other,no,TLS 1.3,ECDSA-P-256,Sectigo Limited,94.228.136.166,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+odido.nl,www.odido.nl,Odido,,Company,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,104.18.11.87,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+odijmond.nl,www.odijmond.nl,Omgevingsdienst IJmond,so0504,National / other,no,TLS 1.3,RSA-8192,DigiCert Inc,185.38.232.184,34427,"RelianceIT - Reliance B.V., NL",EOF
+odijsselland.nl,www.odijsselland.nl,Omgevingsdienst IJsselland,so0881,National / other,no,TLS 1.3,ECDSA-P-384,PerfectSSL,31.7.2.155,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+odmh.nl,www.odmh.nl,Omgevingsdienst Midden-Holland,so0713,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,185.38.232.173,34427,"RelianceIT - Reliance B.V., NL",EOF
+ofgv.nl,www.ofgv.nl,Omgevingsdienst Flevoland & Gooi en Vechtstreek,so0696,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,185.38.232.174,34427,"RelianceIT - Reliance B.V., NL",EOF
+oirschot.nl,www.oirschot.nl,Gemeente Oirschot,gm0823,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.245,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+oldebroek.nl,www.oldebroek.nl,Gemeente Oldebroek,gm0269,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+olst-wijhe.nl,www.olst-wijhe.nl,Gemeente Olst-Wijhe,gm1773,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,178.22.57.66,12859,"NL-BIT - BIT BV, NL",handshake failure
+ommen.nl,www.ommen.nl,Gemeente Ommen,gm0175,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+oosterhout.nl,www.oosterhout.nl,Gemeente Oosterhout,gm0826,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.213.17,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+oostzaan.nl,www.oostzaan.nl,Gemeente Oostzaan,gm0431,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,85.10.150.163,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+opmeer.nl,www.opmeer.nl,Gemeente Opmeer,gm0432,Gemeente,no,TLS 1.3,RSA-2048,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+oss.nl,www.oss.nl,Gemeente Oss,gm0828,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,63.186.110.145,16509,"AMAZON-02 - Amazon.com, Inc., US",EOF
+over-gemeenten.nl,www.over-gemeenten.nl,Gemeente Wormerland,gm0880,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,185.104.29.108,206281,"AS-ZXCS - Stichting DIGI NL, NL",handshake failure
+overheid.nl,www.overheid.nl,Overheid.nl,,National / other,yes,TLS 1.3,RSA-4096,CERTSIGN SA,147.181.37.221,202553,"ODCN-NL-AS - Dienst Uitvoering Onderwijs, NL",
+overijssel.nl,www.overijssel.nl,Provincie Overijssel,pv23,Provincie,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,194.104.99.202,33915,"TNF-AS - Vodafone Libertel B.V., NL",
+passportforwork.nl,www.passportforwork.nl,Gemeente Eindhoven,gm0772,Gemeente,yes,TLS 1.3,RSA-4096,Let's Encrypt,74.234.168.216,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+peelenmaas.nl,www.peelenmaas.nl,Gemeente Peel en Maas,gm1894,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+pekela.nl,www.pekela.nl,Gemeente Pekela,gm0765,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+pijnacker-nootdorp.nl,www.pijnacker-nootdorp.nl,Gemeente Pijnacker-Nootdorp,gm1926,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+provincie-utrecht.nl,www.provincie-utrecht.nl,Provincie Utrecht,pv26,Provincie,yes,TLS 1.3,RSA-4096,Trust Provider B.V.,185.135.13.10,34762,"COMBELL-AS - Combell NV, BE",
+provinciegroningen.nl,www.provinciegroningen.nl,Provincie Groningen,pv20,Provincie,no,TLS 1.2,RSA-2048,DigiCert Inc,194.13.8.26,31477,"DUOCAST-AS - Duocast B.V., NL",handshake failure
+prvlimburg.nl,www.prvlimburg.nl,Provincie Limburg,pv31,Provincie,no,TLS 1.2,RSA-4096,Sectigo Limited,93.95.251.67,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",connection reset by peer
+purmerend.nl,www.purmerend.nl,Gemeente Purmerend,gm0439,Gemeente,no,TLS 1.3,RSA-2048,GlobalSign nv-sa,37.48.84.195,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+pzh.nl,www.pzh.nl,Provincie Zuid-Holland,pv28,Provincie,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,185.38.232.231,34427,"RelianceIT - Reliance B.V., NL",EOF
+raalte.nl,www.raalte.nl,Gemeente Raalte,gm0177,Gemeente,yes,TLS 1.3,RSA-2048,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+rabobank.nl,www.rabobank.nl,Rabobank,,Bank,yes,TLS 1.3,ECDSA-P-256,Sectigo Limited,23.216.145.79,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+rdw.nl,www.rdw.nl,RDW,zb000149,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,172.65.222.106,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+reclassering.nl,www.reclassering.nl,Reclassering Nederland,41085610,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.46,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+reimerswaal.nl,www.reimerswaal.nl,Gemeente Reimerswaal,gm0703,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.12.83,34762,"COMBELL-AS - Combell NV, BE",
+reuseldemierden.nl,www.reuseldemierden.nl,Gemeente Reusel-de Mierden,gm1667,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.156,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+rid-utrecht.nl,www.rid-utrecht.nl,Gemeenschappelijke regeling Regionale ICT-dienst Utrecht,324564,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,62.221.215.225,48635,,
+rijksoverheid.nl,www.rijksoverheid.nl,Rijksvastgoedbedrijf,oorg10124,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.83,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+rijksoverheid.nl,www.rijksoverheid.nl,Rijksoverheid (central government portal),,National / other,yes,TLS 1.3,ECDSA-P-256,DigiCert Ireland Limited,23.216.145.69,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+rijswijk.nl,www.rijswijk.nl,Gemeente Rijswijk,gm0603,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.56,34762,"COMBELL-AS - Combell NV, BE",
+roermond.nl,www.roermond.nl,Gemeente Roermond,gm0957,Gemeente,yes,TLS 1.3,RSA-2048,Let's Encrypt,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+roosendaal.nl,www.roosendaal.nl,Gemeente Roosendaal,gm1674,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,185.144.224.28,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+rotterdam.nl,www.rotterdam.nl,Gemeente Rotterdam,gm0599,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.13.30,34762,"COMBELL-AS - Combell NV, BE",
+rsdkrh.nl,www.rsdkrh.nl,Regionale Dienst Werk en Inkomen Kromme Rijn Heuvelrug,so0710,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.76,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+rucphen.nl,www.rucphen.nl,Gemeente Rucphen,gm0840,Gemeente,no,TLS 1.2,RSA-2048,Sectigo Limited,195.72.120.30,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+rud-zeeland.nl,www.rud-zeeland.nl,RUD Zeeland,so0820,National / other,yes,TLS 1.3,ECDSA-P-256,Google Trust Services,162.159.135.42,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+rudutrecht.nl,www.rudutrecht.nl,Regionale uitvoeringsdienst Utrecht 2.0,so0843,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.176,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+rvdk.nl,www.rvdk.nl,Raad voor de Kinderbescherming,537490,National / other,unreachable,,,,,,,no DNS
+rvig.nl,www.rvig.nl,Rijksdienst voor Identiteitsgegevens,oorg10103,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,93.92.103.107,24586,"NL-INTERMAX - Intermax Group B.V., NL",handshake failure
+rvr.org,www.rvr.org,Raad voor Rechtsbijstand,zb000150,National / other,yes,TLS 1.3,RSA-2048,DigiCert Ireland Limited,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+rws.nl,www.rws.nl,Rijkswaterstaat,oorg10004,National / other,no,TLS 1.2,RSA-2048,DigiCert Ireland Limited,20.31.127.131,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+schadedoormijnbouw.nl,www.schadedoormijnbouw.nl,Instituut Mijnbouwschade Groningen,zb000312,National / other,yes,TLS 1.3,RSA-4096,DigiCert Ireland Limited,150.171.110.149,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+schagen.nl,www.schagen.nl,Gemeente Schagen,gm0441,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,185.135.12.121,34762,"COMBELL-AS - Combell NV, BE",
+scheldestromen.nl,www.scheldestromen.nl,Waterschap Scheldestromen,ws0661,Waterschap,yes,TLS 1.3,RSA-2048,Google Trust Services,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+schiermonnikoog.nl,www.schiermonnikoog.nl,Gemeente Schiermonnikoog,gm0088,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+sgerkenningen.nl,www.sgerkenningen.nl,Stichting Groene Erkenningen,zb000334,National / other,no,TLS 1.3,RSA-2048,Let's Encrypt,136.144.212.83,20857,"TRANSIP-AS - Signet B.V., NL",handshake failure
+sittard-geleen.nl,www.sittard-geleen.nl,Gemeente Sittard-Geleen,gm1883,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,31.7.1.145,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+skal.nl,www.skal.nl,Stichting Skal Biocontrole,zb000126,National / other,no,TLS 1.3,RSA-2048,Sectigo Limited,108.143.215.108,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+smallingerland.nl,www.smallingerland.nl,Gemeente Smallingerland,gm0090,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+someren.nl,www.someren.nl,Gemeente Someren,gm0847,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.170,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+staatsbosbeheer.nl,www.staatsbosbeheer.nl,Staatsbosbeheer,zb000142,National / other,no,TLS 1.3,RSA-4096,Sectigo Limited,132.220.7.232,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+stadskanaal.nl,www.stadskanaal.nl,Gemeente Stadskanaal,gm0037,Gemeente,no,TLS 1.3,RSA-3072,Trust Provider B.V.,90.145.221.243,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+staphorst.nl,www.staphorst.nl,Gemeente Staphorst,gm0180,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+steenwijkerland.nl,www.steenwijkerland.nl,Gemeente Steenwijkerland,gm1708,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.200.85.24,213208,"roxit - Visma Roxit B.V., NL",handshake failure
+stichtsevecht.nl,www.stichtsevecht.nl,Gemeente Stichtse Vecht,gm1904,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.215,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+sudwestfryslan.nl,www.sudwestfryslan.nl,Gemeente Súdwest-Fryslân,gm1900,Gemeente,yes,TLS 1.3,RSA-4096,Let's Encrypt,62.221.214.28,48635,"CLDIN-NL - Your Hosting B.V., NL",
+svb.nl,www.svb.nl,Sociale Verzekeringsbank,zb000143,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,145.83.4.32,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",handshake failure
+svg.reclassering.nl,www.svg.reclassering.nl,Stichting Verslavingsreclassering GGZ,41187265,National / other,unreachable,,,,,,,no DNS
+t-diel.nl,www.t-diel.nl,Gemeente Tytsjerksteradiel,gm0737,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.185,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+terneuzen.nl,www.terneuzen.nl,Gemeente Terneuzen,gm0715,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+terschelling.nl,www.terschelling.nl,Gemeente Terschelling,gm0093,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+texel.nl,www.texel.nl,Gemeente Texel,gm0448,Gemeente,no,TLS 1.3,RSA-2048,Let's Encrypt,31.7.0.60,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+thuisarts.nl,www.thuisarts.nl,Thuisarts,,Company,no,TLS 1.3,ECDSA-P-256,Sectigo Limited,94.228.137.160,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+tilburg.nl,www.tilburg.nl,Gemeente Tilburg,gm0855,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.62.88,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+toeslagen.nl,www.toeslagen.nl,Dienst Toeslagen,117418,National / other,no,TLS 1.3,RSA-4096,DigiCert Ireland Limited,85.159.98.39,,,handshake failure
+tubbergen.nl,www.tubbergen.nl,Gemeente Tubbergen,gm0183,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.135.13.110,34762,"COMBELL-AS - Combell NV, BE",
+tweakers.net,www.tweakers.net,Tweakers,,Company,yes,TLS 1.3,ECDSA-P-256,DigiCert Inc,23.216.145.89,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",
+twenterand.nl,www.twenterand.nl,Gemeente Twenterand,gm1700,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.156,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+tygron.com,www.tygron.com,Gemeente Breda,gm0758,Gemeente,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,31.43.161.6,16509,"AMAZON-02 - Amazon.com, Inc., US",
+urk.nl,www.urk.nl,Gemeente Urk,gm0184,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+utrecht.nl,www.utrecht.nl,Gemeente Utrecht,gm0344,Gemeente,no,TLS 1.3,ECDSA-P-256,GlobalSign nv-sa,94.228.136.150,41887,"PROLOCATION - Prolocation B.V., NL",handshake failure
+vaals.nl,www.vaals.nl,Gemeente Vaals,gm0981,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+vechtstromen.nl,www.vechtstromen.nl,Waterschap Vechtstromen,ws0663,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,185.38.232.195,34427,"RelianceIT - Reliance B.V., NL",EOF
+veenendaal.nl,www.veenendaal.nl,Gemeente Veenendaal,gm0345,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.60.91,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+veere.nl,www.veere.nl,Gemeente Veere,gm0717,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.156,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+veiligheidsregioaa.nl,www.veiligheidsregioaa.nl,Veiligheidsregio Amsterdam-Amstelland,so0636,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.66.0.136,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+velsen.nl,www.velsen.nl,Gemeente Velsen,gm0453,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.101,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+venlo.nl,www.venlo.nl,Gemeente Venlo,gm0983,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.234,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+vggm.nl,www.vggm.nl,Veiligheids- en Gezondheidsregio Gelderland-Midden,so0476,National / other,no,TLS 1.3,RSA-4096,DigiCert Inc,167.99.222.193,14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",handshake failure
+vijfheerenlanden.nl,www.vijfheerenlanden.nl,Gemeente Vijfheerenlanden,gm1961,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+vlieland.nl,www.vlieland.nl,Gemeente Vlieland,gm0096,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.167,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+vnog.nl,www.vnog.nl,Veiligheidsregio Noord- en Oost-Gelderland,so0525,National / other,no,TLS 1.3,RSA-2048,DigiCert Inc,185.73.34.3,60781,"LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL",handshake failure
+voerendaal.nl,www.voerendaal.nl,Gemeente Voerendaal,gm0986,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.42,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+voorst.nl,www.voorst.nl,Gemeente Voorst,gm0285,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.127.152,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+vrtwente.nl,www.vrtwente.nl,Veiligheidsregio Twente,so0679,National / other,yes,TLS 1.3,RSA-2048,Sectigo Limited,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+vrzhz.nl,www.vrzhz.nl,Veiligheidsregio Zuid-Holland Zuid,so0660,National / other,no,TLS 1.3,ECDSA-P-384,Let's Encrypt,3.74.54.211,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+vrzw.nl,www.vrzw.nl,Veiligheidsregio Zaanstreek-Waterland,so0624,National / other,no,TLS 1.3,RSA-4096,Let's Encrypt,90.145.213.7,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+waadhoeke.nl,www.waadhoeke.nl,Gemeente Waadhoeke,gm1949,Gemeente,no,TLS 1.3,RSA-2048,Sectigo Limited,90.145.221.217,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+waalre.nl,www.waalre.nl,Gemeente Waalre,gm0866,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+waalwijk.nl,www.waalwijk.nl,Gemeente Waalwijk,gm0867,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.229,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+waddinxveen.nl,www.waddinxveen.nl,Gemeente Waddinxveen,gm0627,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,31.7.6.87,20847,"PREVIDER-AS - Previder B.V., NL",handshake failure
+wageningen.nl,www.wageningen.nl,Gemeente Wageningen,gm0289,Gemeente,no,TLS 1.3,RSA-4096,CERTSIGN SA,212.114.120.19,12859,"NL-BIT - BIT BV, NL",handshake failure
+wassenaar.nl,www.wassenaar.nl,Gemeente Wassenaar,gm0629,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.234,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+waterland.nl,www.waterland.nl,Gemeente Waterland,gm0852,Gemeente,yes,TLS 1.3,RSA-4096,Sectigo Limited,150.171.109.100,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+waterschaplimburg.nl,www.waterschaplimburg.nl,Waterschap Limburg,ws0665,Waterschap,yes,TLS 1.3,RSA-4096,Sectigo Limited,162.159.140.138,13335,"CLOUDFLARENET - Cloudflare, Inc., US",
+wbrn.nl,www.wbrn.nl,Modulaire gemeenschappelijke regeling Rijk van Nijmegen,so0840,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,5.75.231.247,24940,"HETZNER-AS - Hetzner Online GmbH, DE",handshake failure
+wdodelta.nl,www.wdodelta.nl,Waterschap Drents Overijsselse Delta,ws0664,Waterschap,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.137,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+weert.nl,www.weert.nl,Gemeente Weert,gm0988,Gemeente,no,TLS 1.2,RSA-2048,Sectigo Limited,195.72.120.107,212447,"SENECA - Seneca B.V., NL",connection reset by peer
+werkom.nl,www.werkom.nl,Werkom,716734,National / other,no,TLS 1.3,RSA-2048,Let's Encrypt,37.46.140.26,25151,"CYSO-AS - Cyso Group B.V., NL",handshake failure
+westerkwartier.nl,www.westerkwartier.nl,Gemeente Westerkwartier,gm1969,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.234,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+wetterskipfryslan.nl,www.wetterskipfryslan.nl,Wetterskip Fryslân,ws0653,National / other,yes,TLS 1.3,ECDSA-P-256,Let's Encrypt,172.104.249.168,63949,"AKAMAI-LINODE-AP - Akamai Connected Cloud, SG",
+wijchen.nl,www.wijchen.nl,Gemeente Wijchen,gm0296,Gemeente,no,TLS 1.3,RSA-4096,Let's Encrypt,87.233.198.66,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+wijkbijduurstede.nl,www.wijkbijduurstede.nl,Gemeente Wijk bij Duurstede,gm0352,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.61.173,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+woensdrecht.nl,www.woensdrecht.nl,Gemeente Woensdrecht,gm0873,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.156,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+woudenberg.nl,www.woudenberg.nl,Gemeente Woudenberg,gm0351,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,185.71.60.96,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+wshd.nl,www.wshd.nl,Waterschap Hollandse Delta,ws0655,Waterschap,no,TLS 1.3,RSA-4096,Let's Encrypt,188.208.37.10,34762,"COMBELL-AS - Combell NV, BE",handshake failure
+zeeland.nl,www.zeeland.nl,Provincie Zeeland,pv29,Provincie,yes,TLS 1.3,RSA-2048,GlobalSign nv-sa,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+zeeuwsarchief.nl,www.zeeuwsarchief.nl,Gemeenschappelijke regeling Zeeuws archief,136761,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.81,201191,,handshake failure
+zeist.nl,www.zeist.nl,Gemeente Zeist,gm0355,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.164,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+zuiderzeeland.nl,www.zuiderzeeland.nl,Waterschap Zuiderzeeland,ws0650,Waterschap,no,TLS 1.3,RSA-2048,Sectigo Limited,87.233.198.176,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+zundert.nl,www.zundert.nl,Gemeente Zundert,gm0879,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.209,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+zutphen.nl,www.zutphen.nl,Gemeente Zutphen,gm0301,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.252.120.208,196752,"TILAA - Tilaa B.V., NL",handshake failure
+zwartewaterland.nl,www.zwartewaterland.nl,Gemeente Zwartewaterland,gm1896,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,91.241.6.46,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
+zeeland.nl,zeeland.nl,Provincie Zeeland,pv29,Provincie,yes,TLS 1.3,RSA-2048,GlobalSign nv-sa,34.36.66.191,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+zeeuwsarchief.nl,zeeuwsarchief.nl,Gemeenschappelijke regeling Zeeuws archief,136761,National / other,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.81,201191,,handshake failure
+zeist.nl,zeist.nl,Gemeente Zeist,gm0355,Gemeente,no,TLS 1.3,ECDSA-P-256,Let's Encrypt,185.71.61.164,201191,"COBYTES - Cobytes B.V., NL",handshake failure
+zuiderzeeland.nl,zuiderzeeland.nl,Waterschap Zuiderzeeland,ws0650,Waterschap,no,TLS 1.3,RSA-2048,Sectigo Limited,87.233.198.176,15703,"TrueServer-AS - TrueFullstaq B.V., NL",handshake failure
+zundert.nl,zundert.nl,Gemeente Zundert,gm0879,Gemeente,no,TLS 1.3,RSA-4096,Sectigo Limited,90.145.221.209,39686,"AS-EUROFIBER - Eurofiber Nederland BV, NL",handshake failure
+zutphen.nl,zutphen.nl,Gemeente Zutphen,gm0301,Gemeente,no,TLS 1.3,RSA-2048,CERTSIGN SA,37.252.120.208,196752,"TILAA - Tilaa B.V., NL",handshake failure
+zwartewaterland.nl,zwartewaterland.nl,Gemeente Zwartewaterland,gm1896,Gemeente,no,TLS 1.3,RSA-4096,DigiCert Inc,54.72.60.200,16509,"AMAZON-02 - Amazon.com, Inc., US",handshake failure
