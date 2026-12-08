@@ -69,4 +69,5 @@ Method notes:
   as primaries. Money a super PAC gives to other super PACs has no election
   attached and never counts toward the primary line.
 - Contributions from one listed committee to another are subtracted once.
-- The 2026 cycle has data through the pre-general reports (mid-October 2026).
+- The 2026 cycle has data through the post-general reports (to 23 November 2026).
+  Year-end reports (to 31 December) are due 31 January 2027.

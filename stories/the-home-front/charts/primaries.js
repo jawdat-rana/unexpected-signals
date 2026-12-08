@@ -56,7 +56,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
       const [px] = d3.pointer(event);
       const c = cycles.reduce((a, b) => (Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a));
       rule.attr("x1", x(c)).attr("x2", x(c)).style("display", null);
-      tooltip.show(event, `<strong>Primaries, ${c} cycle${c === 2026 ? " (to mid-October)" : ""}</strong>`
+      tooltip.show(event, `<strong>Primaries, ${c} cycle${c === 2026 ? " (to 23 November)" : ""}</strong>`
         + SERIES.map((s) => {
           const d = data.find((r) => r.cycle === c && r.series === s.key);
           const share = d && d.total ? ` (${Math.round((100 * d.primary) / d.total)}% of its total)` : "";
