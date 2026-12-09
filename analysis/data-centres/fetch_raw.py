@@ -117,7 +117,12 @@ def rvo(out: Path) -> None:
         captures = json.loads(body)[1:]
     except ValueError:
         captures = []
-    wanted = [c for c in captures if re.search(r"datacent|data-cent|datacentra", c[1], re.I) and re.search(r"\.xlsx?$", c[1], re.I)]
+    wanted = [
+        c
+        for c in captures
+        if re.search(r"datacent|data-cent|datacentra", c[1], re.I)
+        and re.search(r"\.xlsx?$", c[1], re.I)
+    ]
     print(f"  wayback: {len(wanted)} data-centre spreadsheets captured")
     for ts, original, _status, _digest in wanted[:40]:
         url = f"https://web.archive.org/web/{ts}id_/{original}"
@@ -127,7 +132,9 @@ def rvo(out: Path) -> None:
 def cbs(out: Path) -> None:
     print("CBS")
     for page_url in CBS_PAGES:
-        page = save("cbs", page_url, out / "cbs" / (safe(page_url.rstrip("/").rsplit("/", 1)[-1]) + ".html"))
+        page = save(
+            "cbs", page_url, out / "cbs" / (safe(page_url.rstrip("/").rsplit("/", 1)[-1]) + ".html")
+        )
         if not page:
             continue
         for url in links(page, page_url, r"\.(xlsx|csv)($|\?)|/-/media/.*(excel|csv)"):
@@ -138,17 +145,33 @@ def dcb(out: Path) -> None:
     print("datacenterbombs.org")
     seen: set[str] = set()
     for page_url in DCB_PAGES:
-        page = save("dcb", page_url, out / "dcb" / (safe(urllib.parse.urlparse(page_url).path.strip("/") or "index") + ".html"))
+        page = save(
+            "dcb",
+            page_url,
+            out
+            / "dcb"
+            / (safe(urllib.parse.urlparse(page_url).path.strip("/") or "index") + ".html"),
+        )
         if not page:
             continue
         for url in links(page, page_url, r"\.(js|json|geojson|csv|pdf)($|\?)"):
             if url in seen or not url.startswith("https://datacenterbombs.org"):
                 continue
             seen.add(url)
-            body = save("dcb", url, out / "dcb" / "assets" / safe(urllib.parse.urlparse(url).path.rsplit("/", 1)[-1]))
+            body = save(
+                "dcb",
+                url,
+                out / "dcb" / "assets" / safe(urllib.parse.urlparse(url).path.rsplit("/", 1)[-1]),
+            )
             # A JS bundle may name the data endpoint the map loads.
             if body and url.endswith(".js"):
-                for ref in sorted(set(re.findall(rb"""["'](/[A-Za-z0-9_./-]*(?:api|data)[A-Za-z0-9_./?=&-]*)["']""", body)))[:30]:
+                for ref in sorted(
+                    set(
+                        re.findall(
+                            rb"""["'](/[A-Za-z0-9_./-]*(?:api|data)[A-Za-z0-9_./?=&-]*)["']""", body
+                        )
+                    )
+                )[:30]:
                     ref_url = urllib.parse.urljoin(page_url, ref.decode())
                     if ref_url not in seen:
                         seen.add(ref_url)
@@ -181,7 +204,9 @@ def municipalities(out: Path) -> None:
         writer.writerow(["code", "name", "province", "longitude", "latitude"])
         for d in sorted(docs, key=lambda d: d.get("gemeentecode", "")):
             lon, lat = re.findall(r"[-\d.]+", d.get("centroide_ll", ""))[:2]
-            writer.writerow([f"GM{d['gemeentecode']}", d["gemeentenaam"], d.get("provincienaam", ""), lon, lat])
+            writer.writerow(
+                [f"GM{d['gemeentecode']}", d["gemeentenaam"], d.get("provincienaam", ""), lon, lat]
+            )
     rows.append(["pdok", base, "pdok/gemeenten.csv", "ok", len(docs)])
     print(f"  {len(docs)} municipalities")
 
@@ -198,7 +223,9 @@ def main(out: Path) -> int:
         writer = csv.writer(fh)
         writer.writerow(["source", "url", "file", "status", "bytes"])
         for row in rows:
-            writer.writerow([row[0], row[1], row[2].replace(out.as_posix() + "/", ""), row[3], row[4]])
+            writer.writerow(
+                [row[0], row[1], row[2].replace(out.as_posix() + "/", ""), row[3], row[4]]
+            )
     ok = sum(1 for r in rows if r[3] == "ok")
     print(f"{ok} files saved")
     return 0 if ok else 1

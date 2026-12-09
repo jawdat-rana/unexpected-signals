@@ -93,7 +93,8 @@ def main(out: Path) -> int:
             snap.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(target, snap / stored)
             writer.writerow([today, name, sha, len(body), rows])
-            lines.append(f"- {name}: {'new' if old is None else 'CHANGED'} ({rows:,} lines, {len(body):,} bytes)")
+            state = "new" if old is None else "CHANGED"
+            lines.append(f"- {name}: {state} ({rows:,} lines, {len(body):,} bytes)")
     summary = f"### Grid capacity map, {today}\n\n" + "\n".join(lines) + "\n"
     (out / "summary.md").write_text(summary, encoding="utf-8")
     print(summary)
