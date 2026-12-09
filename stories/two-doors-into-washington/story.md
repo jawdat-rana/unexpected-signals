@@ -2,13 +2,13 @@ The U.S. midterms just ended, and "foreign money in elections" is back in the he
 
 **Door 1: companies.** A foreign firm's U.S. subsidiary can run a PAC, funded by its American employees. **Door 2: hired agents.** Governments, state companies and parties hire registered U.S. lobbyists and PR firms, and have to disclose it under the Foreign Agents Registration Act (FARA).
 
-{{ signal value="$23.7M" label="given in the 2024 cycle by 109 PACs of foreign-owned companies. UBS's U.S. PAC alone gave $2.9M." }}
+{{ signal value="$23.7M" label="given in the 2024 cycle by 92 PACs of foreign-owned companies. UBS's U.S. PAC alone gave $2.9M." }}
 
 ## Which years this covers
 
 U.S. campaign money is counted in two-year cycles. The "2024 cycle" runs from January 2023 to December 2024. The FARA counts cover the same two years, so both doors are measured over the same period.
 
-I used 2024 because it's the last complete cycle. The 2026 cycle, which includes this week's midterms, has data through 14 October so far. On that data, 106 PACs of foreign-owned companies have already given $22.0M, and Switzerland, Germany, the UK, Canada and Japan are still the top five. The final 2026 reports are due on 3 December, and I'll update this story with them.
+I used 2024 because it's the last complete cycle. The 2026 cycle, which included the November midterms, now has data through the post-general reports, which run to 23 November. In that cycle, 90 PACs of foreign-owned companies gave $22.8M, close to the $23.7M of the whole 2024 cycle, and Switzerland, Germany, the UK, Canada and Japan are still the top five. The last few weeks of 2026 come in with the year-end reports, due on 31 January 2027.
 
 ## Two doors, two kinds of economy
 
