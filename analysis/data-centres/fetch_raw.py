@@ -53,11 +53,11 @@ DCB_PAGES = [
 rows: list[list] = []
 
 
-def get(url: str, tries: int = 3) -> bytes | None:
+def get(url: str, tries: int = 3, timeout: int = 90) -> bytes | None:
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
         except urllib.error.HTTPError as exc:
             print(f"  {url}: HTTP {exc.code}")
@@ -106,9 +106,10 @@ def rvo(out: Path) -> None:
     # Older publications: whatever the Wayback Machine captured under rvo.nl/sites/default/files.
     cdx = (
         "https://web.archive.org/cdx/search/cdx?url=rvo.nl/sites/default/files/*"
-        "&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=digest"
+        "&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200"
+        "&filter=original:.*[Dd]atacentr.*&collapse=digest"
     )
-    body = get(cdx)
+    body = get(cdx, timeout=240)
     if not body:
         rows.append(["wayback", cdx, "", "failed", 0])
         return
@@ -154,9 +155,30 @@ def dcb(out: Path) -> None:
                         rows.append(["dcb-ref", ref_url, "", "seen-in-js", 0])
 
 
+def municipalities(out: Path) -> None:
+    """RVO gives each site's municipality code (lauCode, e.g. GM0394), not an
+    address, so we place sites at the municipality's centre (PDOK Locatieserver)."""
+    print("PDOK municipalities")
+    url = (
+        "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=*:*&fq=type:gemeente"
+        "&rows=500&fl=gemeentecode,gemeentenaam,provincienaam,centroide_ll"
+    )
+    body = save("pdok", url, out / "pdok" / "gemeenten.json")
+    if not body:
+        return
+    docs = json.loads(body)["response"]["docs"]
+    with (out / "pdok" / "gemeenten.csv").open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.writer(fh)
+        writer.writerow(["code", "name", "province", "longitude", "latitude"])
+        for d in sorted(docs, key=lambda d: d.get("gemeentecode", "")):
+            lon, lat = re.findall(r"[-\d.]+", d.get("centroide_ll", ""))[:2]
+            writer.writerow([f"GM{d['gemeentecode']}", d["gemeentenaam"], d.get("provincienaam", ""), lon, lat])
+    print(f"  {len(docs)} municipalities")
+
+
 def main(out: Path) -> int:
     out.mkdir(parents=True, exist_ok=True)
-    for step in (rvo, cbs, dcb):
+    for step in (rvo, cbs, municipalities, dcb):
         try:
             step(out)
         except Exception as exc:  # noqa: BLE001
