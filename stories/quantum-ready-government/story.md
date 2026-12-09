@@ -20,7 +20,7 @@ Central government leads: 68 of 82 websites. rijksoverheid.nl, the police, RDW a
 
 Most municipalities don't run their own web servers. A handful of hosting companies and website suppliers serve hundreds of them. When I grouped the results by the network a website runs on, the pattern was hard to miss.
 
-{{ chart src="charts/hosts.js" data="data/hosts.csv" title="Some networks are almost all ready, others not at all" subtitle="Government websites per hosting network, 9 December 2026: ready (red) and not ready (grey). Networks with at least 7 government websites." source="Own scan; network from Team Cymru IP-to-ASN lookup" note="A network is where the website's IP address lives. That can be the supplier's own data centre or a cloud it rents. Hover or tap a bar for the number of municipalities." size="wide" }}
+{{ chart src="charts/hosts.js" data="data/hosts.csv" title="Some networks are almost all ready, others not at all" subtitle="Government websites per hosting network, 9 December 2026: ready (red) and not ready (grey). Networks with at least 10 government websites." source="Own scan; network from Team Cymru IP-to-ASN lookup" note="A network is where the website's IP address lives. That can be the supplier's own data centre or a cloud it rents. Hover or tap a bar for the number of municipalities." size="wide" }}
 
 On Cloudflare, Akamai, Google and Prolocation almost every government website is ready. On Eurofiber, TrueFullstaq, Visma Roxit and BIT not a single one is. Amazon's network hosts more government websites than any other, 122, and only 10 of them are ready: 83 are municipal websites, most of them on one shared setup.
 

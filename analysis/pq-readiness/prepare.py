@@ -9,7 +9,7 @@ the change over time.
 
 Writes:
   groups.csv     share of organisations ready, per group (latest scan)
-  hosts.csv      per hosting network with 7+ organisations: ready / reachable (latest scan)
+  hosts.csv      per hosting network with 10+ organisations: ready / reachable (latest scan)
   changes.csv    hosts whose answer changed between the first and the latest full scan
   scans.csv      share ready per group, per scan
 """
@@ -115,7 +115,7 @@ def main():
         [
             [name, ready, total, round(100 * ready / total, 1), munis]
             for name, (ready, total, munis) in sorted(nets.items(), key=lambda kv: -kv[1][1])
-            if total >= 7
+            if total >= 10
         ],
     )
 
