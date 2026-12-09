@@ -1,0 +1,36 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Is Dutch government ready for quantum computers?"
+dek = "One in three Dutch government websites already uses quantum-safe encryption. Whether yours does depends less on your town hall than on who hosts its website. A scan of 888 organisations, from ministries to water boards."
+date = 2026-12-17
+section = "Security"
+series = ""
+status = "draft"
+tags = ["post-quantum", "encryption", "government", "hosting", "tls"]
+image = ""
+analysis = "analysis/pq-readiness"
+
+[[sources]]
+name = "Register van Overheidsorganisaties (organisaties.overheid.nl), full export"
+url = "https://organisaties.overheid.nl/archive/exportOO.xml"
+licence = "CC0"
+
+[[sources]]
+name = "NIST FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)"
+url = "https://csrc.nist.gov/pubs/fips/203/final"
+licence = "Public domain (US government work)"
+
+[[sources]]
+name = "NIS Cooperation Group: Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography (23 June 2025)"
+url = "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
+licence = "© European Union, reuse allowed with attribution"
+
+[[sources]]
+name = "AIVD, TNO and CWI: The PQC Migration Handbook"
+url = "https://cwi.nl/en/news/aivd-tno-and-cwi-publish-handbook-on-migration-to-quantum-secure-communication"
+licence = "Cited, not reused"
+
+[[sources]]
+name = "Team Cymru IP to ASN mapping"
+url = "https://www.team-cymru.com/ip-asn-mapping"
+licence = "Free lookup service"
