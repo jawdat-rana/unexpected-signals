@@ -62,11 +62,23 @@ func keyType(c *tls.ConnectionState) string {
 }
 
 func asnOf(ip string) (string, string) {
-	p := net.ParseIP(ip).To4()
-	if p == nil {
+	parsed := net.ParseIP(ip)
+	var q string
+	if p := parsed.To4(); p != nil {
+		q = fmt.Sprintf("%d.%d.%d.%d.origin.asn.cymru.com", p[3], p[2], p[1], p[0])
+	} else if p := parsed.To16(); p != nil {
+		const hexdigits = "0123456789abcdef"
+		var b strings.Builder
+		for i := len(p) - 1; i >= 0; i-- {
+			b.WriteByte(hexdigits[p[i]&0x0f])
+			b.WriteByte('.')
+			b.WriteByte(hexdigits[p[i]>>4])
+			b.WriteByte('.')
+		}
+		q = b.String() + "origin6.asn.cymru.com"
+	} else {
 		return "", ""
 	}
-	q := fmt.Sprintf("%d.%d.%d.%d.origin.asn.cymru.com", p[3], p[2], p[1], p[0])
 	txt, err := net.LookupTXT(q)
 	if err != nil || len(txt) == 0 {
 		return "", ""
@@ -152,22 +164,37 @@ func main() {
 			}
 		}
 	}
-	jobs := make(chan int)
+	// Scan each host once, even when several organisations share it.
+	scanned := map[string]*result{}
+	var hosts []string
+	for i := range targets {
+		if _, ok := scanned[targets[i].host]; !ok {
+			scanned[targets[i].host] = &result{}
+			hosts = append(hosts, targets[i].host)
+		}
+	}
+	jobs := make(chan string)
 	var wg sync.WaitGroup
 	for w := 0; w < 32; w++ {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			for i := range jobs {
-				scan(targets[i].host, &targets[i])
+			for h := range jobs {
+				scan(h, scanned[h])
 			}
 		}()
 	}
-	for i := range targets {
-		jobs <- i
+	for _, h := range hosts {
+		jobs <- h
 	}
 	close(jobs)
 	wg.Wait()
+	for i := range targets {
+		r := scanned[targets[i].host]
+		t := &targets[i]
+		t.pq, t.tlsVersion, t.certKey, t.issuer = r.pq, r.tlsVersion, r.certKey, r.issuer
+		t.ip, t.asn, t.asName, t.pqError = r.ip, r.asn, r.asName, r.pqError
+	}
 	sort.SliceStable(targets, func(i, j int) bool { return targets[i].host < targets[j].host })
 	w := csv.NewWriter(os.Stdout)
 	w.Write([]string{"domain", "host", "organisation", "org_id", "group", "pq_key_exchange", "tls_version",

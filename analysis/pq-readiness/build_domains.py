@@ -1,52 +1,60 @@
-"""Build the list of government domains to scan from the algorithm register.
+"""Build the list of government websites to scan from the government almanac.
 
-Usage: python build_domains.py REGISTER_CSV > domains.csv
+Usage: python build_domains.py exportOO.xml > domains.csv
 
-Each organisation in the register gets the domain its contact e-mail addresses use most.
-Shared or vendor addresses (gmail, a vendor's own domain) are skipped, and so are domains
-used by more than one organisation (a regional service, for example), which get one row
-under the first organisation instead. comparison.csv adds non-government sites by hand.
+exportOO.xml is the Register van Overheidsorganisaties (organisaties.overheid.nl, CC-0),
+fetched to the raw-gov-almanac branch by the `fetch` workflow (name "gov-almanac").
+Each current organisation of the types below gets the host of its first listed website,
+without a leading "www."; the scanner tries both that domain and its www. variant.
+Organisations that share a website (agencies on rijksoverheid.nl, for example) each keep
+their own row, so shares are per organisation.
 """
 
 import csv
-import re
+import datetime
 import sys
-from collections import Counter, defaultdict
+import xml.etree.ElementTree as ET
+from urllib.parse import urlparse
 
-csv.field_size_limit(10**9)
-SKIP = {"gmail.com", "hotmail.com", "outlook.com", "live.nl", "zivver.com", "centric.eu"}
+NS = "{https://organisaties.overheid.nl/static/schema/oo/export/2.6.13}"
+GROUPS = {
+    "Gemeente": "Municipality",
+    "Provincie": "Province",
+    "Waterschap": "Water board",
+    "Ministerie": "Central government",
+    "Agentschap": "Central government",
+    "Inspectie": "Central government",
+    "Hoog College van Staat": "Central government",
+    "Kabinet van de Koning": "Central government",
+    "Politie": "Central government",
+    "Rechtspraak": "Central government",
+    "Zelfstandig bestuursorgaan": "Independent agency (ZBO)",
+    "Regionaal samenwerkingsorgaan": "Regional body",
+    "Caribisch openbaar lichaam": "Municipality",
+}
 
 
 def main():
-    with open(sys.argv[1], newline="", encoding="utf-8-sig") as f:
-        rows = list(csv.DictReader(f))
-    domains = defaultdict(Counter)
-    for r in rows:
-        for d in re.findall(r"@([\w.-]+\.[a-z]{2,})", r["contact_email"].lower()):
-            if d not in SKIP:
-                domains[(r["organization"], r["org_id"])][d] += 1
-    seen = set()
+    today = datetime.date.today().isoformat()
+    root = ET.parse(sys.argv[1]).getroot()
     w = csv.writer(sys.stdout)
-    w.writerow(["domain", "organisation", "org_id", "group"])
-    for (org, org_id), counts in sorted(domains.items()):
-        domain = counts.most_common(1)[0][0]
-        if domain in seen:
+    w.writerow(["domain", "organisation", "org_id", "group", "type"])
+    for o in root.find(NS + "organisaties"):
+        kind = o.findtext(f"{NS}types/{NS}type") or ""
+        end = o.findtext(NS + "eindDatum")
+        if kind not in GROUPS or (end and end <= today):
             continue
-        seen.add(domain)
-        group = (
-            "Gemeente"
-            if org.startswith("Gemeente")
-            else (
-                "Provincie"
-                if org.startswith("Provincie")
-                else (
-                    "Waterschap"
-                    if "waterschap" in org.lower() or "hoogheemraadschap" in org.lower()
-                    else "National / other"
-                )
-            )
-        )
-        w.writerow([domain, org, org_id, group])
+        path = f"{NS}contact/{NS}internetadressen/{NS}internetadres/{NS}url"
+        urls = [u.text for u in o.iterfind(path) if u.text]
+        if not urls:
+            continue
+        url = urls[0].strip()
+        host = (urlparse(url if "://" in url else "https://" + url).hostname or "").lower()
+        if not host:
+            continue
+        domain = host[4:] if host.startswith("www.") else host
+        org_id = o.get(NS + "resourceIdentifierTOOI", "").rsplit("/", 1)[-1]
+        w.writerow([domain, o.findtext(NS + "naam"), org_id, GROUPS[kind], kind])
 
 
 if __name__ == "__main__":
