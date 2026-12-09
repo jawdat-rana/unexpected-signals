@@ -126,8 +126,14 @@ def main():
         if b and r["host"] not in seen and b["pq_key_exchange"] != r["pq_key_exchange"]:
             seen.add(r["host"])
             changes.append(
-                [r["host"], r["organisation"], scans[0][0], latest_time,
-                 b["pq_key_exchange"], r["pq_key_exchange"]]
+                [
+                    r["host"],
+                    r["organisation"],
+                    scans[0][0],
+                    latest_time,
+                    b["pq_key_exchange"],
+                    r["pq_key_exchange"],
+                ]
             )
     write(
         dest / "changes.csv",
