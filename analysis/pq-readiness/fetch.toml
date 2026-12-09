@@ -9,3 +9,11 @@ watch = ["analysis/pq-readiness/fetch.sh", "analysis/pq-readiness/fetch.toml", "
 keep = true
 timeout = 20
 summary = "summary.md"
+
+# The government almanac (Register van Overheidsorganisaties, CC-0), for the domain list.
+[[fetch]]
+name = "gov-almanac"
+run = "mkdir -p raw && curl -sSL --fail --retry 3 -A unexpected-signals-fetch -o raw/exportOO.xml https://organisaties.overheid.nl/archive/exportOO.xml && date -u +%Y-%m-%dT%H:%M:%SZ > raw/fetched_at.txt && ls -l raw"
+watch = []
+keep = false
+timeout = 10
