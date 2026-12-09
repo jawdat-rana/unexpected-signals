@@ -113,8 +113,7 @@ def main(raw: Path, out: Path) -> int:
     caps = pregeneral_caps()
     # In the pre-general file, but with a summary that ends too early to cap.
     uncapped = {
-        r["committee_id"]
-        for r in csv.DictReader((HERE / "home_front_pregeneral_2026.csv").open())
+        r["committee_id"] for r in csv.DictReader((HERE / "home_front_pregeneral_2026.csv").open())
     } - set(caps)
     rows = []
     for cycle in CYCLES:
