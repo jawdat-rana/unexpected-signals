@@ -31,6 +31,18 @@ itemized records have:
   itemized records is applied to the reported total.
 "Primary" means the FEC election code starts with P. Runoffs are not counted.
 
+2026 only: the itemized bulk files lag behind the summary file. In December
+2026 the summaries ran to the post-general reports (23 November), but the
+itemized records stopped at the end of September. Applying a share from
+January-September records to a total that includes October and November would
+count general-election money as primary. The last 2026 primaries were in
+mid-September (Louisiana's House races were decided on 3 November, which the
+FEC treats as a general election), so for each committee the primary share is
+applied only to its totals as of the pre-general report (to 14 October), kept
+in home_front_pregeneral_2026.csv. Everything reported after that counts as
+not primary. Committees whose pre-general summary ends before 15 September
+are not capped.
+
 Usage: python analysis/money-in-politics/home_front.py RAW_DIR OUT_DIR
   RAW_DIR is a checkout of the raw-money-home branch.
 """
@@ -78,6 +90,16 @@ def form5_rows(path: Path, ids: set[str]):
     return [r for r in rows if r["file_num"] not in replaced]
 
 
+def pregeneral_caps() -> dict[str, tuple[float, float]]:
+    """Given and independent totals as of the 2026 pre-general report."""
+    caps = {}
+    path = HERE / "home_front_pregeneral_2026.csv"
+    for r in csv.DictReader(path.open()):
+        if r["coverage_end"] >= "2026-09-15":
+            caps[r["committee_id"]] = (float(r["given"]), float(r["independent"]))
+    return caps
+
+
 def share(itemized: dict) -> float | None:
     total = itemized[True] + itemized[False]
     if total <= 0:
@@ -88,6 +110,12 @@ def share(itemized: dict) -> float | None:
 def main(raw: Path, out: Path) -> int:
     cms = committees()
     ids = set(cms)
+    caps = pregeneral_caps()
+    # In the pre-general file, but with a summary that ends too early to cap.
+    uncapped = {
+        r["committee_id"]
+        for r in csv.DictReader((HERE / "home_front_pregeneral_2026.csv").open())
+    } - set(caps)
     rows = []
     for cycle in CYCLES:
         yy = f"{cycle % 100:02d}"
@@ -142,7 +170,16 @@ def main(raw: Path, out: Path) -> int:
             if not (g or ie):
                 continue
             sg, si = share(item_given[cid]), share(item_ie[cid])
-            primary = g * (sg or 0) + ie * (si or 0)
+            g_p, ie_p = g, ie
+            if cycle == 2026 and not cid.startswith("C9"):
+                # Form 5 filers (C9) come from the timely independent
+                # expenditure file, with an election code on every row.
+                pre_g, pre_ie = caps.get(cid, (0.0, 0.0))
+                if cid in caps or cid in uncapped:
+                    pre_g -= internal.get(cid, 0.0)
+                if cid not in uncapped:
+                    g_p, ie_p = min(g, max(pre_g, 0.0)), min(ie, max(pre_ie, 0.0))
+            primary = g_p * (sg or 0) + ie_p * (si or 0)
             rows.append(
                 {
                     "cycle": cycle,

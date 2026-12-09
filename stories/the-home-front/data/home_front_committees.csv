@@ -149,8 +149,8 @@ cycle,committee_id,group,name,given,independent,total,primary,earmarked_itemized
 2022,C00487181,Turkish-American,Turkish Coalition Northeast PAC,53020,0,53020,33015,0,0.623,
 2022,C00530865,Turkish-American,Turkish Coalition Midwest PAC,25500,0,25500,25500,0,1.0,
 2022,C00432526,Turkish-American,Turkish Coalition USA PAC,24000,0,24000,17882,2500,0.745,
-2022,C00454140,Turkish-American,Turkish American Heritage PAC,20000,0,20000,0,0,,
 2022,C00489898,Turkish-American,Turkish Coalition California PAC,20000,0,20000,0,0,,
+2022,C00454140,Turkish-American,Turkish American Heritage PAC,20000,0,20000,0,0,,
 2024,C00880070,Arab-American,Arab Americans for a Better America,0,393500,393500,1250,0,,0.003
 2024,C00346239,Arab-American,Arab American PAC,0,10750,10750,2724,0,,0.253
 2024,C00661744,Arab-American,Arab American Democratic Action Fund,9350,0,9350,9350,0,1.0,
@@ -192,44 +192,44 @@ cycle,committee_id,group,name,given,independent,total,primary,earmarked_itemized
 2024,C00432526,Turkish-American,Turkish Coalition USA PAC,38151,0,38151,33591,0,0.88,
 2024,C00487181,Turkish-American,Turkish Coalition Northeast PAC,28050,0,28050,19754,0,0.704,
 2024,C00530865,Turkish-American,Turkish Coalition Midwest PAC,25000,0,25000,25000,0,1.0,
-2024,C00454140,Turkish-American,Turkish American Heritage PAC,20000,0,20000,0,0,,
 2024,C00489898,Turkish-American,Turkish Coalition California PAC,20000,0,20000,0,0,,
+2024,C00454140,Turkish-American,Turkish American Heritage PAC,20000,0,20000,0,0,,
 2024,C00872325,Ukrainian-American,American Ukraine PAC,98800,0,98800,37524,42600,0.38,
 2024,C90022948,Ukrainian-American,U.S. Veterans for Ukraine,0,2070,2070,0,0,,0.0
-2026,C00879080,Critical of Israel policy,Citizens Against AIPAC Corruption,10950,172336,183286,138652,0,0.818,0.753
+2026,C00879080,Critical of Israel policy,Citizens Against AIPAC Corruption,10950,172336,183286,116075,0,0.818,0.753
 2026,C00916379,Critical of Israel policy,Anti-Zionist America PAC,20500,20390,40890,30940,0,0.756,0.757
-2026,C00528554,Faith-based,Republican Jewish Coalition Victory Fund,1083000,5553620,6636620,5553620,0,,1.0
-2026,C00345132,Faith-based,Republican Jewish Coalition PAC,3078929,0,3078929,2323777,2135509,0.755,
-2026,C00453704,Faith-based,Emgage PAC,107690,132059,239749,185940,36300,0.528,0.977
-2026,C00729574,Faith-based,Americans4Hindus,165250,0,165250,129404,0,0.783,
-2026,C00536615,Faith-based,Hindu American PAC,77500,0,77500,57283,0,0.739,
-2026,C00573253,Faith-based,Bend the Arc Jewish Action PAC,47630,0,47630,44557,0,0.935,
-2026,C00563254,Faith-based,Democratic Jewish Outreach PA,22250,0,22250,22250,0,1.0,
-2026,C00396556,Faith-based,MCARE (Muslim Community Advocates),21500,0,21500,18633,0,0.867,
+2026,C00528554,Faith-based,Republican Jewish Coalition Victory Fund,1083000,5553620,6636620,5091548,0,,1.0
+2026,C00345132,Faith-based,Republican Jewish Coalition PAC,3078929,0,3078929,2022845,2135509,0.755,
+2026,C00453704,Faith-based,Emgage PAC,107690,132059,239749,168768,36300,0.528,0.977
+2026,C00729574,Faith-based,Americans4Hindus,165250,0,165250,121573,0,0.783,
+2026,C00536615,Faith-based,Hindu American PAC,77500,0,77500,53587,0,0.739,
+2026,C00573253,Faith-based,Bend the Arc Jewish Action PAC,47630,0,47630,30590,0,0.935,
+2026,C00563254,Faith-based,Democratic Jewish Outreach PA,22250,0,22250,19750,0,1.0,
+2026,C00396556,Faith-based,MCARE (Muslim Community Advocates),21500,0,21500,16467,0,0.867,
 2026,C00756205,Faith-based,Hindus of Georgia PAC,15000,0,15000,0,0,0.0,
 2026,C00866772,Faith-based,Illinois Muslim PAC,7850,0,7850,7850,0,1.0,
 2026,C00860254,Faith-based,Muslims United PAC,5000,0,5000,3500,0,0.7,
 2026,C00890236,Faith-based,Hindus for America First,410,0,410,0,0,,
-2026,C00876391,Indian-American,The Impact Fund,77000,1431459,1508459,1500493,0,0.897,1.0
-2026,C00382028,Iranian-American,Iranian American PAC,88500,0,88500,67201,7000,0.759,
-2026,C00441949,J Street,JStreetPAC,9595113,0,9595113,6422641,7395510,0.669,
-2026,C00815753,J Street,J Street Action Fund,2050000,1810585,3860585,1742192,1000,0.5,0.396
+2026,C00876391,Indian-American,The Impact Fund,77000,1431459,1508459,1491528,0,0.897,1.0
+2026,C00382028,Iranian-American,Iranian American PAC,88500,0,88500,65303,7000,0.759,
+2026,C00441949,J Street,JStreetPAC,9595113,0,9595113,6000943,7395510,0.669,
+2026,C00815753,J Street,J Street Action Fund,2050000,1810585,3860585,1545296,1000,0.5,0.396
 2026,C00881433,Other diaspora,Albanians for America PAC,40500,0,40500,34522,0,0.852,
-2026,C00320432,Other diaspora,Irish American Democrats,21750,0,21750,21750,0,1.0,
+2026,C00320432,Other diaspora,Irish American Democrats,21750,0,21750,17750,0,1.0,
 2026,C00895003,Other diaspora,Serbian American PAC,12000,0,12000,7000,0,0.583,
 2026,C00278689,Other diaspora,Albanian American Public Affairs Committee,6000,0,6000,6000,0,1.0,
 2026,C00772673,Other diaspora,American Ethiopian Public Affairs Committee,3500,0,3500,2450,0,0.7,
 2026,C00890111,Other diaspora,Polish American Political Action,-2750,0,-2750,0,0,,
-2026,C00238204,Pakistani-American,PAKPAC,147500,0,147500,5784,0,0.039,
-2026,C00799031,Pro-Israel,United Democracy Project,25131200,54242613,79373813,54242613,0,,1.0
-2026,C00797670,Pro-Israel,AIPAC PAC,55737292,0,55737292,42430954,43871968,0.761,
-2026,C00710848,Pro-Israel,DMFI PAC,259000,10708279,10967279,10179731,0,0.824,0.931
-2026,C00247403,Pro-Israel,NORPAC,2890561,0,2890561,2387288,2070469,0.826,
-2026,C00127811,Pro-Israel,U.S. Israel PAC (USI PAC),119500,0,119500,64665,0,0.541,
+2026,C00238204,Pakistani-American,PAKPAC,147500,0,147500,5588,0,0.039,
+2026,C00799031,Pro-Israel,United Democracy Project,25131200,54242613,79373813,53603927,0,,1.0
+2026,C00797670,Pro-Israel,AIPAC PAC,55737292,0,55737292,40567553,43871968,0.761,
+2026,C00710848,Pro-Israel,DMFI PAC,259000,10708279,10967279,3565195,0,0.824,0.931
+2026,C00247403,Pro-Israel,NORPAC,2890561,0,2890561,2226413,2070469,0.826,
+2026,C00127811,Pro-Israel,U.S. Israel PAC (USI PAC),119500,0,119500,62500,0,0.541,
 2026,C00761965,Pro-Israel,Democrats for Israel Los Angeles,500,0,500,0,0,,
-2026,C00530865,Turkish-American,Turkish Coalition Midwest PAC,68950,0,68950,54671,0,0.793,
+2026,C00530865,Turkish-American,Turkish Coalition Midwest PAC,68950,0,68950,52689,0,0.793,
 2026,C00432526,Turkish-American,Turkish Coalition USA PAC,31750,0,31750,26507,0,0.835,
 2026,C00454140,Turkish-American,Turkish American Heritage PAC,26000,0,26000,26000,0,1.0,
-2026,C00487181,Turkish-American,Turkish Coalition Northeast PAC,20250,0,20250,20250,0,1.0,
+2026,C00487181,Turkish-American,Turkish Coalition Northeast PAC,20250,0,20250,18750,0,1.0,
 2026,C00489898,Turkish-American,Turkish Coalition California PAC,11250,0,11250,11250,0,1.0,
 2026,C00872325,Ukrainian-American,American Ukraine PAC,43050,0,43050,38884,14000,0.903,

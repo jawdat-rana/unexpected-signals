@@ -13,13 +13,13 @@ Until 2020, pro-Israel PACs spent about as much as J Street or the faith-based P
 Two things make these numbers bigger than the giving of most PACs:
 
 - **Bundling.** Most of AIPAC PAC's $54M in 2024 was donors' money earmarked for a named candidate and passed on by the PAC. JStreetPAC and NORPAC work the same way. It still comes from individual Americans, but the PAC chooses and promotes the candidates.
-- **Super PAC spending.** The United Democracy Project spent $38M for and against candidates in 2024, on top of AIPAC PAC's giving. A super PAC can take unlimited money, but it can't coordinate with a campaign.
+- **Super PAC spending.** The United Democracy Project spent $38M for and against candidates in 2024, on top of AIPAC PAC's giving. A super PAC can take unlimited money, but it can't coordinate with a campaign. In 2026, the United Democracy Project also gave $25M to other super PACs, such as Elect Chicago Women and Bold America. That money is counted in its total, but not as primary money, because it can't be tied to a specific race.
 
 ## The money goes into primaries
 
-About three-quarters of pro-Israel PAC money went into primaries, in 2024 and again in 2026. Fewer people vote in primaries than in general elections, so the same money goes further there.
+About three-quarters of pro-Israel PAC money went into primaries in 2024. In 2026 it was two-thirds, $100M of $149M. Up to mid-October the share was close to 80%, but everything spent after that went into the general election. Fewer people vote in primaries than in general elections, so the same money goes further there.
 
-{{ chart src="charts/primaries.js" data="data/home_front_by_cycle.csv" title="Pro-Israel PAC spending on primaries grew from $6M to $109M in six years" subtitle="Contributions and independent expenditures for primary elections, per two-year cycle" source="FEC bulk data, own list of committees" note="Primary share from itemized records, applied to each PAC's reported total. Runoffs not counted. * 2026 up to 23 November." }}
+{{ chart src="charts/primaries.js" data="data/home_front_by_cycle.csv" title="Pro-Israel PAC spending on primaries grew from $6M to $100M in six years" subtitle="Contributions and independent expenditures for primary elections, per two-year cycle" source="FEC bulk data, own list of committees" note="Primary share from itemized records, applied to each PAC's reported total. Runoffs not counted. * 2026 up to 23 November." }}
 
 Among the other groups, J Street also leans toward primaries (about 60% in 2024). Faith-based PACs mostly spend in general elections: the Republican Jewish Coalition's super PAC put most of its $16.5M in 2024 into the general.
 
