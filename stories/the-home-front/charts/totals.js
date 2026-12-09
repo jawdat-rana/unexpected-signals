@@ -58,7 +58,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   svg.append("g").selectAll("rect").data(cycles).join("rect")
     .attr("x", (c) => x(c) - (x.step() - x.bandwidth()) / 2).attr("width", x.step())
     .attr("y", m.top).attr("height", height - m.top - m.bottom).attr("fill", "transparent")
-    .on("pointermove", (event, c) => tooltip.show(event, `<strong>${c} cycle${c === 2026 ? " (to mid-October)" : ""}</strong>`
+    .on("pointermove", (event, c) => tooltip.show(event, `<strong>${c} cycle${c === 2026 ? " (to 23 November)" : ""}</strong>`
       + SERIES.map((s) => {
         const d = data.find((r) => r.cycle === c && r.series === s.key);
         return `${s.label}: ${money1(d ? d.total : 0)}`;
