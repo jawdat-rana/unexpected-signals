@@ -159,20 +159,30 @@ def municipalities(out: Path) -> None:
     """RVO gives each site's municipality code (lauCode, e.g. GM0394), not an
     address, so we place sites at the municipality's centre (PDOK Locatieserver)."""
     print("PDOK municipalities")
-    url = (
-        "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=*:*&fq=type:gemeente"
-        "&rows=500&fl=gemeentecode,gemeentenaam,provincienaam,centroide_ll"
+    base = (
+        "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=type:gemeente&fq=type:gemeente"
+        "&rows=100&fl=gemeentecode,gemeentenaam,provincienaam,centroide_ll&start="
     )
-    body = save("pdok", url, out / "pdok" / "gemeenten.json")
-    if not body:
+    docs: list[dict] = []
+    for start in range(0, 500, 100):  # the Locatieserver returns at most 100 rows a call
+        body = get(base + str(start))
+        if not body:
+            rows.append(["pdok", base + str(start), "", "failed", 0])
+            break
+        page = json.loads(body)["response"]["docs"]
+        docs += page
+        if len(page) < 100:
+            break
+    if not docs:
         return
-    docs = json.loads(body)["response"]["docs"]
+    (out / "pdok").mkdir(parents=True, exist_ok=True)
     with (out / "pdok" / "gemeenten.csv").open("w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow(["code", "name", "province", "longitude", "latitude"])
         for d in sorted(docs, key=lambda d: d.get("gemeentecode", "")):
             lon, lat = re.findall(r"[-\d.]+", d.get("centroide_ll", ""))[:2]
             writer.writerow([f"GM{d['gemeentecode']}", d["gemeentenaam"], d.get("provincienaam", ""), lon, lat])
+    rows.append(["pdok", base, "pdok/gemeenten.csv", "ok", len(docs)])
     print(f"  {len(docs)} municipalities")
 
 
