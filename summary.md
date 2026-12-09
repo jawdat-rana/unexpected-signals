@@ -1,47 +1,50 @@
-# Post-quantum key exchange on Dutch government websites
+# Post-quantum key exchange on Dutch government websites (per organisation)
 
-102 of 315 reachable domains (32%) offer post-quantum key exchange. 7 domains did not answer on port 443.
+343 of 908 reachable organisation websites (37%) offer post-quantum key exchange. 2 websites did not answer on port 443.
 
 ## By group
 
 | Group | Ready | Reachable | Share |
 |---|---:|---:|---:|
 | Bank | 6 | 6 | 100% |
+| Central government | 68 | 82 | 82% |
 | Company | 9 | 10 | 90% |
 | Control | 2 | 2 | 100% |
-| Gemeente | 48 | 194 | 24% |
-| National / other | 28 | 80 | 35% |
-| Provincie | 4 | 12 | 33% |
-| Waterschap | 5 | 11 | 45% |
+| Independent agency (ZBO) | 55 | 93 | 59% |
+| Municipality | 76 | 345 | 22% |
+| National / other | 4 | 4 | 100% |
+| Province | 7 | 12 | 58% |
+| Regional body | 108 | 333 | 32% |
+| Water board | 8 | 21 | 38% |
 
 ## By hosting network (reachable domains)
 
 | Network | Ready | Reachable |
 |---|---:|---:|
-| AMAZON-02 - Amazon.com, Inc., US | 8 | 65 |
-| unknown | 16 | 45 |
-| MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | 21 | 25 |
-| AS-EUROFIBER - Eurofiber Nederland BV, NL | 0 | 19 |
-| PREVIDER-AS - Previder B.V., NL | 0 | 18 |
-| TrueServer-AS - TrueFullstaq B.V., NL | 0 | 16 |
-| COBYTES - Cobytes B.V., NL | 0 | 15 |
-| COMBELL-AS - Combell NV, BE | 13 | 15 |
-| roxit - Visma Roxit B.V., NL | 0 | 10 |
-| RelianceIT - Reliance B.V., NL | 3 | 8 |
-| PROLOCATION - Prolocation B.V., NL | 5 | 8 |
-| CLOUDFLARENET - Cloudflare, Inc., US | 7 | 7 |
-| AKAMAI-ASN1 - Akamai International B.V., NL | 7 | 7 |
-| NL-INTERMAX - Intermax Group B.V., NL | 3 | 5 |
-| GOOGLE-CLOUD-PLATFORM - Google LLC, US | 4 | 4 |
-| TRANSIP-AS - Signet B.V., NL | 0 | 4 |
-| SENECA - Seneca B.V., NL | 0 | 4 |
-| NL-BIT - BIT BV, NL | 0 | 3 |
-| LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL | 0 | 3 |
-| SSO-ICT - SSC-ICT Haaglanden, NL | 0 | 3 |
-| ASBKN - Belastingdienst, NL | 0 | 2 |
-| ODCN-NL-AS - Dienst Uitvoering Onderwijs, NL | 2 | 2 |
-| LOGIUS-AZ-1 - baten-lastendienst Logius, NL | 2 | 2 |
-| ZYLON-AS - Bas Smit trading as Zylon, NL | 0 | 2 |
-| SURFNET-NL - SURF B.V., NL | 0 | 2 |
+| AMAZON-02 - Amazon.com, Inc., US | 14 | 126 |
+| PREVIDER-AS - Previder B.V., NL | 7 | 73 |
+| PROLOCATION - Prolocation B.V., NL | 56 | 62 |
+| COMBELL-AS - Combell NV, BE | 39 | 60 |
+| MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | 42 | 50 |
+| COBYTES - Cobytes B.V., NL | 1 | 48 |
+| CLOUDFLARENET - Cloudflare, Inc., US | 45 | 46 |
+| TrueServer-AS - TrueFullstaq B.V., NL | 0 | 45 |
+| TRANSIP-AS - Signet B.V., NL | 6 | 39 |
+| AS-EUROFIBER - Eurofiber Nederland BV, NL | 0 | 37 |
+| roxit - Visma Roxit B.V., NL | 0 | 35 |
+| AKAMAI-ASN1 - Akamai International B.V., NL | 28 | 28 |
+| NL-BIT - BIT BV, NL | 0 | 25 |
+| RelianceIT - Reliance B.V., NL | 9 | 19 |
+| NL-INTERMAX - Intermax Group B.V., NL | 5 | 18 |
+| GOOGLE-CLOUD-PLATFORM - Google LLC, US | 13 | 14 |
+| CLDIN-NL - Your Hosting B.V., NL | 7 | 13 |
+| HETZNER-AS - Hetzner Online GmbH, DE | 1 | 10 |
+| SENECA - Seneca B.V., NL | 0 | 10 |
+| DUOCAST-AS - Duocast B.V., NL | 7 | 9 |
+| Pictura-net - Vitec Memorix B.V., NL | 9 | 9 |
+| DIGITALOCEAN-ASN - DigitalOcean, LLC, US | 2 | 8 |
+| XL-AS - Signet B.V., NL | 2 | 7 |
+| CJ2-AS - CJ2 Hosting B.V., NL | 3 | 7 |
+| ZYLON-AS - Bas Smit trading as Zylon, NL | 0 | 7 |
 
-Certificate keys seen (all hosts): RSA 511, ECDSA 120. These are all classical; post-quantum certificates are not yet in use on the web.
+Certificate keys seen (all hosts): RSA 1297, ECDSA 507. These are all classical; post-quantum certificates are not yet in use on the web.
