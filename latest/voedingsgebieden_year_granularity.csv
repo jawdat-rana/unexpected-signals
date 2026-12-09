@@ -1,0 +1,861 @@
+voedingsgebied_id;jaar;aanwezige_transportcapaciteit_invoeding;aanwezige_transportcapaciteit_afname;benodigde_transportcapaciteit_invoeding;benodigde_transportcapaciteit_afname;unieke_verzoeken_invoeding;unieke_verzoeken_afname;wachtrij_invoeding;wachtrij_afname;voorspelde_capaciteit_invoeding;voorspelde_capaciteit_afname;info;congestie_url;jaartal_opgelost_invoeding;jaartal_opgelost_afname;start;eind;kwartaal;RNB;provincie
+118065277_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+AMLM;2026;78,49;85,6;24,0400672818014;79,76469791975548;46,0;49,0;55,260999999999996;11,93;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Coteq, Enexis;Overijssel
+AMLU;2026;62,42;65,55;25,690332215275;54,45234109011126;33,0;17,0;34,262;5,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2026,0;;;;Coteq, Enexis;Overijssel
+ARI;2026;98,52;108,78;95,87351425674152;68,98312116617569;57,0;96,0;68,666;49,863;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+Amstelveen;2026;63,0;56,0;16,0;53,0;;33,0;;7,22094;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+Amstelveen;2030;63,0;56,0;16,0;53,0;;33,0;;7,22094;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+Amstelveen Bolwerk 10-1i + 10-2i;2026;;;;;;33,0;;4,92346;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+BBS;2026;21,6;21,6;8,722592405418098;20,603040269497;15,0;34,0;29,932;6,093;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+BD;2026;174,21;187,14;52,63942548862835;143,4785080937642;65,0;224,0;16,431;55,088;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
+BEEK;2026;85,99;86,39;22,7939499958154;33,40743021813064;30,0;44,0;8,727;19,121;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BELF;2026;79,79;86,39;55,2992016736;42,23510156321694;21,0;49,0;7,254;13,971;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2026,0;;;;Enexis;Limburg
+BGMR;2026;82,45;94,07;35,2403661635767;57,19189318100879;55,0;36,0;55,854;19,747;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe
+BL;2026;173,24;173,24;57,546898463008;66,053040309821;35,0;36,0;70,838;21,394;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
+BLER;2026;110,19;122,44;22,592475146343;88,35924334691795;46,0;125,0;11,986;44,34;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2032,0;;;;Enexis;Limburg
+BOEK;2026;182,48;198,69;93,36147223998002;39,74659089385791;39,0;74,0;33,345;78,859;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BORN;2026;140,41;140,81;45,88813707439999;57,81801390578597;29,0;54,0;19,827;73,167;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BOSP;2026;41,0;43,19;15,0094491;23,13018726089667;10,0;17,0;1,864;8,13;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BOZ;2026;175,05;177,96;36,90031230789189;76,09809956892462;46,0;80,0;44,7;62,451;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant, Zeeland
+BT;2026;90,17;101,05;54,0822397413512;79,19458678406986;51,0;138,0;16,826;43,552;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
+BUGG;2026;56,18;57,94;41,1021380733;134,880243649865;40,0;55,0;49,713;75,566;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2034,0;;;;Enexis;Limburg
+BXT;2026;42,25;44,1;17,6340834152481;38,7998449787147;13,0;45,0;9,778;24,463;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
+Bijlmer Noord 10kV totaal;2026;62,0;50,0;0,0;53,0;;36,0;;18,07466;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+Bijlmer Noord 10kV totaal;2030;62,0;50,0;0,0;53,0;;36,0;;18,07466;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+CALF;2026;66,21;79,44;54,907449;33,8076664823246;2,0;10,0;8,9;0,434;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Limburg
+CM00/86;2026;55,0;;94,426;;20,0;55,0;17,289;15,376;;;;;2030,0;2034,0;;;;Stedin;Zeeland
+CM00/86;2030;55,0;;116,562;;20,0;55,0;17,289;15,376;;;;;2030,0;2034,0;;;;Stedin;Zeeland
+CM07;2026;4,1;;7,096;;2,0;65,0;;4,58;;;;;2026,0;;;;;Stedin;Zuid-Holland
+CM08;2026;10,0;;16,2;;27,0;85,0;12,008;4,897;;;;;2026,0;;;;;Stedin;Zuid-Holland
+CM09;2026;;30,4;;30,8;0,0;94,0;0,0;6,729;;;;;;2029,0;;;;Stedin;Utrecht
+CM09;2029;;30,4;;37,4;0,0;94,0;0,0;6,729;;;;;;2029,0;;;;Stedin;Utrecht
+CM10;2026;;45,0;;39,07;13,0;144,0;77,235;8,69;;;;;;2029,0;;;;Stedin;Utrecht
+CM10;2029;;45,0;;49,37;13,0;144,0;77,235;8,69;;;;;;2029,0;;;;Stedin;Utrecht
+CM11;2026;;40,0;;37,315;24,0;164,0;3,391;11,701;;;;;;2029,0;;;;Stedin;Utrecht
+CM11;2029;;40,0;;43,824;24,0;164,0;3,391;11,701;;;;;;2029,0;;;;Stedin;Utrecht
+CM12;2026;;40,0;;43,1;14,0;114,0;3,857;8,97;;;;;;2035,0;;;;Stedin;Noord-Holland, Utrecht
+CM12;2035;;55,0;;73,2;14,0;114,0;3,857;8,97;;;;;;2035,0;;;;Stedin;Noord-Holland, Utrecht
+CM13;2026;;28,0;;23,61;19,0;82,0;1,714;7,078;;;;;;2033,0;;;;Stedin;Utrecht, Zuid-Holland
+CM13;2033;;28,0;;42,059;19,0;82,0;1,714;7,078;;;;;;2033,0;;;;Stedin;Utrecht, Zuid-Holland
+CM14;2026;;40,0;;32,808;12,0;105,0;1,589;14,465;;;;;;2030,0;;;;Stedin;Utrecht
+CM14;2030;;40,0;;44,247;12,0;105,0;1,589;14,465;;;;;;2030,0;;;;Stedin;Utrecht
+CM15;2026;;28,0;;29,173;18,0;114,0;1,082;2,436;;;;;;2029,0;;;;Stedin;Utrecht
+CM15;2029;;28,0;;31,315;18,0;114,0;1,082;2,436;;;;;;2029,0;;;;Stedin;Utrecht
+CM18;2026;;100,0;;102,5;0,0;2,0;0,0;;;;;;;;;;;Stedin;Zeeland
+CM18;2029;;100,0;;102,5;0,0;2,0;0,0;;;;;;;;;;;Stedin;Zeeland
+CM19/30;2026;10,0;10,0;11,7;9,2;0,0;47,0;0,0;0,997;;;;;2028,0;2028,0;;;;Stedin;Zuid-Holland
+CM19/30;2028;10,0;10,0;12,6;10,2;0,0;47,0;0,0;0,997;;;;;2028,0;2028,0;;;;Stedin;Zuid-Holland
+CM20;2026;45,0;;53,712;;11,0;30,0;3,986;1,616;;;;;2028,0;;;;;Stedin;Zuid-Holland
+CM20;2028;45,0;;53,929;;11,0;30,0;3,986;1,616;;;;;2028,0;;;;;Stedin;Zuid-Holland
+CM22;2026;;175,0;;153,1;0,0;253,0;0,0;50,155;;;;;;2031,0;;;;Stedin;Gelderland, Utrecht, Zuid-Holland
+CM22;2031;;175,0;;247,0;0,0;253,0;0,0;50,155;;;;;;2031,0;;;;Stedin;Gelderland, Utrecht, Zuid-Holland
+CM23;2026;45,4;;46,2;;0,0;5,0;0,0;9,607;;;;;2032,0;;;;;Stedin;Zuid-Holland
+CM23;2032;45,4;;46,2;;0,0;5,0;0,0;9,607;;;;;2032,0;;;;;Stedin;Zuid-Holland
+CM24;2026;22,5;;30,043;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+CM24;2027;22,5;;30,043;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+CM26;2026;;100,0;;76,9;0,0;180,0;0,0;30,246;;;;;;2033,0;;;;Stedin;Zuid-Holland
+CM26;2033;;100,0;;110,9;0,0;180,0;0,0;30,246;;;;;;2033,0;;;;Stedin;Zuid-Holland
+CM28;2026;;4,1;;4,836;0,0;61,0;0,0;3,54;;;;;;2027,0;;;;Stedin;Zuid-Holland
+CM28;2027;;4,1;;5,099;0,0;61,0;0,0;3,54;;;;;;2027,0;;;;Stedin;Zuid-Holland
+CM29/45;2026;;36,7;;57,7;4,0;116,0;0,586;4,769;;;;;2029,0;2033,0;;;;Stedin;Zuid-Holland
+CM29/45;2033;;48,8;;85,5;4,0;116,0;0,586;4,769;;;;;2029,0;2033,0;;;;Stedin;Zuid-Holland
+CM29/64;2026;150,0;153,9;186,693;153,4;54,0;259,0;16,203;47,398;;;;;2029,0;2031,0;;;;Stedin;Zuid-Holland
+CM29/64;2031;;153,9;;184,8;54,0;259,0;16,203;47,398;;;;;2029,0;2031,0;;;;Stedin;Zuid-Holland
+CM31;2026;;29,4;;33,5;0,0;108,0;0,0;7,753;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CM31;2029;;29,4;;39,5;0,0;108,0;0,0;7,753;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CM32;2026;10,0;;15,17;;14,0;85,0;6,004;4,897;;;;;2026,0;;;;;Stedin;Zuid-Holland
+CM33;2026;10,0;;15,991;;13,0;0,0;6,004;0,0;;;;;2026,0;;;;;Stedin;Zuid-Holland
+CM34/46;2026;15,8;17,6;20,1;21,2;0,0;70,0;0,0;4,07;;;;;2028,0;2028,0;;;;Stedin;Zeeland
+CM34/46;2028;15,8;17,6;22,5;23,2;0,0;70,0;0,0;4,07;;;;;2028,0;2028,0;;;;Stedin;Zeeland
+CM35/72;2026;18,0;18,8;25,022;15,8;5,0;81,0;1,001;3,208;;;;;2027,0;2032,0;;;;Stedin;Zuid-Holland
+CM35/72;2032;;18,8;;18,0;5,0;81,0;1,001;3,208;;;;;2027,0;2032,0;;;;Stedin;Zuid-Holland
+CM36;2026;;20,4;;18,702;4,0;59,0;10,158;5,794;;;;;;2032,0;;;;Stedin;Utrecht
+CM36;2032;;20,4;;30,492;4,0;59,0;10,158;5,794;;;;;;2032,0;;;;Stedin;Utrecht
+CM37;2026;;42,1;;40,252;18,0;115,0;2,867;9,208;;;;;;2032,0;;;;Stedin;Utrecht
+CM37;2032;;42,1;;55,5;18,0;115,0;2,867;9,208;;;;;;2032,0;;;;Stedin;Utrecht
+CM38;2026;;59,3;;50,532;34,0;190,0;3,459;10,231;;;;;;2031,0;;;;Stedin;Utrecht
+CM38;2031;;59,3;;62,988;34,0;190,0;3,459;10,231;;;;;;2031,0;;;;Stedin;Utrecht
+CM39;2026;200,0;;195,417;;68,0;389,0;13,436;50,549;;;;;2035,0;;;;;Stedin;Utrecht
+CM39;2035;200,0;;196,927;;68,0;389,0;13,436;50,549;;;;;2035,0;;;;;Stedin;Utrecht
+CM40;2026;45,0;;63,044;;10,0;49,0;1,13;1,84;;;;;2034,0;;;;;Stedin;Utrecht
+CM40;2034;;;;;10,0;49,0;1,13;1,84;;;;;2034,0;;;;;Stedin;Utrecht
+CM41;2026;70,0;;89,8;;1,0;2,0;;;;;;;2035,0;;;;;Stedin;Utrecht
+CM41;2035;70,0;;89,8;;1,0;2,0;;;;;;;2035,0;;;;;Stedin;Utrecht
+CM43;2026;100,0;;100,557;;0,0;20,0;0,0;26,288;;;;;;;;;;Stedin;
+CM43;2029;100,0;;101,676;;0,0;20,0;0,0;26,288;;;;;;;;;;Stedin;
+CM44;2026;140,0;;270,167;;5,0;9,0;3,626;0,323;;;;;2031,0;2035,0;;;;Stedin;Zeeland
+CM44;2030;140,0;;289,167;;5,0;9,0;3,626;0,323;;;;;2031,0;2035,0;;;;Stedin;Zeeland
+CM47;2026;;120,0;;115,0;0,0;119,0;0,0;15,682;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM47;2031;;120,0;;147,8;0,0;119,0;0,0;15,682;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM48;2026;;117,0;;124,7;0,0;40,0;0,0;1,058;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM48;2029;;117,0;;165,0;0,0;40,0;0,0;1,058;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM49;2026;;38,0;;36,0;0,0;81,0;0,0;3,192;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM49;2036;;38,0;;48,2;0,0;81,0;0,0;3,192;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM50;2026;;38,0;;30,4;0,0;0,0;0,0;0,0;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM50;2036;;38,0;;41,7;0,0;0,0;0,0;0,0;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM51;2026;;12,4;;8,0;0,0;64,0;0,0;0,815;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM51;2036;;12,4;;14,1;0,0;64,0;0,0;0,815;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM52;2026;;38,0;;36,2;0,0;55,0;0,0;3,193;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM52;2036;;38,0;;50,5;0,0;55,0;0,0;3,193;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM53;2026;;38,0;;27,4;0,0;37,0;0,0;3,761;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM53;2036;;38,0;;36,8;0,0;37,0;0,0;3,761;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM54;2026;;19,0;;14,2;0,0;14,0;0,0;0,234;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM54;2036;;19,0;;18,4;0,0;14,0;0,0;0,234;;;;;;2036,0;;;;Stedin;Zuid-Holland
+CM55;2026;;38,0;;30,9;0,0;93,0;0,0;1,811;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM55;2034;;38,0;;41,0;0,0;93,0;0,0;1,811;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM56;2026;;34,2;;34,7;0,0;169,0;0,0;5,558;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM56;2034;;34,2;;41,5;0,0;169,0;0,0;5,558;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM56/78;2026;2,9;34,2;5,8;34,7;2,0;0,0;;0,0;;;;;2030,0;2034,0;;;;Stedin;Zuid-Holland
+CM56/78;2034;;34,2;;41,5;2,0;0,0;;0,0;;;;;2030,0;2034,0;;;;Stedin;Zuid-Holland
+CM57;2026;;27,0;;37,8;15,0;85,0;1,492;12,792;;;;;;2028,0;;;;Stedin;Utrecht, Zuid-Holland
+CM57;2029;;27,0;;46,4;15,0;85,0;1,492;12,792;;;;;;2028,0;;;;Stedin;Utrecht, Zuid-Holland
+CM58;2026;;27,0;;37,8;7,0;26,0;5,35;1,927;;;;;;2028,0;;;;Stedin;Utrecht
+CM58;2029;;27,0;;46,4;7,0;26,0;5,35;1,927;;;;;;2028,0;;;;Stedin;Utrecht
+CM59;2026;;360,0;;310,8;5,0;111,0;0,591;5,187;;;;;;2034,0;;;;Stedin;Noord-Holland, Utrecht
+CM59;2034;;450,0;;503,4;5,0;111,0;0,591;5,187;;;;;;2034,0;;;;Stedin;Noord-Holland, Utrecht
+CM60;2026;;360,0;;310,8;27,0;193,0;20,423;28,944;;;;;;2034,0;;;;Stedin;Utrecht
+CM60;2034;;450,0;;503,4;27,0;193,0;20,423;28,944;;;;;;2034,0;;;;Stedin;Utrecht
+CM63;2026;;232,2;;236,0;0,0;382,0;0,0;45,058;;;;;;2035,0;;;;Stedin;Zuid-Holland
+CM63;2035;;232,2;;259,1;0,0;382,0;0,0;45,058;;;;;;2035,0;;;;Stedin;Zuid-Holland
+CM66;2026;;26,1;;29,5;0,0;72,0;0,0;2,412;;;;;;2027,0;;;;Stedin;Zuid-Holland
+CM66;2027;;26,1;;30,8;0,0;72,0;0,0;2,412;;;;;;2027,0;;;;Stedin;Zuid-Holland
+CM71;2026;;10,0;;9,1;0,0;5,0;0,0;37,075;;;;;;2028,0;;;;Stedin;Zeeland
+CM71;2028;;10,0;;10,6;0,0;5,0;0,0;37,075;;;;;;2028,0;;;;Stedin;Zeeland
+CM73;2026;;34,0;;26,8;31,0;80,0;3,286;10,349;;;;;2032,0;2032,0;;;;Stedin;Zeeland
+CM73;2033;;34,0;;40,4;31,0;80,0;3,286;10,349;;;;;2032,0;2032,0;;;;Stedin;Zeeland
+CM74;2026;;;;;0,0;59,0;0,0;131,879;;;;;;2030,0;;;;Stedin;Zuid-Holland
+CM74;2030;;182,0;;143,3;0,0;59,0;0,0;131,879;;;;;;2030,0;;;;Stedin;Zuid-Holland
+CM76;2026;;39,0;;45,4;0,0;165,0;0,0;11,732;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM76;2031;;39,0;;46,5;0,0;165,0;0,0;11,732;;;;;;2031,0;;;;Stedin;Zuid-Holland
+CM77;2026;;173,0;;133,4;0,0;30,0;0,0;24,151;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM77;2036;;173,0;;174,1;0,0;30,0;0,0;24,151;;;;;;2034,0;;;;Stedin;Zuid-Holland
+CM79;2026;;;;;1,0;6,0;;155,951;;;;;2031,0;2033,0;;;;Stedin;Zeeland
+CM79;2033;;140,0;;47,3;1,0;6,0;;155,951;;;;;2031,0;2033,0;;;;Stedin;Zeeland
+CM80;2026;;43,8;;36,7;0,0;53,0;0,0;12,525;;;;;;2036,0;;;;Stedin;Zeeland
+CM80;2034;;43,8;;48,4;0,0;53,0;0,0;12,525;;;;;;2036,0;;;;Stedin;Zeeland
+CM84;2026;;;;;0,0;131,0;0,0;16,594;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CM84;2029;;;;;0,0;131,0;0,0;16,594;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CM85;2026;;;;;0,0;152,0;0,0;12,254;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CM85;2029;;;;;0,0;152,0;0,0;12,254;;;;;;2029,0;;;;Stedin;Zuid-Holland
+CU;2026;41,47;41,47;18,1390895330267;26,03682670363434;7,0;22,0;4,69;24,941;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2033,0;;;;Enexis;Noord-Brabant
+CVD;2026;155,58;157,4;99,3288165312;53,76162945916208;14,0;44,0;108,397;22,108;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
+DDV;2026;43,19;43,19;25,8591654431226;19,74325187207099;14,0;30,0;5,419;12,808;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
+DTO;2026;132,41;158,88;117,423383;80,80304132826669;12,0;26,0;53,569;60,477;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Noord-Brabant
+DVTB;2026;69,73;71,98;27,6650468831;48,7818970323642;45,0;58,0;9,047;13,687;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Gelderland, Overijssel
+DVTP;2026;62,44;62,44;16,7169494;42,35219234828485;24,0;20,0;4,304;4,26;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Overijssel
+De Lier;2026;315,0;315,0;240,0;104,0;0,0;0,0;0,0;0,0;;;;;;;;;;Westland;Zuid-Holland
+EHAVM;2026;345,54;350,09;171,2849595624405;122,0430451284114;4,0;8,0;6,215;11,445;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+EHAVO;2026;149,11;149,11;123,10021289;84,69956373986405;1,0;3,0;0,13;0,112;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+EHVN;2026;108,85;111,14;14,4346160930994;105,2200557777516;37,0;175,0;35,691;102,585;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
+EHVO;2026;190,21;210,92;50,4037418607092;143,9507965661896;47,0;158,0;8,008;56,511;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
+EHVW;2026;66,63;76,88;25,9896940758;84,4279336645312;71,0;141,0;47,741;60,95;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;;;;;Enexis;Noord-Brabant
+EHVZ;2026;166,74;178,01;15,869072997905;127,1209035615354;31,0;80,0;6,154;27,442;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2031,0;;;;Enexis;Noord-Brabant
+EMW;2026;43,44;45,26;35,4854081098652;36,14004918153191;17,0;8,0;27,326;5,103;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe, Groningen
+ERD;2026;145,22;154,5;108,9453343158516;145,1151365689676;108,0;189,0;97,439;84,389;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
+ESDH;2026;69,08;69,08;2,8904741909538;47,20586773282591;19,0;47,0;1,772;11,648;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Overijssel
+ESDM;2026;41,79;41,79;4,883118263309;21,14260334814062;21,0;33,0;10,5;16,597;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ESDV;2026;62,44;64,47;15,2652107164064;38,79254792427077;17,0;26,0;2,89;6,184;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ESDW;2026;43,57;43,57;33,0184731347;38,52993423120751;1,0;16,0;0,05;4,453;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
+ETN;2026;173,62;181,32;98,5828531846994;105,0640059671498;108,0;153,0;40,823;54,079;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2026,0;;;;Enexis;Noord-Brabant
+Emmeloord inst. 2+3;2026;44,0;44,0;34,0;38,0;36,0;52,0;9,34;17,91438;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+Emmeloord inst. 2+3;2030;44,0;44,0;34,0;38,0;36,0;52,0;9,34;17,91438;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland
+GENN;2026;86,39;86,39;23,9882453539;34,18791598942195;25,0;23,0;10,922;4,568;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Gelderland, Limburg
+GLTK;2026;113,16;116,98;98,9612162;52,76809757162292;23,0;18,0;29,822;2,392;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
+GNBH;2026;106,9;108,12;46,1069200089;75,99829942843638;37,0;85,0;9,874;16,744;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GNBS;2026;41,02;41,02;10,79011839545;29,92445158998378;5,0;7,0;0,187;0,321;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GNHK;2026;86,39;86,39;9,7918794662;68,15055891022746;24,0;46,0;6,404;59,729;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Drenthe, Groningen
+GNHU;2026;86,4;86,4;24,3467757708;33,93438784781298;14,0;6,0;2,692;3,898;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GO;2026;86,39;86,39;56,5275397708002;44,20241828019267;21,0;36,0;48,431000000000004;4,213;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2026,0;;;;Coteq, Enexis;Gelderland, Overijssel
+GT;2026;127,66;134,88;61,6301879723874;79,67061380470157;86,0;127,0;85,544;58,089;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+HBG;2026;41,02;41,02;30,8961190921;27,17164378146708;16,0;28,0;3,861;8,98;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Gelderland, Overijssel
+HDB;2026;58,11;68,42;39,2173298871199;41,49593960055486;39,0;60,0;27,832;12,666;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Overijssel
+HEER;2026;40,0;44,22;13,13249295008;39,51282371530375;15,0;45,0;3,593;12,704;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+HELD;2026;158,57;172,77;130,0508994278337;34,56617685295885;44,0;92,0;45,368;40,236;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2026,0;;;;Enexis;Limburg
+HGLB;2026;37,94;38,31;43,2139317385004;35,66168215037527;18,0;54,0;25,495;14,676;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
+HGLW;2026;101,65;101,96;63,1764651738378;91,45010535255994;43,0;63,0;4,911;33,12;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
+HGV;2026;97,53;103,75;114,83646570147;107,1302157883234;29,0;46,0;9,023;41,975;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2027,0;;;;Enexis, Rendo;Drenthe, Overijssel
+HMO;2026;156,67;178,08;45,6766593104751;71,17297715059915;53,0;72,0;24,629;29,618;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+HMZ;2026;109,43;122,43;70,50016739579601;112,7418597115772;118,0;178,0;35,8;54,573;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Limburg, Noord-Brabant
+HPS;2026;83,69;91,95;81,155996201487;72,75667825282807;76,0;115,0;78,149;52,814;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2034,0;;;;Enexis;Limburg, Noord-Brabant
+HPT;2026;182,47;189,11;150,0801910681445;76,31212138601164;117,0;155,0;43,535;56,814;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2026,0;;;;Enexis;Noord-Brabant
+HRST;2026;93,09;102,4;65,6208632020034;54,49693744720664;99,0;97,0;74,206;65,574;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
+HTN;2026;166,71;193,4;73,9099808362788;172,6533699729598;107,0;299,0;47,495;77,593;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;;;;;Enexis;Noord-Brabant
+HTW;2026;54,42;54,42;45,70777455532257;56,13892542198259;28,0;84,0;14,989;32,301;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
+HUSK;2026;55,1;66,12;7,0507211623636;42,96578700086835;27,0;53,0;6,023;11,338;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+Hilversum Noorderbegraafplaats 10 kV 1 + 2;2026;40,0;40,0;0,0;31,0;;5,0;;8,76984;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
+Hilversum Noorderbegraafplaats 10 kV 1 + 2;2030;40,0;40,0;0,0;31,0;;5,0;;8,76984;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Utrecht
+ISM;2026;43,19;44,58;40,4554450467074;13,61387535810154;26,0;17,0;52,235;21,082;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Flevoland, Overijssel
+KELP;2026;43,19;43,19;22,7469714212736;16,5076016527998;19,0;33,0;3,851;10,123;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Limburg
+KP;2026;63,93;63,93;28,4070815369;37,28685794161273;36,0;36,0;42,984;13,108;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2034,0;2026,0;;;;Enexis;Gelderland, Overijssel
+KWD;2026;123,48;123,48;81,37586804650466;105,7400647523544;48,0;53,0;23,687;34,849;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Groningen
+KZVZ;2026;41,79;41,79;80,70467130000002;31,28564818155952;14,0;5,0;10,609;0,445;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe
+LIMM;2026;222,0;237,0;51,9211599774328;85,24678401950553;32,0;98,0;17,185;75,933;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+LS;2026;41,02;41,02;31,340382210036;18,28448342958234;8,0;13,0;30,668;2,259;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Overijssel
+LUTT;2026;86,39;88,75;32,86837510562319;67,19887728480205;25,0;79,0;4,12;17,752;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Limburg
+Lemmer 10kV;2026;36,0;36,0;33,0;39,0;25,0;23,0;9,381;8,86402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Friesland, Overijssel
+Lemmer 10kV;2030;36,0;36,0;33,0;39,0;25,0;23,0;9,381;8,86402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2030-01-01;2030-12-31;4;Liander;Friesland, Overijssel
+MAK;2026;56,45;56,45;;;29,0;67,0;7,097;19,851;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe
+MDK;2026;349,91;344,8;156,5672118133357;185,6847626631039;77,0;118,0;99,011;91,057;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+MEE;2026;347,93;345,54;194,9258484316714;164,5197633173834;16,0;19,0;9,121;13,378;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+MLBK;2026;85,99;86,39;7,77221572;50,57621835915069;24,0;26,0;12,664;11,149;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+MP;2026;76,57;81,99;59,9546141983;72,84656988742016;65,0;85,0;42,208;26,381;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe, Overijssel
+MRUM;2026;129,2;129,58;27,9017121366703;63,26255374647553;11,0;22,0;5,938;31,868;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+MSBT;2026;86,41;92,82;59,4573397768;61,14463370359054;59,0;78,0;61,0;23,495;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Limburg
+MSKZ;2026;129,58;129,58;123,431154;63,8180244688;25,0;3,0;138,322;0,513;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Groningen
+MZ;2026;85,99;86,39;109,0952234478382;45,63589415592953;36,0;99,0;108,985;55,391;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2029,0;;;;Enexis;Limburg, Noord-Brabant
+Medemblik Transformator 1;2026;40,0;0,0;14,0;1,0;;4,0;;1,203;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+Medemblik Transformator 1;2030;40,0;0,0;14,0;1,0;;4,0;;1,203;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+NEDW;2026;135,42;136,8;51,322975;46,13630595899215;81,0;81,0;38,522;20,015;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+NVD;2026;86,39;86,39;23,2707821204;37,72995158598825;23,0;39,0;3,003;6,735;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ODZ;2026;82,81;85,08;43,2068384546088;58,98765785048361;37,0;59,0;8,338;11,328;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Coteq, Enexis;Overijssel
+OL;2026;43,19;43,19;37,70780180466301;17,6414832836101;8,0;8,0;52,754;3,024;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2035,0;2026,0;;;;Enexis;Gelderland, Overijssel
+OMD;2026;43,89;46,08;37,2636447514966;32,18979847170436;28,0;44,0;6,196;13,83;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Overijssel
+OS;2026;132,41;150,77;112,9398167062;174,6139057970306;58,0;154,0;53,52;46,647;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+OS 'S-GRAVELAND 10-1i;2026;;;;;;5,0;;4,38548;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland
+OS AALSMEER BLOEMENVEILING 10-1i;2026;36,0;36,0;20,0;51,0;7,0;37,0;5,756;21,94216;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS AALSMEER BLOEMENVEILING 10-1i;2030;36,0;36,0;20,0;51,0;7,0;37,0;5,756;21,94216;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS AALSMEER BLOEMENVEILING 10-2i;2026;36,0;36,0;14,0;32,0;;12,0;;13,09792;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS AALSMEER BLOEMENVEILING 10-2i;2030;36,0;36,0;14,0;32,0;;12,0;;13,09792;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS ALKMAAR 10-1i;2026;40,0;40,0;11,0;40,0;4,0;27,0;0,78;5,66464;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ALKMAAR 10-1i;2030;40,0;40,0;11,0;40,0;4,0;27,0;0,78;5,66464;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS ALMERE 10-1i;2026;104,0;59,0;30,0;67,0;34,0;41,0;7,625;7,78672;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ALMERE 10-1i;2030;104,0;59,0;30,0;67,0;34,0;41,0;7,625;7,78672;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS ALPHEN CENTRUM 10-1i;2026;63,0;47,0;9,0;21,0;;7,0;;5,2727;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS ALPHEN CENTRUM 10-1i;2029;63,0;47,0;9,0;21,0;;7,0;;5,2727;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Zuid-Holland
+OS ALPHEN CENTRUM 10-2i;2026;35,0;23,0;6,0;20,0;;8,0;;3,66306;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS ALPHEN CENTRUM 10-2i;2029;35,0;23,0;6,0;20,0;;8,0;;3,66306;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Zuid-Holland
+OS ALPHEN WEST 10-1i;2026;49,0;42,0;34,0;43,0;10,0;38,0;39,461;69,94402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2027,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS ALPHEN WEST 10-1i;2028;49,0;42,0;34,0;43,0;10,0;38,0;39,461;69,94402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2027,0;2028-01-01;2028-12-31;4;Liander;Zuid-Holland
+OS ANNA PAULOWNA 10-2i;2026;88,0;44,0;44,0;29,0;41,0;32,0;7,918;7,97032;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ANNA PAULOWNA 10-2i;2030;88,0;44,0;44,0;29,0;41,0;32,0;7,918;7,97032;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS APELDOORN 10-1i;2026;86,0;57,0;0,0;47,0;24,0;46,0;5,46;10,1481;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS APELDOORN 10-1i;2030;86,0;57,0;0,0;47,0;24,0;46,0;5,46;10,1481;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS APELDOORN 10-2i;2026;92,0;64,0;6,0;51,0;20,0;62,0;2,589;14,08984;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS APELDOORN 10-2i;2030;92,0;64,0;6,0;51,0;20,0;62,0;2,589;14,08984;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ARNHEM 10-1i;2026;144,0;72,0;17,0;64,0;37,0;80,0;6,917;17,8865;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ARNHEM 10-1i;2030;144,0;72,0;17,0;64,0;37,0;80,0;6,917;17,8865;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS BASISWEG 10-1i;2026;74,0;66,0;5,0;53,0;;43,0;;25,31008;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS BASISWEG 10-1i;2030;74,0;66,0;5,0;53,0;;43,0;;25,31008;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS BASISWEG 10-2i;2026;41,0;33,0;14,0;12,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS BASISWEG 10-2i;2030;41,0;33,0;14,0;12,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS BERGUM CENTRALE 10-1i;2026;45,0;45,0;25,0;27,0;16,0;12,0;7,7;4,50106;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland, Groningen
+OS BERGUM CENTRALE 10-1i;2030;45,0;45,0;25,0;27,0;16,0;12,0;7,7;4,50106;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland, Groningen
+OS BERGUM CENTRALE 10-2i;2026;17,0;17,0;24,0;32,0;27,0;17,0;4,603;3,59216;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2028,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS BERGUM CENTRALE 10-2i;2028;17,0;17,0;24,0;32,0;27,0;17,0;4,603;3,59216;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2028,0;2028-01-01;2028-12-31;4;Liander;Friesland
+OS BERGUM KOUMARWEI 20-1i;2026;88,0;88,0;52,0;8,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS BERGUM KOUMARWEI 20-1i;2030;88,0;88,0;52,0;8,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS BEVERWIJK 50-1i;2026;;;;;7,0;31,0;1,844;18,72808;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS BIJLMER NOORD 20-4i;2026;145,0;88,0;0,0;62,0;;39,0;;55,0376;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS BIJLMER NOORD 20-4i;2030;145,0;88,0;0,0;62,0;;39,0;;55,0376;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS BIJLMER ZUID 10-1i;2026;112,0;100,0;0,0;65,0;;35,0;;18,916;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
+OS BIJLMER ZUID 10-1i;2030;112,0;100,0;0,0;65,0;;35,0;;18,916;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Utrecht
+OS BORCULO 20-3i;2026;171,0;85,0;102,0;27,0;22,0;34,0;43,834;54,77002;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2036,0;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS BORCULO 20-3i;2030;171,0;85,0;102,0;27,0;22,0;34,0;43,834;54,77002;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2036,0;;2030-01-01;2030-12-31;4;Liander;Gelderland, Overijssel
+OS CRAILO 10-1i;2026;36,0;36,0;4,0;17,0;;7,0;;0,6171;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS CRAILO 10-1i;2030;36,0;36,0;4,0;17,0;;7,0;;0,6171;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS CULEMBORG 10-1i;2026;66,0;49,0;45,0;39,0;37,0;65,0;13,329;21,71841;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2036,0;2035,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS CULEMBORG 10-1i;2030;66,0;49,0;45,0;39,0;37,0;65,0;13,329;21,71841;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2036,0;2035,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS CULEMBORG 10-2i;2026;36,0;18,0;18,0;11,0;;8,0;;0,90894;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2035,0;2035,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS CULEMBORG 10-2i;2030;36,0;18,0;18,0;11,0;;8,0;;0,90894;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2035,0;2035,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS CULEMBORG 10-9i;2026;23,0;12,0;10,0;12,0;9,0;20,0;2,553;7,1998;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2035,0;2035,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS CULEMBORG 10-9i;2030;23,0;12,0;10,0;12,0;9,0;20,0;2,553;7,1998;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2035,0;2035,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DALE 10-1i;2026;76,0;57,0;61,0;68,0;41,0;70,0;10,824;9,5123;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DALE 10-1i;2030;76,0;57,0;61,0;68,0;41,0;70,0;10,824;9,5123;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DE VAART 10-1i;2026;116,0;69,0;16,0;41,0;46,0;54,0;20,533;19,7234;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS DE VAART 10-1i;2030;116,0;69,0;16,0;41,0;46,0;54,0;20,533;19,7234;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS DE VAART 10-3i;2026;92,0;57,0;27,0;16,0;6,0;15,0;10,785;33,77518;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS DE VAART 10-3i;2030;92,0;57,0;27,0;16,0;6,0;15,0;10,785;33,77518;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS DE WEEL 20-1i;2026;132,0;88,0;84,0;54,0;60,0;99,0;55,185;80,14132;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2026,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS DEN HELDER DE SCHOOTEN 10-2i;2026;89,0;44,0;28,0;18,0;23,0;25,0;3,606;12,14422;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS DEN HELDER DE SCHOOTEN 10-2i;2030;89,0;44,0;28,0;18,0;23,0;25,0;3,606;12,14422;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS DEN HELDER VOGELWIJK 10-1i;2026;20,0;20,0;4,0;14,0;;12,0;;14,9284;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS DEN HELDER VOGELWIJK 10-1i;2030;20,0;20,0;4,0;14,0;;12,0;;14,9284;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS DODEWAARD 10-1i;2026;96,0;48,0;35,0;38,0;35,0;39,0;15,212;6,973;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2033,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DODEWAARD 10-1i;2030;96,0;48,0;35,0;38,0;35,0;39,0;15,212;6,973;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2028,0;2033,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DODEWAARD 10-3i;2026;96,0;48,0;53,0;10,0;10,0;27,0;34,287;37,15474;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DODEWAARD 10-3i;2030;96,0;48,0;53,0;10,0;10,0;27,0;34,287;37,15474;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DOETINCHEM 150kV TenneT;2026;;;;;107,0;156,0;48,164;57,05016;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2026,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DOETINCHEM 20-6i;2026;88,0;88,0;28,0;31,0;40,0;70,0;19,449;27,45842;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DOETINCHEM 20-6i;2030;88,0;88,0;28,0;31,0;40,0;70,0;19,449;27,45842;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DOETINCHEM 20-7i;2026;88,0;88,0;4,0;66,0;15,0;14,0;14,346;15,134;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DOETINCHEM 20-7i;2030;88,0;88,0;4,0;66,0;15,0;14,0;14,346;15,134;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS DOKKUM 10-1i;2026;22,0;22,0;16,0;13,0;;5,0;;3,06548;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS DOKKUM 10-1i;2030;22,0;22,0;16,0;13,0;;5,0;;3,06548;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS DOKKUM 20kV 20-1i;2026;55,0;55,0;41,0;44,0;15,0;19,0;18,111;35,49238;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2026-01-01;2026-12-31;4;Liander;Friesland, Gelderland
+OS DOKKUM 20kV 20-1i;2030;55,0;55,0;41,0;44,0;15,0;19,0;18,111;35,49238;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2030-01-01;2030-12-31;4;Liander;Friesland, Gelderland
+OS DRACHTEN 10-1i;2026;90,0;45,0;53,0;54,0;12,0;21,0;6,474;9,1844;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2034,0;2034,0;2026-01-01;2026-12-31;4;Liander;Friesland, Groningen
+OS DRACHTEN 10-1i;2030;90,0;45,0;53,0;54,0;12,0;21,0;6,474;9,1844;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2034,0;2034,0;2030-01-01;2030-12-31;4;Liander;Friesland, Groningen
+OS DRACHTEN 10-2i;2026;50,0;50,0;24,0;43,0;19,0;14,0;9,074;6,90676;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS DRACHTEN 10-2i;2030;50,0;50,0;24,0;43,0;19,0;14,0;9,074;6,90676;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS DRONTEN 10-1i;2026;117,0;72,0;45,0;57,0;44,0;50,0;9,949;7,39254;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland
+OS DRONTEN 10-1i;2030;117,0;72,0;45,0;57,0;44,0;50,0;9,949;7,39254;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland, Noord-Holland
+OS DRONTEN 20KV 20-2i;2026;;;;;23,0;36,0;6,877;34,15174;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS DRUTEN 10-1i;2026;88,0;44,0;81,0;36,0;39,0;48,0;51,189;8,158;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DRUTEN 10-1i;2027;88,0;44,0;81,0;36,0;39,0;48,0;51,189;8,158;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;;2027-01-01;2027-12-31;4;Liander;Gelderland
+OS DUKENBURG 10-1i;2026;54,0;36,0;9,0;35,0;10,0;23,0;1,479;5,60392;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS DUKENBURG 10-1i;2030;54,0;36,0;9,0;35,0;10,0;23,0;1,479;5,60392;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS EDAM 10-1i;2026;30,0;20,0;8,0;20,0;;11,0;;6,06166;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS EDAM 10-1i;2030;30,0;20,0;8,0;20,0;;11,0;;6,06166;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS EDAM 10-2i;2026;48,0;24,0;11,0;24,0;8,0;22,0;1,133;4,43088;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2026,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS EDE 10-1i;2026;66,0;44,0;12,0;34,0;18,0;27,0;1,71;3,55387;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland
+OS EDE 10-1i;2030;66,0;44,0;12,0;34,0;18,0;27,0;1,71;3,55387;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland, Noord-Holland
+OS EDE 10-2i;2026;91,0;69,0;52,0;73,0;57,0;84,0;16,26;24,0339;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland, Utrecht
+OS EDE 10-2i;2030;91,0;69,0;52,0;73,0;57,0;84,0;16,26;24,0339;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Noord-Holland, Utrecht
+OS EERBEEK 10-1i + 10-2i;2026;104,0;69,0;51,0;70,0;28,0;32,0;23,742;24,79408;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS EERBEEK 10-1i + 10-2i;2030;104,0;69,0;51,0;70,0;28,0;32,0;23,742;24,79408;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS EIBERGEN 10-3i;2026;55,0;55,0;29,0;27,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland, Overijssel
+OS EIBERGEN 10-3i;2030;55,0;55,0;29,0;27,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland, Noord-Holland, Overijssel
+OS ELST 10-1i;2026;104,0;69,0;31,0;45,0;23,0;37,0;5,845;8,12746;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland, Gelderland
+OS ELST 10-1i;2030;104,0;69,0;31,0;45,0;23,0;37,0;5,845;8,12746;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland, Gelderland
+OS ELST 10-2i;2026;80,0;46,0;8,0;34,0;26,0;46,0;2,633;9,0678;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ELST 10-2i;2030;80,0;46,0;8,0;34,0;26,0;46,0;2,633;9,0678;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS EMMELOORD 10-1i;2026;73,0;46,0;32,0;24,0;27,0;15,0;10,522;6,029;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS EMMELOORD 10-1i;2030;73,0;46,0;32,0;24,0;27,0;15,0;10,522;6,029;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS EMMELOORD 20-5i;2026;145,0;88,0;39,0;51,0;26,0;23,0;20,736;26,0781;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS EMMELOORD 20-5i;2030;145,0;88,0;39,0;51,0;26,0;23,0;20,736;26,0781;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS ENKHUIZEN 10-1i;2026;73,0;36,0;19,0;32,0;8,0;17,0;4,271;12,6525;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland
+OS ENKHUIZEN 10-1i;2030;73,0;36,0;19,0;32,0;8,0;17,0;4,271;12,6525;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2030-01-01;2030-12-31;4;Liander;Flevoland, Noord-Holland
+OS ENKHUIZEN 10-2i;2026;73,0;36,0;4,0;23,0;;10,0;;8,0263;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ENKHUIZEN 10-2i;2030;73,0;36,0;4,0;23,0;;10,0;;8,0263;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS FRANKENENG 10-1i;2026;29,0;29,0;6,0;27,0;17,0;52,0;6,7;11,05463;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Utrecht
+OS FRANKENENG 10-1i;2029;29,0;29,0;6,0;27,0;17,0;52,0;6,7;11,05463;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Gelderland, Utrecht
+OS FREDERIKSPLEIN 10-1i;2026;77,0;57,0;0,0;42,0;;13,0;;1,50566;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS FREDERIKSPLEIN 10-1i;2030;77,0;57,0;0,0;42,0;;13,0;;1,50566;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS GORREDIJK 20-2i;2026;182,0;91,0;20,0;19,0;7,0;7,0;2,129;4,14122;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;2027,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS GORREDIJK 20-2i;2030;182,0;91,0;20,0;19,0;7,0;7,0;2,129;4,14122;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;2027,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS HAARLEM WEST 6-1i;2026;;;;;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HAARLEMMERMEER 10-1i;2026;53,0;47,0;23,0;55,0;;21,0;;5,66294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HAARLEMMERMEER 10-1i;2030;53,0;47,0;23,0;55,0;;21,0;;5,66294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HAARLEMMERMEER 20-2i;2026;88,0;88,0;0,0;139,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HARDERWIJK 10-1i;2026;72,0;48,0;22,0;47,0;37,0;63,0;9,25;13,52418;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Gelderland
+OS HARDERWIJK 10-1i;2030;72,0;48,0;22,0;47,0;37,0;63,0;9,25;13,52418;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland, Gelderland
+OS HARDERWIJK 10-2i;2026;97,0;73,0;37,0;67,0;38,0;52,0;8,324;6,31359;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS HARDERWIJK 10-2i;2030;97,0;73,0;37,0;67,0;38,0;52,0;8,324;6,31359;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS HARSELAAR 10-1i;2026;70,0;70,0;32,0;44,0;42,0;50,0;9,293;5,86806;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS HARSELAAR 10-1i;2030;70,0;70,0;32,0;44,0;42,0;50,0;9,293;5,86806;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS HARSELAAR 20-3i;2026;94,0;94,0;64,0;76,0;49,0;77,0;64,22;70,93871;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Utrecht
+OS HARSELAAR 20-3i;2029;94,0;94,0;64,0;76,0;49,0;77,0;64,22;70,93871;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2029-01-01;2029-12-31;4;Liander;Gelderland, Utrecht
+OS HATTEM 10-1i;2026;89,0;60,0;38,0;45,0;40,0;41,0;12,42;34,3895;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS HATTEM 10-1i;2028;89,0;60,0;38,0;45,0;40,0;41,0;12,42;34,3895;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2028-01-01;2028-12-31;4;Liander;Gelderland, Overijssel
+OS HEERENVEEN 10-1i;2026;83,0;55,0;32,0;34,0;9,0;15,0;17,004;10,53532;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS HEERENVEEN 10-1i;2030;83,0;55,0;32,0;34,0;9,0;15,0;17,004;10,53532;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS HEERHUGOWAARD 10-1i + 10-2i;2026;;;;;11,0;29,0;3,09;5,38926;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HEILOO 10-1i;2026;;;;;8,0;16,0;1,549;2,5603;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HEILOO 10-2i;2026;;;;;;12,0;;1,17134;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HERBAYUM 10-1i;2026;55,0;39,0;40,0;32,0;20,0;20,0;12,445;8,35402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS HERBAYUM 10-1i;2030;55,0;39,0;40,0;32,0;20,0;20,0;12,445;8,35402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS HERBAYUM 10-2i;2026;57,0;23,0;16,0;27,0;6,0;;3,091;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS HERBAYUM 10-2i;2030;57,0;23,0;16,0;27,0;6,0;;3,091;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS HERBAYUM 20KV 20-1i;2026;65,0;65,0;40,0;21,0;10,0;12,0;23,875;5,57748;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS HERBAYUM 20KV 20-1i;2029;65,0;65,0;40,0;21,0;10,0;12,0;23,875;5,57748;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;;2029-01-01;2029-12-31;4;Liander;Friesland
+OS HERBAYUM 20KV 20-2i;2026;139,0;65,0;61,0;43,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS HERBAYUM 20KV 20-2i;2030;139,0;65,0;61,0;43,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS HILLEGOM 10-1i;2026;23,0;23,0;12,0;22,0;;21,0;;5,03144;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS HILLEGOM 10-1i;2030;23,0;23,0;12,0;22,0;;21,0;;5,03144;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS HILVERSUM JONKERWEG 10-1i;2026;36,0;36,0;2,0;30,0;;26,0;;4,05138;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HILVERSUM JONKERWEG 10-1i;2030;36,0;36,0;2,0;30,0;;26,0;;4,05138;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HILVERSUM RAAFSTRAAT 10-1i;2026;36,0;36,0;4,0;28,0;;21,0;;4,4461;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
+OS HILVERSUM RAAFSTRAAT 10-1i;2030;36,0;36,0;4,0;28,0;;21,0;;4,4461;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Utrecht
+OS HOOFDDORP 10-1i;2026;34,0;22,0;18,0;23,0;11,0;48,0;12,162;28,78078;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2038,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOOFDDORP 10-1i;2030;34,0;22,0;18,0;23,0;11,0;48,0;12,162;28,78078;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2038,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HOOFDDORP 10-2i;2026;32,0;19,0;8,0;27,0;12,0;54,0;20,297;28,07524;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2038,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOOFDDORP 10-2i;2030;32,0;19,0;8,0;27,0;12,0;54,0;20,297;28,07524;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2038,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HOOGTE KADIJK 10-1i;2026;52,0;52,0;0,0;41,0;;11,0;;2,65532;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOOGTE KADIJK 10-1i;2030;52,0;52,0;0,0;41,0;;11,0;;2,65532;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HOOGTE KADIJK 10-2i;2026;28,0;22,0;0,0;20,0;;7,0;;2,8664;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOOGTE KADIJK 10-2i;2030;28,0;22,0;0,0;20,0;;7,0;;2,8664;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HOORN GELDELOZEWEG 50-1i;2026;;;;;8,0;33,0;3,514;8,76408;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOORN HOLENWEG 10-1i;2026;36,0;20,0;16,0;24,0;5,0;29,0;2,508;7,36092;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOORN HOLENWEG 10-1i;2030;36,0;20,0;16,0;24,0;5,0;29,0;2,508;7,36092;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HOORN HOLENWEG 10-2i;2026;40,0;20,0;6,0;12,0;;6,0;;3,51754;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS HOORN HOLENWEG 10-2i;2030;40,0;20,0;6,0;12,0;;6,0;;3,51754;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS HUIZEN 10-1i;2026;36,0;36,0;13,0;30,0;;23,0;;3,02724;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
+OS HUIZEN 10-1i;2030;36,0;36,0;13,0;30,0;;23,0;;3,02724;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Utrecht
+OS IJBURG 20-2i;2026;110,0;88,0;8,0;25,0;;9,0;;3,555;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS IJBURG 20-2i;2030;110,0;88,0;8,0;25,0;;9,0;;3,555;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS IJMUIDEN 50-1i;2026;;;;;11,0;35,0;2,174;18,19392;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS IJPOLDER 10-4i;2026;56,0;32,0;28,0;51,0;;18,0;;20,41634;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS IJPOLDER 10-4i;2027;56,0;32,0;28,0;51,0;;18,0;;20,41634;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS KARPERWEG 10-3i;2026;60,0;40,0;0,0;25,0;;9,0;;0,8943;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS KARPERWEG 10-3i;2030;60,0;40,0;0,0;25,0;;9,0;;0,8943;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS KARPERWEG 10-4i;2026;60,0;40,0;0,0;25,0;;13,0;;2,39342;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS KARPERWEG 10-4i;2030;60,0;40,0;0,0;25,0;;13,0;;2,39342;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS KATTENBERG (D 219) 10-1i;2026;51,0;33,0;0,0;28,0;26,0;41,0;3,287;5,81267;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Friesland, Gelderland
+OS KATTENBERG (D 219) 10-1i;2029;51,0;33,0;0,0;28,0;26,0;41,0;3,287;5,81267;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Friesland, Gelderland
+OS KATWIJK 10-2i;2026;22,0;22,0;1,0;19,0;;8,0;;6,90008;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS KATWIJK 10-2i;2030;22,0;22,0;1,0;19,0;;8,0;;6,90008;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS KATWIJK 10-3i;2026;22,0;22,0;4,0;19,0;;7,0;;1,29132;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS KATWIJK 10-3i;2030;22,0;22,0;4,0;19,0;;7,0;;1,29132;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS KROMMENIE 50-1i;2026;;;;;4,0;29,0;0,34;6,96406;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS LEEUWARDEN 10-1i;2026;79,0;53,0;61,0;43,0;31,0;17,0;8,583;6,25138;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS LEEUWARDEN 10-1i;2027;79,0;53,0;61,0;43,0;31,0;17,0;8,583;6,25138;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;;2027-01-01;2027-12-31;4;Liander;Friesland
+OS LEEUWARDEN 10-4i;2026;92,0;57,0;17,0;51,0;13,0;32,0;5,768;13,11572;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS LEEUWARDEN 10-4i;2030;92,0;57,0;17,0;51,0;13,0;32,0;5,768;13,11572;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS LEIDEN NOORD 10-1i;2026;70,0;70,0;0,0;61,0;;39,0;;14,6623;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Friesland, Zuid-Holland
+OS LEIDEN NOORD 10-1i;2030;70,0;70,0;0,0;61,0;;39,0;;14,6623;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2030-01-01;2030-12-31;4;Liander;Friesland, Zuid-Holland
+OS LEIDEN ZUID WEST 10-1i;2026;40,0;40,0;9,0;39,0;;18,0;;10,56192;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LEIDEN ZUID WEST 10-1i;2030;40,0;40,0;9,0;39,0;;18,0;;10,56192;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LEIDERDORP 10-1i;2026;28,0;22,0;6,0;24,0;;13,0;;2,49294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LEIDERDORP 10-1i;2030;28,0;22,0;6,0;24,0;;13,0;;2,49294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LEIMUIDEN 10-2i;2026;60,0;35,0;21,0;26,0;4,0;17,0;3,515;3,93372;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland, Zuid-Holland
+OS LEIMUIDEN 10-2i;2030;60,0;35,0;21,0;26,0;4,0;17,0;3,515;3,93372;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland, Noord-Holland, Zuid-Holland
+OS LELYSTAD 10-1i;2026;66,0;38,0;12,0;18,0;19,0;34,0;14,481;11,30318;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS LELYSTAD 10-1i;2030;66,0;38,0;12,0;18,0;19,0;34,0;14,481;11,30318;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS LEMMER 20-4i;2026;145,0;88,0;64,0;62,0;18,0;14,0;12,998;8,25702;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Friesland
+OS LEMMER 20-4i;2030;145,0;88,0;64,0;62,0;18,0;14,0;12,998;8,25702;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2030-01-01;2030-12-31;4;Liander;Flevoland, Friesland
+OS LISSE 10-1i;2026;44,0;44,0;10,0;20,0;;11,0;;2,863;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LISSE 10-1i;2030;44,0;44,0;10,0;20,0;;11,0;;2,863;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS LISSE 10-2i;2026;22,0;22,0;4,0;7,0;;4,0;;1,85538;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS LISSE 10-2i;2030;22,0;22,0;4,0;7,0;;4,0;;1,85538;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS LOCHEM 10-1i;2026;91,0;46,0;50,0;33,0;18,0;25,0;10,022;19,39834;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS LOCHEM 10-1i;2028;91,0;46,0;50,0;33,0;18,0;25,0;10,022;19,39834;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2028-01-01;2028-12-31;4;Liander;Gelderland
+OS LUTTELGEEST 20-1i;2026;182,0;91,0;79,0;86,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS LUTTELGEEST 20-1i;2030;182,0;91,0;79,0;86,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS MARNEZIJL 10-2i;2026;39,0;18,0;21,0;6,0;8,0;8,0;1,225;0,616;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS MARNEZIJL 10-2i;2030;39,0;18,0;21,0;6,0;8,0;8,0;1,225;0,616;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS MARNEZIJL 20-3i;2026;110,0;62,0;31,0;34,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS MARNEZIJL 20-3i;2030;110,0;62,0;31,0;34,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS MARNIXSTRAAT 10-1i;2026;74,0;66,0;0,0;43,0;;9,0;;0,21696;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS MARNIXSTRAAT 10-1i;2030;74,0;66,0;0,0;43,0;;9,0;;0,21696;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS MARNIXSTRAAT 10-2i;2026;28,0;22,0;0,0;19,0;;4,0;;0,19946;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS MARNIXSTRAAT 10-2i;2030;28,0;22,0;0,0;19,0;;4,0;;0,19946;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS MEDEMBLIK 10-1i;2026;20,0;20,0;2,0;5,0;;7,0;;2,05572;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS MEDEMBLIK 10-1i;2030;20,0;20,0;2,0;5,0;;7,0;;2,05572;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS MEDEMBLIK 10-2i;2026;20,0;20,0;18,0;16,0;10,0;20,0;4,674;5,5634;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland
+OS MEDEMBLIK 10-2i;2027;20,0;20,0;18,0;16,0;10,0;20,0;4,674;5,5634;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2027-01-01;2027-12-31;4;Liander;Gelderland, Noord-Holland
+OS MIDDENMEER 20-2i;2026;176,0;88,0;106,0;15,0;31,0;32,0;17,566;15,90518;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS MIDDENMEER 20-2i;2030;176,0;88,0;106,0;15,0;31,0;32,0;17,566;15,90518;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS MIDDENMEER 20-5i;2026;;;;;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS NAARDEN 50-1i;2026;;;;;;24,0;;4,19328;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS NIEUW VENNEP 10-1i;2026;36,0;36,0;32,0;45,0;;30,0;;8,8487;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS NIEUW VENNEP 10-1i;2030;36,0;36,0;32,0;45,0;;30,0;;8,8487;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Zuid-Holland
+OS NIEUWE MEER 10-1i;2026;45,0;36,0;0,0;37,0;;11,0;;7,45242;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS NIEUWE MEER 10-1i;2027;45,0;36,0;0,0;37,0;;11,0;;7,45242;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS NIEUWKOOP 10-1i;2026;61,0;48,0;18,0;21,0;;11,0;;5,93932;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS NIEUWKOOP 10-1i;2030;61,0;48,0;18,0;21,0;;11,0;;5,93932;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS NIJKERK 10-1i;2026;65,0;33,0;10,0;27,0;22,0;36,0;4,657;5,64126;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS NIJKERK 10-1i;2030;65,0;33,0;10,0;27,0;22,0;36,0;4,657;5,64126;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS NIJKERK 10-2i;2026;65,0;33,0;27,0;27,0;21,0;21,0;3,033;2,1415;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Utrecht
+OS NIJKERK 10-2i;2030;65,0;33,0;27,0;27,0;21,0;21,0;3,033;2,1415;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Utrecht
+OS NOORD PAPAVERWEG 10-1i;2026;100,0;68,0;0,0;72,0;;108,0;;33,72404;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS NOORD PAPAVERWEG 10-1i;2027;100,0;68,0;0,0;72,0;;108,0;;33,72404;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS NOORDWIJK 10-1i;2026;22,0;22,0;8,0;20,0;;16,0;;2,18948;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Zuid-Holland
+OS NOORDWIJK 10-1i;2030;22,0;22,0;8,0;20,0;;16,0;;2,18948;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Zuid-Holland
+OS NUNSPEET 10-1i;2026;32,0;32,0;6,0;26,0;5,0;18,0;2,878;5,3275;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Gelderland
+OS NUNSPEET 10-1i;2029;32,0;32,0;6,0;26,0;5,0;18,0;2,878;5,3275;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Flevoland, Gelderland
+OS NUNSPEET 10-2i;2026;29,0;29,0;19,0;33,0;18,0;25,0;14,756;14,7014;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS NUNSPEET 10-2i;2029;29,0;29,0;19,0;33,0;18,0;25,0;14,756;14,7014;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2029-01-01;2029-12-31;4;Liander;Gelderland, Overijssel
+OS OOSTERBEEK 10-1i;2026;55,0;34,0;5,0;18,0;12,0;13,0;2,943;6,3012;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS OOSTERBEEK 10-1i;2030;55,0;34,0;5,0;18,0;12,0;13,0;2,943;6,3012;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS OOSTERHOUT 20-1i;2026;176,0;88,0;54,0;47,0;37,0;46,0;103,636;87,70048;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS OOSTERHOUT 20-2i;2026;176,0;88,0;81,0;23,0;24,0;22,0;114,397;128,21442;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS OOSTERHOUT 20-2i;2030;176,0;88,0;81,0;23,0;24,0;22,0;114,397;128,21442;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS OOSTERWOLDE 10-1i;2026;36,0;36,0;37,0;27,0;18,0;10,0;4,05;3,37358;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;;2026-01-01;2026-12-31;4;Liander;Drenthe, Friesland, Groningen
+OS OOSTERWOLDE 10-1i;2030;36,0;36,0;37,0;27,0;18,0;10,0;4,05;3,37358;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;;2030-01-01;2030-12-31;4;Liander;Drenthe, Friesland, Groningen
+OS OTERLEEK 10-2i;2026;42,0;23,0;20,0;24,0;12,0;17,0;5,542;5,29496;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OTERLEEK 10-2i;2030;42,0;23,0;20,0;24,0;12,0;17,0;5,542;5,29496;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS OTERLEEK 10-4i;2026;41,0;23,0;21,0;23,0;19,0;29,0;8,47;7,65374;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OTERLEEK 10-4i;2030;41,0;23,0;21,0;23,0;19,0;29,0;8,47;7,65374;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS OUDEHASKE 10-1i;2026;73,0;44,0;38,0;24,0;12,0;11,0;31,971;25,02458;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS OUDEHASKE 10-1i;2027;73,0;44,0;38,0;24,0;12,0;11,0;31,971;25,02458;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2027-01-01;2027-12-31;4;Liander;Friesland
+OS OUDEHASKE 10-2i;2026;73,0;37,0;12,0;18,0;5,0;;12,429;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS OUDEHASKE 10-2i;2027;73,0;37,0;12,0;18,0;5,0;;12,429;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2027-01-01;2027-12-31;4;Liander;Friesland
+OS OUDEHASKE 20-4i;2026;145,0;91,0;20,0;71,0;8,0;12,0;5,23;12,24486;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS OUDEHASKE 20-5i;2026;145,0;91,0;20,0;51,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS OUDEHASKE 20-5i;2030;145,0;91,0;20,0;51,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS OUDORP 10-1i;2026;36,0;36,0;26,0;40,0;20,0;78,0;12,102;30,01156;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OUDORP 10-1i;2030;36,0;36,0;26,0;40,0;20,0;78,0;12,102;30,01156;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS OUDORP 10-2i;2026;19,0;19,0;6,0;17,0;9,0;17,0;0,828;2,9946;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OUDORP 10-2i;2030;19,0;19,0;6,0;17,0;9,0;17,0;0,828;2,9946;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS OVERVEEN 10-1i;2026;41,0;41,0;5,0;31,0;;13,0;;1,29866;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OVERVEEN 10-1i;2030;41,0;41,0;5,0;31,0;;13,0;;1,29866;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS OVERVEEN 10-2i;2026;29,0;29,0;6,0;33,0;;14,0;;2,09114;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS OVERVEEN 10-2i;2028;29,0;29,0;6,0;33,0;;14,0;;2,09114;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2028-01-01;2028-12-31;4;Liander;Noord-Holland
+OS PAMPUS 10-1i;2026;107,0;72,0;45,0;62,0;34,0;62,0;7,137;17,36066;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS PAMPUS 10-1i;2030;107,0;72,0;45,0;62,0;34,0;62,0;7,137;17,36066;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS PLATVOET 10-1i;2026;;;;;6,0;5,0;1,112;2,4567;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS PRESIKHAAF 10-1i;2026;51,0;44,0;1,0;25,0;23,0;33,0;4,721;3,32198;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS PRESIKHAAF 10-1i;2030;51,0;44,0;1,0;25,0;23,0;33,0;4,721;3,32198;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS PRESIKHAAF 10-2i;2026;36,0;29,0;12,0;24,0;25,0;36,0;5,879;7,55978;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS PRESIKHAAF 10-2i;2030;36,0;29,0;12,0;24,0;25,0;36,0;5,879;7,55978;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS PURMEREND KWADIJKERKOOGWEG 50-1i;2026;;;;;9,0;38,0;2,663;5,45888;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2026,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS PURMEREND SCHAEPMANSTRAAT 50-1i;2026;;;;;7,0;38,0;3,227;9,63802;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS RAUWERD 10-1i;2026;28,0;17,0;12,0;12,0;11,0;6,0;3,487;0,9706;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS RAUWERD 10-1i;2030;28,0;17,0;12,0;12,0;11,0;6,0;3,487;0,9706;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS RENKUM 10-1i;2026;55,0;55,0;12,0;43,0;30,0;30,0;27,982;13,752;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS RENKUM 10-1i;2030;55,0;55,0;12,0;43,0;30,0;30,0;27,982;13,752;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS RHIJNSPOOR 10-1i;2026;84,0;63,0;0,0;62,0;;24,0;;4,30064;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS RHIJNSPOOR 10-1i;2030;84,0;63,0;0,0;62,0;;24,0;;4,30064;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS RIJKSUNIVERSITEIT LEIDEN 10-1i;2026;65,0;22,0;0,0;23,0;;6,0;;11,60104;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS RIJKSUNIVERSITEIT LEIDEN 10-1i;2030;65,0;22,0;0,0;23,0;;6,0;;11,60104;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS RIJKSUNIVERSITEIT LEIDEN 10-2i;2026;88,0;44,0;0,0;47,0;;10,0;;5,08666;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS RIJKSUNIVERSITEIT LEIDEN 10-2i;2030;88,0;44,0;0,0;47,0;;10,0;;5,08666;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS RIJNSBURG 10-1i;2026;55,0;44,0;12,0;30,0;;11,0;;5,8268;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS RIJNSBURG 10-1i;2030;55,0;44,0;12,0;30,0;;11,0;;5,8268;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS ROZENBURG 10-1i;2026;40,0;40,0;14,0;26,0;;13,0;;6,85782;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ROZENBURG 10-1i;2030;40,0;40,0;14,0;26,0;;13,0;;6,85782;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS ROZENBURG 10-2i;2026;40,0;40,0;0,0;45,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ROZENBURG 10-2i;2030;40,0;40,0;0,0;45,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2027,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS RUIGOORD 10-1i;2026;72,0;41,0;33,0;35,0;;15,0;;19,9391;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS RUIGOORD 10-1i;2030;72,0;41,0;33,0;35,0;;15,0;;19,9391;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS SASSENHEIM 10-1i;2026;58,0;29,0;4,0;10,0;;12,0;;12,08574;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS SASSENHEIM 10-1i;2030;58,0;29,0;4,0;10,0;;12,0;;12,08574;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS SASSENHEIM 10-2i;2026;42,0;42,0;17,0;33,0;;19,0;;5,06654;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS SASSENHEIM 10-2i;2030;42,0;42,0;17,0;33,0;;19,0;;5,06654;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS SCHAGEN 10-1i;2026;;;;;9,0;30,0;1,751;5,3149;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHAGEN 10-2i;2026;;;;;14,0;12,0;4,176;3,6552;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHAGEN 10-4i;2026;18,0;18,0;19,0;5,0;;6,0;;3,78642;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHAGEN 10-4i;2030;18,0;18,0;19,0;5,0;;6,0;;3,78642;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS SCHALKWIJK 10-1i;2026;34,0;34,0;6,0;42,0;;16,0;;2,77394;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHALKWIJK 10-1i;2030;34,0;34,0;6,0;42,0;;16,0;;2,77394;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS SCHENKENSCHANS 10-1i;2026;66,0;33,0;27,0;28,0;19,0;24,0;11,727;14,91088;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS SCHENKENSCHANS 10-1i;2030;66,0;33,0;27,0;28,0;19,0;24,0;11,727;14,91088;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS SCHENKENSCHANS 10-2i;2026;58,0;29,0;12,0;25,0;12,0;6,0;2,27;0,40774;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS SCHENKENSCHANS 10-2i;2030;58,0;29,0;12,0;25,0;12,0;6,0;2,27;0,40774;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS SCHENKENSCHANS 10-9i;2026;40,0;40,0;3,0;9,0;9,0;11,0;1,491;1,71046;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Friesland
+OS SCHENKENSCHANS 10-9i;2030;40,0;40,0;3,0;9,0;9,0;11,0;1,491;1,71046;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Friesland
+OS SCHIPHOL CENTRUM 50-1i;2026;;;;;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHIPLUIDENLAAN 10-1i;2026;60,0;60,0;0,0;55,0;;22,0;;6,10514;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SCHIPLUIDENLAAN 10-1i;2030;60,0;60,0;0,0;55,0;;22,0;;6,10514;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS SEXTANTWEG 10-1i;2026;;;;;;9,0;;20,41714;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS SINT ANNAMOLEN 10-1i;2026;44,0;32,0;0,0;29,0;6,0;11,0;0,745;3,17466;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS SINT ANNAMOLEN 10-1i;2030;44,0;32,0;0,0;29,0;6,0;11,0;0,745;3,17466;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS SLOTERMEER 10-1i;2026;50,0;50,0;0,0;62,0;;16,0;;1,71308;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland
+OS SLOTERMEER 10-1i;2030;50,0;50,0;0,0;62,0;;16,0;;1,71308;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Flevoland, Noord-Holland
+OS SNEEK 10-1i;2026;57,0;57,0;37,0;44,0;20,0;23,0;5,275;10,02648;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2026-01-01;2026-12-31;4;Liander;Friesland
+OS SNEEK 10-1i;2030;57,0;57,0;37,0;44,0;20,0;23,0;5,275;10,02648;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2030-01-01;2030-12-31;4;Liander;Friesland
+OS TEERSDIJK 10-1i;2026;69,0;55,0;41,0;49,0;47,0;68,0;10,189;44,03952;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS TEERSDIJK 10-1i;2030;69,0;55,0;41,0;49,0;47,0;68,0;10,189;44,03952;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2030,0;2029,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS TEERSDIJK 10-2i;2026;65,0;65,0;65,0;50,0;26,0;57,0;5,613;25,51322;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2030,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Limburg
+OS TEERSDIJK 10-2i;2030;65,0;65,0;65,0;50,0;26,0;57,0;5,613;25,51322;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2030,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Limburg
+OS TEXEL 10-1i;2026;20,0;20,0;9,0;18,0;18,0;28,0;1,663;14,6514;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS TEXEL 10-1i;2028;20,0;20,0;9,0;18,0;18,0;28,0;1,663;14,6514;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2028-01-01;2028-12-31;4;Liander;Noord-Holland
+OS TIEL 10-1i;2026;77,0;37,0;41,0;41,0;44,0;53,0;21,264;18,61346;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS TIEL 10-1i;2029;77,0;37,0;41,0;41,0;44,0;53,0;21,264;18,61346;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2029-01-01;2029-12-31;4;Liander;Gelderland
+OS TIEL 10-2i;2026;83,0;37,0;29,0;31,0;36,0;53,0;23,432;36,03704;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS TIEL 10-2i;2030;83,0;37,0;29,0;31,0;36,0;53,0;23,432;36,03704;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS TIEL 20-4i;2026;181,0;90,0;27,0;7,0;8,0;8,0;48,242;17,52282;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS TIEL 20-4i;2030;181,0;90,0;27,0;7,0;8,0;8,0;48,242;17,52282;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS UILENBURG 50-1i;2026;;;;;;8,0;;3,62902;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS UITGEEST 50-1i;2026;;;;;8,0;33,0;0,502;6,50102;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2034,0;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS UITHOORN 50-1i;2026;;;;;;17,0;;6,94302;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ULFT 10-1i;2026;69,0;69,0;35,0;37,0;25,0;30,0;17,203;6,0764;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ULFT 10-1i;2028;69,0;69,0;35,0;37,0;25,0;30,0;17,203;6,0764;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2028-01-01;2028-12-31;4;Liander;Gelderland
+OS ULFT 20-3i;2026;46,0;46,0;68,0;13,0;15,0;23,0;123,378;75,87502;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2034,0;2034,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ULFT 20-3i;2028;46,0;46,0;68,0;13,0;15,0;23,0;123,378;75,87502;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2034,0;2034,0;2028-01-01;2028-12-31;4;Liander;Gelderland
+OS ULKESLUIS 10-1i;2026;40,0;20,0;25,0;14,0;18,0;28,0;4,76;6,06074;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ULKESLUIS 10-1i;2030;40,0;20,0;25,0;14,0;18,0;28,0;4,76;6,06074;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS VAASSEN 10-1i;2026;63,0;42,0;28,0;34,0;26,0;28,0;3,293;6,0611;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS VAASSEN 10-1i;2030;63,0;42,0;28,0;34,0;26,0;28,0;3,293;6,0611;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland, Overijssel
+OS VELSEN 10-1i;2026;56,0;36,0;23,0;24,0;13,0;41,0;5,65;32,26192;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS VELSEN 10-1i;2030;56,0;36,0;23,0;24,0;13,0;41,0;5,65;32,26192;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS VENSERWEG 10-11i;2026;53,0;53,0;0,0;44,0;;14,0;;30,91658;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
+OS VENSERWEG 10-11i;2030;53,0;53,0;0,0;44,0;;14,0;;30,91658;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland, Utrecht
+OS VENSERWEG 10-12i;2026;53,0;53,0;5,0;31,0;;26,0;;5,96686;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS VENSERWEG 10-12i;2030;53,0;53,0;5,0;31,0;;26,0;;5,96686;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS VIJFHUIZEN 20-3i;2026;132,0;88,0;84,0;100,0;;54,0;;8,9709;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS VIJFHUIZEN 20-3i;2030;132,0;88,0;84,0;100,0;;54,0;;8,9709;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS VLIEGENBOS 10-1i;2026;40,0;40,0;0,0;36,0;;29,0;;8,73682;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS VLIEGENBOS 10-1i;2027;40,0;40,0;0,0;36,0;;29,0;;8,73682;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS WAARDERPOLDER 10-1i;2026;57,0;57,0;0,0;54,0;;24,0;;4,6751;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WAARDERPOLDER 10-1i;2030;57,0;57,0;0,0;54,0;;24,0;;4,6751;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS WAARDERPOLDER 10-2i;2026;92,0;57,0;7,0;39,0;;56,0;;22,39428;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WAARDERPOLDER 10-2i;2030;92,0;57,0;7,0;39,0;;56,0;;22,39428;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS WAGENINGEN 10-1i;2026;32,0;32,0;19,0;28,0;13,0;37,0;4,267;7,93866;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS WAGENINGEN 10-1i;2030;32,0;32,0;19,0;28,0;13,0;37,0;4,267;7,93866;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2036,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS WARMENHUIZEN 10-1i;2026;36,0;36,0;47,0;32,0;31,0;26,0;9,792;15,93326;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland
+OS WARMENHUIZEN 10-1i;2030;36,0;36,0;47,0;32,0;31,0;26,0;9,792;15,93326;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2032,0;2032,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Noord-Holland
+OS WASSENAAR 10-1i;2026;49,0;44,0;4,0;22,0;;9,0;;2,76694;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS WASSENAAR 10-1i;2030;49,0;44,0;4,0;22,0;;9,0;;2,76694;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS WATERGRAAFSMEER 10-2i;2026;73,0;58,0;0,0;43,0;;24,0;;11,10476;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WATERGRAAFSMEER 10-2i;2030;73,0;58,0;0,0;43,0;;24,0;;11,10476;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS WEESP 10-1i;2026;;;;;;15,0;;1,67072;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WEESP 10-2i;2026;;;;;;8,0;;4,70884;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Noord-Holland
+OS WEESP 10-9i;2026;20,0;0,0;5,0;10,0;;5,0;;1,30616;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WEESP 10-9i;2030;20,0;0,0;5,0;10,0;;5,0;;1,30616;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2031,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS WERVERSHOOF 10-1i;2026;104,0;68,0;81,0;27,0;50,0;58,0;32,565;49,79804;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WESTHAVEN 10-1i;2026;72,0;39,0;0,0;35,0;;6,0;;0,75488;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WESTHAVEN 10-1i;2027;72,0;39,0;0,0;35,0;;6,0;;0,75488;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS WESTHAVEN 10-2i;2026;72,0;39,0;5,0;40,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WESTHAVEN 10-2i;2027;72,0;39,0;5,0;40,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2027-01-01;2027-12-31;4;Liander;Noord-Holland
+OS WESTWOUD 10-4i;2026;39,0;39,0;38,0;27,0;24,0;43,0;27,336;32,80139;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WESTWOUD 10-4i;2030;39,0;39,0;38,0;27,0;24,0;43,0;27,336;32,80139;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2031,0;2031,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS WESTZAANSTRAAT 10-1i;2026;68,0;68,0;0,0;60,0;;49,0;;15,22672;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WESTZAANSTRAAT 10-1i;2029;68,0;68,0;0,0;60,0;;49,0;;15,22672;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Noord-Holland
+OS WINSELINGSEWEG 10-1i;2026;98,0;65,0;0,0;48,0;16,0;54,0;2,724;11,3545;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS WINSELINGSEWEG 10-1i;2030;98,0;65,0;0,0;48,0;16,0;54,0;2,724;11,3545;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS WINSELINGSEWEG 10-2i;2026;55,0;27,0;21,0;15,0;9,0;14,0;1,291;6,03974;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Limburg
+OS WINSELINGSEWEG 10-2i;2030;55,0;27,0;21,0;15,0;9,0;14,0;1,291;6,03974;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland, Limburg
+OS WINSELINGSEWEG 10-3i;2026;65,0;33,0;8,0;27,0;6,0;23,0;0,695;13,56142;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS WINSELINGSEWEG 10-3i;2029;65,0;33,0;8,0;27,0;6,0;23,0;0,695;13,56142;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Gelderland
+OS WINTERSWIJK 10-1i;2026;114,0;57,0;72,0;43,0;35,0;50,0;11,135;8,08528;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS WINTERSWIJK 10-1i;2030;114,0;57,0;72,0;43,0;35,0;50,0;11,135;8,08528;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS WOLVEGA 10-2i;2026;83,0;55,0;50,0;29,0;21,0;14,0;17,344;5,29278;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Drenthe, Friesland, Overijssel
+OS WOLVEGA 10-2i;2030;83,0;55,0;50,0;29,0;21,0;14,0;17,344;5,29278;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Drenthe, Friesland, Overijssel
+OS WORMERVEER 50-1i;2026;;;;;;10,0;;2,32376;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS WOUDHUIS 10-1i;2026;109,0;73,0;51,0;29,0;14,0;22,0;4,927;12,50006;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS WOUDHUIS 10-1i;2030;109,0;73,0;51,0;29,0;14,0;22,0;4,927;12,50006;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS WOUDHUIS 10-2i;2026;109,0;73,0;25,0;29,0;21,0;26,0;3,06;4,13522;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS WOUDHUIS 10-2i;2030;109,0;73,0;25,0;29,0;21,0;26,0;3,06;4,13522;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2030-01-01;2030-12-31;4;Liander;Gelderland, Overijssel
+OS ZAANDAM NOORD 50-1i;2026;;;;;;18,0;;2,1459;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ZAANDAM WEST 10-1i;2026;53,0;53,0;23,0;50,0;;37,0;;37,24918;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ZAANDAM WEST 10-1i;2028;53,0;53,0;23,0;50,0;;37,0;;37,24918;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2028,0;2028-01-01;2028-12-31;4;Liander;Noord-Holland
+OS ZALTBOMMEL 10-1i;2026;64,0;64,0;20,0;47,0;44,0;80,0;12,271;20,86204;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZALTBOMMEL 10-1i;2030;64,0;64,0;20,0;47,0;44,0;80,0;12,271;20,86204;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2035,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ZALTBOMMEL 10-2i;2026;58,0;58,0;20,0;27,0;27,0;27,0;9,144;13,3931;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZALTBOMMEL 10-2i;2030;58,0;58,0;20,0;27,0;27,0;27,0;9,144;13,3931;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ZALTBOMMEL 20-4i;2026;145,0;94,0;88,0;24,0;11,0;17,0;18,419;33,05366;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZEEWOLDE 10-1i;2026;42,0;42,0;23,0;27,0;22,0;32,0;5,076;8,04686;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 10-1i;2030;42,0;42,0;23,0;27,0;22,0;32,0;5,076;8,04686;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 20KV 20-7i;2026;100,0;100,0;68,0;67,0;61,0;65,0;64,828;56,86304;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 20KV 20-7i;2030;100,0;100,0;68,0;67,0;61,0;65,0;64,828;56,86304;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 20KV 20-8i;2026;88,0;88,0;49,0;6,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 20KV 20-8i;2030;88,0;88,0;49,0;6,0;;;;;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland
+OS ZEEWOLDE 20KV 20-9i;2026;;;;;12,0;23,0;45,69;68,25152;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ZEVENAAR 10-1i;2026;128,0;64,0;41,0;48,0;32,0;55,0;10,052;8,16294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZEVENAAR 10-1i;2030;128,0;64,0;41,0;48,0;32,0;55,0;10,052;8,16294;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ZEVENAAR 10-3i;2026;127,0;64,0;63,0;60,0;48,0;68,0;27,986;60,97188;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZEVENAAR 10-3i;2029;127,0;64,0;63,0;60,0;48,0;68,0;27,986;60,97188;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Gelderland
+OS ZEVENHUIZEN 10-1i;2026;30,0;30,0;24,0;21,0;;7,0;;7,6508;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS ZEVENHUIZEN 10-1i;2030;30,0;30,0;24,0;21,0;;7,0;;7,6508;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS ZEVENHUIZEN 10-2i;2026;30,0;30,0;43,0;27,0;10,0;10,0;2,513;3,8052;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;2027,0;2026-01-01;2026-12-31;4;Liander;Groningen, Zuid-Holland
+OS ZEVENHUIZEN 10-2i;2027;30,0;30,0;43,0;27,0;10,0;10,0;2,513;3,8052;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2027,0;2027,0;2027-01-01;2027-12-31;4;Liander;Groningen, Zuid-Holland
+OS ZOETERWOUDE 10-2i;2026;30,0;30,0;15,0;28,0;;9,0;;2,509;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Zuid-Holland
+OS ZOETERWOUDE 10-2i;2030;30,0;30,0;15,0;28,0;;9,0;;2,509;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Zuid-Holland
+OS ZORGVLIED 20-3i;2026;110,0;88,0;;26,0;;16,0;;16,636;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ZORGVLIED 20-4i;2026;110,0;88,0;0,0;68,0;;44,0;;16,659;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OS ZORGVLIED 20-4i;2030;110,0;88,0;0,0;68,0;;44,0;;16,659;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2030,0;2030-01-01;2030-12-31;4;Liander;Noord-Holland
+OS ZUIDBROEK 20-1i;2026;132,0;88,0;52,0;25,0;34,0;56,0;7,756;25,85726;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZUIDBROEK 20-1i;2030;132,0;88,0;52,0;25,0;34,0;56,0;7,756;25,85726;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ZUIDERVELD 10-1i;2026;69,0;69,0;19,0;63,0;42,0;97,0;12,983;28,24236;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Flevoland
+OS ZUIDERVELD 10-1i;2029;69,0;69,0;19,0;63,0;42,0;97,0;12,983;28,24236;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2029-01-01;2029-12-31;4;Liander;Flevoland
+OS ZUILICHEM 20-1i;2026;88,0;88,0;33,0;49,0;21,0;23,0;54,549;60,22028;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2026-01-01;2026-12-31;4;Liander;Gelderland
+OS ZUILICHEM 20-1i;2030;88,0;88,0;33,0;49,0;21,0;23,0;54,549;60,22028;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2033,0;2030-01-01;2030-12-31;4;Liander;Gelderland
+OS ZUTPHEN 10-1i;2026;57,0;57,0;25,0;30,0;12,0;36,0;4,399;11,22144;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Gelderland
+OS ZUTPHEN 10-1i;2030;57,0;57,0;25,0;30,0;12,0;36,0;4,399;11,22144;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2030-01-01;2030-12-31;4;Liander;Flevoland, Gelderland
+OS ZUTPHEN 10-2i;2026;;;;;25,0;28,0;20,412;6,48768;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS ZUTPHEN 20-3i;2026;128,0;88,0;11,0;12,0;17,0;19,0;84,672;71,90556;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
+OS Zaandijk 10kV totaal;2026;;;;;;9,0;;7,08726;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+OTD;2026;96,44;111,56;51,23523263520789;83,14864322232091;59,0;118,0;27,487;87,679;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
+PCH;2026;40,08;43,19;27,223689618249;27,51459461159325;35,0;60,0;34,475;25,493;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+RMND;2026;33,26;36,59;5,61655184;24,03732228915609;12,0;23,0;2,444;1,888;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2034,0;;;;Enexis;Limburg
+RS;2026;43,57;43,57;43,1558956511046;39,15506254501771;60,0;74,0;16,134;19,056;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
+RSD;2026;236,97;245,91;111,892665796607;105,8749803937444;84,0;188,0;52,11;98,172;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+RT;2026;52,99;53,52;52,2528623852316;48,6785842446135;48,0;58,0;8,981;6,603;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Overijssel
+SBRN;2026;76,34;77,12;33,5910387;67,0883982618662;17,0;40,0;11,516;5,637;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
+SKN;2026;113,41;113,41;73,883351216;1,193213924;26,0;21,0;6,153;4,275;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Groningen
+SW;2026;91,36;94,59;31,20832659461;37,30978955658979;25,0;22,0;73,573;8,748999999999999;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis, Rendo;Drenthe, Friesland, Overijssel
+Schiphol Oost;2026;;;;;5,0;45,0;1,596;6,96034;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
+TBC;2026;69,2;69,2;19,6756745305516;57,34716005742213;18,0;61,0;2,219;18,047;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
+TBG;2026;43,51;45,23;27,5003504927994;18,77277299026929;22,0;20,0;2,675;2,368;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Overijssel
+TBN;2026;197,75;203,78;60,77242725284803;139,9765575336411;100,0;177,0;37,77;63,504;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2028,0;;;;Enexis;Noord-Brabant
+TBW;2026;155,1;155,5;28,67275973677284;88,74728343162252;45,0;86,0;37,49;27,468;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+TBZ;2026;121,99;136,67;107,4565384678;120,6964820405885;96,0;159,0;22,663;46,923;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
+TERW;2026;151,99;161,75;76,0277092024884;105,2154757956174;49,0;126,0;46,393;54,744;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
+TH002_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH002_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH003_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH008_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH009_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht, Zuid-Holland
+TH010_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH011_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH021_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH021_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH027_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH027_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH029_10;2026;;;;;0,0;25,0;0,0;7,809;;;;;;;;;;Stedin;Zuid-Holland
+TH039_23;2026;;;;;0,0;58,0;0,0;4,69;;;;;;;;;;Stedin;Zuid-Holland
+TH039_25;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH053_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH056_25;2026;;;;;0,0;4,0;0,0;45,593;;;;;;;;;;Stedin;Zuid-Holland
+TH058_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH058_25_1;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH060_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH061_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH064_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TH086_13;2026;;;;;0,0;121,0;0,0;20,194;;;;;;;;;;Stedin;Zuid-Holland
+TH201_10_A;2026;;;;;0,0;33,0;0,0;6,384;;;;;;;;;;Stedin;Zeeland
+TH201_10_B;2026;;;;;0,0;32,0;0,0;6,385;;;;;;;;;;Stedin;Zeeland
+TH202_10;2026;;;;;0,0;81,0;0,0;1,942;;;;;;;;;;Stedin;Zeeland
+TH203_10_A;2026;;;;;0,0;26,0;0,0;62,226;;;;;;;;;;Stedin;Zeeland
+TH203_10_B;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH209_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zeeland
+TH210_10;2026;;;;;0,0;95,0;0,0;11,597;;;;;;;;;;Stedin;Zeeland
+TH212_10_AB;2026;;;;;0,0;70,0;0,0;4,07;;;;;;;;;;Stedin;Zeeland
+TH212_10_C;2026;;;;;;;;;;;;;;;;;;Stedin;Zeeland
+TH215_10_A;2026;;;;;0,0;9,0;0,0;7,656;;;;;;;;;;Stedin;Zeeland
+TH226_10_A;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH226_10_B;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TH230_10;2026;;;;;0,0;4,0;0,0;8,385;;;;;;;;;;Stedin;Zeeland
+TH231_20;2026;;;;;0,0;4,0;0,0;86,71;;;;;;;;;;Stedin;
+TRBK;2026;54,86;65,83;33,7407543344719;59,73823674813801;19,0;49,0;45,269;13,665;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Limburg
+TS004_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Noord-Holland
+TS040_10;2026;;;;;7,0;70,0;1,038;4,806;;;;;;;;;;Stedin;Noord-Holland, Utrecht, Zuid-Holland
+TS041_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS043_10;2026;;;;;14,0;70,0;1,336;4,718;;;;;;;;;;Stedin;Utrecht
+TS044_10;2026;;;;;3,0;50,0;0,138;2,389;;;;;;;;;;Stedin;Utrecht
+TS045_10;2026;;;;;8,0;67,0;1,527;8,15;;;;;;;;;;Stedin;Utrecht
+TS046_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS047_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS048_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS049_10;2026;;;;;12,0;112,0;2,007;5,947;;;;;;;;;;Stedin;Gelderland, Utrecht
+TS051_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS052_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TS054_10;2026;;;;;5,0;50,0;0,83;1,508;;;;;;;;;;Stedin;Utrecht
+TS055_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS056_10;2026;;;;;9,0;41,0;5,407;7,135;;;;;;;;;;Stedin;Utrecht
+TS058_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Gelderland, Utrecht
+TS059_10;2026;;;;;21,0;81,0;3,872;6,844;;;;;;;;;;Stedin;Utrecht
+TS060_10;2026;;;;;8,0;61,0;0,498;3,196;;;;;;;;;;Stedin;Utrecht
+TS061_10;2026;;;;;5,0;81,0;1,423;4,263;;;;;;;;;;Stedin;Utrecht
+TS062_10;2026;;;;;12,0;98,0;0,9;6,469;;;;;;;;;;Stedin;Gelderland, Utrecht
+TS064_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS066_10;2026;;;;;19,0;88,0;2,944;8,004;;;;;;;;;;Stedin;Utrecht
+TS067_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS068_10;2026;;;;;7,0;88,0;0,539;5,388;;;;;;;;;;Stedin;Utrecht
+TS069_10;2026;;;;;6,0;75,0;0,577;4,082;;;;;;;;;;Stedin;Noord-Holland, Utrecht
+TS070_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Noord-Holland, Utrecht, Zuid-Holland
+TS071_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS072_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS073_10;2026;;;;;12,0;69,0;2,939;9,362;;;;;;;;;;Stedin;Utrecht
+TS074_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS075_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS076_10;2026;;;;;1,0;44,0;;6,169;;;;;;;;;;Stedin;
+TS077_10;2026;;;;;15,0;97,0;2,429;9,164;;;;;;;;;;Stedin;Utrecht
+TS078_10;2026;;;;;5,0;97,0;0,225;1,004;;;;;;;;;;Stedin;
+TS079_10;2026;;;;;4,0;60,0;2,49;4,333;;;;;;;;;;Stedin;
+TS080_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TS081_10;2026;;;;;11,0;60,0;3,415;7,694;;;;;;;;;;Stedin;Utrecht
+TS083_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TS084_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Noord-Holland, Utrecht
+TS085_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Utrecht
+TT002_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT004_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT005_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT006_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT008_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT010_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT011_10;2026;;;;;0,0;25,0;0,0;3,329;;;;;;;;;;Stedin;Zuid-Holland
+TT013_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT014_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT015_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT016_10;2026;;;;;0,0;38,0;0,0;4,532;;;;;;;;;;Stedin;
+TT018_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT019_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT020_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT022_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT023_10;2026;;;;;0,0;111,0;0,0;7,32;;;;;;;;;;Stedin;
+TT024_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT024_25;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT025_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT026_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT028_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT029_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT030_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT031_10;2026;;;;;0,0;131,0;0,0;16,594;;;;;;;;;;Stedin;
+TT032_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT033_10;2026;;;;;0,0;53,0;0,0;0,699;;;;;;;;;;Stedin;Zuid-Holland
+TT034_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT035_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT037_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT038_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT039_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT040_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT041_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT041_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT042_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT043_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT044_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT045_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT046_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT047_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT048_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT049_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT050_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT051_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT052_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT053_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT054_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT054_25;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT055_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT056_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT057_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT058_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT059_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT061_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT062_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT063_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT065_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT066_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT068_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT068_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT069_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT070_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT071_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT072_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT073_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT075_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT076_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT078_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT079_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT080_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT081_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT082_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT084_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT085_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Gelderland
+TT088_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT089_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT091_13;2026;;;;;0,0;61,0;0,0;4,809;;;;;;;;;;Stedin;Zuid-Holland
+TT092_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT094_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT095_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT102_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT103_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT104_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT105_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT106_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT107_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT108_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT110_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT113_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT114_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT115_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT119_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT120_10;2026;;;;;1,0;10,0;;1,696;;;;;;;;;;Stedin;Zuid-Holland
+TT133_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT134_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT137_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT141_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT143_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT146_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TT211_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT219_10_A;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zeeland
+TT219_10_B;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
+TT220_10;2026;;;;;0,0;58,0;0,0;3,346;;;;;;;;;;Stedin;Zeeland
+TT224_10_A;2026;;;;;0,0;45,0;0,0;0,962;;;;;;;;;;Stedin;Zeeland
+TT228_10;2026;;;;;0,0;54,0;0,0;0,667;;;;;;;;;;Stedin;Zeeland
+TZ001_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TZ018_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+TZ020_25;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
+UD;2026;99,03;117,24;95,39946325609999;101,6508392927927;108,0;168,0;46,642;57,33;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+VDM;2026;158,67;160,28;93,6578053131;57,38758097892535;34,0;23,0;62,294;7,212;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Drenthe, Groningen
+VENR;2026;195,81;203,87;119,4095652011706;81,1879952849166;127,0;170,0;344,244;98,948;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Limburg, Noord-Brabant
+VH;2026;68,5;72,31;59,90843240368339;47,78838970484924;44,0;56,0;37,421;20,021;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2028,0;;;;Enexis;Overijssel
+VLH;2026;42,34;42,76;21,08600664482841;20,69354802052123;3,0;11,0;0,144;12,256;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Flevoland, Overijssel
+VLH DE VOORST 61 10-1i;2026;;;;;43,0;44,0;13,846;17,33534;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Friesland, Overijssel
+VO;2026;40,15;40,14;29,81669102364592;20,74512912263399;22,0;37,0;20,59;16,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
+VVL10;2026;174,31;174,31;115,8135884917;145,325211304064;40,0;81,0;19,407;47,765;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Drenthe, Groningen
+VVL20;2026;86,39;86,39;91,0119219052873;63,59524211778096;;;;;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe, Friesland, Groningen
+WDT;2026;83,59;91,91;34,1469978397;58,11033892262022;19,0;61,0;6,792;21,88;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Noord-Brabant
+WEW;2026;483,5;483,5;383,3980085498999;216,6090061459665;44,0;23,0;63,121;14,57;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Groningen
+WRTH;2026;75,99;88,79;42,82562942;54,4463357998582;22,0;29,0;15,463;10,854;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2026,0;;;;Enexis;Limburg
+WS;2026;52,78;58,03;;;13,0;8,0;1,195;3,843;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Groningen
+WSMR;2026;87,0;89,0;48,4080972652;52,93872681672686;22,0;40,0;3,636;12,181;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Friesland, Groningen
+WVV;2026;33,26;36,59;5,0933116659036;24,29672766701153;22,0;34,0;2,855;9,766;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+WW;2026;152,49;167,52;77,3674579491;101,0788799145508;123,0;177,0;76,482;67,344;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+Westerlee;2026;378,0;378,0;378,0;240,0;171,0;0,0;104,0;0,0;;;;;;;;;;Westland;Zuid-Holland
+ZLF;2026;86,39;94,59;35,27540764169139;55,48554517065085;31,0;62,0;11,766;27,168;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
+ZLH;2026;91,36;91,36;69,01757325479979;71,0082696117258;34,0;44,0;131,11;46,021;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Overijssel
+ZLW;2026;84,99;87,97;39,8870770477508;67,34081417706747;50,0;95,0;29,298;30,064;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2032,0;;;;Enexis;Gelderland, Overijssel
+ZS;2026;62,13;65,48;24,2920223161;45,67493398210434;36,0;29,0;20,167;9,264;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
+ZYV;2026;336,91;336,91;170,9076105323093;68,8513142701913;18,0;42,0;16,146;5,228;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Friesland
