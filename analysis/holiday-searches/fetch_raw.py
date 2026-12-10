@@ -62,6 +62,11 @@ TERMS = [
 # Google gives monthly points for spans over five years, weekly under five.
 COMPARE = {
     "gifts-monthly": (["sinterklaas cadeau", "kerstcadeau"], "2016-01-01 {today}"),
+    # Spelling variants, to check the gift comparison doesn't hinge on one spelling.
+    "gift-spellings-monthly": (
+        ["sinterklaas cadeau", "sinterklaascadeau", "kerstcadeau", "kerst cadeau", "kerstcadeaus"],
+        "2016-01-01 {today}",
+    ),
     "feasts-monthly": (["sinterklaas", "kerst"], "2016-01-01 {today}"),
     "vuurwerk-weekly": (["vuurwerk", "vuurwerk kopen", "vuurwerkverbod"], "2021-12-12 {today}"),
 }
