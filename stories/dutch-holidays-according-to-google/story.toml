@@ -7,7 +7,7 @@ section = "Signals"
 series = ""
 status = "draft"
 open = [
-  "Jawdat: pick the date (Tue 22 Dec proposed) and sign off",
+  "Jawdat: sign off on the text",
   "Re-fetch on 21 Dec so 2026 runs to the week before Christmas, then re-run prepare.py and update the 2026 numbers",
 ]
 after = ""
