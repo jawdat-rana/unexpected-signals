@@ -15,6 +15,8 @@ run that hits Google's rate limit can simply be run again.
 
     raw/<term-slug>/<season>.json   the multiline response, as returned
     raw/terms.csv                   slug,term
+    raw/compare/<name>.json         several terms in one request, so they share
+                                    one scale (re-fetched every run)
 
     python analysis/holiday-searches/fetch_raw.py OUT_DIR
 """
@@ -55,6 +57,14 @@ TERMS = [
     "goede voornemens",
     "ikpas",
 ]
+
+# Terms compared on one scale. "{today}" is replaced by yesterday's date.
+# Google gives monthly points for spans over five years, weekly under five.
+COMPARE = {
+    "gifts-monthly": (["sinterklaas cadeau", "kerstcadeau"], "2016-01-01 {today}"),
+    "feasts-monthly": (["sinterklaas", "kerst"], "2016-01-01 {today}"),
+    "vuurwerk-weekly": (["vuurwerk", "vuurwerk kopen", "vuurwerkverbod"], "2021-12-12 {today}"),
+}
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -102,10 +112,12 @@ def strip(text: str) -> dict:
     return json.loads(text[text.index("{"):])
 
 
-def fetch(term: str, start: dt.date, end: dt.date) -> dict:
-    time_range = f"{start.isoformat()} {end.isoformat()}"
+def fetch(term: str | list[str], start: dt.date | None = None, end: dt.date | None = None,
+          time_range: str = "") -> dict:
+    time_range = time_range or f"{start.isoformat()} {end.isoformat()}"
+    terms = [term] if isinstance(term, str) else term
     req = {
-        "comparisonItem": [{"keyword": term, "geo": GEO, "time": time_range}],
+        "comparisonItem": [{"keyword": t, "geo": GEO, "time": time_range} for t in terms],
         "category": 0,
         "property": "",
     }
@@ -130,6 +142,20 @@ def main(out: Path) -> int:
     last = today.year if today >= dt.date(today.year, 11, 16) else today.year - 1
     warm_up()
     done = failed = 0
+    yesterday = (today - dt.timedelta(days=1)).isoformat()
+    for name, (terms, span) in COMPARE.items():
+        path = out / "compare" / f"{name}.json"
+        try:
+            data = fetch(terms, time_range=span.format(today=yesterday))
+        except Exception as err:
+            print(f"FAILED compare {name}: {err}", flush=True)
+            failed += 1
+            continue
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        print(f"ok compare {name}: {len(data['default']['timelineData'])} points", flush=True)
+        done += 1
+        time.sleep(6)
     for season in range(last, FIRST_SEASON - 1, -1):  # newest first
         start = dt.date(season, 11, 15)
         end = min(dt.date(season + 1, 1, 10), today - dt.timedelta(days=1))
