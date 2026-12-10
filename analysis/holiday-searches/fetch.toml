@@ -1,0 +1,11 @@
+# Raw-data fetches for this dataset, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand to fill gaps after a
+# Google rate limit, or to add the latest days of the running season:
+# gh workflow run fetch -f name=holiday-searches
+
+[[fetch]]
+name = "holiday-searches"
+run = "python -u analysis/holiday-searches/fetch_raw.py raw"
+watch = ["analysis/holiday-searches/fetch_raw.py", "analysis/holiday-searches/fetch.toml"]
+keep = true
+timeout = 120
