@@ -91,12 +91,15 @@ def main(raw: Path) -> None:
 
     print("Peak days, 2016-2025 seasons:")
     by_term = defaultdict(list)
-    for term, season, day, weekday in peaks:
+    for term, _season, day, weekday in peaks:
         by_term[term].append((day[5:], weekday))
     for term, days in by_term.items():
         common = Counter(d for d, _ in days).most_common(1)[0]
         weekdays = Counter(w for _, w in days)
-        print(f"  {term:20s} most often {common[0]} ({common[1]}/{len(days)})  weekdays {dict(weekdays)}")
+        print(
+            f"  {term:20s} most often {common[0]} ({common[1]}/{len(days)})"
+            f"  weekdays {dict(weekdays)}"
+        )
 
     # Gifts: monthly, one scale. Months are counted whole, so the running
     # season (December not over) is left out.
@@ -111,10 +114,12 @@ def main(raw: Path) -> None:
     gifts = []
     for year in SEASONS:
         s = sum(sums[year][: len(SINT)])
-        k = sum(sums[year][len(SINT):])
+        k = sum(sums[year][len(SINT) :])
         gifts.append([year, s, k, round(s / k, 3)])
     write("gifts.csv", ["year", "sinterklaas", "christmas", "ratio"], gifts)
-    print("\nGift searches, Nov + Dec (one scale): year, Sinterklaas, Christmas, Sint per Christmas")
+    print(
+        "\nGift searches, Nov + Dec (one scale): year, Sinterklaas, Christmas, Sint per Christmas"
+    )
     for row in gifts:
         print("  ", *row)
 
@@ -145,7 +150,10 @@ def main(raw: Path) -> None:
     before = [v for s, v in totals.items() if s != RUNNING]
     if RUNNING in totals and before:
         avg = sum(before) / len(before)
-        print(f"  {RUNNING} vs average of {len(before)} earlier seasons: {totals[RUNNING] / avg:.0%}")
+        print(
+            f"  {RUNNING} vs average of {len(before)} earlier seasons: {totals[RUNNING] / avg:.0%}"
+        )
+
 
 if __name__ == "__main__":
     main(Path(sys.argv[1]))

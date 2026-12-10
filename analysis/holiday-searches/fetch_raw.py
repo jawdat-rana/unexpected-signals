@@ -72,7 +72,10 @@ COMPARE = {
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "User-Agent": (
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0 Safari/537.36"
+    ),
     "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
 }
 
@@ -107,18 +110,24 @@ def get(url: str, tries: int = 6) -> str:
 def warm_up() -> None:
     """Visit the site once so Google sets the cookie the API wants."""
     try:
-        get_plain = urllib.request.Request(f"https://trends.google.com/trends/explore?geo={GEO}", headers=HEADERS)
+        get_plain = urllib.request.Request(
+            f"https://trends.google.com/trends/explore?geo={GEO}", headers=HEADERS
+        )
         opener.open(get_plain, timeout=60).read()
     except urllib.error.HTTPError as err:
         print(f"  warm-up HTTP {err.code}", flush=True)
 
 
 def strip(text: str) -> dict:
-    return json.loads(text[text.index("{"):])
+    return json.loads(text[text.index("{") :])
 
 
-def fetch(term: str | list[str], start: dt.date | None = None, end: dt.date | None = None,
-          time_range: str = "") -> dict:
+def fetch(
+    term: str | list[str],
+    start: dt.date | None = None,
+    end: dt.date | None = None,
+    time_range: str = "",
+) -> dict:
     time_range = time_range or f"{start.isoformat()} {end.isoformat()}"
     terms = [term] if isinstance(term, str) else term
     req = {
@@ -133,8 +142,13 @@ def fetch(term: str | list[str], start: dt.date | None = None, end: dt.date | No
         {"hl": "nl", "tz": TZ, "req": json.dumps(widget["request"]), "token": widget["token"]}
     )
     data = strip(get(f"https://trends.google.com/trends/api/widgetdata/multiline?{query}"))
-    data["_request"] = {"term": term, "geo": GEO, "time": time_range, "tz": TZ,
-                        "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    data["_request"] = {
+        "term": term,
+        "geo": GEO,
+        "time": time_range,
+        "tz": TZ,
+        "fetched": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
+    }
     return data
 
 
