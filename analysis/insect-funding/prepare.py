@@ -22,12 +22,15 @@ SYKLUS = 7.5  # Syklus, removed from the Dutch register 10 Aug 2026 (Part 3)
 DIFFICULTY_AND_ABOVE = 18.1  # 29% share: adds firms in difficulty (Part 3)
 UNVERIFIED = 11.6  # 16 beneficiaries whose status could not be checked (Part 3)
 
+IN_DIFFICULTY = round(DIFFICULTY_AND_ABOVE - BANKRUPT - SYKLUS, 1)
+NO_SIGN = round(TOTAL - DIFFICULTY_AND_ABOVE - UNVERIFIED, 1)
+
 ROWS = [
     ("Bankrupt or in insolvency", BANKRUPT, "failed"),
     ("Syklus: left the Dutch register, reason not published", SYKLUS, "unclear"),
-    ("Still trading, signs of difficulty", round(DIFFICULTY_AND_ABOVE - BANKRUPT - SYKLUS, 1), "context"),
+    ("Still trading, signs of difficulty", IN_DIFFICULTY, "context"),
     ("Status could not be checked", UNVERIFIED, "context"),
-    ("Trading, no sign of difficulty", round(TOTAL - DIFFICULTY_AND_ABOVE - UNVERIFIED, 1), "context"),
+    ("Trading, no sign of difficulty", NO_SIGN, "context"),
 ]
 
 
