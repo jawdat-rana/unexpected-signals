@@ -1,0 +1,46 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Europe paid for insect farms, then kept their cheapest food off the menu"
+dek = "A new report says €62.6 million of EU money went to insect farms, and some of it to firms that later failed. Checked against EU records, the failures look like any startup sector's. The bigger problem may be a rule that makes the farms feed their insects like livestock."
+date = 2027-01-12
+section = "Food and farming"
+series = ""
+status = "draft"
+open = [
+  "Order the KvK extract for Syklus B.V. (KvK 96067926) to see why it closed, and ask SNN whether the €7.5M JTF grant was paid",
+  "Send Protix the paragraph about them for a factual check (right of reply, not approval), with a deadline",
+  "Ask ObSAF for the analysis workbook the report's footnotes cite, and link it if they share it",
+]
+tags = ["eu-funding", "insects", "black-soldier-fly", "feed", "subsidies"]
+image = ""
+analysis = "analysis/insect-funding"
+
+[[sources]]
+name = "ObSAF and Eurogroup for Animals: EU funding for insect farming, 2023–2026 (December 2026)"
+url = "https://obsaf.fr/wp-content/uploads/Rapport-ObSAF-Eurogroup-financements-europeens-elevage-insectes-2026-en.pdf"
+licence = "Report; figures quoted with attribution"
+
+[[sources]]
+name = "CORDIS: FARMŸNG (837750), Proteine Resources (101248309), FarmInsect (190164847)"
+url = "https://cordis.europa.eu/project/id/837750"
+licence = "© European Union, reuse with attribution"
+
+[[sources]]
+name = "European Commission: feed protein, an overview of EU production (May 2024)"
+url = "https://agriculture.ec.europa.eu/media/news/feed-protein-overview-eu-production-and-options-diversify-sources-2024-05-24_en"
+licence = "© European Union, reuse with attribution"
+
+[[sources]]
+name = "Bellona: regulatory barriers to European feed production (February 2026)"
+url = "https://network.bellona.org/content/uploads/sites/6/2026/02/regulatory-barriers-european-feed-production.pdf"
+licence = "Report; quoted with attribution"
+
+[[sources]]
+name = "eiceu.com: EIC Accelerator insolvencies and survival by cohort (unofficial tracker, 18 November 2026)"
+url = "https://www.eiceu.com/outcomes/insolvencies"
+licence = "Counts only"
+
+[[sources]]
+name = "European Court of Auditors: Special report 11/2024, renewable hydrogen"
+url = "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2024-11/en/body.html"
+licence = "© European Union, reuse with attribution"
