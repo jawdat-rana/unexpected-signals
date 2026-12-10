@@ -7,10 +7,9 @@ section = "Food and farming"
 series = ""
 status = "draft"
 open = [
-  "Check Syklus's €7.5M Just Transition Fund award in SNN's beneficiary list, and why it left the KvK register in August 2026",
-  "Confirm which four farms make up the report's €1.4M in bankruptcies (case studies: ENORM, Feedect, Cricket Farming Co, Agroloop; the report also names Wadudu) and their register dates",
+  "Order the KvK extract for Syklus B.V. (KvK 96067926) to see why it closed, and ask SNN whether the €7.5M JTF grant was paid",
   "Send Protix the paragraph about them for a factual check (right of reply, not approval), with a deadline",
-  "Check whether ObSAF publishes the report's award-level dataset, and link it if so",
+  "Ask ObSAF for the analysis workbook the report's footnotes cite, and link it if they share it",
 ]
 tags = ["eu-funding", "insects", "black-soldier-fly", "feed", "subsidies"]
 image = ""
