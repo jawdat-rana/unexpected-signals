@@ -39,11 +39,11 @@ const BANDS = [[20, "5 Dec"], [40, "25 Dec"], [47, "1 Jan"]];
 export default function draw({ data, width, d3, theme, tooltip, table }) {
   const narrow = width < 640;
   const terms = Object.keys(NOTES).filter((t) => data.some((d) => d.term === t));
-  const rowH = narrow ? 98 : 62;
+  const rowH = narrow ? 98 : 68;
   const m = { top: 30, right: narrow ? 8 : 250, bottom: 28, left: 8 };
   const height = m.top + m.bottom + rowH * terms.length;
   const x = d3.scaleLinear([0, DAYS - 1], [m.left, width - m.right]);
-  const plotTop = narrow ? 56 : 18; // room for the label inside each row
+  const plotTop = narrow ? 56 : 28; // room for the label inside each row
   const y = d3.scaleLinear([0, 100], [rowH - 4, plotTop]);
   const dayDate = (day) => new Date(Date.UTC(2025, 10, 15 + day));
   const fmt = d3.utcFormat("%-d %b");
