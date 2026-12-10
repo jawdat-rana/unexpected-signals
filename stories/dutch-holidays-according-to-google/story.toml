@@ -1,0 +1,21 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "The Dutch holidays, according to Google"
+dek = "Ten years of searches show a country that keeps to its calendar: the surprise a week early, the poem the night before, the gourmet grill on Christmas Day and the oliebollen recipe on New Year's Eve."
+date = 2026-12-22
+section = "Signals"
+series = ""
+status = "draft"
+open = [
+  "Jawdat: pick the date (Tue 22 Dec proposed) and sign off",
+  "Re-fetch on 21 Dec so 2026 runs to the week before Christmas, then re-run prepare.py and update the 2026 numbers",
+]
+after = ""
+tags = ["google-trends", "sinterklaas", "christmas", "fireworks", "search"]
+image = ""
+analysis = "analysis/holiday-searches"
+
+[[sources]]
+name = "Google Trends, Netherlands, daily and weekly search interest"
+url = "https://trends.google.com/trends/explore?geo=NL"
+licence = "Google Trends data, free to use with attribution"
