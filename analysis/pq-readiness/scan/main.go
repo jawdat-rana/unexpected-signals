@@ -189,6 +189,30 @@ func main() {
 	}
 	close(jobs)
 	wg.Wait()
+	// Some hosting networks drop bursts of parallel connections. Retry every host that
+	// timed out, after a pause and with little parallelism, so a busy firewall isn't
+	// counted as "unreachable" or "no".
+	time.Sleep(30 * time.Second)
+	retry := make(chan string)
+	var rg sync.WaitGroup
+	for w := 0; w < 4; w++ {
+		rg.Add(1)
+		go func() {
+			defer rg.Done()
+			for h := range retry {
+				r := &result{}
+				scan(h, r)
+				*scanned[h] = *r // each host is retried by one worker only
+			}
+		}()
+	}
+	for _, h := range hosts {
+		if r := scanned[h]; r.pq == "unreachable" || (r.pq == "no" && r.pqError == "timeout") {
+			retry <- h
+		}
+	}
+	close(retry)
+	rg.Wait()
 	for i := range targets {
 		r := scanned[targets[i].host]
 		t := &targets[i]
