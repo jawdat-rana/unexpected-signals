@@ -1,6 +1,6 @@
 <!-- DRAFT: waits for Google Year in Search 2026 and Cloudflare Radar 2026, both due mid-December. -->
 
-Every December, Google publishes the year's top trending searches. In 2025 the Dutch list had the elections, the iPhone 17 and K3, and [not a single AI term](https://www.bright.nl/nieuws/1718369/meest-trending-google-zoekopdrachten-iphone-17-poliiek-en-geen-ai-te-bekennen.html). In a year when, by Eurostat's count, 45% of Dutch adults had used a generative AI tool, that looks odd. ⟨Google Year in Search NL 2026: how many AI terms made this year's lists?⟩
+Every December, Google publishes the year's top trending searches. In 2025 the Dutch list had the elections, the iPhone 17 and K3, and [not a single AI term](https://www.bright.nl/nieuws/1718369/meest-trending-google-zoekopdrachten-iphone-17-poliiek-en-geen-ai-te-bekennen.html). In a year when, by Eurostat's count, 45% of Dutch adults had used a generative AI tool, that looks odd. Google's [2026 lists](https://trends.withgoogle.com/year-in-search/2026/nl/), published on 9 December, have none either: the World Cup, the Winter Olympics, B&B Vol Liefde and GTA 6, but no ChatGPT. The UK and US lists have no AI term at all. Belgium and Germany do, and it's a single word: "Claude", 3rd in Belgium and 9th in Germany.
 
 Since late November I've been saving two feeds every few hours: Google's "Trending now" searches and Apple's top 100 free iPhone apps, for the Netherlands, Belgium, Germany, the UK and the US. Together they show what the year-end lists can and can't see.
 
@@ -24,7 +24,9 @@ The 41 AI searches weren't people looking for a chatbot. Every one was a reactio
 
 {{ chart src="charts/searches.js" data="data/ai_searches.csv" title="The AI searches that did trend were reactions to news" subtitle="The 41 trending searches that named AI, by Google's traffic bucket, 23 November to 7 December 2026." source="Google Trends, Trending now RSS, saved hourly" note="Google gives traffic as a bucket (100+, 200+, 500+ …). Hover or tap a dot for the search and the news it was linked to." size="wide" }}
 
-That's the point. A trending list measures surprise. Something you open every day doesn't spike, so it never trends, however many people use it. The year-end lists are built the same way: Google ranks the searches that grew most against the year before, not the ones searched most. A habit as big as AI assistants became is invisible to them almost by design.
+That's the point. A trending list measures surprise. Something you open every day doesn't spike, so it never trends, however many people use it. The year-end lists are built the same way: Google ranks the searches that grew most against the year before, not the ones searched most. ChatGPT was already a habit in 2025, so it can't grow enough to make the 2026 list, however much it's used.
+
+That also explains the one exception. Claude is the newcomer: a small search in 2025, a big one in 2026. It made the year-end list in exactly the two countries where it held about 3rd place in the App Store, Belgium and Germany. It didn't make the Dutch list, although it ranked just as high on Dutch iPhones. The year-end lists don't publish numbers, so I can't tell how close it came.
 
 The App Store chart has the opposite bias. It counts new downloads, so it rewards apps people are still picking up. That's one reason Claude can sit above ChatGPT in Europe: many people who want ChatGPT installed it long ago. ⟨Cloudflare Radar 2026: which AI services drew the most traffic this year, as a check on use rather than downloads.⟩
 

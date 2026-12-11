@@ -10,7 +10,6 @@ tags = ["google-trends", "app-store", "ai", "year-in-review", "snapshots"]
 image = ""
 analysis = "analysis/year-end-search"
 open = [
-  "Google Year in Search 2026 (NL, BE, DE, GB, US): count AI terms in the lists once Google publishes (expected 8-15 Dec)",
   "Cloudflare Radar Year in Review 2026: AI services ranking (expected ~15 Dec)",
   "Check the Eurostat 2025 figures against isoc_ai_iaiu",
   "Re-run prepare.py on 16 Dec so the data runs to 15 Dec",
@@ -25,6 +24,11 @@ licence = "Google Terms of Service; only counts and short quotes are published"
 name = "Apple Marketing Tools RSS: top 100 free iPhone apps, saved every 3 hours by this repo's collector"
 url = "https://rss.marketingtools.apple.com/"
 licence = "Apple Media Services terms; only ranks are published"
+
+[[sources]]
+name = "Google Year in Search 2026 (NL, BE, DE, GB, US), published 9 December 2026"
+url = "https://trends.withgoogle.com/year-in-search/2026/nl/"
+licence = "Google Terms of Service; list entries quoted"
 
 [[sources]]
 name = "Eurostat: individuals using generative AI tools (isoc_ai_iaiu)"
