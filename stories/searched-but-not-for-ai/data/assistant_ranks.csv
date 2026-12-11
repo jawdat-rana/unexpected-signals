@@ -1,0 +1,337 @@
+country,app,date,rank,best,worst,snapshots
+Belgium,ChatGPT,2026-11-23,5.0,5,7,8
+Belgium,ChatGPT,2026-11-24,7.0,5,8,10
+Belgium,ChatGPT,2026-11-25,8,7,11,7
+Belgium,ChatGPT,2026-11-26,11,6,12,7
+Belgium,ChatGPT,2026-11-27,13.5,11,16,6
+Belgium,ChatGPT,2026-11-28,12.0,12,17,8
+Belgium,ChatGPT,2026-11-29,11.5,8,13,8
+Belgium,ChatGPT,2026-11-30,8.5,6,10,6
+Belgium,ChatGPT,2026-12-01,7.0,6,11,8
+Belgium,ChatGPT,2026-12-02,10.0,8,11,8
+Belgium,ChatGPT,2026-12-03,9.0,6,9,8
+Belgium,ChatGPT,2026-12-04,8,6,11,7
+Belgium,ChatGPT,2026-12-05,7.5,7,8,6
+Belgium,ChatGPT,2026-12-06,7.0,6,9,6
+Belgium,ChatGPT,2026-12-07,6.0,5,9,6
+Belgium,Claude,2026-11-23,2.0,2,2,8
+Belgium,Claude,2026-11-24,2.0,2,2,10
+Belgium,Claude,2026-11-25,2,2,2,7
+Belgium,Claude,2026-11-26,2,2,2,7
+Belgium,Claude,2026-11-27,3.0,2,3,6
+Belgium,Claude,2026-11-28,3.0,3,4,8
+Belgium,Claude,2026-11-29,3.0,2,3,8
+Belgium,Claude,2026-11-30,3.0,3,3,6
+Belgium,Claude,2026-12-01,3.0,3,3,8
+Belgium,Claude,2026-12-02,3.0,3,3,8
+Belgium,Claude,2026-12-03,3.0,3,3,8
+Belgium,Claude,2026-12-04,3,3,3,7
+Belgium,Claude,2026-12-05,3.0,3,3,6
+Belgium,Claude,2026-12-06,3.0,3,3,6
+Belgium,Claude,2026-12-07,3.0,3,3,6
+Belgium,Copilot,2026-11-23,68.5,58,91,8
+Belgium,Copilot,2026-11-24,56.0,49,66,10
+Belgium,Copilot,2026-11-25,48,44,54,7
+Belgium,Copilot,2026-11-26,52,47,61,7
+Belgium,Copilot,2026-11-27,56.5,54,70,6
+Belgium,Copilot,2026-11-28,75.0,72,81,8
+Belgium,Copilot,2026-11-29,90.0,81,99,8
+Belgium,Copilot,2026-11-30,69.5,63,78,4
+Belgium,Copilot,2026-12-01,60.0,52,65,8
+Belgium,Copilot,2026-12-02,56.0,53,64,8
+Belgium,Copilot,2026-12-03,61.0,50,68,8
+Belgium,Copilot,2026-12-04,57,53,63,7
+Belgium,Copilot,2026-12-05,78.0,68,81,6
+Belgium,Copilot,2026-12-06,91.0,85,97,6
+Belgium,Copilot,2026-12-07,92.0,83,96,6
+Belgium,Gemini,2026-11-23,8.0,7,10,8
+Belgium,Gemini,2026-11-24,9.0,7,9,10
+Belgium,Gemini,2026-11-25,8,7,10,7
+Belgium,Gemini,2026-11-26,10,7,12,7
+Belgium,Gemini,2026-11-27,12.5,10,15,6
+Belgium,Gemini,2026-11-28,15.5,14,18,8
+Belgium,Gemini,2026-11-29,16.0,13,19,8
+Belgium,Gemini,2026-11-30,11.5,10,13,6
+Belgium,Gemini,2026-12-01,11.0,10,12,8
+Belgium,Gemini,2026-12-02,12.0,10,13,8
+Belgium,Gemini,2026-12-03,10.0,10,11,8
+Belgium,Gemini,2026-12-04,11,9,12,7
+Belgium,Gemini,2026-12-05,10.0,9,13,6
+Belgium,Gemini,2026-12-06,10.5,9,13,6
+Belgium,Gemini,2026-12-07,8.0,7,10,6
+Belgium,Grok,2026-11-23,94.5,94,95,2
+Belgium,Grok,2026-12-03,97,97,97,1
+Belgium,Grok,2026-12-07,92,92,92,1
+Belgium,Meta AI,2026-11-23,25.0,19,40,8
+Belgium,Meta AI,2026-11-24,31.0,30,38,10
+Belgium,Meta AI,2026-11-25,33,26,41,7
+Belgium,Meta AI,2026-11-26,41,35,43,7
+Belgium,Meta AI,2026-11-27,42.0,38,50,6
+Belgium,Meta AI,2026-11-28,48.5,40,53,8
+Belgium,Meta AI,2026-11-29,46.0,33,53,8
+Belgium,Meta AI,2026-11-30,54.5,46,58,6
+Belgium,Meta AI,2026-12-01,43.5,34,55,8
+Belgium,Meta AI,2026-12-02,30.5,25,42,8
+Belgium,Meta AI,2026-12-03,14.0,12,21,8
+Belgium,Meta AI,2026-12-04,13,11,13,7
+Belgium,Meta AI,2026-12-05,8.0,7,11,6
+Belgium,Meta AI,2026-12-06,10.0,8,11,6
+Belgium,Meta AI,2026-12-07,12.0,11,28,6
+Germany,ChatGPT,2026-11-23,5.0,5,6,8
+Germany,ChatGPT,2026-11-24,6,5,8,11
+Germany,ChatGPT,2026-11-25,7.0,6,8,8
+Germany,ChatGPT,2026-11-26,9,7,10,7
+Germany,ChatGPT,2026-11-27,11,9,12,7
+Germany,ChatGPT,2026-11-28,10,8,11,7
+Germany,ChatGPT,2026-11-29,7.0,3,9,6
+Germany,ChatGPT,2026-11-30,7.0,4,8,6
+Germany,ChatGPT,2026-12-01,9.0,7,11,8
+Germany,ChatGPT,2026-12-02,7,6,9,7
+Germany,ChatGPT,2026-12-03,8,6,10,7
+Germany,ChatGPT,2026-12-04,9,7,11,7
+Germany,ChatGPT,2026-12-05,8.5,8,10,8
+Germany,ChatGPT,2026-12-06,5.0,3,8,6
+Germany,ChatGPT,2026-12-07,5.0,3,6,6
+Germany,Claude,2026-11-23,2.5,2,3,8
+Germany,Claude,2026-11-24,3,3,3,11
+Germany,Claude,2026-11-25,3.0,3,3,8
+Germany,Claude,2026-11-26,3,3,3,7
+Germany,Claude,2026-11-27,3,3,4,7
+Germany,Claude,2026-11-28,3,3,4,7
+Germany,Claude,2026-11-29,1.5,1,3,6
+Germany,Claude,2026-11-30,2.5,1,4,6
+Germany,Claude,2026-12-01,4.0,3,4,8
+Germany,Claude,2026-12-02,4,3,4,7
+Germany,Claude,2026-12-03,4,3,4,7
+Germany,Claude,2026-12-04,4,3,6,7
+Germany,Claude,2026-12-05,3.5,2,4,8
+Germany,Claude,2026-12-06,1.0,1,2,6
+Germany,Claude,2026-12-07,1.0,1,2,6
+Germany,Copilot,2026-11-24,97,97,97,1
+Germany,Copilot,2026-11-25,90,90,97,3
+Germany,Copilot,2026-11-26,91,91,91,1
+Germany,Copilot,2026-11-27,98,98,98,1
+Germany,Gemini,2026-11-23,7.0,6,8,8
+Germany,Gemini,2026-11-24,7,7,9,11
+Germany,Gemini,2026-11-25,8.0,7,10,8
+Germany,Gemini,2026-11-26,9,8,11,7
+Germany,Gemini,2026-11-27,11,10,12,7
+Germany,Gemini,2026-11-28,15,12,17,7
+Germany,Gemini,2026-11-29,10.5,9,16,6
+Germany,Gemini,2026-11-30,10.0,9,11,6
+Germany,Gemini,2026-12-01,10.5,9,13,8
+Germany,Gemini,2026-12-02,9,7,10,7
+Germany,Gemini,2026-12-03,9,7,9,7
+Germany,Gemini,2026-12-04,8,7,11,7
+Germany,Gemini,2026-12-05,11.0,10,13,8
+Germany,Gemini,2026-12-06,9.5,8,11,6
+Germany,Gemini,2026-12-07,7.0,6,8,6
+Germany,Grok,2026-11-23,99,99,99,1
+Germany,Meta AI,2026-11-23,90.5,87,94,4
+Germany,Meta AI,2026-11-25,100,100,100,1
+Germany,Meta AI,2026-12-02,91,91,91,1
+Germany,Meta AI,2026-12-03,56,53,84,7
+Germany,Meta AI,2026-12-04,52,44,57,7
+Germany,Meta AI,2026-12-05,39.0,35,48,8
+Germany,Meta AI,2026-12-06,47.0,32,51,6
+Germany,Meta AI,2026-12-07,57.5,48,93,6
+United Kingdom,ChatGPT,2026-11-23,1.5,1,2,8
+United Kingdom,ChatGPT,2026-11-24,2,2,4,11
+United Kingdom,ChatGPT,2026-11-25,4.5,4,5,8
+United Kingdom,ChatGPT,2026-11-26,6,5,6,7
+United Kingdom,ChatGPT,2026-11-27,6,6,6,7
+United Kingdom,ChatGPT,2026-11-28,6.0,5,7,6
+United Kingdom,ChatGPT,2026-11-29,4.0,3,5,8
+United Kingdom,ChatGPT,2026-11-30,3.0,3,5,8
+United Kingdom,ChatGPT,2026-12-01,5.0,5,6,8
+United Kingdom,ChatGPT,2026-12-02,5.0,5,5,8
+United Kingdom,ChatGPT,2026-12-03,5.0,5,5,8
+United Kingdom,ChatGPT,2026-12-04,5.0,5,5,8
+United Kingdom,ChatGPT,2026-12-05,5.0,4,5,8
+United Kingdom,ChatGPT,2026-12-06,3.5,3,5,8
+United Kingdom,ChatGPT,2026-12-07,3,3,5,5
+United Kingdom,Claude,2026-11-23,4.0,3,4,8
+United Kingdom,Claude,2026-11-24,4,4,5,11
+United Kingdom,Claude,2026-11-25,6.0,5,7,8
+United Kingdom,Claude,2026-11-26,7,6,8,7
+United Kingdom,Claude,2026-11-27,8,7,10,7
+United Kingdom,Claude,2026-11-28,9.0,9,10,6
+United Kingdom,Claude,2026-11-29,9.0,8,9,8
+United Kingdom,Claude,2026-11-30,8.0,6,8,8
+United Kingdom,Claude,2026-12-01,8.0,6,8,8
+United Kingdom,Claude,2026-12-02,6.0,6,7,8
+United Kingdom,Claude,2026-12-03,6.0,6,7,8
+United Kingdom,Claude,2026-12-04,7.0,6,7,8
+United Kingdom,Claude,2026-12-05,7.0,6,8,8
+United Kingdom,Claude,2026-12-06,7.5,6,11,8
+United Kingdom,Claude,2026-12-07,6,5,6,5
+United Kingdom,Copilot,2026-11-24,95.0,88,96,8
+United Kingdom,Copilot,2026-11-25,85.0,73,96,8
+United Kingdom,Copilot,2026-11-26,87,79,92,7
+United Kingdom,Copilot,2026-11-27,96.0,95,99,4
+United Kingdom,Gemini,2026-11-23,8.0,6,8,8
+United Kingdom,Gemini,2026-11-24,8,7,10,11
+United Kingdom,Gemini,2026-11-25,11.5,10,16,8
+United Kingdom,Gemini,2026-11-26,14,12,15,7
+United Kingdom,Gemini,2026-11-27,15,12,19,7
+United Kingdom,Gemini,2026-11-28,16.5,15,21,6
+United Kingdom,Gemini,2026-11-29,14.0,14,19,8
+United Kingdom,Gemini,2026-11-30,13.0,12,14,8
+United Kingdom,Gemini,2026-12-01,16.0,12,18,8
+United Kingdom,Gemini,2026-12-02,15.5,14,17,8
+United Kingdom,Gemini,2026-12-03,14.0,14,16,8
+United Kingdom,Gemini,2026-12-04,16.0,13,17,8
+United Kingdom,Gemini,2026-12-05,18.0,15,20,8
+United Kingdom,Gemini,2026-12-06,20.0,18,21,8
+United Kingdom,Gemini,2026-12-07,16,16,18,5
+United Kingdom,Grok,2026-11-23,98.5,97,100,2
+United Kingdom,Meta AI,2026-11-23,42.0,36,55,8
+United Kingdom,Meta AI,2026-11-24,52,49,57,11
+United Kingdom,Meta AI,2026-11-25,63.0,54,92,6
+Netherlands,ChatGPT,2026-11-23,7.0,6,8,8
+Netherlands,ChatGPT,2026-11-24,7,7,8,11
+Netherlands,ChatGPT,2026-11-25,7.0,7,8,8
+Netherlands,ChatGPT,2026-11-26,8.5,8,10,8
+Netherlands,ChatGPT,2026-11-27,8.0,7,9,8
+Netherlands,ChatGPT,2026-11-28,9,8,10,7
+Netherlands,ChatGPT,2026-11-29,8.0,6,9,8
+Netherlands,ChatGPT,2026-11-30,7.0,6,8,6
+Netherlands,ChatGPT,2026-12-01,10.0,7,13,8
+Netherlands,ChatGPT,2026-12-02,10.5,7,12,8
+Netherlands,ChatGPT,2026-12-03,9,7,10,7
+Netherlands,ChatGPT,2026-12-04,6,6,7,7
+Netherlands,ChatGPT,2026-12-05,7.0,5,8,8
+Netherlands,ChatGPT,2026-12-06,6,5,7,7
+Netherlands,ChatGPT,2026-12-07,5.5,5,7,6
+Netherlands,Claude,2026-11-23,2.5,1,3,8
+Netherlands,Claude,2026-11-24,2,2,3,11
+Netherlands,Claude,2026-11-25,3.0,2,3,8
+Netherlands,Claude,2026-11-26,3.0,3,3,8
+Netherlands,Claude,2026-11-27,4.0,3,5,8
+Netherlands,Claude,2026-11-28,5,4,5,7
+Netherlands,Claude,2026-11-29,4.5,4,6,8
+Netherlands,Claude,2026-11-30,4.5,4,5,6
+Netherlands,Claude,2026-12-01,4.0,3,4,8
+Netherlands,Claude,2026-12-02,4.0,3,4,8
+Netherlands,Claude,2026-12-03,3,2,3,7
+Netherlands,Claude,2026-12-04,2,2,3,7
+Netherlands,Claude,2026-12-05,2.0,2,3,8
+Netherlands,Claude,2026-12-06,3,3,4,7
+Netherlands,Claude,2026-12-07,2.5,2,3,6
+Netherlands,Copilot,2026-11-23,66.0,54,97,8
+Netherlands,Copilot,2026-11-24,54,45,65,11
+Netherlands,Copilot,2026-11-25,46.0,41,52,8
+Netherlands,Copilot,2026-11-26,40.0,33,52,8
+Netherlands,Copilot,2026-11-27,46.5,40,59,8
+Netherlands,Copilot,2026-11-28,69.0,59,93,6
+Netherlands,Copilot,2026-11-29,100,100,100,1
+Netherlands,Copilot,2026-11-30,57.5,54,70,4
+Netherlands,Copilot,2026-12-01,51.5,47,63,8
+Netherlands,Copilot,2026-12-02,44.5,38,52,8
+Netherlands,Copilot,2026-12-03,37,32,49,7
+Netherlands,Copilot,2026-12-04,39,37,49,7
+Netherlands,Copilot,2026-12-05,58.5,50,95,8
+Netherlands,Copilot,2026-12-06,98.0,96,100,2
+Netherlands,Copilot,2026-12-07,63,61,87,3
+Netherlands,Gemini,2026-11-23,14.0,12,15,8
+Netherlands,Gemini,2026-11-24,17,14,23,11
+Netherlands,Gemini,2026-11-25,19.0,17,22,8
+Netherlands,Gemini,2026-11-26,22.0,18,26,8
+Netherlands,Gemini,2026-11-27,22.5,18,25,8
+Netherlands,Gemini,2026-11-28,24,23,27,7
+Netherlands,Gemini,2026-11-29,24.0,21,28,8
+Netherlands,Gemini,2026-11-30,19.0,15,20,6
+Netherlands,Gemini,2026-12-01,21.5,15,27,8
+Netherlands,Gemini,2026-12-02,20.5,19,23,8
+Netherlands,Gemini,2026-12-03,19,18,21,7
+Netherlands,Gemini,2026-12-04,18,17,19,7
+Netherlands,Gemini,2026-12-05,17.5,17,20,8
+Netherlands,Gemini,2026-12-06,20,17,23,7
+Netherlands,Gemini,2026-12-07,19.5,15,21,6
+Netherlands,Meta AI,2026-11-23,71,54,100,7
+Netherlands,Meta AI,2026-11-24,90,81,99,11
+Netherlands,Meta AI,2026-11-25,89.5,81,97,6
+Netherlands,Meta AI,2026-11-26,89,79,95,3
+Netherlands,Meta AI,2026-11-29,96,93,99,5
+Netherlands,Meta AI,2026-11-30,94.5,80,99,4
+Netherlands,Meta AI,2026-12-01,88.0,69,95,6
+Netherlands,Meta AI,2026-12-02,68.5,41,78,8
+Netherlands,Meta AI,2026-12-03,20,15,31,7
+Netherlands,Meta AI,2026-12-04,15,14,16,7
+Netherlands,Meta AI,2026-12-05,11.0,9,13,8
+Netherlands,Meta AI,2026-12-06,8,6,15,7
+Netherlands,Meta AI,2026-12-07,18.0,13,44,6
+United States,ChatGPT,2026-11-23,4.0,3,4,8
+United States,ChatGPT,2026-11-24,3.0,3,4,10
+United States,ChatGPT,2026-11-25,3.0,3,3,6
+United States,ChatGPT,2026-11-26,3,3,3,7
+United States,ChatGPT,2026-11-27,6.0,4,6,8
+United States,ChatGPT,2026-11-28,6.0,6,6,6
+United States,ChatGPT,2026-11-29,6.0,5,7,8
+United States,ChatGPT,2026-11-30,5.5,5,6,8
+United States,ChatGPT,2026-12-01,4.0,4,5,8
+United States,ChatGPT,2026-12-02,4.0,4,4,8
+United States,ChatGPT,2026-12-03,4.0,4,4,8
+United States,ChatGPT,2026-12-04,5.0,4,5,8
+United States,ChatGPT,2026-12-05,5,5,6,7
+United States,ChatGPT,2026-12-06,4.0,4,5,6
+United States,ChatGPT,2026-12-07,5.0,5,5,6
+United States,Claude,2026-11-23,6.0,6,8,8
+United States,Claude,2026-11-24,6.0,5,6,10
+United States,Claude,2026-11-25,5.0,5,5,6
+United States,Claude,2026-11-26,8,5,9,7
+United States,Claude,2026-11-27,13.5,10,14,8
+United States,Claude,2026-11-28,14.5,14,15,6
+United States,Claude,2026-11-29,13.0,11,15,8
+United States,Claude,2026-11-30,10.5,8,12,8
+United States,Claude,2026-12-01,8.0,7,9,8
+United States,Claude,2026-12-02,7.0,7,7,8
+United States,Claude,2026-12-03,9.0,8,9,8
+United States,Claude,2026-12-04,8.0,8,9,8
+United States,Claude,2026-12-05,9,8,9,7
+United States,Claude,2026-12-06,9.0,8,10,6
+United States,Claude,2026-12-07,8.0,8,9,6
+United States,Gemini,2026-11-23,9.0,7,10,8
+United States,Gemini,2026-11-24,7.5,6,8,10
+United States,Gemini,2026-11-25,7.0,6,8,6
+United States,Gemini,2026-11-26,10,7,12,7
+United States,Gemini,2026-11-27,12.5,11,16,8
+United States,Gemini,2026-11-28,16.0,14,17,6
+United States,Gemini,2026-11-29,14.0,12,15,8
+United States,Gemini,2026-11-30,12.5,9,15,8
+United States,Gemini,2026-12-01,9.5,9,13,8
+United States,Gemini,2026-12-02,9.0,8,10,8
+United States,Gemini,2026-12-03,11.0,10,11,8
+United States,Gemini,2026-12-04,10.5,9,11,8
+United States,Gemini,2026-12-05,10,10,11,7
+United States,Gemini,2026-12-06,11.5,10,12,6
+United States,Gemini,2026-12-07,10.0,10,12,6
+United States,Grok,2026-11-23,61.5,56,75,8
+United States,Grok,2026-11-24,59.0,50,70,10
+United States,Grok,2026-11-25,60.0,54,67,6
+United States,Grok,2026-11-26,63,58,69,7
+United States,Grok,2026-11-27,67.0,63,77,8
+United States,Grok,2026-11-28,83.5,80,90,6
+United States,Grok,2026-11-29,75.5,65,90,8
+United States,Grok,2026-11-30,65.5,60,78,8
+United States,Grok,2026-12-01,67.5,60,81,8
+United States,Grok,2026-12-02,71,51,97,13
+United States,Grok,2026-12-03,56,53,97,9
+United States,Grok,2026-12-04,63.0,56,98,10
+United States,Grok,2026-12-05,72,68,83,7
+United States,Grok,2026-12-06,71.5,66,84,6
+United States,Grok,2026-12-07,60.0,52,78,6
+United States,Meta AI,2026-11-23,97.5,97,98,2
+United States,Meta AI,2026-11-25,93.0,89,95,6
+United States,Meta AI,2026-11-26,84,82,90,7
+United States,Meta AI,2026-11-27,94.0,92,96,2
+United States,Meta AI,2026-11-28,70.0,67,85,6
+United States,Meta AI,2026-11-29,69.0,66,78,8
+United States,Meta AI,2026-11-30,96,80,99,7
+United States,Meta AI,2026-12-01,88.5,82,96,8
+United States,Meta AI,2026-12-02,88.0,82,90,8
+United States,Meta AI,2026-12-03,73.5,73,87,8
+United States,Meta AI,2026-12-04,74.0,70,83,8
+United States,Meta AI,2026-12-05,76,73,82,7
+United States,Meta AI,2026-12-06,80.5,80,94,6
+United States,Meta AI,2026-12-07,94.5,92,97,2
