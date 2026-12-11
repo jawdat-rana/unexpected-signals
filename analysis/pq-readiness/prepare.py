@@ -79,6 +79,17 @@ def shares(orgs):
     return by
 
 
+def healthy(name, rows):
+    """Skip scans where many hosts timed out or lost their network name (11 Dec 09:02, 09:11)."""
+    unreachable = sum(r["pq_key_exchange"] == "unreachable" for r in rows)
+    reached = [r for r in rows if r["pq_key_exchange"] != "unreachable"]
+    no_network = sum(r["as_name"] == "" for r in reached)
+    ok = unreachable <= 0.02 * len(rows) and no_network <= 0.02 * len(reached)
+    if not ok:
+        print(f"skipping {name}: {unreachable} unreachable, {no_network} without network")
+    return ok
+
+
 def write(path, header, rows):
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -91,6 +102,7 @@ def main():
     dest.mkdir(parents=True, exist_ok=True)
     scans = [(p.stem, load(p)) for p in sorted((raw / "scans").glob("*.csv"))]
     scans = [(t, rows) for t, rows in scans if len({r["organisation"] for r in rows}) >= 800]
+    scans = [(t, rows) for t, rows in scans if healthy(t, rows)]
     latest_time, latest = scans[-1]
     orgs = per_org(latest)
 
