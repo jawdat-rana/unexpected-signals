@@ -1,0 +1,889 @@
+domain,organisation,org_id,group,type
+defensie.nl,Inspecteur-Generaal der Krijgsmacht,oorg12350,Central government,Inspectie
+justis.nl,Justis,oorg10104,Central government,Agentschap
+cjib.nl,Centraal Justitieel Incassobureau,oorg10111,Central government,Agentschap
+dji.nl,Dienst Justitiële Inrichtingen,oorg10114,Central government,Agentschap
+forensischinstituut.nl,Nederlands Forensisch Instituut,oorg10101,Central government,Agentschap
+peelenmaas.nl,Gemeente Peel en Maas,gm1894,Municipality,Gemeente
+dewolden.nl,Gemeente De Wolden,gm1690,Municipality,Gemeente
+mookenmiddelaar.nl,Gemeente Mook en Middelaar,gm0944,Municipality,Gemeente
+smallingerland.nl,Gemeente Smallingerland,gm0090,Municipality,Gemeente
+diemen.nl,Gemeente Diemen,gm0384,Municipality,Gemeente
+beesel.nl,Gemeente Beesel,gm0889,Municipality,Gemeente
+terschelling.nl,Gemeente Terschelling,gm0093,Municipality,Gemeente
+someren.nl,Gemeente Someren,gm0847,Municipality,Gemeente
+bergen.nl,Gemeente Bergen (L),gm0893,Municipality,Gemeente
+landsmeer.nl,Gemeente Landsmeer,gm0415,Municipality,Gemeente
+etten-leur.nl,Gemeente Etten-Leur,gm0777,Municipality,Gemeente
+borger-odoorn.nl,Gemeente Borger-Odoorn,gm1681,Municipality,Gemeente
+helmond.nl,Gemeente Helmond,gm0794,Municipality,Gemeente
+bergeijk.nl,Gemeente Bergeijk,gm1724,Municipality,Gemeente
+middelburg.nl,Gemeente Middelburg,gm0687,Municipality,Gemeente
+edam-volendam.nl,Gemeente Edam-Volendam,gm0385,Municipality,Gemeente
+voerendaal.nl,Gemeente Voerendaal,gm0986,Municipality,Gemeente
+aaenhunze.nl,Gemeente Aa en Hunze,gm1680,Municipality,Gemeente
+baarle-nassau.nl,Gemeente Baarle-Nassau,gm0744,Municipality,Gemeente
+ermelo.nl,Gemeente Ermelo,gm0233,Municipality,Gemeente
+wormerland.nl,Gemeente Wormerland,gm0880,Municipality,Gemeente
+koggenland.nl,Gemeente Koggenland,gm1598,Municipality,Gemeente
+woudenberg.nl,Gemeente Woudenberg,gm0351,Municipality,Gemeente
+oosterhout.nl,Gemeente Oosterhout,gm0826,Municipality,Gemeente
+veere.nl,Gemeente Veere,gm0717,Municipality,Gemeente
+wijdemeren.nl,Gemeente Wijdemeren,gm1696,Municipality,Gemeente
+texel.nl,Gemeente Texel,gm0448,Municipality,Gemeente
+emmen.nl,Gemeente Emmen,gm0114,Municipality,Gemeente
+capelleaandenijssel.nl,Gemeente Capelle aan den IJssel,gm0502,Municipality,Gemeente
+oldebroek.nl,Gemeente Oldebroek,gm0269,Municipality,Gemeente
+borsele.nl,Gemeente Borsele,gm0654,Municipality,Gemeente
+heusden.nl,Gemeente Heusden,gm0797,Municipality,Gemeente
+assen.nl,Gemeente Assen,gm0106,Municipality,Gemeente
+medemblik.nl,Gemeente Medemblik,gm0420,Municipality,Gemeente
+heemskerk.nl,Gemeente Heemskerk,gm0396,Municipality,Gemeente
+heerde.nl,Gemeente Heerde,gm0246,Municipality,Gemeente
+terneuzen.nl,Gemeente Terneuzen,gm0715,Municipality,Gemeente
+hardinxveld-giessendam.nl,Gemeente Hardinxveld-Giessendam,gm0523,Municipality,Gemeente
+schiermonnikoog.nl,Gemeente Schiermonnikoog,gm0088,Municipality,Gemeente
+ooststellingwerf.nl,Gemeente Ooststellingwerf,gm0085,Municipality,Gemeente
+schiedam.nl,Gemeente Schiedam,gm0606,Municipality,Gemeente
+tiel.nl,Gemeente Tiel,gm0281,Municipality,Gemeente
+meerssen.nl,Gemeente Meerssen,gm0938,Municipality,Gemeente
+waddinxveen.nl,Gemeente Waddinxveen,gm0627,Municipality,Gemeente
+defryskemarren.nl,Gemeente De Fryske Marren,gm1940,Municipality,Gemeente
+deurne.nl,Gemeente Deurne,gm0762,Municipality,Gemeente
+westervoort.nl,Gemeente Westervoort,gm0293,Municipality,Gemeente
+zwartewaterland.nl,Gemeente Zwartewaterland,gm1896,Municipality,Gemeente
+wijchen.nl,Gemeente Wijchen,gm0296,Municipality,Gemeente
+steenwijkerland.nl,Gemeente Steenwijkerland,gm1708,Municipality,Gemeente
+gemeente.groningen.nl,Gemeente Groningen,gm0014,Municipality,Gemeente
+goeree-overflakkee.nl,Gemeente Goeree-Overflakkee,gm1924,Municipality,Gemeente
+heemstede.nl,Gemeente Heemstede,gm0397,Municipality,Gemeente
+reimerswaal.nl,Gemeente Reimerswaal,gm0703,Municipality,Gemeente
+staphorst.nl,Gemeente Staphorst,gm0180,Municipality,Gemeente
+hollandskroon.nl,Gemeente Hollands Kroon,gm1911,Municipality,Gemeente
+leudal.nl,Gemeente Leudal,gm1640,Municipality,Gemeente
+brunssum.nl,Gemeente Brunssum,gm0899,Municipality,Gemeente
+denhelder.nl,Gemeente Den Helder,gm0400,Municipality,Gemeente
+hofvantwente.nl,Gemeente Hof van Twente,gm1735,Municipality,Gemeente
+nieuwegein.nl,Gemeente Nieuwegein,gm0356,Municipality,Gemeente
+nuenen.nl,"Gemeente Nuenen, Gerwen en Nederwetten",gm0820,Municipality,Gemeente
+ameland.nl,Gemeente Ameland,gm0060,Municipality,Gemeente
+denhaag.nl,Gemeente Den Haag,gm0518,Municipality,Gemeente
+hoorn.nl,Gemeente Hoorn,gm0405,Municipality,Gemeente
+echt-susteren.nl,Gemeente Echt-Susteren,gm1711,Municipality,Gemeente
+raalte.nl,Gemeente Raalte,gm0177,Municipality,Gemeente
+enschede.nl,Gemeente Enschede,gm0153,Municipality,Gemeente
+venlo.nl,Gemeente Venlo,gm0983,Municipality,Gemeente
+dinkelland.nl,Gemeente Dinkelland,gm1774,Municipality,Gemeente
+loonopzand.nl,Gemeente Loon op Zand,gm0809,Municipality,Gemeente
+laarbeek.nl,Gemeente Laarbeek,gm1659,Municipality,Gemeente
+eersel.nl,Gemeente Eersel,gm0770,Municipality,Gemeente
+rozendaal.nl,Gemeente Rozendaal,gm0277,Municipality,Gemeente
+borne.nl,Gemeente Borne,gm0147,Municipality,Gemeente
+amsterdam.nl,Gemeente Amsterdam,gm0363,Municipality,Gemeente
+haarlemmermeer.nl,Gemeente Haarlemmermeer,gm0394,Municipality,Gemeente
+drimmelen.nl,Gemeente Drimmelen,gm1719,Municipality,Gemeente
+wijkbijduurstede.nl,Gemeente Wijk bij Duurstede,gm0352,Municipality,Gemeente
+noordenveld.nl,Gemeente Noordenveld,gm1699,Municipality,Gemeente
+opmeer.nl,Gemeente Opmeer,gm0432,Municipality,Gemeente
+duiven.nl,Gemeente Duiven,gm0226,Municipality,Gemeente
+stadskanaal.nl,Gemeente Stadskanaal,gm0037,Municipality,Gemeente
+culemborg.nl,Gemeente Culemborg,gm0216,Municipality,Gemeente
+leiden.nl,Gemeente Leiden,gm0546,Municipality,Gemeente
+horstaandemaas.nl,Gemeente Horst aan de Maas,gm1507,Municipality,Gemeente
+kapelle.nl,Gemeente Kapelle,gm0678,Municipality,Gemeente
+nieuwkoop.nl,Gemeente Nieuwkoop,gm0569,Municipality,Gemeente
+noordoostpolder.nl,Gemeente Noordoostpolder,gm0171,Municipality,Gemeente
+coevorden.nl,Gemeente Coevorden,gm0109,Municipality,Gemeente
+uitgeest.nl,Gemeente Uitgeest,gm0450,Municipality,Gemeente
+almelo.nl,Gemeente Almelo,gm0141,Municipality,Gemeente
+boekel.nl,Gemeente Boekel,gm0755,Municipality,Gemeente
+winterswijk.nl,Gemeente Winterswijk,gm0294,Municipality,Gemeente
+sudwestfryslan.nl,Gemeente Súdwest-Fryslân,gm1900,Municipality,Gemeente
+ommen.nl,Gemeente Ommen,gm0175,Municipality,Gemeente
+renswoude.nl,Gemeente Renswoude,gm0339,Municipality,Gemeente
+dronten.nl,Gemeente Dronten,gm0303,Municipality,Gemeente
+overbetuwe.nl,Gemeente Overbetuwe,gm1734,Municipality,Gemeente
+oisterwijk.nl,Gemeente Oisterwijk,gm0824,Municipality,Gemeente
+katwijk.nl,Gemeente Katwijk,gm0537,Municipality,Gemeente
+zaanstad.nl,Gemeente Zaanstad,gm0479,Municipality,Gemeente
+barneveld.nl,Gemeente Barneveld,gm0203,Municipality,Gemeente
+rijswijk.nl,Gemeente Rijswijk,gm0603,Municipality,Gemeente
+derondevenen.nl,Gemeente De Ronde Venen,gm0736,Municipality,Gemeente
+losser.nl,Gemeente Losser,gm0168,Municipality,Gemeente
+beuningen.nl,Gemeente Beuningen,gm0209,Municipality,Gemeente
+hellendoorn.nl,Gemeente Hellendoorn,gm0163,Municipality,Gemeente
+tubbergen.nl,Gemeente Tubbergen,gm0183,Municipality,Gemeente
+heiloo.nl,Gemeente Heiloo,gm0399,Municipality,Gemeente
+rucphen.nl,Gemeente Rucphen,gm0840,Municipality,Gemeente
+vlissingen.nl,Gemeente Vlissingen,gm0718,Municipality,Gemeente
+hattem.nl,Gemeente Hattem,gm0244,Municipality,Gemeente
+schouwen-duiveland.nl,Gemeente Schouwen-Duiveland,gm1676,Municipality,Gemeente
+kaagenbraassem.nl,Gemeente Kaag en Braassem,gm1884,Municipality,Gemeente
+noordwijk.nl,Gemeente Noordwijk,gm0575,Municipality,Gemeente
+drechterland.nl,Gemeente Drechterland,gm0498,Municipality,Gemeente
+simpelveld.nl,Gemeente Simpelveld,gm0965,Municipality,Gemeente
+zandvoort.nl,Gemeente Zandvoort,gm0473,Municipality,Gemeente
+amstelveen.nl,Gemeente Amstelveen,gm0362,Municipality,Gemeente
+bunschoten.nl,Gemeente Bunschoten,gm0313,Municipality,Gemeente
+alphen-chaam.nl,Gemeente Alphen-Chaam,gm1723,Municipality,Gemeente
+almere.nl,Gemeente Almere,gm0034,Municipality,Gemeente
+zoetermeer.nl,Gemeente Zoetermeer,gm0637,Municipality,Gemeente
+zeist.nl,Gemeente Zeist,gm0355,Municipality,Gemeente
+hilversum.nl,Gemeente Hilversum,gm0402,Municipality,Gemeente
+schagen.nl,Gemeente Schagen,gm0441,Municipality,Gemeente
+heumen.nl,Gemeente Heumen,gm0252,Municipality,Gemeente
+gemeentebest.nl,Gemeente Best,gm0753,Municipality,Gemeente
+gouda.nl,Gemeente Gouda,gm0513,Municipality,Gemeente
+weststellingwerf.nl,Gemeente Weststellingwerf,gm0098,Municipality,Gemeente
+alblasserdam.nl,Gemeente Alblasserdam,gm0482,Municipality,Gemeente
+meierijstad.nl,Gemeente Meierijstad,gm1948,Municipality,Gemeente
+laren.nl,Gemeente Laren,gm0417,Municipality,Gemeente
+gooisemeren.nl,Gemeente Gooise Meren,gm1942,Municipality,Gemeente
+gemeentestein.nl,Gemeente Stein,gm0971,Municipality,Gemeente
+sittard-geleen.nl,Gemeente Sittard-Geleen,gm1883,Municipality,Gemeente
+waalwijk.nl,Gemeente Waalwijk,gm0867,Municipality,Gemeente
+sliedrecht.nl,Gemeente Sliedrecht,gm0610,Municipality,Gemeente
+beverwijk.nl,Gemeente Beverwijk,gm0375,Municipality,Gemeente
+eemnes.nl,Gemeente Eemnes,gm0317,Municipality,Gemeente
+veendam.nl,Gemeente Veendam,gm0047,Municipality,Gemeente
+stedebroec.nl,Gemeente Stede Broec,gm0532,Municipality,Gemeente
+leusden.nl,Gemeente Leusden,gm0327,Municipality,Gemeente
+barendrecht.nl,Gemeente Barendrecht,gm0489,Municipality,Gemeente
+lopik.nl,Gemeente Lopik,gm0331,Municipality,Gemeente
+teylingen.nl,Gemeente Teylingen,gm1525,Municipality,Gemeente
+gilzerijen.nl,Gemeente Gilze en Rijen,gm0784,Municipality,Gemeente
+lelystad.nl,Gemeente Lelystad,gm0995,Municipality,Gemeente
+zuidplas.nl,Gemeente Zuidplas,gm1892,Municipality,Gemeente
+veldhoven.nl,Gemeente Veldhoven,gm0861,Municipality,Gemeente
+epe.nl,Gemeente Epe,gm0232,Municipality,Gemeente
+asten.nl,Gemeente Asten,gm0743,Municipality,Gemeente
+maassluis.nl,Gemeente Maassluis,gm0556,Municipality,Gemeente
+voorst.nl,Gemeente Voorst,gm0285,Municipality,Gemeente
+bergenopzoom.nl,Gemeente Bergen op Zoom,gm0748,Municipality,Gemeente
+goirle.nl,Gemeente Goirle,gm0785,Municipality,Gemeente
+halderberge.nl,Gemeente Halderberge,gm1655,Municipality,Gemeente
+oudewater.nl,Gemeente Oudewater,gm0589,Municipality,Gemeente
+moerdijk.nl,Gemeente Moerdijk,gm1709,Municipality,Gemeente
+tynaarlo.nl,Gemeente Tynaarlo,gm1730,Municipality,Gemeente
+renkum.nl,Gemeente Renkum,gm0274,Municipality,Gemeente
+vlaardingen.nl,Gemeente Vlaardingen,gm0622,Municipality,Gemeente
+lisse.nl,Gemeente Lisse,gm0553,Municipality,Gemeente
+gorinchem.nl,Gemeente Gorinchem,gm0512,Municipality,Gemeente
+bergendal.nl,Gemeente Berg en Dal,gm1945,Municipality,Gemeente
+dalfsen.nl,Gemeente Dalfsen,gm0148,Municipality,Gemeente
+sonenbreugel.nl,Gemeente Son en Breugel,gm0848,Municipality,Gemeente
+wierden.nl,Gemeente Wierden,gm0189,Municipality,Gemeente
+roerdalen.nl,Gemeente Roerdalen,gm1669,Municipality,Gemeente
+nijkerk.eu,Gemeente Nijkerk,gm0267,Municipality,Gemeente
+krimpenaandenijssel.nl,Gemeente Krimpen aan den IJssel,gm0542,Municipality,Gemeente
+blaricum.nl,Gemeente Blaricum,gm0376,Municipality,Gemeente
+rhenen.nl,Gemeente Rhenen,gm0340,Municipality,Gemeente
+heerenveen.nl,Gemeente Heerenveen,gm0074,Municipality,Gemeente
+vlieland.nl,Gemeente Vlieland,gm0096,Municipality,Gemeente
+t-diel.nl,Gemeente Tytsjerksteradiel,gm0737,Municipality,Gemeente
+roermond.nl,Gemeente Roermond,gm0957,Municipality,Gemeente
+boxtel.nl,Gemeente Boxtel,gm0757,Municipality,Gemeente
+heerlen.nl,Gemeente Heerlen,gm0917,Municipality,Gemeente
+hilvarenbeek.nl,Gemeente Hilvarenbeek,gm0798,Municipality,Gemeente
+opsterland.nl,Gemeente Opsterland,gm0086,Municipality,Gemeente
+gemeentewesterveld.nl,Gemeente Westerveld,gm1701,Municipality,Gemeente
+waterland.nl,Gemeente Waterland,gm0852,Municipality,Gemeente
+reuseldemierden.nl,Gemeente Reusel-De Mierden,gm1667,Municipality,Gemeente
+bunnik.nl,Gemeente Bunnik,gm0312,Municipality,Gemeente
+haaksbergen.nl,Gemeente Haaksbergen,gm0158,Municipality,Gemeente
+wageningen.nl,Gemeente Wageningen,gm0289,Municipality,Gemeente
+hillegom.nl,Gemeente Hillegom,gm0534,Municipality,Gemeente
+oldenzaal.nl,Gemeente Oldenzaal,gm0173,Municipality,Gemeente
+ede.nl,Gemeente Ede,gm0228,Municipality,Gemeente
+woensdrecht.nl,Gemeente Woensdrecht,gm0873,Municipality,Gemeente
+arnhem.nl,Gemeente Arnhem,gm0202,Municipality,Gemeente
+hardenberg.nl,Gemeente Hardenberg,gm0160,Municipality,Gemeente
+gemeentemaastricht.nl,Gemeente Maastricht,gm0935,Municipality,Gemeente
+leeuwarden.nl,Gemeente Leeuwarden,gm0080,Municipality,Gemeente
+zaltbommel.nl,Gemeente Zaltbommel,gm0297,Municipality,Gemeente
+harderwijk.nl,Gemeente Harderwijk,gm0243,Municipality,Gemeente
+veenendaal.nl,Gemeente Veenendaal,gm0345,Municipality,Gemeente
+heuvelrug.nl,Gemeente Utrechtse Heuvelrug,gm1581,Municipality,Gemeente
+gemert-bakel.nl,Gemeente Gemert-Bakel,gm1652,Municipality,Gemeente
+pijnacker-nootdorp.nl,Gemeente Pijnacker-Nootdorp,gm1926,Municipality,Gemeente
+bladel.nl,Gemeente Bladel,gm1728,Municipality,Gemeente
+gemeente-oldambt.nl,Gemeente Oldambt,gm1895,Municipality,Gemeente
+bernheze.org,Gemeente Bernheze,gm1721,Municipality,Gemeente
+goes.nl,Gemeente Goes,gm0664,Municipality,Gemeente
+urk.nl,Gemeente Urk,gm0184,Municipality,Gemeente
+nijmegen.nl,Gemeente Nijmegen,gm0268,Municipality,Gemeente
+nederweert.nl,Gemeente Nederweert,gm0946,Municipality,Gemeente
+enkhuizen.nl,Gemeente Enkhuizen,gm0388,Municipality,Gemeente
+ouder-amstel.nl,Gemeente Ouder-Amstel,gm0437,Municipality,Gemeente
+dantumadiel.frl,Gemeente Dantumadiel,gm1891,Municipality,Gemeente
+nederbetuwe.nl,Gemeente Neder-Betuwe,gm1740,Municipality,Gemeente
+kampen.nl,Gemeente Kampen,gm0166,Municipality,Gemeente
+gennep.nl,Gemeente Gennep,gm0907,Municipality,Gemeente
+zwolle.nl,Gemeente Zwolle,gm0193,Municipality,Gemeente
+h-i-ambacht.nl,Gemeente Hendrik-Ido-Ambacht,gm0531,Municipality,Gemeente
+bodegraven-reeuwijk.nl,Gemeente Bodegraven-Reeuwijk,gm1901,Municipality,Gemeente
+rijssen-holten.nl,Gemeente Rijssen-Holten,gm1742,Municipality,Gemeente
+tholen.nl,Gemeente Tholen,gm0716,Municipality,Gemeente
+alphenaandenrijn.nl,Gemeente Alphen aan den Rijn,gm0484,Municipality,Gemeente
+gulpen-wittem.nl,Gemeente Gulpen-Wittem,gm1729,Municipality,Gemeente
+landgraaf.nl,Gemeente Landgraaf,gm0882,Municipality,Gemeente
+vaals.nl,Gemeente Vaals,gm0981,Municipality,Gemeente
+druten.nl,Gemeente Druten,gm0225,Municipality,Gemeente
+olst-wijhe.nl,Gemeente Olst-Wijhe,gm1773,Municipality,Gemeente
+eindhoven.nl,Gemeente Eindhoven,gm0772,Municipality,Gemeente
+gemeentesluis.nl,Gemeente Sluis,gm1714,Municipality,Gemeente
+oirschot.nl,Gemeente Oirschot,gm0823,Municipality,Gemeente
+gemeentehulst.nl,Gemeente Hulst,gm0677,Municipality,Gemeente
+breda.nl,Gemeente Breda,gm0758,Municipality,Gemeente
+stichtsevecht.nl,Gemeente Stichtse Vecht,gm1904,Municipality,Gemeente
+gemeente-steenbergen.nl,Gemeente Steenbergen,gm0851,Municipality,Gemeente
+gemeentebeek.nl,Gemeente Beek,gm0888,Municipality,Gemeente
+waalre.nl,Gemeente Waalre,gm0866,Municipality,Gemeente
+doesburg.nl,Gemeente Doesburg,gm0221,Municipality,Gemeente
+amersfoort.nl,Gemeente Amersfoort,gm0307,Municipality,Gemeente
+dongen.nl,Gemeente Dongen,gm0766,Municipality,Gemeente
+lansingerland.nl,Gemeente Lansingerland,gm1621,Municipality,Gemeente
+hengelo.nl,Gemeente Hengelo,gm0164,Municipality,Gemeente
+albrandswaard.nl,Gemeente Albrandswaard,gm0613,Municipality,Gemeente
+voorschoten.nl,Gemeente Voorschoten,gm0626,Municipality,Gemeente
+papendrecht.nl,Gemeente Papendrecht,gm0590,Municipality,Gemeente
+bloemendaal.nl,Gemeente Bloemendaal,gm0377,Municipality,Gemeente
+castricum.nl,Gemeente Castricum,gm0383,Municipality,Gemeente
+middendrenthe.nl,Gemeente Midden-Drenthe,gm1731,Municipality,Gemeente
+debilt.nl,Gemeente De Bilt,gm0310,Municipality,Gemeente
+huizen.nl,Gemeente Huizen,gm0406,Municipality,Gemeente
+zeewolde.nl,Gemeente Zeewolde,gm0050,Municipality,Gemeente
+westmaasenwaal.nl,Gemeente West Maas en Waal,gm0668,Municipality,Gemeente
+achtkarspelen.nl,Gemeente Achtkarspelen,gm0059,Municipality,Gemeente
+baarn.nl,Gemeente Baarn,gm0308,Municipality,Gemeente
+montfoort.nl,Gemeente Montfoort,gm0335,Municipality,Gemeente
+zundert.nl,Gemeente Zundert,gm0879,Municipality,Gemeente
+valkenswaard.nl,Gemeente Valkenswaard,gm0858,Municipality,Gemeente
+twenterand.nl,Gemeente Twenterand,gm1700,Municipality,Gemeente
+cranendonck.nl,Gemeente Cranendonck,gm1706,Municipality,Gemeente
+gemeentewestland.nl,Gemeente Westland,gm1783,Municipality,Gemeente
+geldrop-mierlo.nl,Gemeente Geldrop-Mierlo,gm1771,Municipality,Gemeente
+middendelfland.nl,Gemeente Midden-Delfland,gm1842,Municipality,Gemeente
+aalten.nl,Gemeente Aalten,gm0197,Municipality,Gemeente
+zevenaar.nl,Gemeente Zevenaar,gm0299,Municipality,Gemeente
+deventer.nl,Gemeente Deventer,gm0150,Municipality,Gemeente
+montferland.info,Gemeente Montferland,gm1955,Municipality,Gemeente
+gemeenteberkelland.nl,Gemeente Berkelland,gm1859,Municipality,Gemeente
+doetinchem.nl,Gemeente Doetinchem,gm0222,Municipality,Gemeente
+oude-ijsselstreek.nl,Gemeente Oude IJsselstreek,gm1509,Municipality,Gemeente
+lochem.nl,Gemeente Lochem,gm0262,Municipality,Gemeente
+oostgelre.nl,Gemeente Oost Gelre,gm1586,Municipality,Gemeente
+bronckhorst.nl,Gemeente Bronckhorst,gm1876,Municipality,Gemeente
+zutphen.nl,Gemeente Zutphen,gm0301,Municipality,Gemeente
+elburg.nl,Gemeente Elburg,gm0230,Municipality,Gemeente
+pekela.nl,Gemeente Pekela,gm0765,Municipality,Gemeente
+harlingen.nl,Gemeente Harlingen,gm0072,Municipality,Gemeente
+vught.nl,Gemeente Vught,gm0865,Municipality,Gemeente
+apeldoorn.nl,Gemeente Apeldoorn,gm0200,Municipality,Gemeente
+hoogeveen.nl,Gemeente Hoogeveen,gm0118,Municipality,Gemeente
+lingewaard.nl,Gemeente Lingewaard,gm1705,Municipality,Gemeente
+putten.nl,Gemeente Putten,gm0273,Municipality,Gemeente
+oss.nl,Gemeente Oss,gm0828,Municipality,Gemeente
+geertruidenberg.nl,Gemeente Geertruidenberg,gm0779,Municipality,Gemeente
+rheden.nl,Gemeente Rheden,gm0275,Municipality,Gemeente
+scherpenzeel.nl,Gemeente Scherpenzeel,gm0279,Municipality,Gemeente
+nunspeet.nl,Gemeente Nunspeet,gm0302,Municipality,Gemeente
+utrecht.nl,Gemeente Utrecht,gm0344,Municipality,Gemeente
+tilburg.nl,Gemeente Tilburg,gm0855,Municipality,Gemeente
+houten.nl,Gemeente Houten,gm0321,Municipality,Gemeente
+soest.nl,Gemeente Soest,gm0342,Municipality,Gemeente
+ijsselstein.nl,Gemeente IJsselstein,gm0353,Municipality,Gemeente
+aalsmeer.nl,Gemeente Aalsmeer,gm0358,Municipality,Gemeente
+leidschendam-voorburg.nl,Gemeente Leidschendam-Voorburg,gm1916,Municipality,Gemeente
+alkmaar.nl,Gemeente Alkmaar,gm0361,Municipality,Gemeente
+haarlem.nl,Gemeente Haarlem,gm0392,Municipality,Gemeente
+purmerend.nl,Gemeente Purmerend,gm0439,Municipality,Gemeente
+velsen.nl,Gemeente Velsen,gm0453,Municipality,Gemeente
+oegstgeest.nl,Gemeente Oegstgeest,gm0579,Municipality,Gemeente
+rotterdam.nl,Gemeente Rotterdam,gm0599,Municipality,Gemeente
+oostzaan.nl,Gemeente Oostzaan,gm0431,Municipality,Gemeente
+delft.nl,Gemeente Delft,gm0503,Municipality,Gemeente
+woerden.nl,Gemeente Woerden,gm0632,Municipality,Gemeente
+leiderdorp.nl,Gemeente Leiderdorp,gm0547,Municipality,Gemeente
+zoeterwoude.nl,Gemeente Zoeterwoude,gm0638,Municipality,Gemeente
+zwijndrecht.nl,Gemeente Zwijndrecht,gm0642,Municipality,Gemeente
+heeze-leende.nl,Gemeente Heeze-Leende,gm1658,Municipality,Gemeente
+roosendaal.nl,Gemeente Roosendaal,gm1674,Municipality,Gemeente
+sint-michielsgestel.nl,Gemeente Sint-Michielsgestel,gm0845,Municipality,Gemeente
+gemeentemaasgouw.nl,Gemeente Maasgouw,gm1641,Municipality,Gemeente
+eijsden-margraten.nl,Gemeente Eijsden-Margraten,gm1903,Municipality,Gemeente
+venray.nl,Gemeente Venray,gm0984,Municipality,Gemeente
+valkenburg.nl,Gemeente Valkenburg aan de Geul,gm0994,Municipality,Gemeente
+wassenaar.nl,Gemeente Wassenaar,gm0629,Municipality,Gemeente
+noord-beveland.nl,Gemeente Noord-Beveland,gm1695,Municipality,Gemeente
+buren.nl,Gemeente Buren,gm0214,Municipality,Gemeente
+kerkrade.nl,Gemeente Kerkrade,gm0928,Municipality,Gemeente
+s-hertogenbosch.nl,Gemeente 's-Hertogenbosch,gm0796,Municipality,Gemeente
+dordrecht.nl,Gemeente Dordrecht,gm0505,Municipality,Gemeente
+uithoorn.nl,Gemeente Uithoorn,gm0451,Municipality,Gemeente
+ridderkerk.nl,Gemeente Ridderkerk,gm0597,Municipality,Gemeente
+maasdriel.nl,Gemeente Maasdriel,gm0263,Municipality,Gemeente
+brummen.nl,Gemeente Brummen,gm0213,Municipality,Gemeente
+weert.nl,Gemeente Weert,gm0988,Municipality,Gemeente
+bergen-nh.nl,Gemeente Bergen (NH),gm0373,Municipality,Gemeente
+meppel.nl,Gemeente Meppel,gm0119,Municipality,Gemeente
+oprijk.nl,Organisatie en Personeel Rijk,oorg10120,Central government,Agentschap
+rivm.nl,Rijksinstituut voor Volksgezondheid en Milieu,oorg10123,Central government,Agentschap
+organisaties.overheid.nl,agentschap College ter Beoordeling van Geneesmiddelen,oorg10110,Central government,Agentschap
+justid.nl,Justitiële Informatiedienst,oorg10249,Central government,Agentschap
+logius.nl,Logius,oorg10117,Central government,Agentschap
+duo.nl,Dienst Uitvoering Onderwijs,oorg10148,Central government,Agentschap
+nationaalarchief.nl,Nationaal Archief,oorg10118,Central government,Agentschap
+inspectie-oe.nl,Inspectie Overheidsinformatie en Erfgoed,oorg12352,Central government,Inspectie
+nlarbeidsinspectie.nl,Nederlandse Arbeidsinspectie,oorg12349,Central government,Inspectie
+igj.nl,Inspectie Gezondheidszorg en Jeugd,oorg12354,Central government,Inspectie
+rijksoverheid.nl,Dienst Publiek en Communicatie,oorg10115,Central government,Agentschap
+rvig.nl,Rijksdienst voor Identiteitsgegevens,oorg10103,Central government,Agentschap
+huurcommissie.nl,Dienst van de Huurcommissie,oorg10216,Central government,Agentschap
+fmhaaglanden.nl,FMHaaglanden,oorg10040,Central government,Agentschap
+cibg.nl,CIBG,oorg10112,Central government,Agentschap
+inspectie-jenv.nl,Inspectie Justitie en Veiligheid,oorg12351,Central government,Inspectie
+ssc-ict.nl,SSC-ICT,oorg10215,Central government,Agentschap
+rijkswaterstaat.nl,Rijkswaterstaat,oorg10004,Central government,Agentschap
+knmi.nl,Koninklijk Nederlands Meteorologisch Instituut,oorg10116,Central government,Agentschap
+ind.nl,Immigratie- en Naturalisatiedienst,oorg10222,Central government,Agentschap
+onderwijsinspectie.nl,Inspectie van het Onderwijs,oorg12355,Central government,Inspectie
+rijksvastgoedbedrijf.nl,Rijksvastgoedbedrijf,oorg10124,Central government,Agentschap
+krimpenerwaard.nl,Gemeente Krimpenerwaard,gm1931,Municipality,Gemeente
+nissewaard.nl,Gemeente Nissewaard,gm1930,Municipality,Gemeente
+politie.nl,Politie,,Central government,Politie
+bs-ob.nl,Belastingsamenwerking Oost-Brabant,so0772,Regional body,Regionaal samenwerkingsorgaan
+dcmr.nl,DCMR Milieudienst Rijnmond,so0335,Regional body,Regionaal samenwerkingsorgaan
+ggdijsselland.nl,GGD IJsselland,so0670,Regional body,Regionaal samenwerkingsorgaan
+groengebied-amstelland.nl,Groengebied Amstelland,so0214,Regional body,Regionaal samenwerkingsorgaan
+westerwolde.nl,Gemeente Westerwolde,gm1950,Municipality,Gemeente
+waadhoeke.nl,Gemeente Waadhoeke,gm1949,Municipality,Gemeente
+midden-groningen.nl,Gemeente Midden-Groningen,gm1952,Municipality,Gemeente
+meerschap-paterswolde.nl,Meerschap Paterswolde,so0191,Regional body,Regionaal samenwerkingsorgaan
+odzuidlimburg.nl,Omgevingsdienst Zuid-Limburg,so0788,Regional body,Regionaal samenwerkingsorgaan
+geestmerambacht.nl,Recreatieschap Geestmerambacht,so0212,Regional body,Regionaal samenwerkingsorgaan
+derbg.nl,Regionale Belasting Groep,so0755,Regional body,Regionaal samenwerkingsorgaan
+vggm.nl,Veiligheids- en Gezondheidsregio Gelderland-Midden,so0476,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregiogroningen.nl,Veiligheidsregio Groningen,so0823,Regional body,Regionaal samenwerkingsorgaan
+vrhm.nl,Veiligheidsregio Hollands Midden,so0676,Regional body,Regionaal samenwerkingsorgaan
+vrijsselland.nl,Veiligheidsregio IJsselland,so0003,Regional body,Regionaal samenwerkingsorgaan
+vr-rr.nl,Veiligheidsregio Rotterdam-Rijnmond,so0617,Regional body,Regionaal samenwerkingsorgaan
+vrtwente.nl,Veiligheidsregio Twente,so0679,Regional body,Regionaal samenwerkingsorgaan
+hvcgroep.nl,Vuilverbrandingsinstallatie Alkmaar en Omstreken,so1037,Regional body,Regionaal samenwerkingsorgaan
+baanbrekers.org,Uitvoeringsorganisatie Baanbrekers,so0695,Regional body,Regionaal samenwerkingsorgaan
+portofamsterdam.com,Centraal Nautisch Beheer Noordzeekanaalgebied,so0699,Regional body,Regionaal samenwerkingsorgaan
+fermwerk.nl,Ferm Werk,so0496,Regional body,Regionaal samenwerkingsorgaan
+fumo.nl,Fryske Utfieringstsjinst Miljeu en Omjouwing,so0794,Regional body,Regionaal samenwerkingsorgaan
+ggdflevoland.nl,Gemeentelijke Gezondheidsdienst Flevoland,so0910,Regional body,Regionaal samenwerkingsorgaan
+debetho.nl,De Betho,so0540,Regional body,Regionaal samenwerkingsorgaan
+heerenveen.nl,Ontwikkelingsmaatschappij Bedrijvenparken A7 Heerenveen-Joure,so0103,Regional body,Regionaal samenwerkingsorgaan
+stadsbankoostnederland.nl,Stadsbank Oost Nederland,so0087,Regional body,Regionaal samenwerkingsorgaan
+xlpark.nl,Regionaal Bedrijventerrein Twente,so0685,Regional body,Regionaal samenwerkingsorgaan
+uiterwaarde.nl,"Recreatieschap Nederrijn, Lek en Waal",so0531,Regional body,Regionaal samenwerkingsorgaan
+muziekschoolzeeland.nl,de Zeeuwse Muziekschool,so0170,Regional body,Regionaal samenwerkingsorgaan
+empatec.nl,Het werkvoorzieningschap Fryslân-West,so0446,Regional body,Regionaal samenwerkingsorgaan
+marrekrite.frl,Recreatieschap voor het Friese water en land de Marrekrite,so0192,Regional body,Regionaal samenwerkingsorgaan
+regiotaxinoordoostbrabant.nl,Samenwerkingsverband kleinschalig collectief vervoer Brabant-Noordoost,so0595,Regional body,Regionaal samenwerkingsorgaan
+impact.nl,Impact,so0534,Regional body,Regionaal samenwerkingsorgaan
+crematoriatwente.nl,Openbaar Lichaam Crematoria Twente,so0336,Regional body,Regionaal samenwerkingsorgaan
+businessparkhaaglanden.nl,Bedrijvenschap Harnaschpolder,so0545,Regional body,Regionaal samenwerkingsorgaan
+ggdhaaglanden.nl,Gemeentelijke Gezondheidsdienst en Veilig Thuis Haaglanden,so0903,Regional body,Regionaal samenwerkingsorgaan
+amstelland-meerlanden.nl,Amstelland-en Meerlandenoverleg,so1039,Regional body,Regionaal samenwerkingsorgaan
+omwb.nl,Omgevingsdienst Midden- en West-Brabant,so0712,Regional body,Regionaal samenwerkingsorgaan
+ggddrenthe.nl,SamenDrenthe,so0474,Regional body,Regionaal samenwerkingsorgaan
+ecal.nu,Erfgoedcentrum Achterhoek en Liemers,so0771,Regional body,Regionaal samenwerkingsorgaan
+ombudsmanmetropool.nl,Ombudsman Metropool Amsterdam,so1045,Regional body,Regionaal samenwerkingsorgaan
+dienstdommelvallei.nl,Dienst Dommelvallei,so0723,Regional body,Regionaal samenwerkingsorgaan
+amfors.nl,Regionaal Sociaal Werkvoorzieningschap Amersfoort en omgeving RWA,so0258,Regional body,Regionaal samenwerkingsorgaan
+vuilafvoerbedrijf.nl,Vuilafvoerbedrijf Duin- en Bollenstreek,so0310,Regional body,Regionaal samenwerkingsorgaan
+konnected.nl,Sallcon,so0244,Regional body,Regionaal samenwerkingsorgaan
+dokwurk.nl,Werk-/Leerbedrijf NoardEast Fryslân,so0681,Regional body,Regionaal samenwerkingsorgaan
+grga.nl,Openbaar lichaam Gesubsidieerde Arbeid Kop van Noord-Holland,so0538,Regional body,Regionaal samenwerkingsorgaan
+concernvoorwerk.nl,Werkvoorzieningschap lJsselmeergroep,so0246,Regional body,Regionaal samenwerkingsorgaan
+geldersarchief.nl,Gelders Archief,so0731,Regional body,Regionaal samenwerkingsorgaan
+stadskanaal.nl,Samenwerkingsverband afvalstoffenverwijdering Oost- en Zuidoost Groningen,so0763,Regional body,Regionaal samenwerkingsorgaan
+ammatch.nl,Amstelland en Meerlanden Werkorganisatie,so0261,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregioaa.nl,Veiligheidsregio Amsterdam-Amstelland,so0636,Regional body,Regionaal samenwerkingsorgaan
+a2samenwerking.nl,Samenwerking A2-gemeenten,so0778,Regional body,Regionaal samenwerkingsorgaan
+heeschwest.nl,Heesch West,so0836,Regional body,Regionaal samenwerkingsorgaan
+uiterwaarde.nl,Natuur- en Recreatieschap Lingegebied,so0529,Regional body,Regionaal samenwerkingsorgaan
+bleizo.nl,GR Bleizo,so0646,Regional body,Regionaal samenwerkingsorgaan
+hoefweg.nl,Bedrijvenschap Hoefweg,so0456,Regional body,Regionaal samenwerkingsorgaan
+mijnblink.nl,Blink,so0740,Regional body,Regionaal samenwerkingsorgaan
+cure-afvalbeheer.nl,Gemeenschappelijke regeling Cure,so0791,Regional body,Regionaal samenwerkingsorgaan
+uiterwaarde.nl,Recreatieschap Over-Betuwe,so0530,Regional body,Regionaal samenwerkingsorgaan
+rd4.nl,Reinigingsdiensten Rd4,so0412,Regional body,Regionaal samenwerkingsorgaan
+wozl.nl,het Werkvoorzieningschap Oostelijk Zuid Limburg,so0542,Regional body,Regionaal samenwerkingsorgaan
+recreatieschaprottemeren.nl,Recreatieschap Rottemeren,so0205,Regional body,Regionaal samenwerkingsorgaan
+ggdrotterdamrijnmond.nl,Gemeentelijke Gezondheidsdienst Rotterdam-Rijnmond,so1013,Regional body,Regionaal samenwerkingsorgaan
+jeugdhulprijnmond.nl,Openbaar Lichaam Jeugdhulp Rijnmond,so0842,Regional body,Regionaal samenwerkingsorgaan
+kredietbanklimburg.nl,Kredietbank Limburg,so0532,Regional body,Regionaal samenwerkingsorgaan
+portofmoerdijk.nl,Havenschap Moerdijk,so0098,Regional body,Regionaal samenwerkingsorgaan
+westrom.nl,Westrom,so0472,Regional body,Regionaal samenwerkingsorgaan
+werkeningelderland.nl,Samenwerking De Liemers,so0682,Regional body,Regionaal samenwerkingsorgaan
+recreatieschapwestfriesland.nl,Recreatieschap Westfriesland,so0201,Regional body,Regionaal samenwerkingsorgaan
+westfriesarchief.nl,Westfries Archief,so0642,Regional body,Regionaal samenwerkingsorgaan
+stichtingspoor.nl,SPOOR-raad,so1076,Regional body,Regionaal samenwerkingsorgaan
+provalu.nl,"Gemeenschappelijke regeling werkbedrijven Kust-, Duin- en Bollenstreek",so0269,Regional body,Regionaal samenwerkingsorgaan
+bsgr.nl,Belastingsamenwerking Gouwe-Rijnland,so0680,Regional body,Regionaal samenwerkingsorgaan
+tomingroep.nl,Werkvoorzieningsschap Tomingroep,so0262,Regional body,Regionaal samenwerkingsorgaan
+iw4.nl,Instituut voor Sociale Werkvoorziening Zuid-Oost Utrecht,so0536,Regional body,Regionaal samenwerkingsorgaan
+rid-utrecht.nl,RID,so0716,Regional body,Regionaal samenwerkingsorgaan
+recreatieschapvoorneputten.nl,Recreatieschap Voorne-Putten,so0222,Regional body,Regionaal samenwerkingsorgaan
+senzer.nl,Senzer,so0863,Regional body,Regionaal samenwerkingsorgaan
+natuurenrecreatieschapijsselmonde.nl,Natuur- en recreatieschap IJsselmonde,so0204,Regional body,Regionaal samenwerkingsorgaan
+gezamenlijke-brandweer.nl,Openbaar Lichaam Gezamenlijke Brandweer,so0552,Regional body,Regionaal samenwerkingsorgaan
+regiostedendriehoek.nl,regio Stedendriehoek,so0415,Regional body,Regionaal samenwerkingsorgaan
+sscdesom.nl,Shared Service Center DeSom,so0844,Regional body,Regionaal samenwerkingsorgaan
+ipphaaglanden.nl,IPP Haaglanden,so0100,Regional body,Regionaal samenwerkingsorgaan
+nlw.nl,Werkvoorzieningschap Noord-Limburg West,so0287,Regional body,Regionaal samenwerkingsorgaan
+emco-groep.nl,EMCO-groep,so0293,Regional body,Regionaal samenwerkingsorgaan
+isdbrabantsewal.nl,Intergemeentelijke Sociale Dienst Brabantse Wal,so1074,Regional body,Regionaal samenwerkingsorgaan
+brandweerzeeland.nl,Stadsgewestelijke brandweer Vlissingen-Middelburg,so0730,Regional body,Regionaal samenwerkingsorgaan
+zeeuwsarchief.nl,Zeeuws archief,so0567,Regional body,Regionaal samenwerkingsorgaan
+diamant-groep.nl,Diamant-groep,so0506,Regional body,Regionaal samenwerkingsorgaan
+noordelijkbelastingkantoor.nl,Noordelijk Belastingkantoor,so1022,Regional body,Regionaal samenwerkingsorgaan
+husenhiem.nl,"hûs en hiem, welstandsadvisering en monumentenzorg",so0890,Regional body,Regionaal samenwerkingsorgaan
+ictwbw.nl,ICT samenwerking West-Brabant-West,so0864,Regional body,Regionaal samenwerkingsorgaan
+connectie.nl,De Connectie,so0889,Regional body,Regionaal samenwerkingsorgaan
+mrdh.nl,Metropoolregio Rotterdam Den Haag,so0830,Regional body,Regionaal samenwerkingsorgaan
+open.mijngemeentedichtbij.nl,MijnGemeenteDichtbij,so0853,Regional body,Regionaal samenwerkingsorgaan
+odachterhoek.nl,Omgevingsdienst Achterhoek,so0718,Regional body,Regionaal samenwerkingsorgaan
+odijmond.nl,Omgevingsdienst IJmond,so0504,Regional body,Regionaal samenwerkingsorgaan
+hollandrijnland.nl,Regio Holland Rijnland,so0507,Regional body,Regionaal samenwerkingsorgaan
+oddrenthe.nl,Omgevingsdienst Drenthe,so0821,Regional body,Regionaal samenwerkingsorgaan
+ggdbzo.nl,GGD Brabant-Zuidoost,so0358,Regional body,Regionaal samenwerkingsorgaan
+recreatieschapstichtsegroenlanden.nl,Recreatieschap Stichtse Groenlanden,so0200,Regional body,Regionaal samenwerkingsorgaan
+vrln.nl,Veiligheidsregio en Gemeentelijke Gezondheidsdienst Limburg-Noord,so0907,Regional body,Regionaal samenwerkingsorgaan
+vervoerregio.nl,Vervoerregio Amsterdam,so0001,Regional body,Regionaal samenwerkingsorgaan
+waddenfonds.nl,Waddenfonds,so0702,Regional body,Regionaal samenwerkingsorgaan
+rdmaasland.nl,Reinigingsdienst Maasland,so0315,Regional body,Regionaal samenwerkingsorgaan
+wijzijnhecht.nl,Hecht,so0522,Regional body,Regionaal samenwerkingsorgaan
+twiske-waterland.nl,Recreatieschap Twiske-Waterland,so0869,Regional body,Regionaal samenwerkingsorgaan
+sed-organisatie.nl,SED organisatie,so0833,Regional body,Regionaal samenwerkingsorgaan
+werksaamwf.nl,WerkSaam Westfriesland,so0266,Regional body,Regionaal samenwerkingsorgaan
+werkpleinhartvanwest-brabant.nl,Werkplein Hart van West-Brabant,so0846,Regional body,Regionaal samenwerkingsorgaan
+wsd-groep.nl,WSD,so0292,Regional body,Regionaal samenwerkingsorgaan
+wvs.nl,WVS,so0284,Regional body,Regionaal samenwerkingsorgaan
+acm.nl,Autoriteit Consument en Markt,zb000217,Independent agency (ZBO),Zelfstandig bestuursorgaan
+vrbzo.nl,Veiligheidsregio Brabant-Zuidoost,so0639,Regional body,Regionaal samenwerkingsorgaan
+sabewazeeland.nl,Gemeenschappelijke Regeling Belastingsamenwerking SaBeWa Zeeland,so0629,Regional body,Regionaal samenwerkingsorgaan
+meerinzicht.nl,Meerinzicht,so0822,Regional body,Regionaal samenwerkingsorgaan
+caparis.nl,Sociale werkvoorziening Fryslân,so0296,Regional body,Regionaal samenwerkingsorgaan
+dethon.nl,Sociaal Werkvoorzieningsschap DETHON,so0282,Regional body,Regionaal samenwerkingsorgaan
+hetwaterschapshuis.nl,Het Waterschapshuis,so0652,Regional body,Regionaal samenwerkingsorgaan
+parkhitland.nl,Recreatieschap Hitland,so0206,Regional body,Regionaal samenwerkingsorgaan
+degkb.nl,Gemeentelijke Kredietbank Drenthe,so0090,Regional body,Regionaal samenwerkingsorgaan
+wijzijnstark.nl,Stark,so1041,Regional body,Regionaal samenwerkingsorgaan
+waagroep.nl,Werkvoorzieningschap Venlo en omstreken,so0285,Regional body,Regionaal samenwerkingsorgaan
+hetutrechtsarchief.nl,Het Utrechts Archief,so0433,Regional body,Regionaal samenwerkingsorgaan
+gemeentealtena.nl,Gemeente Altena,gm1959,Municipality,Gemeente
+beekdaelen.nl,Gemeente Beekdaelen,gm1954,Municipality,Gemeente
+hethogeland.nl,Gemeente Het Hogeland,gm1966,Municipality,Gemeente
+gemeentehw.nl,Gemeente Hoeksche Waard,gm1963,Municipality,Gemeente
+molenlanden.nl,Gemeente Molenlanden,gm1978,Municipality,Gemeente
+noardeast-fryslan.nl,Gemeente Noardeast-Fryslân,gm1970,Municipality,Gemeente
+vijfheerenlanden.nl,Gemeente Vijfheerenlanden,gm1961,Municipality,Gemeente
+westbetuwe.nl,Gemeente West Betuwe,gm1960,Municipality,Gemeente
+westerkwartier.nl,Gemeente Westerkwartier,gm1969,Municipality,Gemeente
+wspparkstad.nl,het Werkgeversservicepunt Parkstad,so0900,Regional body,Regionaal samenwerkingsorgaan
+samh.nl,Streekarchief Midden-Holland,so0547,Regional body,Regionaal samenwerkingsorgaan
+aquon.nl,AQUON,so0698,Regional body,Regionaal samenwerkingsorgaan
+medel.nl,GR Industrieschap Medel,so0559,Regional body,Regionaal samenwerkingsorgaan
+randstedelijke-rekenkamer.nl,Randstedelijke Rekenkamer,so0597,Regional body,Regionaal samenwerkingsorgaan
+schielandendekrimpenerwaard.nl,Openbaar lichaam Slibverwerking,so1030,Regional body,Regionaal samenwerkingsorgaan
+noordelijkerekenkamer.nl,de Noordelijke Rekenkamer,so0598,Regional body,Regionaal samenwerkingsorgaan
+noord-hollandsarchief.nl,Noord-Hollands Archief,so0735,Regional body,Regionaal samenwerkingsorgaan
+groningerarchieven.nl,Regionaal Historisch Centrum ‘Groninger Archieven’,so0570,Regional body,Regionaal samenwerkingsorgaan
+historischcentrumoverijssel.nl,Collectie Overijssel,so0571,Regional body,Regionaal samenwerkingsorgaan
+aqualysis.nl,Aqualysis,so0815,Regional body,Regionaal samenwerkingsorgaan
+promen.nl,Promen,so0539,Regional body,Regionaal samenwerkingsorgaan
+groenalliantiemiddenholland.nl,Groenalliantie Midden-Holland en omstreken,so0839,Regional body,Regionaal samenwerkingsorgaan
+alphenaandenrijn.nl,Bedrijfsvoeringsorganisatie Rijn en Braassem,so1044,Regional body,Regionaal samenwerkingsorgaan
+werkom.nl,het participatiebedrijf,so0895,Regional body,Regionaal samenwerkingsorgaan
+duoplus.nl,Duo+,so0868,Regional body,Regionaal samenwerkingsorgaan
+lucrato.nl,Lucrato,so0899,Regional body,Regionaal samenwerkingsorgaan
+organisaties.overheid.nl,Regio De Vallei,so0043,Regional body,Regionaal samenwerkingsorgaan
+i-dienst.nl,Bedrijfsvoeringsorganisatie H2O,so1043,Regional body,Regionaal samenwerkingsorgaan
+odnml.nl,Omgevingsdienst Noord- en Midden-Limburg,so0901,Regional body,Regionaal samenwerkingsorgaan
+ijsselgemeenten.nl,IJSSELgemeenten,so0829,Regional body,Regionaal samenwerkingsorgaan
+dewoldenhoogeveen.nl,Samenwerkingsorganisatie De Wolden Hoogeveen,so0832,Regional body,Regionaal samenwerkingsorgaan
+drentsarchief.nl,RHC Drents Archief,so0768,Regional body,Regionaal samenwerkingsorgaan
+bedrijvenparka7.nl,Exploitatiemaatschappij Bedrijvenpark Drachten,so0459,Regional body,Regionaal samenwerkingsorgaan
+hetflevolandsarchief.nl,Het Flevolands Archief,so0480,Regional body,Regionaal samenwerkingsorgaan
+prolander.nl,Prolander,so0871,Regional body,Regionaal samenwerkingsorgaan
+regiomiddenholland.nl,Regio Midden-Holland,so0011,Regional body,Regionaal samenwerkingsorgaan
+plusov.nl,Vervoerscentrale Stedendriehoek,so0872,Regional body,Regionaal samenwerkingsorgaan
+wpda.nl,Werkplein Drentsche Aa,so0620,Regional body,Regionaal samenwerkingsorgaan
+kempengemeenten.nl,Samenwerking Kempengemeenten,so0665,Regional body,Regionaal samenwerkingsorgaan
+haarlem.pleio.nl,Orgaan Bereikbaarheid Zuid-Kennemerland,so1052,Regional body,Regionaal samenwerkingsorgaan
+odnhn.nl,Omgevingsdienst Noord-Holland Noord,so0827,Regional body,Regionaal samenwerkingsorgaan
+rudutrecht.nl,Regionale uitvoeringsdienst Utrecht 2.0,so0843,Regional body,Regionaal samenwerkingsorgaan
+ggdgroningen.nl,GGD Groningen,so0824,Regional body,Regionaal samenwerkingsorgaan
+rud-zeeland.nl,Regionale uitvoeringsdienst Zeeland,so0820,Regional body,Regionaal samenwerkingsorgaan
+rhcrijnstreek.nl,Regionaal Historisch Centrum Rijnstreek en Lopikerwaard,so1085,Regional body,Regionaal samenwerkingsorgaan
+ozhz.nl,Omgevingsdienst Zuid-Holland Zuid,so0669,Regional body,Regionaal samenwerkingsorgaan
+dewaddeneilanden.nl,De Waddeneilanden,so1034,Regional body,Regionaal samenwerkingsorgaan
+alkmaarder-enuitgeestermeer.nl,Recreatieschap Alkmaarder- en Uitgeestermeer,so0202,Regional body,Regionaal samenwerkingsorgaan
+vrk.nl,Veiligheidsregio Kennemerland,so0640,Regional body,Regionaal samenwerkingsorgaan
+spaarnwoudepark.nl,Recreatieschap Spaarnwoude,so0449,Regional body,Regionaal samenwerkingsorgaan
+odbn.nl,Omgevingsdienst Brabant Noord,so0439,Regional body,Regionaal samenwerkingsorgaan
+vrnhn.nl,Veiligheidsregio Noord-Holland Noord,so0494,Regional body,Regionaal samenwerkingsorgaan
+cjgdrimmelengeertruidenberg.nl,CJG Drimmelen Geertruidenberg,so1058,Regional body,Regionaal samenwerkingsorgaan
+vervoersorganisatie.nl,Bedrijfsvoeringsorganisatie doelgroepenvervoer regio Arnhem Nijmegen,so0905,Regional body,Regionaal samenwerkingsorgaan
+ubrivierenland.nl,Uitvoeringsorganisatie Breedbandnetwerk Rivierenland,so1057,Regional body,Regionaal samenwerkingsorgaan
+wil-lekstroom.nl,Werk en Inkomen Lekstroom,so0719,Regional body,Regionaal samenwerkingsorgaan
+ibkw.nl,Ingenieursbureau Krimpenerwaard,so0906,Regional body,Regionaal samenwerkingsorgaan
+dienstgezondheidjeugd.nl,Dienst Gezondheid & Jeugd Zuid-Holland Zuid,so0030,Regional body,Regionaal samenwerkingsorgaan
+ovbureau.nl,Openbaar Lichaam OV-bureau van de gemeente Groningen en de provincies Groningen en Drenthe,so0587,Regional body,Regionaal samenwerkingsorgaan
+odmh.nl,Omgevingsdienst Midden-Holland,so0713,Regional body,Regionaal samenwerkingsorgaan
+tribuut.nl,Tribuut belastingsamenwerking,so0860,Regional body,Regionaal samenwerkingsorgaan
+afeer.nl,Afeer,so1048,Regional body,Regionaal samenwerkingsorgaan
+ggdzeeland.nl,Gemeenschappelijke Gezondheidsdienst Zeeland,so0346,Regional body,Regionaal samenwerkingsorgaan
+olazzeeland.nl,Openbaar Lichaam Afvalstoffenverwijdering Zeeland,so0328,Regional body,Regionaal samenwerkingsorgaan
+odwh.nl,Omgevingsdienst West-Holland,so0455,Regional body,Regionaal samenwerkingsorgaan
+regionaalarchiefalkmaar.nl,Regionaal Historisch Centrum Alkmaar,so0478,Regional body,Regionaal samenwerkingsorgaan
+vrd.nl,Veiligheidsregio Drenthe,so0616,Regional body,Regionaal samenwerkingsorgaan
+mgrsdcg.nl,Modulaire gemeenschappelijke regeling sociaal domein centraal Gelderland,so0882,Regional body,Regionaal samenwerkingsorgaan
+ggdzw.nl,Gemeenschappelijke Gezondheidsdienst Zaanstreek-Waterland,so0436,Regional body,Regionaal samenwerkingsorgaan
+bwbrabant.nl,Belastingsamenwerking West-Brabant,so0760,Regional body,Regionaal samenwerkingsorgaan
+nvwa.nl,Nederlandse Voedsel- en Warenautoriteit,oorg10102,Central government,Inspectie
+ofgv.nl,Omgevingsdienst Flevoland & Gooi en Vechtstreek,so0696,Regional body,Regionaal samenwerkingsorgaan
+svhw.nl,"Samenwerkingsverband vastgoedinformatie, heffing en waardebepaling",so0498,Regional body,Regionaal samenwerkingsorgaan
+ggdwestbrabant.nl,GGD West-Brabant,so0485,Regional body,Regionaal samenwerkingsorgaan
+zevenaar.nl,Reinigingsdienst De Liemers,so0747,Regional body,Regionaal samenwerkingsorgaan
+oddevallei.nl,Omgevingsdienst de Vallei,so0787,Regional body,Regionaal samenwerkingsorgaan
+regiofoodvalley.nl,Regio Foodvalley,so0688,Regional body,Regionaal samenwerkingsorgaan
+sbjh.nl,Servicebureau Jeugdhulp Haaglanden,so1063,Regional body,Regionaal samenwerkingsorgaan
+odrivierenland.nl,Omgevingsdienst Rivierenland,so0780,Regional body,Regionaal samenwerkingsorgaan
+werkorganisatiedrutenwijchen.nl,Werkorganisatie Druten Wijchen,so0897,Regional body,Regionaal samenwerkingsorgaan
+avu.nl,Afvalverwijdering Utrecht,so0329,Regional body,Regionaal samenwerkingsorgaan
+midzuid.nl,Werkbedrijf Arbeid Voor Allen,so0289,Regional body,Regionaal samenwerkingsorgaan
+ijmondwerkt.com,IJmond Werkt!,so0264,Regional body,Regionaal samenwerkingsorgaan
+westbrabantsarchief.nl,West-Brabants Archief,so0876,Regional body,Regionaal samenwerkingsorgaan
+1stroom.nl,1Stroom,so0896,Regional body,Regionaal samenwerkingsorgaan
+avri.nl,Avri,so0861,Regional body,Regionaal samenwerkingsorgaan
+technologybase.nl,Technology Base,so1067,Regional body,Regionaal samenwerkingsorgaan
+gegevenshuis.nl,Het Gegevenshuis,so0885,Regional body,Regionaal samenwerkingsorgaan
+eemkracht.nl,Eemkracht,so0893,Regional body,Regionaal samenwerkingsorgaan
+emissieautoriteit.nl,Nederlandse Emissieautoriteit,zb000164,Central government,Inspectie
+bvowb.nl,Bedrijfsvoeringsorganisatie West Betuwe,so0856,Regional body,Regionaal samenwerkingsorgaan
+gblt.nl,GBLT,so0717,Regional body,Regionaal samenwerkingsorgaan
+swb.nl,SWB Midden Twente,so0245,Regional body,Regionaal samenwerkingsorgaan
+isd-kompas.nl,"Kompas, Gemeentelijk collectief voor werk, inkomen & zorg",so0451,Regional body,Regionaal samenwerkingsorgaan
+eemsdelta.nl,Gemeente Eemsdelta,gm1979,Municipality,Gemeente
+werkenoverheid.nl,Peelgemeenten,so0877,Regional body,Regionaal samenwerkingsorgaan
+dedienst.nl,Dienst Sociale Zaken en Werkgelegenheid Noardwest Fryslân,so0435,Regional body,Regionaal samenwerkingsorgaan
+publiekvervoer.nl,Samenwerkingsorganisatie Publiek Vervoer Groningen Drenthe,so0902,Regional body,Regionaal samenwerkingsorgaan
+rdi.nl,Rijksinspectie Digitale Infrastructuur,oorg10219,Central government,Inspectie
+laborijn.nl,Uitvoeringsorganisatie Laborijn,so0862,Regional body,Regionaal samenwerkingsorgaan
+valleihopper.nl,Bedrijfsvoeringsorganisatie Valleihopper,so1070,Regional body,Regionaal samenwerkingsorgaan
+dictu.nl,Dienst ICT Uitvoering,oorg10113,Central government,Agentschap
+werkenbijdefensie.nl,Paresto,oorg10121,Central government,Agentschap
+rvo.nl,Rijksdienst voor Ondernemend Nederland,oorg10005,Central government,Agentschap
+vrzl.nl,Veiligheidsregio Zuid-Limburg,so0706,Regional body,Regionaal samenwerkingsorgaan
+abg.nl,ABG-organisatie,so0854,Regional body,Regionaal samenwerkingsorgaan
+ggdnog.nl,Gemeentelijke Gezondheidsdienst Noord- en Oost-Gelderland,so0558,Regional body,Regionaal samenwerkingsorgaan
+west-brabant.eu,Regio West-Brabant,so0684,Regional body,Regionaal samenwerkingsorgaan
+bsgw.nl,Belastingsamenwerking Gemeenten en Waterschappen,so0715,Regional body,Regionaal samenwerkingsorgaan
+belcombinatie.nl,BEL Combinatie,so0756,Regional body,Regionaal samenwerkingsorgaan
+recreatieschapdrenthe.nl,Recreatieschap Drenthe,so0422,Regional body,Regionaal samenwerkingsorgaan
+ggdhollandsnoorden.nl,Gemeentelijke Gezondheidsdienst Hollands Noorden,so0340,Regional body,Regionaal samenwerkingsorgaan
+waterlandsarchief.nl,Waterlands Archief,so1051,Regional body,Regionaal samenwerkingsorgaan
+razu.nl,Regionaal Archief Zuid-Utrecht,so0761,Regional body,Regionaal samenwerkingsorgaan
+wvs-nb.nl,Werkvoorzieningschap Noordoost-Brabant,so0511,Regional body,Regionaal samenwerkingsorgaan
+parklingezegen.nl,Parkorganisatie,so0762,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregioflevoland.nl,Veiligheidsregio Flevoland,so0638,Regional body,Regionaal samenwerkingsorgaan
+8rhk.nl,Regio Achterhoek,so0004,Regional body,Regionaal samenwerkingsorgaan
+vrgz.nl,Veiligheidsregio Gelderland-Zuid,so0518,Regional body,Regionaal samenwerkingsorgaan
+werkenbijhltsamen.nl,Werkorganisatie HLT Samen,so0866,Regional body,Regionaal samenwerkingsorgaan
+omnibuzz.nl,Omnibuzz,so0521,Regional body,Regionaal samenwerkingsorgaan
+bghu.nl,Belastingsamenwerking gemeenten en hoogheemraadschap Utrecht,so0796,Regional body,Regionaal samenwerkingsorgaan
+ggdgelderlandzuid.nl,Gemeentelijke Gezondheidsdienst Gelderland-Zuid,so0720,Regional body,Regionaal samenwerkingsorgaan
+ssc-ons.nl,Shared Service Centrum ONS,so0904,Regional body,Regionaal samenwerkingsorgaan
+historischcentrumlimburg.nl,Historisch Centrum Limburg,so0734,Regional body,Regionaal samenwerkingsorgaan
+zaltbommel.nl,Bedrijfsvoeringseenheid Bommelerwaard,so0873,Regional body,Regionaal samenwerkingsorgaan
+waardlanden.nl,Reinigingsdienst Waardlanden,so0333,Regional body,Regionaal samenwerkingsorgaan
+vidar.nl,Gemeenschappelijke Regeling Vidar Wsw,so1060,Regional body,Regionaal samenwerkingsorgaan
+vrbn.nl,Veiligheidsregio Brabant-Noord,so0066,Regional body,Regionaal samenwerkingsorgaan
+geldrop-mierlo.nl,Plusteam,so0849,Regional body,Regionaal samenwerkingsorgaan
+vru.nl,Veiligheidsregio Utrecht,so0588,Regional body,Regionaal samenwerkingsorgaan
+syntrophos.nl,Syntrophos,so0711,Regional body,Regionaal samenwerkingsorgaan
+ergon.nl,Werkvoorzieningschap regio Eindhoven,so0510,Regional body,Regionaal samenwerkingsorgaan
+vkb.nl,Volkskredietbank Noord-Oost Groningen,so0089,Regional body,Regionaal samenwerkingsorgaan
+zuidelijkerekenkamer.nl,Zuidelijke Rekenkamer Noord-Brabant en Limburg,so0596,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregiofryslan.nl,Veiligheidsregio Fryslân,so0460,Regional body,Regionaal samenwerkingsorgaan
+kiltunnel.nl,Wegschap Tunnel Dordtse Kil,so0081,Regional body,Regionaal samenwerkingsorgaan
+ictnml.nl,ICT Noord- en Midden-Limburg,so1042,Regional body,Regionaal samenwerkingsorgaan
+nieuwreijerwaard.eu,GR Nieuw Reijerwaard,so0776,Regional body,Regionaal samenwerkingsorgaan
+rsdkrh.nl,Regionale Dienst Werk en Inkomen Kromme Rijn Heuvelrug,so0710,Regional body,Regionaal samenwerkingsorgaan
+avalex.nl,Avalex,so0447,Regional body,Regionaal samenwerkingsorgaan
+samentwente.nl,SamenTwente,so0005,Regional body,Regionaal samenwerkingsorgaan
+dinkelland.nl,Noaberkracht Dinkelland Tubbergen,so0705,Regional body,Regionaal samenwerkingsorgaan
+swvo.nl,Samenwerkingsverband Welzijnszorg Oosterschelderegio,so0137,Regional body,Regionaal samenwerkingsorgaan
+debedrijfsvoeringspartner.nl,De Bedrijfsvoeringspartner,so0828,Regional body,Regionaal samenwerkingsorgaan
+stroomopwaarts.nl,Stroomopwaarts MVS,so0851,Regional body,Regionaal samenwerkingsorgaan
+groningen-seaports.com,Havenschap Groningen Seaports,so0084,Regional body,Regionaal samenwerkingsorgaan
+bsr.nl,Belastingsamenwerking Rivierenland,so0648,Regional body,Regionaal samenwerkingsorgaan
+reestmond.nl,Reestmond,so0241,Regional body,Regionaal samenwerkingsorgaan
+odijsselland.nl,Omgevingsdienst IJsselland,so0881,Regional body,Regionaal samenwerkingsorgaan
+vrh.nl,Veiligheidsregio Haaglanden,so0044,Regional body,Regionaal samenwerkingsorgaan
+isdbol.nl,ISD BOL,so0615,Regional body,Regionaal samenwerkingsorgaan
+tresoar.nl,Tresoar,so0470,Regional body,Regionaal samenwerkingsorgaan
+wijdemeren.nl,Plassenschap Loosdrecht e.o.,so0469,Regional body,Regionaal samenwerkingsorgaan
+jobinder.nl,Mobiliteitsbureau Noordoost Fryslân,so0894,Regional body,Regionaal samenwerkingsorgaan
+salha.nl,Streekarchief Langstraat Heusden Altena,so0186,Regional body,Regionaal samenwerkingsorgaan
+ravbrabantmwn.nl,Regionale Ambulancevoorziening Brabant Midden-West-Noord,so0708,Regional body,Regionaal samenwerkingsorgaan
+snn.nl,Samenwerkingsverband Noord-Nederland,so0425,Regional body,Regionaal samenwerkingsorgaan
+rhcvpgo.nl,Regionaal Historisch Centrum Voorne-Putten Goeree-Overflakkee,so0190,Regional body,Regionaal samenwerkingsorgaan
+grdebevelanden.nl,Samenwerking De Bevelanden,so0858,Regional body,Regionaal samenwerkingsorgaan
+parkstad-limburg.nl,Stadsregio Parkstad Limburg,so0035,Regional body,Regionaal samenwerkingsorgaan
+od-groningen.nl,Omgevingsdienst Groningen,so0721,Regional body,Regionaal samenwerkingsorgaan
+landvancuijk.nl,Gemeente Land van Cuijk,gm1982,Municipality,Gemeente
+dijkenwaard.nl,Gemeente Dijk en Waard,gm1980,Municipality,Gemeente
+gemeentemaashorst.nl,Gemeente Maashorst,gm1991,Municipality,Gemeente
+gemeenteberkelland.nl,Openbaar Lichaam Vuilverwerking Noord Oost Achterhoek,so1080,Regional body,Regionaal samenwerkingsorgaan
+omgevingsdiensthaaglanden.nl,Omgevingsdienst Haaglanden,so0700,Regional body,Regionaal samenwerkingsorgaan
+enschede.nl,Recreatieschap Twente,so1079,Regional body,Regionaal samenwerkingsorgaan
+fijnder.nl,Fijnder,so0645,Regional body,Regionaal samenwerkingsorgaan
+rogplus.nl,Rogplus,so0551,Regional body,Regionaal samenwerkingsorgaan
+vrmwb.nl,Veiligheidsregio Midden- en West-Brabant,so0497,Regional body,Regionaal samenwerkingsorgaan
+regiorvn.nl,Modulaire gemeenschappelijke regeling Rijk van Nijmegen,so0840,Regional body,Regionaal samenwerkingsorgaan
+rmn.nl,Reinigingsbedrijf Midden Nederland,so0505,Regional body,Regionaal samenwerkingsorgaan
+ggd.amsterdam.nl,Gemeentelijke gezondheidsdienst Amsterdam-Amstelland,so0887,Regional body,Regionaal samenwerkingsorgaan
+metropoolregioeindhoven.nl,Metropoolregio Eindhoven,so0831,Regional body,Regionaal samenwerkingsorgaan
+isdbollenstreek.nl,Intergemeentelijke Sociale Dienst (ISD) Bollenstreek,so0461,Regional body,Regionaal samenwerkingsorgaan
+werkzaakrivierenland.nl,Werkzaak Rivierenland,so0855,Regional body,Regionaal samenwerkingsorgaan
+gmr.nl,Groene Metropoolregio Arnhem-Nijmegen,so1073,Regional body,Regionaal samenwerkingsorgaan
+ggdzl.nl,Geneeskundige Gezondheidsdienst Zuid-Limburg,so0520,Regional body,Regionaal samenwerkingsorgaan
+orioniswalcheren.nl,Orionis Walcheren,so0703,Regional body,Regionaal samenwerkingsorgaan
+marn.nl,Milieusamenwerking en Afvalverwerking Regio Nijmegen,so0330,Regional body,Regionaal samenwerkingsorgaan
+regionaalarchiefrivierenland.nl,Regionaal Archief Rivierenland,so0188,Regional body,Regionaal samenwerkingsorgaan
+bhic.nl,Brabants Historisch Informatie Centrum,so0608,Regional body,Regionaal samenwerkingsorgaan
+regiorivierenland.nl,Regio Rivierenland,so0026,Regional body,Regionaal samenwerkingsorgaan
+ilent.nl,Inspectie Leefomgeving en Transport,oorg10006,Central government,Inspectie
+risse.nl,Werkvoorzieningschap Risse Groep,so0288,Regional body,Regionaal samenwerkingsorgaan
+justitieleictorganisatie.nl,Justitiële ICT Organisatie,oorg10248,Central government,Agentschap
+ggdhvb.nl,GGD Hart voor Brabant,so0442,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregiozaanstreekwaterland.nl,Veiligheidsregio Zaanstreek-Waterland,so0624,Regional body,Regionaal samenwerkingsorgaan
+odtwente.nl,Omgevingsdienst Twente,so0892,Regional body,Regionaal samenwerkingsorgaan
+regiogv.nl,Regio Gooi en Vechtstreek,so0006,Regional body,Regionaal samenwerkingsorgaan
+odnzkg.nl,Omgevingsdienst Noordzeekanaalgebied,so0789,Regional body,Regionaal samenwerkingsorgaan
+gbtwente.nl,Gemeenschappelijke Regeling Gemeentelijk Belastingkantoor Twente,so0651,Regional body,Regionaal samenwerkingsorgaan
+socialedienstdrechtsteden.nl,Sociaal,so0621,Regional body,Regionaal samenwerkingsorgaan
+spaarnewerkt.nl,Participatiebedrijf Zuid-Kennemerland,so0267,Regional body,Regionaal samenwerkingsorgaan
+over-gemeenten.nl,OVER-gemeenten,so0754,Regional body,Regionaal samenwerkingsorgaan
+kempenplus.com,Participatiebedrijf KempenPlus,so1055,Regional body,Regionaal samenwerkingsorgaan
+enkhuizen.nl,Afvalbeheer Westfriesland,so0309,Regional body,Regionaal samenwerkingsorgaan
+werkenbijdebuch.nl,Werkorganisatie BUCH,so0874,Regional body,Regionaal samenwerkingsorgaan
+serviceorganisatiezorghollandrijnland.nl,Serviceorganisatie Zorg Holland Rijnland,so1081,Regional body,Regionaal samenwerkingsorgaan
+rekenkameroost.nl,Rekenkamer Oost-Nederland,so0599,Regional body,Regionaal samenwerkingsorgaan
+zhzveilig.nl,Veiligheidsregio Zuid-Holland Zuid,so0660,Regional body,Regionaal samenwerkingsorgaan
+bureau-ovl.nl,Bureau Openbare Verlichting,so0775,Regional body,Regionaal samenwerkingsorgaan
+odru.nl,Omgevingsdienst regio Utrecht,so0697,Regional body,Regionaal samenwerkingsorgaan
+vnog.nl,Veiligheidsregio Noord- en Oost-Gelderland,so0525,Regional body,Regionaal samenwerkingsorgaan
+wedeka.nl,Wedeka Bedrijven,so0233,Regional body,Regionaal samenwerkingsorgaan
+tlokb.nl,Toelatingsorganisatie Kwaliteitsborging Bouw,zb000336,Independent agency (ZBO),Zelfstandig bestuursorgaan
+vrgooienvechtstreek.nl,Veiligheidsregio Gooi en Vechtstreek,so0637,Regional body,Regionaal samenwerkingsorgaan
+ggdru.nl,Gemeentelijke Gezondheidsdienst Regio Utrecht,so0444,Regional body,Regionaal samenwerkingsorgaan
+rekenkamer.amsterdam.nl,Rekenkamer Amsterdam-Zaanstad,so0797,Regional body,Regionaal samenwerkingsorgaan
+avres.nl,Avres,so0857,Regional body,Regionaal samenwerkingsorgaan
+regio-hartvanbrabant.nl,Regio Hart van Brabant,so0835,Regional body,Regionaal samenwerkingsorgaan
+veiligheidsregiozeeland.nl,Veiligheidsregio Zeeland,so0619,Regional body,Regionaal samenwerkingsorgaan
+servicecentrum-mer.nl,Servicecentrum MER,so0784,Regional body,Regionaal samenwerkingsorgaan
+sociaaldomein-limburgnoord.nl,Modulaire gemeenschappelijke regeling sociaal domein Limburg-Noord,so0841,Regional body,Regionaal samenwerkingsorgaan
+liemersverleden.nl,Streekarchivariaat de Liemers en Doesburg,so1082,Regional body,Regionaal samenwerkingsorgaan
+partners.hollandsewaterlinies.nl,Gemeenschappelijk orgaan siteholderschap werelderfgoed Hollandse Waterlinies,so1083,Regional body,Regionaal samenwerkingsorgaan
+besteuitafval.nl,Gemeenschappelijke regeling Geul en Maas,so1084,Regional body,Regionaal samenwerkingsorgaan
+voorneaanzee.nl,Gemeente Voorne aan Zee,gm1992,Municipality,Gemeente
+sodm.nl,Staatstoezicht op de Mijnen,oorg12357,Central government,Inspectie
+rijksorganisatiebeveiligingenlogistiek.nl,Rijksorganisatie Beveiliging en Logistiek,oorg10041,Central government,Agentschap
+cocensus.nl,Cocensus,so0753,Regional body,Regionaal samenwerkingsorgaan
+ivd.nl,Inspectie Veiligheid Defensie,oorg12356,Central government,Inspectie
+inspectiebtd.nl,"Inspectie belastingen, toeslagen en douane",oorg12353,Central government,Inspectie
+rijksorganisatieodi.nl,"Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie",oorg12347,Central government,Agentschap
+nuffic.nl,Nuffic,zb100001,Independent agency (ZBO),Zelfstandig bestuursorgaan
+zaffier.nl,Zaffier,so0263,Regional body,Regionaal samenwerkingsorgaan
+blikopwerk.nl,Stichting Blik op Werk,zb099994,Independent agency (ZBO),Zelfstandig bestuursorgaan
+zorgenveiligheidshuisparkstad.nl,Zorg- en Veiligheidshuis Parkstad,so1099,Regional body,Regionaal samenwerkingsorgaan
+atkm.nl,Autoriteit online Terroristisch en Kinderpornografisch Materiaal,zb099993,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rekenkamerwvolv.nl,"Rekenkamer Wassenaar, Voorschoten, Oegstgeest en Leidschendam-Voorburg",so1097,Regional body,Regionaal samenwerkingsorgaan
+haarlem.nl,GO Beschermd Wonen,so1098,Regional body,Regionaal samenwerkingsorgaan
+nji.nl,Stichting Nederlands Jeugdinstituut,zb100004,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nationaalrapporteur.nl,Nationaal Rapporteur Mensenhandel en Seksueel Geweld tegen Kinderen,zb100006,Independent agency (ZBO),Zelfstandig bestuursorgaan
+groenehartrekenkamer.nl,Groene Hart Rekenkamer,so1088,Regional body,Regionaal samenwerkingsorgaan
+medemblik.nl,Rekenkamer Medemblik - Opmeer,so1090,Regional body,Regionaal samenwerkingsorgaan
+bonairechamber.com,Kamer van Koophandel en Nijverheid Bonaire,zb100015,Independent agency (ZBO),Zelfstandig bestuursorgaan
+statia-sabachamber.com,Kamer van Koophandel en Nijverheid Sint Eustatius en Saba,zb100016,Independent agency (ZBO),Zelfstandig bestuursorgaan
+argonaut.nl,Argonaut Advies B.V.,zb100017,Independent agency (ZBO),Zelfstandig bestuursorgaan
+solido-it.nl,Solido,so1101,Regional body,Regionaal samenwerkingsorgaan
+noordveluwsarchief.nl,Noord-Veluws Archief,so1103,Regional body,Regionaal samenwerkingsorgaan
+odu.nl,Omgevingsdienst Utrecht,so1104,Regional body,Regionaal samenwerkingsorgaan
+raadrh.com,Raad voor de rechtshandhaving,oorg12388,Central government,Inspectie
+jeugdwmo.nl,Jeugdregio Een 10 voor de Jeugd,so1105,Regional body,Regionaal samenwerkingsorgaan
+jeugdfv.nl,Jeugdhulpregio JeugdFV,so1106,Regional body,Regionaal samenwerkingsorgaan
+odgroenemetropool.nl,Omgevingsdienst Groene Metropool,so1108,Regional body,Regionaal samenwerkingsorgaan
+rn-l.nl,Gemeenschappelijke regeling Regio Noord-Limburg,so1109,Regional body,Regionaal samenwerkingsorgaan
+gemeente-oldambt.nl,RegIT,so1110,Regional body,Regionaal samenwerkingsorgaan
+provinciegroningen.nl,Perspectief Groningen en Noord-Drenthe,so1113,Regional body,Regionaal samenwerkingsorgaan
+keurmerk.nl,Keurmerkinstituut jeugdzorg,zb000111,Independent agency (ZBO),Zelfstandig bestuursorgaan
+zonmw.nl,ZorgOnderzoek Nederland / Medische Wetenschappen,zb000112,Independent agency (ZBO),Zelfstandig bestuursorgaan
+zorginstituutnederland.nl,Zorginstituut Nederland,zb000114,Independent agency (ZBO),Zelfstandig bestuursorgaan
+waarderingskamer.nl,Waarderingskamer,zb000115,Independent agency (ZBO),Zelfstandig bestuursorgaan
+uwv.nl,Uitvoeringsinstituut Werknemersverzekeringen,zb000117,Independent agency (ZBO),Zelfstandig bestuursorgaan
+svdj.nl,Stimuleringsfonds voor de Journalistiek,zb000119,Independent agency (ZBO),Zelfstandig bestuursorgaan
+visitaties.nl,Stichting Visitatie Woningcorporaties Nederland,zb000121,Independent agency (ZBO),Zelfstandig bestuursorgaan
+vfpf.nl,Stichting Vervangingsfonds en Bedrijfsgezondheidszorg voor het Onderwijs,zb000122,Independent agency (ZBO),Zelfstandig bestuursorgaan
+ibki.nl,Innovam Branche Kwalificatie Instituut,zb000124,Independent agency (ZBO),Zelfstandig bestuursorgaan
+stimuleringsfonds.nl,Stichting Stimuleringsfonds Creatieve Industrie,zb000125,Independent agency (ZBO),Zelfstandig bestuursorgaan
+skal.nl,Skal Biocontrole,zb000126,Independent agency (ZBO),Zelfstandig bestuursorgaan
+stichtingrpo.nl,Stichting Regionale Publieke Omroep,zb000127,Independent agency (ZBO),Zelfstandig bestuursorgaan
+vfpf.nl,Stichting Participatiefonds voor het Onderwijs,zb000128,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nidos.nl,Stichting Nidos,zb000129,Independent agency (ZBO),Zelfstandig bestuursorgaan
+letterenfonds.nl,Stichting Nederlands Letterenfonds,zb000130,Independent agency (ZBO),Zelfstandig bestuursorgaan
+filmfonds.nl,Stichting Nederlands Fonds voor de Film,zb000131,Independent agency (ZBO),Zelfstandig bestuursorgaan
+fondspodiumkunsten.nl,Stichting Nederlands Fonds voor Podiumkunsten,zb000132,Independent agency (ZBO),Zelfstandig bestuursorgaan
+naktuinbouw.nl,Stichting Nederlandse Algemene Kwaliteitsdienst Tuinbouw,zb000133,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nak.nl,Stichting Nederlandse Algemene Keuringsdienst voor Zaaizaad en Pootgoed van Landbouwgewassen,zb000134,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kcb.nl,Stichting Kwaliteits-Controle-Bureau,zb000135,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cultuurparticipatie.nl,Stichting Fonds voor Cultuurparticipatie,zb000136,Independent agency (ZBO),Zelfstandig bestuursorgaan
+donorgegevens.nl,College donorgegevens kunstmatige bevruchting,zb000137,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cokz.nl,Stichting Controle Orgaan Kwaliteits Zaken,zb000138,Independent agency (ZBO),Zelfstandig bestuursorgaan
+bkd.eu,Stichting Bloembollenkeuringsdienst,zb000139,Independent agency (ZBO),Zelfstandig bestuursorgaan
+slotcoordination.nl,Airport Coordination Netherlands,zb000140,Independent agency (ZBO),Zelfstandig bestuursorgaan
+saip.nl,Stichting Administratie Indonesische Pensioenen,zb000141,Independent agency (ZBO),Zelfstandig bestuursorgaan
+staatsbosbeheer.nl,Staatsbosbeheer,zb000142,Independent agency (ZBO),Zelfstandig bestuursorgaan
+svb.nl,Sociale Verzekeringsbank,zb000143,Independent agency (ZBO),Zelfstandig bestuursorgaan
+s-bb.nl,Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven,zb000145,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rdw.nl,RDW,zb000149,Independent agency (ZBO),Zelfstandig bestuursorgaan
+raadvoorrechtsbijstand.org,Raad voor Rechtsbijstand,zb000150,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rva.nl,Raad voor Accreditatie,zb000151,Independent agency (ZBO),Zelfstandig bestuursorgaan
+raadvoorplantenrassen.nl,Raad voor plantenrassen,zb000152,Independent agency (ZBO),Zelfstandig bestuursorgaan
+politieacademie.nl,Politieacademie,zb000153,Independent agency (ZBO),Zelfstandig bestuursorgaan
+svb.nl,Pensioen- en Uitkeringsraad,zb000154,Independent agency (ZBO),Zelfstandig bestuursorgaan
+onderzoeksraad.nl,Onderzoeksraad voor Veiligheid,zb000156,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nvao.net,Nederlands-Vlaamse Accreditatieorganisatie,zb000157,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nza.nl,Nederlandse Zorgautoriteit,zb000158,Independent agency (ZBO),Zelfstandig bestuursorgaan
+transplantatiestichting.nl,Nederlandse Transplantatie Stichting,zb000159,Independent agency (ZBO),Zelfstandig bestuursorgaan
+npo.nl,Nederlandse Publieke Omroep,zb000160,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nwo.nl,Nederlandse organisatie voor Wetenschappelijk Onderzoek,zb000161,Independent agency (ZBO),Zelfstandig bestuursorgaan
+tno.nl,Nederlandse organisatie voor toegepast-natuurwetenschappelijk onderzoek,zb000162,Independent agency (ZBO),Zelfstandig bestuursorgaan
+niwo.nl,Nationale en Internationale Wegvervoer Organisatie,zb000165,Independent agency (ZBO),Zelfstandig bestuursorgaan
+mondriaanfonds.nl,Mondriaan Fonds,zb000166,Independent agency (ZBO),Zelfstandig bestuursorgaan
+lvnl.nl,Luchtverkeersleiding Nederland,zb000168,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kb.nl,Koninklijke Bibliotheek,zb000169,Independent agency (ZBO),Zelfstandig bestuursorgaan
+knaw.nl,Koninklijke Nederlandse Akademie van Wetenschappen,zb000173,Independent agency (ZBO),Zelfstandig bestuursorgaan
+lbio.nl,Landelijk Bureau Inning Onderhoudsbijdragen,zb000179,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kansspelautoriteit.nl,Kansspelautoriteit,zb000182,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kamervoordebinnenvisserij.nl,Kamer voor de Binnenvisserij,zb000183,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kvk.nl,Kamer van Koophandel,zb000184,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nipv.nl,Nederlands Instituut Publieke Veiligheid,zb000185,Independent agency (ZBO),Zelfstandig bestuursorgaan
+huisvoorklokkenluiders.nl,Huis voor Klokkenluiders,zb000186,Independent agency (ZBO),Zelfstandig bestuursorgaan
+huurcommissie.nl,Huurcommissie,zb000187,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rvo.nl,Grondkamers,zb000189,Independent agency (ZBO),Zelfstandig bestuursorgaan
+hoogpkb.nl,FMMU Advies B.V.,zb000192,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cbs.nl,Centraal Bureau voor de Statistiek,zb000193,Independent agency (ZBO),Zelfstandig bestuursorgaan
+dnb.nl,De Nederlandsche Bank,zb000194,Independent agency (ZBO),Zelfstandig bestuursorgaan
+kadaster.nl,Dienst voor het kadaster en de openbare registers,zb000195,Independent agency (ZBO),Zelfstandig bestuursorgaan
+schadefonds.nl,Commissie schadefonds geweldsmisdrijven,zb000196,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cvdm.nl,Commissariaat voor de Media,zb000197,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cea.nl,Commissie Eindtermen Accountantsopleiding,zb000198,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cvte.nl,College voor Toetsen en Examens,zb000199,Independent agency (ZBO),Zelfstandig bestuursorgaan
+ctgb.nl,College voor de toelating van gewasbeschermingsmiddelen en biociden,zb000201,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cvta.nl,College van toezicht collectieve beheersorganisaties auteurs- en naburige rechten,zb000202,Independent agency (ZBO),Zelfstandig bestuursorgaan
+collegesanering.nl,College Sanering Zorginstellingen,zb000203,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cbg-meb.nl,College ter Beoordeling van Geneesmiddelen,zb000204,Independent agency (ZBO),Zelfstandig bestuursorgaan
+nrgd.nl,College gerechtelijk deskundigen,zb000205,Independent agency (ZBO),Zelfstandig bestuursorgaan
+ccmo.nl,Centrale Commissie Mensgebonden Onderzoek,zb000206,Independent agency (ZBO),Zelfstandig bestuursorgaan
+ciz.nl,CIZ,zb000207,Independent agency (ZBO),Zelfstandig bestuursorgaan
+centralecommissiedierproeven.nl,Centrale Commissie Dierproeven,zb000208,Independent agency (ZBO),Zelfstandig bestuursorgaan
+cbr.nl,Centraal Bureau Rijvaardigheidsbewijzen,zb000209,Independent agency (ZBO),Zelfstandig bestuursorgaan
+coa.nl,Centraal Orgaan opvang asielzoekers,zb000210,Independent agency (ZBO),Zelfstandig bestuursorgaan
+hetcak.nl,CAK,zb000211,Independent agency (ZBO),Zelfstandig bestuursorgaan
+bureauft.nl,Bureau Financieel Toezicht,zb000212,Independent agency (ZBO),Zelfstandig bestuursorgaan
+architectenregister.nl,Bureau Architectenregister,zb000214,Independent agency (ZBO),Zelfstandig bestuursorgaan
+autoriteitnvs.nl,Autoriteit Nucleaire Veiligheid en Stralingsbescherming,zb000216,Central government,Inspectie
+afm.nl,Stichting Autoriteit Financiële Markten,zb000218,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rekenkamer.nl,Algemene Rekenkamer,oorg10229,Central government,Hoog College van Staat
+rijksoverheid.nl,Algemene Zaken,mnre1010,Central government,Ministerie
+eerstekamer.nl,Eerste Kamer der Staten-Generaal,oorg10001,Central government,Hoog College van Staat
+kabinetvandekoning.nl,Kabinet van de Koning,,Central government,Kabinet van de Koning
+lintjes.nl,Kanselarij der Nederlandse Orden,oorg10245,Central government,Hoog College van Staat
+nationaleombudsman.nl,Nationale ombudsman,oorg10221,Central government,Hoog College van Staat
+rijksoverheid.nl,Buitenlandse Zaken,mnre1013,Central government,Ministerie
+defensie.nl,Defensie,mnre1018,Central government,Ministerie
+rijksoverheid.nl,"Volksgezondheid, Welzijn en Sport",mnre1025,Central government,Ministerie
+rijksoverheid.nl,Binnenlandse Zaken en Koninkrijksrelaties,mnre1034,Central government,Ministerie
+rijksoverheid.nl,Economische Zaken en Klimaat,mnre1045,Central government,Ministerie
+rijksoverheid.nl,Justitie en Veiligheid,mnre1058,Central government,Ministerie
+provincie.drenthe.nl,Provincie Drenthe,pv22,Province,Provincie
+flevoland.nl,Provincie Flevoland,pv24,Province,Provincie
+fryslan.frl,Provincie Fryslân,pv21,Province,Provincie
+gelderland.nl,Provincie Gelderland,pv25,Province,Provincie
+provinciegroningen.nl,Provincie Groningen,pv20,Province,Provincie
+limburg.nl,Provincie Limburg,pv31,Province,Provincie
+brabant.nl,Provincie Noord-Brabant,pv30,Province,Provincie
+noord-holland.nl,Provincie Noord-Holland,pv27,Province,Provincie
+overijssel.nl,Provincie Overijssel,pv23,Province,Provincie
+provincie-utrecht.nl,Provincie Utrecht,pv26,Province,Provincie
+zuid-holland.nl,Provincie Zuid-Holland,pv28,Province,Provincie
+zeeland.nl,Provincie Zeeland,pv29,Province,Provincie
+hogeraad.nl,Hoge Raad der Nederlanden,oorg10036,Central government,Rechtspraak
+rechtspraak.nl,Raad voor de rechtspraak,oorg10038,Central government,Rechtspraak
+raadvanstate.nl,Raad van State,oorg10008,Central government,Hoog College van Staat
+rijksoverheid.nl,Sociale Zaken en Werkgelegenheid,mnre1073,Central government,Ministerie
+tweedekamer.nl,Tweede Kamer der Staten-Generaal,oorg10002,Central government,Hoog College van Staat
+rijksoverheid.nl,Financiën,mnre1090,Central government,Ministerie
+rijksoverheid.nl,"Onderwijs, Cultuur en Wetenschap",mnre1109,Central government,Ministerie
+minienw.nl,Infrastructuur en Waterstaat,mnre1130,Central government,Ministerie
+rijksoverheid.nl,"Landbouw, Visserij, Voedselzekerheid en Natuur",mnre1153,Central government,Ministerie
+aaenmaas.nl,Aa en Maas,ws0654,Water board,Waterschap
+agv.nl,"Amstel, Gooi en Vecht",ws0155,Water board,Waterschap
+brabantsedelta.nl,Brabantse Delta,ws0652,Water board,Waterschap
+hhdelfland.nl,Hoogheemraadschap van Delfland,ws0372,Water board,Waterschap
+dommel.nl,De Dommel,ws0539,Water board,Waterschap
+wetterskip.frl,Wetterskip Fryslân,ws0653,Water board,Waterschap
+wshd.nl,Hollandse Delta,ws0655,Water board,Waterschap
+hhnk.nl,Hoogheemraadschap Hollands Noorderkwartier,ws0651,Water board,Waterschap
+hunzeenaas.nl,Hunze en Aa's,ws0646,Water board,Waterschap
+waterschaplimburg.nl,Waterschap Limburg,ws0665,Water board,Waterschap
+noorderzijlvest.nl,Noorderzijlvest,ws0647,Water board,Waterschap
+wrij.nl,Rijn en IJssel,ws0152,Water board,Waterschap
+zuiderzeeland.nl,Zuiderzeeland,ws0650,Water board,Waterschap
+vechtstromen.nl,Vechtstromen,ws0663,Water board,Waterschap
+vallei-veluwe.nl,Vallei en Veluwe,ws0662,Water board,Waterschap
+hdsr.nl,Hoogheemraadschap De Stichtse Rijnlanden,ws0636,Water board,Waterschap
+schielandendekrimpenerwaard.nl,Hoogheemraadschap van Schieland en de Krimpenerwaard,ws0656,Water board,Waterschap
+scheldestromen.nl,Scheldestromen,ws0661,Water board,Waterschap
+waterschaprivierenland.nl,Rivierenland,ws0621,Water board,Waterschap
+rijnland.net,Hoogheemraadschap van Rijnland,ws0616,Water board,Waterschap
+bonairegov.com,Openbaar Lichaam Bonaire,col01,Municipality,Caribisch openbaar lichaam
+rijksdienstcn.com,Saba,col03,Municipality,Caribisch openbaar lichaam
+rijksdienstcn.com,Sint Eustatius,col02,Municipality,Caribisch openbaar lichaam
+wdodelta.nl,Drents Overijsselse Delta,ws0664,Water board,Waterschap
+nmi.nl,Nederlands Meetinstituut ex Regeling meetmiddelen politie,zb000325,Independent agency (ZBO),Zelfstandig bestuursorgaan
+groeneerkenningen.nl,Stichting Groene Erkenningen,zb000334,Independent agency (ZBO),Zelfstandig bestuursorgaan
+registersocialehygiene.nl,Landelijke commissie sociale hygiëne,zb000323,Independent agency (ZBO),Zelfstandig bestuursorgaan
+dopingautoriteit.nl,Dopingautoriteit,zb000306,Independent agency (ZBO),Zelfstandig bestuursorgaan
+rechtspraak.nl,Centrale Raad van Beroep,oorg10033,Central government,Rechtspraak
+rechtspraak.nl,College van Beroep voor het bedrijfsleven,oorg10035,Central government,Rechtspraak
+rechtspraak.nl,Gerechtshof Amsterdam,oorg10014,Central government,Rechtspraak
+rechtspraak.nl,Gerechtshof Arnhem-Leeuwarden,oorg10015,Central government,Rechtspraak
+rechtspraak.nl,Gerechtshof Den Haag,oorg10016,Central government,Rechtspraak
+rechtspraak.nl,Gerechtshof 's-Hertogenbosch,oorg10017,Central government,Rechtspraak
+hogeraad.nl,Parket bij de Hoge Raad,oorg10037,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Amsterdam,oorg10018,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Den Haag,oorg10019,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Rotterdam,oorg10027,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Gelderland,oorg10020,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Limburg,oorg10021,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Midden-Nederland,oorg10022,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Noord-Holland,oorg10023,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Noord-Nederland,oorg10024,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Oost-Brabant,oorg10025,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Overijssel,oorg10026,Central government,Rechtspraak
+rechtspraak.nl,Rechtbank Zeeland-West-Brabant,oorg10028,Central government,Rechtspraak
+gemhofvanjustitie.org,"Gemeenschappelijk Hof van Justitie van Aruba, Curaçao, Sint Maarten en van Bonaire, Sint Eustatius en Saba",oorg10029,Central government,Rechtspraak
+smk.nl,Stichting Milieukeur,zb000335,Independent agency (ZBO),Zelfstandig bestuursorgaan
+anwb.nl,Koninklijke Nederlandse Toeristenbond ANWB,zb000322,Independent agency (ZBO),Zelfstandig bestuursorgaan
+schadedoormijnbouw.nl,Instituut Mijnbouwschade Groningen,zb000312,Independent agency (ZBO),Zelfstandig bestuursorgaan
