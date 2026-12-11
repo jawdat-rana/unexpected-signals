@@ -79,17 +79,44 @@ func asnOf(ip string) (string, string) {
 	} else {
 		return "", ""
 	}
-	txt, err := net.LookupTXT(q)
-	if err != nil || len(txt) == 0 {
+	txt := lookupTXT(q)
+	if len(txt) == 0 {
 		return "", ""
 	}
 	asn := strings.TrimSpace(strings.Split(strings.Split(txt[0], "|")[0], " ")[0])
 	name := ""
-	if t, err := net.LookupTXT("AS" + asn + ".asn.cymru.com"); err == nil && len(t) > 0 {
+	if t := lookupTXT("AS" + asn + ".asn.cymru.com"); len(t) > 0 {
 		parts := strings.Split(t[0], "|")
 		name = strings.TrimSpace(parts[len(parts)-1])
 	}
 	return asn, name
+}
+
+var (
+	txtMu    sync.Mutex
+	txtCache = map[string][]string{}
+)
+
+// lookupTXT caches answers (many hosts share an IP or a network) and retries with a
+// growing pause, because the lookup service drops queries when they come in bursts.
+func lookupTXT(q string) []string {
+	txtMu.Lock()
+	t, ok := txtCache[q]
+	txtMu.Unlock()
+	if ok {
+		return t
+	}
+	for i := 0; i < 4; i++ {
+		if r, err := net.LookupTXT(q); err == nil && len(r) > 0 {
+			t = r
+			break
+		}
+		time.Sleep(time.Duration(1<<i) * time.Second)
+	}
+	txtMu.Lock()
+	txtCache[q] = t
+	txtMu.Unlock()
+	return t
 }
 
 func short(err error) string {

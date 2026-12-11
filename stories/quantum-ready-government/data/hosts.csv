@@ -1,20 +1,17 @@
 network,ready,reachable,share,municipalities
-"Amazon.com, Inc.",10,122,8.2,83
-Previder B.V.,7,73,9.6,41
-Combell NV,39,60,65.0,32
-Prolocation B.V.,55,60,91.7,3
-Microsoft Corporation,41,49,83.7,29
-Signet B.V.,9,49,18.4,7
-Cobytes B.V.,1,48,2.1,38
-"Cloudflare, Inc.",44,45,97.8,7
-TrueFullstaq B.V.,0,45,0.0,20
-Eurofiber Nederland BV,0,37,0.0,29
-Visma Roxit B.V.,0,35,0.0,32
-BIT BV,0,25,0.0,5
-Akamai International B.V.,21,21,100.0,1
-Reliance B.V.,9,19,47.4,0
-Intermax Group B.V.,5,18,27.8,0
-Google LLC,16,17,94.1,0
-Your Hosting B.V.,7,13,53.8,1
-Hetzner Online GmbH,1,10,10.0,0
-Seneca B.V.,0,10,0.0,8
+Unknown,118,368,32.1,126
+"Amazon.com, Inc.",8,105,7.6,71
+Prolocation B.V.,52,54,96.3,3
+Microsoft Corporation,37,42,88.1,26
+Previder B.V.,1,40,2.5,31
+TrueFullstaq B.V.,0,35,0.0,19
+"Cloudflare, Inc.",29,30,96.7,1
+Visma Roxit B.V.,0,26,0.0,23
+Combell NV,14,21,66.7,11
+Akamai International B.V.,20,20,100.0,1
+Eurofiber Nederland BV,0,16,0.0,12
+Signet B.V.,3,14,21.4,2
+Intermax Group B.V.,1,12,8.3,0
+Google LLC,12,12,100.0,0
+Reliance B.V.,5,10,50.0,0
+Cobytes B.V.,0,10,0.0,8
