@@ -1,12 +1,12 @@
 country,pac_dollars,pacs,top_parents
-Switzerland,5335100,10,UBS; Roche; Zurich Insurance
-Germany,4544936,16,Deutsche Telekom; BASF; Fresenius
-United Kingdom,3434201,13,BAE Systems; Experian; GSK
-Japan,2994216,16,Toyota; Astellas; Takeda
-Canada,2246700,18,TD Bank; TC Energy; BMO
-France,1021000,8,Sanofi; Airbus; Thales
+Switzerland,5335100,8,UBS; Roche; Zurich Insurance
+Germany,4544936,14,Deutsche Telekom; BASF; Fresenius
+United Kingdom,3434201,12,BAE Systems; Experian; GSK
+Japan,2994216,14,Toyota; Astellas; Takeda
+Canada,2246700,11,TD Bank; TC Energy; BMO
+France,1021000,7,Sanofi; Airbus; Thales
 Netherlands,787500,4,Aegon; Philips; Heineken
-Denmark,622000,3,Novo Nordisk; Maersk
+Denmark,622000,2,Novo Nordisk; Maersk
 Belgium,595500,3,AB InBev; UCB; Solvay
 Spain,491773,2,Iberdrola; Santander
 South Korea,434500,1,Samsung
@@ -15,5 +15,5 @@ Italy,235500,1,Leonardo
 Israel,213000,2,Teva; Elbit Systems
 Brazil,186000,2,JBS; Embraer
 Mexico,115700,1,Cemex
-China,53250,3,WH Group; Haier
+China,53250,2,WH Group; Haier
 Australia,46100,1,CSL

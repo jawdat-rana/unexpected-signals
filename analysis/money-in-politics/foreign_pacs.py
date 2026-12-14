@@ -76,7 +76,9 @@ def main(raw: Path, cycle: int, out: Path) -> int:
     for m in matches:
         if m["domicile_only"]:
             continue
-        by_country[m["country"]][0] += 1
+        # Count only PACs that gave something, so "N PACs gave $X" holds.
+        if m["to_committees"] > 0:
+            by_country[m["country"]][0] += 1
         by_country[m["country"]][1] += m["to_committees"]
     with (out / f"foreign_pacs_by_country_{cycle}.csv").open("w", newline="") as fh:
         w = csv.writer(fh)

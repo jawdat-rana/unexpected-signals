@@ -1,0 +1,21 @@
+# Replay metadata. Same fields as a story; the build puts it under /replays/.
+
+title = "Where the shopping rush parks"
+dek = "Every 10 minutes, 120 city-centre garages across the Netherlands, from Black Friday week to the December rush: watch them fill, glow orange when full, and empty again at closing time."
+date = 2026-12-16
+section = "Cities"
+status = "ready"
+open = ["Refresh the data through Monday 14 December (prepare.py) and check the numbers in the text"]
+tags = ["rdw", "parking", "shopping", "black-friday", "replay", "maps"]
+image = ""
+analysis = "analysis/parking-rush"
+
+[[sources]]
+name = "RDW open parking data (SPDP): live free spaces per garage, saved every 10 minutes by this site's collector since 23 November 2026"
+url = "https://npropendata.rdw.nl/parkingdata/v2/"
+licence = "RDW open data"
+
+[[sources]]
+name = "Natural Earth: country and lake outlines"
+url = "https://www.naturalearthdata.com/"
+licence = "Public domain"

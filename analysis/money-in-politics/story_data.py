@@ -50,7 +50,8 @@ def main(pacs_csv: Path, fara_csv: Path) -> int:
             continue
         amount = float(r["to_committees"] or 0)
         dollars[r["country"]] += amount
-        pacs[r["country"]] += 1
+        if amount > 0:  # count only PACs that gave something
+            pacs[r["country"]] += 1
         parents[r["country"]][r["parent"]] += amount
     fara = {r["country"]: int(r["fara_clients"]) for r in csv.DictReader(fara_csv.open())}
 
