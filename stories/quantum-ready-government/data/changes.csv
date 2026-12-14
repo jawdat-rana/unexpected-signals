@@ -1,0 +1,25 @@
+host,organisation,first_scan,latest_scan,before,after
+argonaut.nl,Argonaut Advies B.V.,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+digid.nl,DigiD,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+hoogpkb.nl,FMMU Advies B.V.,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+isd-kompas.nl,"Kompas, Gemeentelijk collectief voor werk, inkomen & zorg",2026-12-09T0042Z,2026-12-14T0910Z,unreachable,no
+konnected.nl,Sallcon,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+nipv.nl,Nederlands Instituut Publieke Veiligheid,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+noordelijkbelastingkantoor.nl,Noordelijk Belastingkantoor,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+ovbureau.nl,Openbaar Lichaam OV-bureau van de gemeente Groningen en de provincies Groningen en Drenthe,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+parkhitland.nl,Recreatieschap Hitland,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+razu.nl,Regionaal Archief Zuid-Utrecht,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+scherpenzeel.nl,Gemeente Scherpenzeel,2026-12-09T0042Z,2026-12-14T0910Z,unreachable,no
+uwv.nl,Uitvoeringsinstituut Werknemersverzekeringen,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+wozl.nl,het Werkvoorzieningschap Oostelijk Zuid Limburg,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+wvs-nb.nl,Werkvoorzieningschap Noordoost-Brabant,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.argonaut.nl,Argonaut Advies B.V.,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.hoogpkb.nl,FMMU Advies B.V.,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.konnected.nl,Sallcon,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+www.noordelijkbelastingkantoor.nl,Noordelijk Belastingkantoor,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.ovbureau.nl,Openbaar Lichaam OV-bureau van de gemeente Groningen en de provincies Groningen en Drenthe,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.parkhitland.nl,Recreatieschap Hitland,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+www.razu.nl,Regionaal Archief Zuid-Utrecht,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.uwv.nl,Uitvoeringsinstituut Werknemersverzekeringen,2026-12-09T0042Z,2026-12-14T0910Z,no,yes
+www.wozl.nl,het Werkvoorzieningschap Oostelijk Zuid Limburg,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
+www.wvs-nb.nl,Werkvoorzieningschap Noordoost-Brabant,2026-12-09T0042Z,2026-12-14T0910Z,yes,no
