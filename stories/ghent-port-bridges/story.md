@@ -1,5 +1,3 @@
-<!-- DRAFT. Numbers are from two weeks (23 November to 6 December 2026). Waiting for Jawdat's sign-off. -->
-
 Zeeuws-Vlaanderen is the strip of the Netherlands south of the Western Scheldt, and a canal cuts it in two. The Gent–Terneuzen canal runs from the sea locks at Terneuzen to the Belgian port of Ghent, about 32 kilometres south. Sea ships for Ghent's steelworks and car plants sail through Dutch land on the way, and two Dutch road bridges have to swing open for them: one at Sluiskil and one at Sas van Gent, near the border.
 
 {{ signal value="52" label="Openings a day at the Sluiskil and Sas van Gent bridges together, from 23 November to 6 December 2026." }}
@@ -16,7 +14,7 @@ Most Dutch bridges open less in the rush hour. Across the country, there are abo
 
 ## Five hours a day
 
-A typical opening lasts about 10 minutes, from the moment NDW reports the bridge opening to the moment it reports it closed again. Add them up and the Sluiskil bridge was open for about 5 hours a day, and the Sas van Gent bridge for about 4. For about an hour a day both were open at the same time.
+A typical opening lasts about 10 minutes, from the moment NDW reports the bridge opening to the moment it reports it closed again. Add them up and the Sluiskil bridge was open for about 5 hours a day, and the Sas van Gent bridge for about 4. For about an hour a day both were open at the same time. These times are as NDW records them. They may include the minutes a bridge needs to swing open and shut, so the time drivers actually wait can be a little shorter.
 
 That's about what Sluiskil had before it got a tunnel. In May 2015, when the 1.1-kilometre Sluiskiltunnel opened, NOS reported that the bridge opened 23 times a day for more than 5 hours in total, and that a driver had a 50% chance of having to stop, for 20 minutes on average. The tunnel gave drivers a way around, and Rijkswaterstaat sends road traffic through it whenever either bridge is closed for work. Cyclists and pedestrians at Sas van Gent are sent through Zelzate, in Belgium.
 

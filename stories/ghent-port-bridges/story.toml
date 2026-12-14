@@ -5,11 +5,9 @@ dek = "The canal from the Western Scheldt to the Belgian port of Ghent runs stra
 date = 2026-12-15
 section = "Bridges"
 series = "Bridges and roads"
-status = "draft"
+status = "ready"
 after = "canal-bridges"
-open = [
-  "Check with Rijkswaterstaat how the Sluiskil and Sas van Gent bridges are operated today, and whether NDW's open records include the swing time",
-]
+open = []
 tags = ["ndw", "bridges", "shipping", "zeeland", "belgium", "borders"]
 image = ""
 analysis = "analysis/ndw-bridges"
