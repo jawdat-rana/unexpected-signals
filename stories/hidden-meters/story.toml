@@ -1,0 +1,41 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "The 5% we can't see"
+dek = "Dutch data centres used 5% of the country's electricity in 2025. The published site reports account for 42% of it, and almost half of that is one Microsoft campus."
+date = 2026-12-15
+section = "Energy"
+series = "Data centres"
+status = "draft"
+open = [
+  "Confirm who runs Green Box Computing BV (Oostpolder 4, Eemshaven) before naming Google in the text",
+  "Ask RVO whether a blank field means 'confidential' or 'not answered', and whether earlier years were published",
+]
+after = ""
+tags = ["rvo", "cbs", "data-centres", "electricity", "transparency", "maps"]
+image = ""
+analysis = "analysis/data-centres"
+
+[[sources]]
+name = "RVO: Rapportages energie-efficiëntie datacentra 2026 (data for 2025)"
+url = "https://www.rvo.nl/onderwerpen/energiebesparingsplicht/eed-auditplicht/rapportageplicht-datacentra"
+licence = "Public government information (Wet open overheid); no licence stated"
+
+[[sources]]
+name = "CBS: Data centres consume 5 percent of the Netherlands' electricity (18 November 2026)"
+url = "https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "PDOK Locatieserver: municipality centres"
+url = "https://api.pdok.nl/bzk/locatieserver/search/v3_1/ui/"
+licence = "CC0"
+
+[[sources]]
+name = "Investigate Europe and Data for Good: data centre map and methodology"
+url = "https://datacenterbombs.org/methodology/"
+licence = "CC BY-NC 4.0"
+
+[[sources]]
+name = "Natural Earth: country and lake outlines"
+url = "https://www.naturalearthdata.com/"
+licence = "Public domain"
