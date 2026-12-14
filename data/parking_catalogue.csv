@@ -51,7 +51,7 @@ facility_id,name,city,province,latitude,longitude,capacity,usage,operator,limite
 2c0c337e-7c19-4db5-9da8-6bcc8e635404,Garage IJdok,,,,,,Garage parkeren,Amsterdam,False
 2c1cb38b-92ac-416c-a5a2-e3ee21d8180e,P + R station Breukelen ZO P1,Breukelen,,52.169516,4.991383,180,P+R,Nederlandse Spoorwegen,False
 2cc6b90a-8460-4b11-a52e-5f9319ffd64b,Garage Nieuwe Parklaan (Den Haag),Den Haag,Zuid-Holland,52.111699,4.280913,570,Garage parkeren,BKS Parking,False
-2cee7c34-27db-46ec-b339-f71f1aa82922,Truckparking Borchwerf,,,,,100,Garage parkeren,Roosendaal,False
+2cee7c34-27db-46ec-b339-f71f1aa82922,Truckparking Borchwerf,,,,,,Garage parkeren,Roosendaal,False
 2d37f4dc-459d-46f4-b759-afcabf36dbcd,Laan van Hilbelink,Winterswijk,,51.970505,6.725526,176,Terreinparkeren,Winterswijk,False
 2d8e6321-7108-4763-ba53-5d107ff6e674,Parkeergarage Emmawijk - Dek (Zwolle),Zwolle,,52.509209,6.086367,100,Garage parkeren,Zwolle,False
 2ddeebb5-39db-4a32-ae6d-eeb45bf4a5ef,Brooklyngarage (Almere Buiten),Almere Buiten,Flevoland,52.395308,5.274068,416,Garage parkeren,P1,False
