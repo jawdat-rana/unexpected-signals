@@ -79,6 +79,15 @@ def shares(orgs):
     return by
 
 
+def fill_networks(scans):
+    """When the network lookup failed, reuse the network another scan found for the same IP."""
+    known = {r["ip"]: r["as_name"] for _, rows in scans for r in rows if r["ip"] and r["as_name"]}
+    for _, rows in scans:
+        for r in rows:
+            if r["ip"] and not r["as_name"]:
+                r["as_name"] = known.get(r["ip"], "")
+
+
 def healthy(name, rows):
     """Skip scans where many hosts timed out or lost their network name (11 Dec 09:02, 09:11)."""
     unreachable = sum(r["pq_key_exchange"] == "unreachable" for r in rows)
@@ -102,6 +111,7 @@ def main():
     dest.mkdir(parents=True, exist_ok=True)
     scans = [(p.stem, load(p)) for p in sorted((raw / "scans").glob("*.csv"))]
     scans = [(t, rows) for t, rows in scans if len({r["organisation"] for r in rows}) >= 800]
+    fill_networks(scans)
     scans = [(t, rows) for t, rows in scans if healthy(t, rows)]
     latest_time, latest = scans[-1]
     orgs = per_org(latest)

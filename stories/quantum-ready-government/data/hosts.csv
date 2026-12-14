@@ -1,10 +1,10 @@
 network,ready,reachable,share,municipalities
-"Amazon.com, Inc.",10,122,8.2,83
-Previder B.V.,7,73,9.6,41
-Combell NV,39,60,65.0,32
+"Amazon.com, Inc.",9,122,7.4,84
+Previder B.V.,6,72,8.3,41
 Prolocation B.V.,55,60,91.7,3
-Microsoft Corporation,41,49,83.7,29
-Signet B.V.,9,49,18.4,7
+Combell NV,39,59,66.1,32
+Signet B.V.,9,50,18.0,7
+Microsoft Corporation,40,48,83.3,28
 Cobytes B.V.,1,48,2.1,38
 "Cloudflare, Inc.",44,45,97.8,7
 TrueFullstaq B.V.,0,45,0.0,20
@@ -15,6 +15,6 @@ Akamai International B.V.,21,21,100.0,1
 Reliance B.V.,9,19,47.4,0
 Intermax Group B.V.,5,18,27.8,0
 Google LLC,16,17,94.1,0
-Your Hosting B.V.,7,13,53.8,1
+Your Hosting B.V.,4,13,30.8,1
 Hetzner Online GmbH,1,10,10.0,0
 Seneca B.V.,0,10,0.0,8
