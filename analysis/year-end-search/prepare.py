@@ -32,6 +32,7 @@ HERE = Path(__file__).parent
 OUT = HERE.parent.parent / "stories" / "searched-but-not-for-ai" / "data"
 
 FIRST = date(2026, 11, 23)  # first whole day with every feed
+LAST = date(2026, 12, 15)  # last whole day before the story was finished
 COUNTRIES = {
     "NL": "Netherlands",
     "BE": "Belgium",
@@ -48,6 +49,8 @@ ASSISTANTS = {
     "Meta AI": re.compile(r"^Meta\sAI"),
     "Copilot": re.compile(r"^Microsoft Copilot"),
     "Grok": re.compile(r"^Grok"),
+    # Meta's agent app, out on 6 December 2026; the name is translated per store.
+    "Muse": re.compile(r"^Muse (from|van|von|de) Meta"),
 }
 
 # A search that names an AI assistant, model or lab, or AI itself.
@@ -60,9 +63,9 @@ AI_WORDS = (
 AI_QUERY = re.compile(rf"(?:^|[\s-])(?:{AI_WORDS})(?:$|[\s-])", re.I)
 # Searches that only look like AI: a German actor, a meteor shower.
 NOT_AI = re.compile(r"claude[- ]oliver|geminid", re.I)
-# Meta's agent "Muse": the bare word trends for the band too, so only count it
-# when the headline says AI.
-MUSE = re.compile(r"^(what is )?muse( ai| charm)?$", re.I)
+# Meta's agent "Muse": the word also trends for the band, so only count it when
+# the headline says AI. "Museum" and "Musetti" don't match.
+MUSE = re.compile(r"\bmuse\b", re.I)
 # A news headline about AI. Short words in capitals only: "ai" is Italian, "j'ai" French.
 AI_HEADLINE_SHORT = re.compile(r"\b(AI|KI|IA|A\.I\.)\b")
 AI_HEADLINE_LONG = re.compile(
@@ -83,7 +86,7 @@ NVIDIA = re.compile(r"nvidia|jensen huang|alice huang", re.I)
 
 def read(folder: Path):
     for path in sorted(folder.glob("*/*/*.csv")):
-        if date.fromisoformat(path.stem) < FIRST:
+        if not FIRST <= date.fromisoformat(path.stem) <= LAST:
             continue
         with path.open(newline="", encoding="utf-8") as f:
             yield from csv.DictReader(f)
@@ -98,7 +101,7 @@ def trending(data: Path) -> None:
     def kind(query: str, headline: str) -> str:
         if NOT_AI.search(query):
             return "other"
-        if AI_QUERY.search(query) or (MUSE.match(query) and ai_headline(headline)):
+        if AI_QUERY.search(query) or (MUSE.search(query) and ai_headline(headline)):
             return "names_ai"
         if ai_headline(headline):
             return "ai_news"

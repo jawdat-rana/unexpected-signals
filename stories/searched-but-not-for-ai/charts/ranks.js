@@ -1,14 +1,14 @@
-// Daily App Store rank of the three big AI assistants, one small panel per country.
+// Daily App Store rank of the big AI assistants and Meta's new Muse, one small panel per country.
 // Rank 1 is at the top; the top 10 is shaded.
 
-const APPS = ["Claude", "ChatGPT", "Gemini"];
+const APPS = ["Claude", "ChatGPT", "Gemini", "Muse"];
 const COUNTRIES = ["Netherlands", "Belgium", "Germany", "United Kingdom", "United States"];
 const MAX = 25;
 
 export default function draw({ data, width, d3, theme, tooltip, table }) {
   const rows = data.filter((d) => APPS.includes(d.app))
     .map((d) => ({ ...d, day: d.date instanceof Date ? d.date : d3.utcParse("%Y-%m-%d")(d.date), rank: +d.rank }));
-  const colour = d3.scaleOrdinal(APPS, theme.categorical);
+  const colour = d3.scaleOrdinal(APPS, [...theme.categorical, theme.ink]);
   const cols = width < 560 ? 1 : width < 860 ? 2 : 3;
   const gap = 18;
   const pw = (width - gap * (cols - 1)) / cols;
@@ -23,7 +23,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "In all five countries at least one AI assistant stayed in the App Store top 10 every day. Claude ranked about 3rd in the Netherlands, Belgium and Germany; ChatGPT about 4th to 5th in the UK and US.");
+    .attr("aria-label", "In all five countries at least one AI assistant stayed in the App Store top 10 every day. Claude ranked about 3rd in the Netherlands, Belgium and Germany; ChatGPT about 4th to 5th in the UK and US. Meta's Muse went straight to 1st after launching: in the UK from 25 November, in the Netherlands, Belgium and Germany from 8 December. In the US it ranked 2nd or 3rd throughout.");
 
   // Legend.
   const lg = svg.append("g").attr("transform", "translate(0,12)");
@@ -52,6 +52,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     for (const app of APPS) {
       const line = these.filter((d) => d.app === app).sort((a, b) => a.day - b.day);
       g.append("path").datum(line).attr("fill", "none").attr("stroke", colour(app)).attr("stroke-width", 2)
+        .attr("stroke-dasharray", app === "Muse" ? "4 3" : null)
         .attr("d", d3.line().defined((d) => d.rank <= MAX).x((d) => x(d.day)).y((d) => y(d.rank)));
       const last = line.at(-1);
       if (last && last.rank <= MAX) ends.push({ app, rank: last.rank, x: x(last.day), y: y(last.rank) });
