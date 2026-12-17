@@ -1,0 +1,33 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Gold did the saving"
+dek = "Central banks' reserves grew by $2 trillion in 2025. Most of it came from gold they already owned getting more expensive, not from money coming in. In five countries, gold was the only reason reserves rose at all."
+date = 2027-01-12
+section = "Money"
+series = ""
+status = "draft"
+open = ["Jawdat to choose the publish date and sign off the text"]
+after = ""
+tags = ["reserves", "gold", "central banks", "IMF", "Jordan", "currency pegs"]
+image = ""
+analysis = "analysis/currency-reserves"
+
+[[sources]]
+name = "IMF, International Reserves and Foreign Currency Liquidity (IRFCL), monthly, via the IMF SDMX API"
+url = "https://data.imf.org/en/datasets/IMF.STA:IRFCL"
+licence = "IMF data, free reuse with attribution (IMF terms of use)"
+
+[[sources]]
+name = "IMF, Jordan: Fifth Review under the Extended Fund Facility (Country Report, 2026)"
+url = "https://www.imf.org/-/media/files/publications/cr/2026/english/1jorea2026001.pdf"
+licence = "Cited, not reused"
+
+[[sources]]
+name = "IMF, Assessing Reserve Adequacy (ARA) data, updated 28 October 2026"
+url = "https://www.imf.org/external/datamapper/aradata.xlsx"
+licence = "IMF data, free reuse with attribution (IMF terms of use)"
+
+[[sources]]
+name = "World Bank, Commodity Price Data (The Pink Sheet), gold, monthly"
+url = "https://www.worldbank.org/en/research/commodity-markets"
+licence = "CC BY 4.0"

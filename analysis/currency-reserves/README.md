@@ -19,6 +19,7 @@ all downloads run in Actions: `gh workflow run fetch -f name=reserves`.
 
 - `tidy_ara.py RAW out/ara_tidy.csv` — the IMF workbook as one long CSV.
 - `measures.py out/ara_tidy.csv out/measures_2025.csv` — the four yardsticks side by side, with rank gaps.
+- `prepare.py RAW` — chart data for stories/gold-did-the-saving (run tidy_ara.py first).
 - `gold_effect.py RAW out/gold_effect_2025.csv [START END]` — splits each country's reserve change into
   gold price effect, gold bought/sold, and everything else.
 
@@ -34,9 +35,11 @@ all downloads run in Actions: `gh workflow run fetch -f name=reserves`.
 
 ## Findings so far
 
-**Gold (angle 1).** Across 90 IRFCL reporters (euro-area aggregate dropped),
-official reserves rose $2.04tn in 2025. $1.20tn (59%) was the higher price of
-gold already held; net gold purchases were $45bn (2%). For the 53 emerging
+**Gold (angle 1), now the story `gold-did-the-saving`.** Across 86 IRFCL
+reporters (euro-area aggregate dropped; Bosnia, Finland, Rwanda and Slovenia
+left out because they report a gold value without a volume), official reserves
+rose $2.03tn in 2025. $1.20tn (59%) was the higher price of gold already held;
+net gold purchases were $45bn (2%). For the 53 emerging
 markets also in the ARA set: 54%. In five countries reserves rose *only*
 because of the gold price; without it they would have fallen: Turkey (+$28.8bn,
 gold price +$41.8bn), Egypt, the Philippines, Indonesia, Angola. Caveat: the
