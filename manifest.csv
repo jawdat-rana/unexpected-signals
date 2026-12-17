@@ -1,0 +1,15 @@
+item,status,detail
+imf/aradata.xlsx,ok,"14,161,069 bytes from https://www.imf.org/external/datamapper/aradata.xlsx"
+imf/sdmx_dataflows.xml,ok,"466,636 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/all/all/latest"
+imf/sdmx_irfcl_structure.xml,ok,"4,191,581 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IRFCL/latest?references=all"
+imf/sdmx_ifs_structure.xml,ok,0 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IFS/latest?references=all
+imf/pcps_gold.xml,ok,"48,610 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.RES,PCPS/.PGOLD.USD.M?startPeriod=2000"
+worldbank/FI.RES.TOTL.CD.csv,ok,"8246 rows, updated 2026-12-16"
+worldbank/FI.RES.XGLD.CD.csv,ok,"8246 rows, updated 2026-12-16"
+worldbank/FI.RES.TOTL.MO.csv,FAILED,https://api.worldbank.org/v2/country/all/indicator/FI.RES.TOTL.MO?format=json&per_page=20000&date=1995:2026&page=1: HTTP Error 502: Bad Gateway
+worldbank/FI.RES.TOTL.DT.ZS.csv,FAILED,https://api.worldbank.org/v2/country/all/indicator/FI.RES.TOTL.DT.ZS?format=json&per_page=20000&date=1995:2026&page=1: HTTP Error 502: Bad Gateway
+worldbank/DT.DOD.DSTC.CD.csv,FAILED,https://api.worldbank.org/v2/country/all/indicator/DT.DOD.DSTC.CD?format=json&per_page=20000&date=1995:2026&page=1: HTTP Error 502: Bad Gateway
+worldbank/FM.LBL.BMNY.ZG.csv,ok,"8246 rows, updated 2026-12-16"
+worldbank/NE.IMP.GNFS.CD.csv,ok,"8246 rows, updated 2026-12-16"
+worldbank/NY.GDP.MKTP.CD.csv,ok,"8246 rows, updated 2026-12-16"
+worldbank/CMO-Historical-Data-Monthly.xlsx,ok,"588,632 bytes from https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
