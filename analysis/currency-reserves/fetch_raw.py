@@ -36,7 +36,7 @@ WB_INDICATORS = [
 ]
 
 
-def get(url: str, headers: dict | None = None, tries: int = 3) -> bytes:
+def get(url: str, headers: dict | None = None, tries: int = 4) -> bytes:
     last = None
     for attempt in range(tries):
         try:
@@ -45,7 +45,7 @@ def get(url: str, headers: dict | None = None, tries: int = 3) -> bytes:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(5 * (attempt + 1))
+            time.sleep(15 * (attempt + 1))
     raise RuntimeError(f"{url}: {last}")
 
 
@@ -82,6 +82,7 @@ def worldbank(out: Path) -> None:
                                  "lastupdated": meta.get("lastupdated", "")})
                 page += 1
         except Exception as e:  # noqa: BLE001
+            time.sleep(20)
             log(f"worldbank/{ind}.csv", "FAILED", str(e)[:200])
             continue
         path = out / "worldbank" / f"{ind}.csv"
@@ -115,6 +116,12 @@ def imf(out: Path) -> None:
          "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IRFCL/latest?references=all")
     save(out, "imf/sdmx_ifs_structure.xml",
          "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IFS/latest?references=all")
+    # IRFCL monthly: total official reserves, gold value, gold volume (mn fine troy oz)
+    csvh = {"Accept": "application/vnd.sdmx.data+csv;version=1.0.0"}
+    for ind in ["IRFCLDT1_IRFCL65_USD", "IRFCLDT1_IRFCL56_USD", "IRFCLDT1_IRFCL56V_FTO"]:
+        save(out, f"imf/irfcl_{ind}.csv",
+             f"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.{ind}..M?startPeriod=2018-01",
+             csvh)
     # PCPS gold price, monthly (fallback for the Pink Sheet)
     save(out, "imf/pcps_gold.xml",
          "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,PCPS/.PGOLD.USD.M?startPeriod=2000")
