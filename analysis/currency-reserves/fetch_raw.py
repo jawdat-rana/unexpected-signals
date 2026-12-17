@@ -25,14 +25,14 @@ UA = {"User-Agent": "Mozilla/5.0 (unexpected-signals; github.com/jawdat-rana/une
 manifest: list[dict] = []
 
 WB_INDICATORS = [
-    "FI.RES.TOTL.CD",      # total reserves incl. gold, current US$
-    "FI.RES.XGLD.CD",      # total reserves minus gold, current US$
-    "FI.RES.TOTL.MO",      # total reserves in months of imports
-    "FI.RES.TOTL.DT.ZS",   # total reserves, % of total external debt
-    "DT.DOD.DSTC.CD",      # short-term external debt stocks, current US$
-    "FM.LBL.BMNY.ZG",      # broad money growth (sanity)
-    "NE.IMP.GNFS.CD",      # imports of goods and services, current US$
-    "NY.GDP.MKTP.CD",      # GDP, current US$
+    "FI.RES.TOTL.CD",  # total reserves incl. gold, current US$
+    "FI.RES.XGLD.CD",  # total reserves minus gold, current US$
+    "FI.RES.TOTL.MO",  # total reserves in months of imports
+    "FI.RES.TOTL.DT.ZS",  # total reserves, % of total external debt
+    "DT.DOD.DSTC.CD",  # short-term external debt stocks, current US$
+    "FM.LBL.BMNY.ZG",  # broad money growth (sanity)
+    "NE.IMP.GNFS.CD",  # imports of goods and services, current US$
+    "NY.GDP.MKTP.CD",  # GDP, current US$
 ]
 
 
@@ -72,14 +72,22 @@ def worldbank(out: Path) -> None:
         page, pages = 1, 1
         try:
             while page <= pages:
-                url = (f"https://api.worldbank.org/v2/country/all/indicator/{ind}"
-                       f"?format=json&per_page=20000&date=1995:2026&page={page}")
+                url = (
+                    f"https://api.worldbank.org/v2/country/all/indicator/{ind}"
+                    f"?format=json&per_page=20000&date=1995:2026&page={page}"
+                )
                 meta, data = json.loads(get(url))
                 pages = meta["pages"]
                 for d in data or []:
-                    rows.append({"iso3": d["countryiso3code"], "country": d["country"]["value"],
-                                 "year": d["date"], "value": d["value"],
-                                 "lastupdated": meta.get("lastupdated", "")})
+                    rows.append(
+                        {
+                            "iso3": d["countryiso3code"],
+                            "country": d["country"]["value"],
+                            "year": d["date"],
+                            "value": d["value"],
+                            "lastupdated": meta.get("lastupdated", ""),
+                        }
+                    )
                 page += 1
         except Exception as e:  # noqa: BLE001
             time.sleep(20)
@@ -111,20 +119,36 @@ def pink_sheet(out: Path) -> None:
 def imf(out: Path) -> None:
     save(out, "imf/aradata.xlsx", "https://www.imf.org/external/datamapper/aradata.xlsx")
     # SDMX: find the dataflows and IRFCL structure so the next run can ask for gold volumes.
-    save(out, "imf/sdmx_dataflows.xml", "https://api.imf.org/external/sdmx/2.1/dataflow/all/all/latest")
-    save(out, "imf/sdmx_irfcl_structure.xml",
-         "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IRFCL/latest?references=all")
-    save(out, "imf/sdmx_ifs_structure.xml",
-         "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IFS/latest?references=all")
+    save(
+        out,
+        "imf/sdmx_dataflows.xml",
+        "https://api.imf.org/external/sdmx/2.1/dataflow/all/all/latest",
+    )
+    save(
+        out,
+        "imf/sdmx_irfcl_structure.xml",
+        "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IRFCL/latest?references=all",
+    )
+    save(
+        out,
+        "imf/sdmx_ifs_structure.xml",
+        "https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IFS/latest?references=all",
+    )
     # IRFCL monthly: total official reserves, gold value, gold volume (mn fine troy oz)
     csvh = {"Accept": "application/vnd.sdmx.data+csv;version=1.0.0"}
     for ind in ["IRFCLDT1_IRFCL65_USD", "IRFCLDT1_IRFCL56_USD", "IRFCLDT1_IRFCL56V_FTO"]:
-        save(out, f"imf/irfcl_{ind}.csv",
-             f"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.{ind}..M?startPeriod=2018-01",
-             csvh)
+        save(
+            out,
+            f"imf/irfcl_{ind}.csv",
+            f"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.{ind}..M?startPeriod=2018-01",
+            csvh,
+        )
     # PCPS gold price, monthly (fallback for the Pink Sheet)
-    save(out, "imf/pcps_gold.xml",
-         "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,PCPS/.PGOLD.USD.M?startPeriod=2000")
+    save(
+        out,
+        "imf/pcps_gold.xml",
+        "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,PCPS/.PGOLD.USD.M?startPeriod=2000",
+    )
 
 
 def main() -> None:

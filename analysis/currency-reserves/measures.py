@@ -35,9 +35,21 @@ def main() -> None:
     y.loc[ranked.index, "rank_months"] = ranked.months_imports.rank(ascending=False)
     y.loc[ranked.index, "rank_ara"] = ranked.ara_pct.rank(ascending=False)
     y["rank_gap"] = y.rank_months - y.rank_ara
-    cols = ["iso3", "country", "year", "regime", "no_own_currency", "reserves_bn",
-            "months_imports", "ara_pct", "pct_st_debt", "pct_broad_money",
-            "rank_months", "rank_ara", "rank_gap"]
+    cols = [
+        "iso3",
+        "country",
+        "year",
+        "regime",
+        "no_own_currency",
+        "reserves_bn",
+        "months_imports",
+        "ara_pct",
+        "pct_st_debt",
+        "pct_broad_money",
+        "rank_months",
+        "rank_ara",
+        "rank_gap",
+    ]
     y[cols].sort_values("months_imports", ascending=False).round(2).to_csv(out, index=False)
     print(f"{len(y)} countries ({len(ranked)} ranked) -> {out}")
 

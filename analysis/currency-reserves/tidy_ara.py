@@ -33,8 +33,9 @@ SHEETS = {
 def read_sheet(ws, field: str, rows: dict, names: dict) -> None:
     it = ws.iter_rows(values_only=True)
     header = next(it)
-    years = {i: int(str(h)[:4]) for i, h in enumerate(header)
-             if isinstance(h, str) and h.endswith("A1")}
+    years = {
+        i: int(str(h)[:4]) for i, h in enumerate(header) if isinstance(h, str) and h.endswith("A1")
+    }
     next(it)  # column-number row
     blanks = 0
     for row in it:
@@ -73,8 +74,15 @@ def main() -> None:
         for (code, y), vals in sorted(rows.items()):
             if code not in names:
                 continue
-            w.writerow({"iso3": code, "country": names[code][0], "region": names[code][1],
-                        "year": y, **vals})
+            w.writerow(
+                {
+                    "iso3": code,
+                    "country": names[code][0],
+                    "region": names[code][1],
+                    "year": y,
+                    **vals,
+                }
+            )
     print(f"{len(names)} countries -> {out}")
 
 

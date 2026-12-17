@@ -23,8 +23,11 @@ TROY_OZ_PER_TONNE = 32150.7466
 
 
 def load(raw: Path, ind: str) -> pd.Series:
-    d = pd.read_csv(raw / "imf" / f"irfcl_IRFCLDT1_{ind}.csv",
-                    usecols=["COUNTRY", "SECTOR", "TIME_PERIOD", "OBS_VALUE"], low_memory=False)
+    d = pd.read_csv(
+        raw / "imf" / f"irfcl_IRFCLDT1_{ind}.csv",
+        usecols=["COUNTRY", "SECTOR", "TIME_PERIOD", "OBS_VALUE"],
+        low_memory=False,
+    )
     d = d.dropna(subset=["OBS_VALUE"])
     rank = {"S1XS1311": 0, "S1X": 1, "S1311": 2}
     d["r"] = d.SECTOR.map(rank).fillna(9)
@@ -55,16 +58,25 @@ def main() -> None:
         else:
             price = v0 * (p1 - p0) if v0 == v0 and p0 == p0 and p1 == p1 else float("nan")
             bought = (v1 - v0) * p1 if p1 == p1 else float("nan")
-        rows.append({
-            "iso3": c, "start": start, "end": end,
-            "reserves_start_bn": t0 / 1e9, "reserves_end_bn": t1 / 1e9,
-            "change_bn": (t1 - t0) / 1e9,
-            "gold_start_bn": g0 / 1e9, "gold_end_bn": g1 / 1e9,
-            "gold_tonnes_start": v0 / TROY_OZ_PER_TONNE, "gold_tonnes_end": v1 / TROY_OZ_PER_TONNE,
-            "usd_per_oz_start": p0, "usd_per_oz_end": p1,
-            "gold_price_effect_bn": price / 1e9, "gold_bought_bn": bought / 1e9,
-            "other_bn": ((t1 - t0) - (g1 - g0)) / 1e9,
-        })
+        rows.append(
+            {
+                "iso3": c,
+                "start": start,
+                "end": end,
+                "reserves_start_bn": t0 / 1e9,
+                "reserves_end_bn": t1 / 1e9,
+                "change_bn": (t1 - t0) / 1e9,
+                "gold_start_bn": g0 / 1e9,
+                "gold_end_bn": g1 / 1e9,
+                "gold_tonnes_start": v0 / TROY_OZ_PER_TONNE,
+                "gold_tonnes_end": v1 / TROY_OZ_PER_TONNE,
+                "usd_per_oz_start": p0,
+                "usd_per_oz_end": p1,
+                "gold_price_effect_bn": price / 1e9,
+                "gold_bought_bn": bought / 1e9,
+                "other_bn": ((t1 - t0) - (g1 - g0)) / 1e9,
+            }
+        )
     df = pd.DataFrame(rows)
     df["gold_share_end"] = df.gold_end_bn / df.reserves_end_bn
     df["price_share_of_change"] = df.gold_price_effect_bn / df.change_bn
