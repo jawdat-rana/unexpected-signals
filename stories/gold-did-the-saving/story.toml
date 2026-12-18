@@ -2,11 +2,11 @@
 
 title = "Gold did the saving"
 dek = "Central banks' reserves grew by $2 trillion in 2025. Most of it came from gold they already owned getting more expensive, not from money coming in. In five countries, gold was the only reason reserves rose at all."
-date = 2027-01-12
+date = 2026-12-19
 section = "Money"
 series = ""
-status = "draft"
-open = ["Jawdat to choose the publish date and sign off the text"]
+status = "ready"
+open = []
 after = ""
 tags = ["reserves", "gold", "central banks", "IMF", "Jordan", "currency pegs"]
 image = ""
