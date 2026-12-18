@@ -36,8 +36,20 @@ OUT = HERE.parent.parent / "stories" / "christmas-waits-for-sinterklaas" / "data
 FIRST = "2026-11-23"  # first whole day of both feeds
 LAST = "2026-12-17"  # last whole day used in the story (UTC)
 # The snapshot the age and Shazam comparisons use: the last one of LAST.
-COUNTRIES = {"nl": "Netherlands", "be": "Belgium", "de": "Germany", "gb": "United Kingdom", "us": "United States"}
-SHAZAM = {"netherlands": "nl", "belgium": "be", "germany": "de", "united-kingdom": "gb", "united-states": "us"}
+COUNTRIES = {
+    "nl": "Netherlands",
+    "be": "Belgium",
+    "de": "Germany",
+    "gb": "United Kingdom",
+    "us": "United States",
+}
+SHAZAM = {
+    "netherlands": "nl",
+    "belgium": "be",
+    "germany": "de",
+    "united-kingdom": "gb",
+    "united-states": "us",
+}
 CET = timezone(timedelta(hours=1))  # Amsterdam in winter
 
 # Titles that make a song a Christmas song, plus Christmas songs whose title
@@ -46,10 +58,11 @@ CHRISTMAS = re.compile(
     r"christmas|xmas|navidad|santa|snowman|let it snow|jingle|sleigh|mistletoe|winter wonderland|"
     r"weihnacht|kerst mis|holly jolly|rudolph|reindeer|silent night|carol of the bells|"
     r"bells of christmas|ring out the bells|holiday|frosty|drummer|feliz|saint nick|"
-    r"fairytale of new york|stop the cavalry|one more sleep|2000 miles|my only wish|grinch|deck the|"
-    r"mele kalikimaka|wonderful time of the year|cold outside|wonderful dream|mary's boy child|"
-    r"spaceman came travelling|winterkinder|winter song|warm this winter|it's december|"
-    r"linus and lucy|buy me presents|silver bells|up on the house ?top|es schneit|candy cane lane",
+    r"fairytale of new york|stop the cavalry|one more sleep|2000 miles|my only wish|grinch|"
+    r"deck the|mele kalikimaka|wonderful time of the year|cold outside|wonderful dream|"
+    r"mary's boy child|spaceman came travelling|winterkinder|winter song|warm this winter|"
+    r"it's december|linus and lucy|buy me presents|silver bells|up on the house ?top|"
+    r"es schneit|candy cane lane",
     re.I,
 )
 # Artists whose song matched a word above by accident ("Backstreet" has "tree"
@@ -118,15 +131,39 @@ def main(data: Path) -> None:
         for r in rows:
             k = kind(r["artist"], r["name"])
             if k:
-                p = picked.setdefault((r["artist"], r["name"]), {"artist": r["artist"], "title": r["name"], "kind": k, "charts": set()})
+                p = picked.setdefault(
+                    (r["artist"], r["name"]),
+                    {"artist": r["artist"], "title": r["name"], "kind": k, "charts": set()},
+                )
                 p["charts"].add("Apple Music " + c.upper())
-        timeline.append({"country": COUNTRIES[c], "time": local(t), "christmas": kinds["christmas"], "stnicholas": kinds["stnicholas"]})
+        timeline.append(
+            {
+                "country": COUNTRIES[c],
+                "time": local(t),
+                "christmas": kinds["christmas"],
+                "stnicholas": kinds["stnicholas"],
+            }
+        )
         top = rows[0]
         if kind(top["artist"], top["name"]) == "christmas":
-            who = "Mariah Carey" if top["artist"].startswith("Mariah Carey") else "Wham!" if top["artist"].startswith("Wham!") else "Other Christmas song"
+            who = (
+                "Mariah Carey"
+                if top["artist"].startswith("Mariah Carey")
+                else "Wham!"
+                if top["artist"].startswith("Wham!")
+                else "Other Christmas song"
+            )
         else:
             who = "Not a Christmas song"
-        number_one.append({"country": COUNTRIES[c], "time": local(t), "number_one": who, "song": top["name"], "artist": top["artist"]})
+        number_one.append(
+            {
+                "country": COUNTRIES[c],
+                "time": local(t),
+                "number_one": who,
+                "song": top["name"],
+                "artist": top["artist"],
+            }
+        )
     write("timeline.csv", timeline)
     write("number-one.csv", number_one)
 
@@ -142,15 +179,20 @@ def main(data: Path) -> None:
         rows = snaps[(c, last_snap[c])]
         xs = [r for r in rows if kind(r["artist"], r["name"]) == "christmas"]
         years = [int(r["released"][:4]) for r in xs]
-        age.append({
-            "country": COUNTRIES[c],
-            "snapshot": local(last_snap[c]),
-            "christmas_songs": len(xs),
-            "released_before_2000": sum(y < 2000 for y in years),
-            "released_2000_2019": sum(2000 <= y < 2020 for y in years),
-            "released_since_2020": sum(y >= 2020 for y in years),
-            "newest": max(xs, key=lambda r: r["released"])["name"] + " (" + max(xs, key=lambda r: r["released"])["artist"] + ")",
-        })
+        age.append(
+            {
+                "country": COUNTRIES[c],
+                "snapshot": local(last_snap[c]),
+                "christmas_songs": len(xs),
+                "released_before_2000": sum(y < 2000 for y in years),
+                "released_2000_2019": sum(2000 <= y < 2020 for y in years),
+                "released_since_2020": sum(y >= 2020 for y in years),
+                "newest": max(xs, key=lambda r: r["released"])["name"]
+                + " ("
+                + max(xs, key=lambda r: r["released"])["artist"]
+                + ")",
+            }
+        )
     write("age.csv", age)
 
     # Christmas songs in only one country's top 100, in December.
@@ -161,9 +203,21 @@ def main(data: Path) -> None:
                 if kind(r["artist"], r["name"]) == "christmas":
                     where[song_key(r["artist"], r["name"])].add(c)
     only = Counter(next(iter(s)) for s in where.values() if len(s) == 1)
-    shared = [{"country": COUNTRIES[c], "christmas_songs_in_december": sum(c in s for s in where.values()),
-               "only_in_this_country": only[c]} for c in COUNTRIES]
-    shared.append({"country": "All five", "christmas_songs_in_december": sum(len(s) == 5 for s in where.values()), "only_in_this_country": ""})
+    shared = [
+        {
+            "country": COUNTRIES[c],
+            "christmas_songs_in_december": sum(c in s for s in where.values()),
+            "only_in_this_country": only[c],
+        }
+        for c in COUNTRIES
+    ]
+    shared.append(
+        {
+            "country": "All five",
+            "christmas_songs_in_december": sum(len(s) == 5 for s in where.values()),
+            "only_in_this_country": "",
+        }
+    )
     write("shared.csv", shared)
 
     # --- Shazam -------------------------------------------------------------
@@ -177,32 +231,62 @@ def main(data: Path) -> None:
         for r in rows:
             k = kind(r["artist"], r["title"])
             if k:
-                p = picked.setdefault((r["artist"], r["title"]), {"artist": r["artist"], "title": r["title"], "kind": k, "charts": set()})
+                p = picked.setdefault(
+                    (r["artist"], r["title"]),
+                    {"artist": r["artist"], "title": r["title"], "kind": k, "charts": set()},
+                )
                 p["charts"].add("Shazam " + c.upper())
-        shazam_days.append({"country": COUNTRIES[c], "day": d, "christmas_in_top_200": sum(kind(r["artist"], r["title"]) == "christmas" for r in rows)})
+        shazam_days.append(
+            {
+                "country": COUNTRIES[c],
+                "day": d,
+                "christmas_in_top_200": sum(
+                    kind(r["artist"], r["title"]) == "christmas" for r in rows
+                ),
+            }
+        )
     write("shazam-days.csv", shazam_days)
 
     # Streamed vs Shazamed: the highest Christmas song in each chart on LAST.
     compare = []
     for c in COUNTRIES:
         apple = [r for r in snaps[(c, last_snap[c])] if kind(r["artist"], r["name"]) == "christmas"]
-        sz = sorted((r for r in shazam[(c, LAST)] if kind(r["artist"], r["title"]) == "christmas"), key=lambda r: int(r["rank"]))
+        sz = sorted(
+            (r for r in shazam[(c, LAST)] if kind(r["artist"], r["title"]) == "christmas"),
+            key=lambda r: int(r["rank"]),
+        )
         sz_rank = {song_key(r["artist"], r["title"]): int(r["rank"]) for r in sz}
         ap_rank = {song_key(r["artist"], r["name"]): int(r["rank"]) for r in apple}
-        compare.append({
-            "country": COUNTRIES[c],
-            "most_played": f"{apple[0]['name']} ({apple[0]['artist']})",
-            "most_played_shazam_rank": sz_rank.get(song_key(apple[0]["artist"], apple[0]["name"]), ""),
-            "most_shazamed": f"{sz[0]['title']} ({sz[0]['artist']})",
-            "most_shazamed_rank": int(sz[0]["rank"]),
-            "most_shazamed_apple_rank": ap_rank.get(song_key(sz[0]["artist"], sz[0]["title"]), ""),
-        })
+        compare.append(
+            {
+                "country": COUNTRIES[c],
+                "most_played": f"{apple[0]['name']} ({apple[0]['artist']})",
+                "most_played_shazam_rank": sz_rank.get(
+                    song_key(apple[0]["artist"], apple[0]["name"]), ""
+                ),
+                "most_shazamed": f"{sz[0]['title']} ({sz[0]['artist']})",
+                "most_shazamed_rank": int(sz[0]["rank"]),
+                "most_shazamed_apple_rank": ap_rank.get(
+                    song_key(sz[0]["artist"], sz[0]["title"]), ""
+                ),
+            }
+        )
     write("streamed-vs-shazamed.csv", compare)
 
-    write("christmas-songs.csv", [
-        {"artist": p["artist"], "title": p["title"], "kind": p["kind"], "charts": " ".join(sorted(p["charts"]))}
-        for p in sorted(picked.values(), key=lambda p: (p["kind"], p["artist"].lower(), p["title"].lower()))
-    ])
+    write(
+        "christmas-songs.csv",
+        [
+            {
+                "artist": p["artist"],
+                "title": p["title"],
+                "kind": p["kind"],
+                "charts": " ".join(sorted(p["charts"])),
+            }
+            for p in sorted(
+                picked.values(), key=lambda p: (p["kind"], p["artist"].lower(), p["title"].lower())
+            )
+        ],
+    )
 
 
 if __name__ == "__main__":
