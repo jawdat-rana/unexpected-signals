@@ -1,0 +1,38 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Ships at the Botlekbrug cost drivers about 200 hours a day"
+dek = "Three weeks of traffic sensors on the A15's bridge lanes show what each opening does: about 11 minutes shut, a queue that takes 10 more to clear, and some 2,000 drivers a day who have to wait."
+date = 2027-01-05
+section = "Bridges"
+series = "Bridges and roads"
+status = "ready"
+after = "ghent-port-bridges"
+open = ["Jawdat's sign-off"]
+tags = ["ndw", "bridges", "shipping", "rotterdam", "a15", "traffic"]
+image = ""
+analysis = "analysis/ndw-bridges"
+
+[[sources]]
+name = "NDW open data: bridge openings and traffic speed (live feeds)"
+url = "https://opendata.ndw.nu/"
+licence = "CC0"
+
+[[sources]]
+name = "Rijkswaterstaat: Botlekbrug (A15)"
+url = "https://www.rijkswaterstaat.nl/wegen/wegenoverzicht/a15/nieuwe-botlekbrug"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Rijkswaterstaat: Feiten en cijfers Botlekbrug"
+url = "https://open.rws.nl/publish/pages/33650/feiten_en_cijfers_botlekbrug.pdf"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Rijkswaterstaat Economie: Kengetallen bereikbaarheid (value of travel time, 2022 prices)"
+url = "https://www.rwseconomie.nl/kengetallen/kengetallen-bereikbaarheid-map"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "evofenedex: ADR-tunneloverzicht Nederland 2026"
+url = "https://www.evofenedex.nl/api/v1/sharepoint/file/Shared%20Documents/Download%20Gevaarlijke%20Stoffen/ADR-tunneloverzicht%20Nederland%202026.pdf"
+licence = "Facts cited with attribution"
