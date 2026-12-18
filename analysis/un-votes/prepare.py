@@ -20,6 +20,9 @@ Definitions:
 - A forced vote: a resolution in session 80 that went to a recorded vote while
   every earlier resolution with the same title had passed without a vote.
 - A lone no: a recorded vote where exactly one country voted no.
+- An empty seat: a member recorded as "X" (non-voting) on a recorded vote. The
+  data doesn't say why: the delegation was out of the room, was in the room and
+  didn't vote, or had lost its vote for unpaid dues (Article 19 of the Charter).
 """
 
 from __future__ import annotations
@@ -34,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 STORY_A = ROOT / "stories" / "the-year-the-un-stopped-agreeing" / "data"
 STORY_B = ROOT / "stories" / "alone-against-the-world" / "data"
+STORY_C = ROOT / "stories" / "the-empty-seats" / "data"
 FIRST_SESSION = 45  # 1990, after the Cold War
 LAST_SESSION = 80
 # Countries to follow in the agreement-with-the-US trend.
@@ -72,6 +76,9 @@ def nice_name(name: str) -> str:
         "TURKEY": "Türkiye",
         "NAOERO": "Nauru",
         "NETHERLANDS (KINGDOM OF THE)": "Netherlands",
+        "VENEZUELA (BOLIVARIAN REPUBLIC OF)": "Venezuela",
+        "BOLIVIA (PLURINATIONAL STATE OF)": "Bolivia",
+        "SAO TOME AND PRINCIPE": "São Tomé and Príncipe",
     }
     if name in fixes:
         return fixes[name]
@@ -385,10 +392,145 @@ def story_b(votes, meta, names, sc) -> None:
     )
 
 
+# Countries followed seat by seat in "The empty seats", in chart order.
+SEATS = ["VEN", "AFG", "STP", "MDG", "BOL", "DMA", "KIR", "NRU", "SSD", "SYR", "NLD"]
+SEATS_FROM = 70  # 2015
+# Resolutions that come back every year, compared by how many seats are empty.
+TOPICS = [
+    ("The situation in Afghanistan", r"^the situation in afghanistan$"),
+    ("Financing the UN force in Lebanon", r"^financing of the united nations interim force in lebanon$"),
+    ("Militarisation of Crimea", r"^problem of the militarization of the autonomous republic of crimea"),
+    ("Oceans and the Law of the Sea", r"^oceans and the law of the sea$"),
+    ("Report of the International Criminal Court", r"^report of the international criminal court$"),
+    ("Refugees from Abkhazia and South Ossetia", r"^status of internally displaced persons and refugees from abkhazia"),
+    ("The Syrian Golan", r"^the syrian golan$"),
+    ("Human rights in Syria", r"^situation of human rights in the syrian arab republic$"),
+    ("Moratorium on the death penalty", r"^moratorium on the use of the death penalty$"),
+    ("The right to food", r"^the right to food$"),
+    ("Ending the US embargo on Cuba", r"^necessity of ending the economic, commercial and financial embargo"),
+]
+
+
+def story_c(votes, meta, names) -> None:
+    print("The empty seats")
+    by_session = defaultdict(list)
+    for i, m in meta.items():
+        if m["session"]:
+            by_session[m["session"]].append(i)
+
+    def empty(i: str) -> int:
+        return sum(v == "X" for v in votes[i].values())
+
+    # 1. Empty seats per recorded vote, every regular session.
+    rows = []
+    for s in sorted(by_session):
+        if s > LAST_SESSION:
+            continue
+        ids = by_session[s]
+        seats = sum(len(votes[i]) for i in ids)
+        x = sum(empty(i) for i in ids)
+        rows.append(
+            {
+                "session": s,
+                "start_year": 1945 + s,
+                "label": f"{1945 + s}–{str(1946 + s)[2:]}",
+                "votes": len(ids),
+                "members": round(seats / len(ids)),
+                "empty_avg": round(x / len(ids), 1),
+                "empty_share": round(100 * x / seats, 1),
+            }
+        )
+    write(STORY_C / "empty_by_session.csv", rows)
+    top = max(rows, key=lambda d: d["empty_avg"])
+    print(f"  most empty: {top['label']} {top['empty_avg']}; last {rows[-1]['empty_avg']}")
+
+    # 2. Share of recorded votes each followed country missed, per session.
+    seats = []
+    for c in SEATS:
+        for s in range(SEATS_FROM, LAST_SESSION + 1):
+            ids = [i for i in by_session[s] if c in votes[i]]
+            missed = sum(votes[i][c] == "X" for i in ids)
+            seats.append(
+                {
+                    "code": c,
+                    "country": nice_name(names[c]),
+                    "session": s,
+                    "start_year": 1945 + s,
+                    "label": f"{1945 + s}–{str(1946 + s)[2:]}",
+                    "votes": len(ids),
+                    "missed": missed,
+                    "share": round(100 * missed / len(ids), 1) if ids else "",
+                }
+            )
+    write(STORY_C / "seats.csv", seats)
+
+    # Who left the seats empty in the last session.
+    last = by_session[LAST_SESSION]
+    missed = Counter(c for i in last for c, v in votes[i].items() if v == "X")
+    total = sum(missed.values())
+    ranked = missed.most_common()
+    print(f"  session {LAST_SESSION}: {len(last)} votes, {total} empty seats")
+    print("   ", [(c, n) for c, n in ranked[:14]])
+    print(f"    top 10 countries: {round(100 * sum(n for _, n in ranked[:10]) / total)}% of empty seats")
+    members = {c for i in last for c in votes[i]}
+    print(f"    never missed a vote: {sum(1 for c in members if not missed[c])} of {len(members)}")
+    since = sorted((i for i, m in meta.items() if m["date"] >= "2022-01-01"), key=lambda i: meta[i]["date"])
+    ven = sum(votes[i].get("VEN") == "X" for i in since)
+    print(f"    Venezuela since 2022: missed {ven} of {len(since)}")
+
+    # 3. Recurring resolutions, 2015 on: empty seats against the session average.
+    mean = {s: sum(empty(i) for i in ids) / len(ids) for s, ids in by_session.items()}
+    out = []
+    for label, pattern in TOPICS:
+        hits = [
+            i
+            for s in range(SEATS_FROM, LAST_SESSION + 1)
+            for i in by_session[s]
+            if re.search(pattern, meta[i]["title"])
+        ]
+        x = [empty(i) for i in hits]
+        base = [mean[meta[i]["session"]] for i in hits]
+        out.append(
+            {
+                "topic": label,
+                "votes": len(hits),
+                "empty_avg": round(sum(x) / len(x), 1),
+                "session_avg": round(sum(base) / len(base), 1),
+                "first": min(meta[i]["date"][:4] for i in hits),
+                "last": max(meta[i]["date"][:4] for i in hits),
+            }
+        )
+    out.sort(key=lambda d: -d["empty_avg"])
+    write(STORY_C / "topics.csv", out)
+    for d in out:
+        print(f"    {d['empty_avg']:5} vs {d['session_avg']:5} ({d['votes']} votes) {d['topic']}")
+
+    # 4. Votes where the empty seats outnumbered the winning margin.
+    close = []
+    for i, m in meta.items():
+        t = Counter(votes[i].values())
+        if t["X"] and t["X"] >= t["Y"] - t["N"]:
+            close.append(
+                {
+                    "date": m["date"],
+                    "resolution": m["resolution"],
+                    "title": m["title"][:1].upper() + m["title"][1:],
+                    "yes": t["Y"],
+                    "no": t["N"],
+                    "abstain": t["A"],
+                    "empty": t["X"],
+                }
+            )
+    close.sort(key=lambda d: d["date"])
+    write(STORY_C / "close_votes.csv", close)
+    print(f"  votes where empty seats >= margin: {len(close)}")
+
+
 def main(raw: Path) -> None:
     outcomes, votes, meta, names, sc = load(raw)
     story_a(outcomes, votes, meta, names)
     story_b(votes, meta, names, sc)
+    story_c(votes, meta, names)
 
 
 if __name__ == "__main__":
