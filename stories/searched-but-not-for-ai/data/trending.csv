@@ -1,0 +1,21 @@
+country,kind,searches,share,traffic_share
+Netherlands,names_ai,11,0.0038,0.005
+Netherlands,ai_news,27,0.0094,0.0045
+Netherlands,nvidia,9,0.0031,0.0111
+Netherlands,other,2812,0.9836,0.9795
+Belgium,names_ai,2,0.001,0.0003
+Belgium,ai_news,27,0.0134,0.0067
+Belgium,nvidia,7,0.0035,0.0178
+Belgium,other,1978,0.9821,0.9752
+Germany,names_ai,12,0.003,0.0029
+Germany,ai_news,29,0.0072,0.0034
+Germany,nvidia,17,0.0042,0.0376
+Germany,other,3965,0.9856,0.9562
+United Kingdom,names_ai,26,0.0069,0.0035
+United Kingdom,ai_news,39,0.0103,0.0112
+United Kingdom,nvidia,12,0.0032,0.0185
+United Kingdom,other,3716,0.9797,0.9668
+United States,names_ai,16,0.0037,0.0012
+United States,ai_news,57,0.0131,0.0058
+United States,nvidia,49,0.0112,0.0175
+United States,other,4241,0.972,0.9755
