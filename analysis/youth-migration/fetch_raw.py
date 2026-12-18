@@ -91,7 +91,9 @@ def main(out: Path) -> int:
                 pages = meta["pages"]
                 for r in data or []:
                     if r["value"] is not None:
-                        rows.append([r["countryiso3code"], r["country"]["value"], r["date"], r["value"]])
+                        rows.append(
+                            [r["countryiso3code"], r["country"]["value"], r["date"], r["value"]]
+                        )
                 page += 1
             path = out / "wdi" / f"{ind}.csv"
             with path.open("w", newline="", encoding="utf-8") as fh:
@@ -111,13 +113,27 @@ def main(out: Path) -> int:
             w = csv.writer(fh)
             w.writerow(["iso3", "name", "region", "income_group", "lending"])
             for c in data:
-                w.writerow([c["id"], c["name"], c["region"]["value"], c["incomeLevel"]["value"], c["lendingType"]["value"]])
-        manifest.append(["wdi/countries.csv", "World Bank country metadata", path.stat().st_size, "ok"])
+                w.writerow(
+                    [
+                        c["id"],
+                        c["name"],
+                        c["region"]["value"],
+                        c["incomeLevel"]["value"],
+                        c["lendingType"]["value"],
+                    ]
+                )
+        manifest.append(
+            ["wdi/countries.csv", "World Bank country metadata", path.stat().st_size, "ok"]
+        )
     except Exception as exc:
         manifest.append(["wdi/countries.csv", "World Bank country metadata", 0, f"failed: {exc}"])
 
     for name, urls, label in [
-        ("undesa_ims_2024_origin_destination.xlsx", IMS_URLS, "UN DESA International Migrant Stock 2024"),
+        (
+            "undesa_ims_2024_origin_destination.xlsx",
+            IMS_URLS,
+            "UN DESA International Migrant Stock 2024",
+        ),
         ("wpp2024_demographic_indicators.csv.gz", WPP_URLS, "UN World Population Prospects 2024"),
     ]:
         status = "failed"
