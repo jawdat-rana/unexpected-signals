@@ -1,0 +1,41 @@
+# Replay metadata. Same fields as a story; the build puts it under /replays/.
+
+title = "Groningen: the gas came out, the ground shook"
+dek = "Every week from 2003 to now: the gas field's 26 production clusters glowing as they pump, and every quake of magnitude 1.5 and up rippling out beneath them, through the peak, the cuts, the closure and the quakes that kept coming."
+date = 2026-12-30
+section = "Energy"
+status = "ready"
+open = ["Jawdat's sign-off"]
+tags = ["knmi", "nlog", "groningen", "gas", "earthquakes", "replay", "maps"]
+image = ""
+analysis = "analysis/groningen-quakes"
+
+[[sources]]
+name = "KNMI: earthquake catalogue for the Netherlands and surroundings (FDSN event service)"
+url = "https://rdsa.knmi.nl/fdsnws/event/1/"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "NLOG.NL (TNO, Geological Survey of the Netherlands): monthly gas production per well, well locations and the Groningen field outline"
+url = "https://www.nlog.nl/en/production-and-injection-data"
+licence = "Free reuse with NLOG.NL as the source"
+
+[[sources]]
+name = "KNMI: earthquakes in 2025, annual review (counts for the Groningen field)"
+url = "https://www.knmi.nl/over-het-knmi/nieuws/jaaroverzicht-aardbevingen-2025"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Rijksoverheid: questions and answers on the Zeerijp quake of 14 November 2025"
+url = "https://www.rijksoverheid.nl/actueel/nieuws/2025/11/18/vragen-en-antwoorden-over-de-aardbeving-in-groningen-van-13-november"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Natural Earth: land and border outlines"
+url = "https://www.naturalearthdata.com/"
+licence = "Public domain"
+
+[[sources]]
+name = "Dost et al. (2017), Development of seismicity and probabilistic hazard assessment for the Groningen gas field, Netherlands Journal of Geosciences (KNMI network and completeness)"
+url = "https://cdn.knmi.nl/system/data_center_publications/files/000/070/121/original/2017_Dost_et_al_NJG_2017_development_of_seismicity_and_probabilistic_hazard.pdf"
+licence = "Facts cited with attribution"
