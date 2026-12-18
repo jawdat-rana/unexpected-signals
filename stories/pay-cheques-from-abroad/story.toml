@@ -1,0 +1,37 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Living on pay cheques from abroad"
+dek = "In Tajikistan, the money migrants send home is worth more than half the economy. In Nepal, Haiti and Tajikistan it brings in three to five times what all exports do. And in 2025, Pakistan's old joke that its biggest export is its people came true."
+date = 2026-12-29
+section = "Migration"
+series = ""
+status = "draft"
+open = ["Jawdat's sign-off"]
+tags = ["migration", "remittances", "pakistan", "tajikistan", "nepal", "central-america", "world-bank"]
+image = ""
+analysis = "analysis/youth-migration"
+
+[[sources]]
+name = "World Bank, World Development Indicators: personal remittances received, exports of goods and services, GDP, foreign direct investment, development aid, GDP per head (PPP)"
+url = "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "UN DESA Population Division: International Migrant Stock 2024, by destination and origin"
+url = "https://www.un.org/development/desa/pd/content/international-migrant-stock"
+licence = "Free to reuse with attribution"
+
+[[sources]]
+name = "UN DESA Population Division: World Population Prospects 2024"
+url = "https://population.un.org/wpp/"
+licence = "CC BY 3.0 IGO"
+
+[[sources]]
+name = "State Bank of Pakistan: workers' remittances FY26, as reported by Dawn (9 July 2026)"
+url = "https://www.dawn.com/news/2014137/workers-remittances-hit-record-416bn-in-fy26"
+licence = "News report"
+
+[[sources]]
+name = "Banco de Guatemala: family remittances 2025, as reported by Revista E&N"
+url = "https://www.revistaeyn.com/finanzas/guatemala-recibio-mas-de-us-25500-millones-en-remesas-en-2025-un-187-mas-EH28857993"
+licence = "News report"
