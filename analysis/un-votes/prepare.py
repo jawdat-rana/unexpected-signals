@@ -398,16 +398,16 @@ SEATS_FROM = 70  # 2015
 # Resolutions that come back every year, compared by how many seats are empty.
 TOPICS = [
     ("The situation in Afghanistan", r"^the situation in afghanistan$"),
-    ("Financing the UN force in Lebanon", r"^financing of the united nations interim force in lebanon$"),
-    ("Militarisation of Crimea", r"^problem of the militarization of the autonomous republic of crimea"),
+    ("Financing the UN force in Lebanon", r"^financing of the united nations interim force in leb"),
+    ("Militarisation of Crimea", r"^problem of the militarization of the autonomous rep"),
     ("Oceans and the Law of the Sea", r"^oceans and the law of the sea$"),
-    ("Report of the International Criminal Court", r"^report of the international criminal court$"),
-    ("Refugees from Abkhazia and South Ossetia", r"^status of internally displaced persons and refugees from abkhazia"),
+    ("Report of the International Criminal Court", r"^report of the international criminal co"),
+    ("Refugees from Abkhazia and South Ossetia", r"^status of .* from abkhazia"),
     ("The Syrian Golan", r"^the syrian golan$"),
     ("Human rights in Syria", r"^situation of human rights in the syrian arab republic$"),
     ("Moratorium on the death penalty", r"^moratorium on the use of the death penalty$"),
     ("The right to food", r"^the right to food$"),
-    ("Ending the US embargo on Cuba", r"^necessity of ending the economic, commercial and financial embargo"),
+    ("Ending the US embargo on Cuba", r"^necessity of ending the economic, commercial and fin"),
 ]
 
 
@@ -471,10 +471,11 @@ def story_c(votes, meta, names) -> None:
     ranked = missed.most_common()
     print(f"  session {LAST_SESSION}: {len(last)} votes, {total} empty seats")
     print("   ", [(c, n) for c, n in ranked[:14]])
-    print(f"    top 10 countries: {round(100 * sum(n for _, n in ranked[:10]) / total)}% of empty seats")
+    top10 = round(100 * sum(n for _, n in ranked[:10]) / total)
+    print(f"    top 10 countries: {top10}% of empty seats")
     members = {c for i in last for c in votes[i]}
     print(f"    never missed a vote: {sum(1 for c in members if not missed[c])} of {len(members)}")
-    since = sorted((i for i, m in meta.items() if m["date"] >= "2022-01-01"), key=lambda i: meta[i]["date"])
+    since = [i for i, m in meta.items() if m["date"] >= "2022-01-01"]
     ven = sum(votes[i].get("VEN") == "X" for i in since)
     print(f"    Venezuela since 2022: missed {ven} of {len(since)}")
 
