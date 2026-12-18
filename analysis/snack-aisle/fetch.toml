@@ -6,5 +6,6 @@
 name = "snack-aisle"
 run = "python -u analysis/snack-aisle/fetch_raw.py raw"
 watch = ["analysis/snack-aisle/fetch_raw.py"]
-timeout = 90
+timeout = 30
 summary = "coverage.md"
+pip = ["duckdb"]

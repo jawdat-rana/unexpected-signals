@@ -1,4 +1,8 @@
-"""Fetch Mars and Kellanova products from Open Food Facts and check coverage.
+"""Read Mars and Kellanova products from the Open Food Facts data dump and check coverage.
+
+The search API was too slow and flaky for ~20 brands (503s, 100 per page), so this
+reads the official Parquet dump on Hugging Face with DuckDB, which pushes the
+brand filter down and only downloads the needed columns.
 
 Open Food Facts (ODbL) is crowd-sourced, so before using it for a story we
 check, per brand, how many products it has and how complete the fields we
@@ -16,20 +20,13 @@ import json
 import re
 import sys
 import time
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
-API = "https://world.openfoodfacts.org/api/v2/search"
-UA = "unexpected-signals/1.0 (github.com/jawdat-rana/unexpected-signals)"
-FIELDS = ",".join([
-    "code", "product_name", "brands", "brands_tags", "brand_owner", "countries_tags",
-    "quantity", "product_quantity", "serving_size", "serving_quantity",
-    "nutriscore_grade", "categories_tags", "nutriments", "data_sources_tags",
-    "last_modified_t", "completeness",
-])
+DUMP = "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet"
 COUNTRIES = {"en:netherlands": "NL", "en:united-states": "US", "en:united-kingdom": "GB",
              "en:germany": "DE", "en:france": "FR"}
+NUTRIENTS = {"energy-kcal": "energy-kcal_100g", "energy": "energy_100g", "sugars": "sugars_100g",
+             "proteins": "proteins_100g", "fiber": "fiber_100g"}
 
 # owner, brand, Open Food Facts brand tags (unioned by barcode)
 BRANDS = [
@@ -58,39 +55,42 @@ BRANDS = [
 ]
 
 
-FAILED: list[str] = []
 
 
-def get(params: dict, tries: int = 10) -> dict:
-    url = API + "?" + urllib.parse.urlencode(params)
-    for attempt in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                return json.load(r)
-        except Exception as e:  # noqa: BLE001
-            wait = min(30 * (attempt + 1), 180)  # the search API often answers 503 for a while
-            print(f"  retry in {wait}s: {e}")
-            time.sleep(wait)
-    raise RuntimeError(f"failed: {url}")
+def load(tags: list[str]) -> dict[str, list[dict]]:
+    """All products whose brands_tags hit one of tags, grouped by tag."""
+    import duckdb
 
-
-def fetch_tag(tag: str) -> list[dict]:
-    products, page = [], 1
-    while True:
-        # The search API returns at most 100 products a page.
-        try:
-            data = get({"brands_tags": tag, "fields": FIELDS, "page_size": 100, "page": page})
-        except RuntimeError as e:
-            print(f"  GAVE UP on {tag} page {page}: {e}")
-            FAILED.append(f"{tag} p{page}")
-            return products
-        batch = data.get("products", [])
-        products += batch
-        time.sleep(10)  # search API allows ~10 requests a minute
-        if not batch or page * 100 >= int(data.get("count") or 0) or page >= 40:
-            return products
-        page += 1
+    con = duckdb.connect()
+    con.execute("INSTALL httpfs; LOAD httpfs;")
+    schema = con.execute(f"DESCRIBE SELECT * FROM read_parquet('{DUMP}')").fetchall()
+    print("columns:", [(r[0], r[1][:60]) for r in schema])
+    names = {r[0] for r in schema}
+    pick = [c for c in ("code", "brands", "brands_tags", "countries_tags", "quantity", "product_quantity",
+                        "serving_size", "serving_quantity", "nutriscore_grade", "categories_tags",
+                        "data_sources_tags", "last_modified_t", "product_name", "nutriments") if c in names]
+    tag_list = ", ".join("'" + t + "'" for t in tags)
+    rows = con.execute(
+        f"SELECT {', '.join(pick)} FROM read_parquet('{DUMP}') "
+        f"WHERE len(list_intersect(brands_tags, [{tag_list}])) > 0"
+    ).fetchall()
+    print("rows:", len(rows))
+    out: dict[str, list[dict]] = {t: [] for t in tags}
+    for r in rows:
+        d = dict(zip(pick, r))
+        name = d.get("product_name")
+        if isinstance(name, list):  # list of {lang, text}
+            texts = [x.get("text") for x in name if isinstance(x, dict) and x.get("text")]
+            d["product_name"] = texts[0] if texts else ""
+        nut = {}
+        for n in d.get("nutriments") or []:
+            if isinstance(n, dict) and n.get("name") in NUTRIENTS and n.get("100g") is not None:
+                nut[NUTRIENTS[n["name"]]] = n["100g"]
+        d["nutriments"] = nut
+        for t in d.get("brands_tags") or []:
+            if t in out:
+                out[t].append(d)
+    return out
 
 
 def has(n: dict, key: str) -> bool:
@@ -153,10 +153,12 @@ def main(out: str) -> None:
     root = Path(out)
     (root / "products").mkdir(parents=True, exist_ok=True)
     rows = []
+    all_tags = sorted({t for _, _, tags in BRANDS for t in tags})
+    loaded = load(all_tags)
     for owner, brand, tags in BRANDS:
         by_code: dict[str, dict] = {}
         for tag in tags:
-            got = fetch_tag(tag)
+            got = loaded[tag]
             print(f"{brand}: tag {tag} -> {len(got)}")
             for p in got:
                 if p.get("code"):
@@ -191,8 +193,6 @@ def main(out: str) -> None:
         lines.append(f"| {brand} | {w_['products']} | {r['NL']['products']} | {r['US']['products']} | "
                      f"{r['GB']['products']} | {w_['sugars_pct']} | {w_['protein_pct']} | {w_['fibre_pct']} | "
                      f"{w_['serving_pct']} | {w_['pack_pct']} | {w_['nutriscore_pct']} | {w_['odd_serving']} |")
-    if FAILED:
-        lines += ["", "Incomplete (API errors): " + ", ".join(FAILED)]
     (root / "coverage.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("done")
 
