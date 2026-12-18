@@ -1,0 +1,162 @@
+country,id,name,city,type,lat,lon,formulas
+de,1025,Oldenburg Heiligengeistwall,Oldenburg,traffic,53.1428,8.2121,PM10 PM25
+de,10468,Bremen-Nordstraße,Bremen,traffic,53.0994,8.7756,PM10 PM25
+de,1057,Datteln-Hagem,Datteln,background,51.6414,7.3314,PM10 PM25
+de,1061,Lünen-Niederaden,Lünen,background,51.5922,7.5698,PM10 PM25
+de,1063,Dortmund-Eving,Dortmund,background,51.5369,7.4574,PM10 PM25
+de,1065,Unna-Königsborn,Unna,background,51.5475,7.6938,PM25
+de,1076,Bottrop-Welheim,Bottrop,industry,51.526,6.9769,PM10 PM25
+de,1077,Gelsenkirchen-Bismarck,Gelsenkirchen,background,51.5336,7.1019,PM25
+de,1079,Essen-Vogelheim,Essen,background,51.4965,6.981,PM10 PM25
+de,1084,Hattingen-Blankenstein,Hattingen,background,51.403,7.2085,PM10 PM25
+de,1089,Duisburg-Walsum,Duisburg,industry,51.524,6.7484,PM10
+de,1093,Mülheim-Styrum,Mülheim,background,51.4535,6.8651,PM10 PM25
+de,1095,Duisburg-Buchholz,Duisburg,background,51.3853,6.763,PM10 PM25
+de,1097,Krefeld-Linn,Krefeld,background,51.3377,6.6402,PM10 PM25
+de,1098,Essen-Ost Steeler Straße,Essen,traffic,51.4512,7.0305,PM10 PM25
+de,1108,Köln-Chorweiler,Köln,background,51.0193,6.8846,PM10 PM25
+de,1113,Hürth,Hürth,industry,50.8762,6.8738,PM10 PM25
+de,1114,Köln-Rodenkirchen,Köln,background,50.8899,6.9851,PM10 PM25
+de,1117,Bonn-Auerberg,Bonn,background,50.7536,7.0826,PM10 PM25
+de,1119,Simmerath (Eifel),Simmerath,background,50.6532,6.281,PM10 PM25
+de,1120,Netphen Rothaargebirge,Netphen,background,50.9303,8.1919,PM10 PM25
+de,1121,Nettetal-Kaldenkirchen,Nettetal,background,51.3269,6.1958,PM10 PM25
+de,1122,Bielefeld-Ost,Bielefeld,background,52.0232,8.5484,PM10 PM25
+de,1123,Soest-Ost,Soest,background,51.5707,8.148,PM10 PM25
+de,1126,Düsseldorf-Lörick,Düsseldorf,background,51.2492,6.7324,PM10 PM25
+de,1129,Niederzier,Niederzier,industry,50.8835,6.4693,PM10 PM25
+de,1133,Ratingen-Tiefenbroich,Ratingen,background,51.3034,6.8199,PM10 PM25
+de,1134,Leverkusen-Manfort,Leverkusen,background,51.0289,7.005,PM10 PM25
+de,1135,Solingen-Wald,Solingen,background,51.1838,7.0526,PM10
+de,1136,Borken-Gemen,Borken,background,51.862,6.8745,PM10 PM25
+de,1137,Düsseldorf Corneliusstraße,Düsseldorf,traffic,51.2132,6.7825,PM10 PM25
+de,1139,Aachen-Burtscheid,Aachen,background,50.7547,6.0938,PM10
+de,1140,Münster-Geist,Münster,background,51.9365,7.6116,PM10 PM25
+de,1141,Mönchengladbach-Rheydt,Mönchengladbach,background,51.1546,6.4256,PM10 PM25
+de,1157,Duisburg Kardinal-Galen-Straße,Duisburg,traffic,51.4377,6.7719,PM10
+de,1159,Wuppertal-Langerfeld,Wuppertal,background,51.2776,7.2319,PM10 PM25
+de,1161,Krefeld (Hafen),Krefeld,industry,51.3426,6.6702,PM10 PM25
+de,1177,Hagen Graf-von-Galen-Ring,Hagen,traffic,51.3628,7.4636,PM10 PM25
+de,1178,Essen Gladbecker Straße,Essen,traffic,51.4779,7.0053,PM10
+de,1180,Dortmund Brackeler Straße,Dortmund,traffic,51.5235,7.4836,PM10 PM25
+de,1222,Schwerte,Schwerte,background,51.4488,7.5822,PM10 PM25
+de,1224,Warstein,Warstein,industry,51.443,8.3608,PM10 PM25
+de,1231,Oberhausen Mülheimer Straße 117,Oberhausen,traffic,51.4749,6.8636,PM10 PM25
+de,1232,Wuppertal Gathe,Wuppertal,traffic,51.2607,7.1474,PM10 PM25
+de,1243,Bielefeld Detmolder Straße,Bielefeld,traffic,52.0056,8.5528,PM10 PM25
+de,1250,Aachen Wilhelmstraße,Aachen,traffic,50.7731,6.0958,PM10 PM25
+de,1251,Gelsenkirchen Kurt-Schumacher-Straße,Gelsenkirchen,traffic,51.5279,7.0846,PM10 PM25
+de,1254,Köln Clevischer Ring,Köln,traffic,50.9628,7.0046,PM10 PM25
+de,1255,Köln Turiner Straße,Köln,traffic,50.9473,6.9576,PM10 PM25
+de,1290,Essen-Schuir (LANUV),Essen,background,51.4068,6.9656,PM25
+de,1303,Münster Weseler Straße,Münster,traffic,51.9533,7.6194,PM10 PM25
+de,1372,Jackerath,Jackerath,industry,51.0338,6.4515,PM10 PM25
+de,1380,Jüchen-Hochneukirch,Jüchen,industry,51.0976,6.4695,PM10 PM25
+de,1381,Duisburg-Bruckhausen,Duisburg,industry,51.4855,6.7354,PM10 PM25
+de,1397,Leverkusen Gustav-Heinemann-Straße,Leverkusen,traffic,51.0315,7.0109,PM10 PM25
+de,1398,Lüdenscheid Lennestraße,Lüdenscheid,traffic,51.2276,7.6431,PM10 PM25
+de,1453,Westerwald-Herdorf,Herdorf,background,50.7668,7.9735,PM10
+de,616,Bremen-Mitte,Bremen,background,53.0772,8.8158,PM10
+de,617,Bremen-Ost,Bremen,background,53.06,8.917,PM10 PM25
+de,619,Bremen-Nord,Bremen,background,53.1809,8.6255,PM10
+de,620,Bremerhaven-Hansastraße,Bremerhaven,background,53.5625,8.5694,PM10 PM25
+de,621,Bremen-Dobben,Bremen,traffic,53.0787,8.8252,PM10
+de,627,Bremen-Oslebshausen,Bremen,background,53.1317,8.7351,PM10 PM25
+de,628,Bremen-Hasenbüren,Bremen,industry,53.1177,8.6951,PM10 PM25
+de,658,Marburg,Marburg,background,50.8043,8.7693,PM10 PM25
+de,688,Kellerwald,Edertal-Hemfurth,background,51.1548,9.0318,PM10 PM25
+de,690,Marburg Universitätsstraße,Marburg,traffic,50.8072,8.7705,PM10 PM25
+de,923,Ostfriesland,Emden,background,53.3624,7.2073,PM10 PM25
+de,924,Jadebusen,Wilhelmshaven,background,53.5962,8.0906,PM10 PM25
+de,926,Osnabrück,Osnabrück,background,52.2553,8.0529,PM10 PM25
+de,929,Weserbergland,Rinteln,background,52.1702,9.0626,PM10 PM25
+de,931,Emsland,Lingen,background,52.4986,7.3175,PM10 PM25
+de,937,Südoldenburg,Bösel,industry,52.998,7.9426,PM10 PM25
+de,9488,Wesel-Obrighoven,Wesel,background,51.6735,6.6551,PM10 PM25
+de,949,Osnabrück-Verkehr,Osnabrück,traffic,52.2703,8.0415,PM10 PM25
+de,9530,Oberhausen Duisburger Straße,Oberhausen,traffic,51.4784,6.8425,PM10 PM25
+de,9589,Düsseldorf Merowingerstraße,Düsseldorf,traffic,51.2026,6.7763,PM10 PM25
+de,9595,Düsseldorf-Lohausen,Düsseldorf,background,51.2774,6.7443,PM10 PM25
+nl,NL01485,Hoogvliet-Leemkuil,Hoogvliet,,51.86741,4.35524,PM10 PM25
+nl,NL01487,Rotterdam Zuid-Pleinweg,Rotterdam,,51.89115,4.48069,PM10 PM25
+nl,NL01488,Rotterdam Zuid-Zwartewaalstraat,Rotterdam,,51.89363,4.48758,PM10 PM25
+nl,NL01489,Ridderkerk-Hogeweg,Ridderkerk,,51.86943,4.58006,PM10 PM25
+nl,NL01491,Rotterdam-Oost Sidelinge A13,Rotterdam,,51.93859,4.43071,PM10 PM25
+nl,NL01493,Rotterdam Noord-Statenweg,Rotterdam,,51.92711,4.46134,PM10 PM25
+nl,NL01494,Schiedam-Alphons Arienstraat,Schiedam,,51.92139,4.40139,PM10 PM25
+nl,NL01495,Maassluis-Kwartellaan,Maassluis,,51.93204,4.22802,PM10 PM25
+nl,NL01496,Hoek v. Holland-Berghaven,Hoek v. Holland,,51.97783,4.1219,PM10 PM25
+nl,NL01497,Maasvlakte,Rotterdam,,51.93352,3.99972,PM10 PM25
+nl,NL01912,Ridderkerk-Voorweg,Ridderkerk,,51.86169,4.56377,PM10 PM25
+nl,NL01913,Sluiskil-Stroodorpestraat,Sluiskil,,51.27938,3.83859,PM10 PM25
+nl,NL10131,Vredepeel-Vredeweg,Vredepeel,,51.54048,5.85309,PM10 PM25
+nl,NL10133,Wijnandsrade-Opfergeltstraat,Wijnandsrade,,50.90232,5.88169,PM10
+nl,NL10136,Heerlen-Looierstraat,Heerlen,,50.88795,5.97053,PM10 PM25
+nl,NL10138,Heerlen-Jamboreepad,Heerlen,,50.90032,5.98685,PM10 PM25
+nl,NL10230,Biest Houtakker-Biestsestraat,Houtakker,,51.51839,5.14845,PM10 PM25
+nl,NL10235,Huijbergen-Vennekenstraat,Huijbergen,,51.43443,4.35977,PM10
+nl,NL10236,Eindhoven-Genovevalaan,Eindhoven,,51.46863,5.47231,PM10
+nl,NL10237,Eindhoven-Noordbrabantlaan,Eindhoven,,51.44416,5.44483,PM10
+nl,NL10240,Breda-Tilburgseweg,Breda,,51.59354,4.82499,PM10 PM25
+nl,NL10241,Breda-Bastenakenstraat,Breda,,51.60308,4.78102,PM10 PM25
+nl,NL10246,Fijnaart-Zwingelspaansedijk,Fijnaart,,51.65371,4.5153,PM10
+nl,NL10247,Veldhoven-Europalaan,Veldhoven,,51.40736,5.39333,PM10 PM25
+nl,NL10248,Nistelrode-Gagelstraat,Nistelrode,,51.69816,5.54332,PM10 PM25
+nl,NL10318,Philippine-Stelleweg,Braakman,,51.29447,3.74941,PM10
+nl,NL10404,Den Haag-Rebecquestraat,Den Haag,,52.07715,4.28918,PM10 PM25
+nl,NL10418,Rotterdam-Schiedamsevest,Rotterdam,,51.91423,4.48,PM10 PM25
+nl,NL10437,Westmaas-Groeneweg,Westmaas,,51.78658,4.45045,PM10
+nl,NL10442,Dordrecht-Bamendaweg,Dordrecht,,51.80066,4.70824,PM10
+nl,NL10444,De Zilk-Vogelaarsdreef,De Zilk,,52.29656,4.51082,PM10 PM25
+nl,NL10445,Den Haag-Veerkade,Den Haag,,52.07507,4.31587,PM10
+nl,NL10446,Den Haag-Bleriotlaan,Den Haag,,52.03902,4.35938,PM10
+nl,NL10449,Vlaardingen-Riouwlaan,Vlaardingen,,51.91488,4.32943,PM10 PM25
+nl,NL10450,Den Haag-Neherkade,Den Haag,,52.06254,4.31855,PM10 PM25
+nl,NL10538,Wieringerwerf-Medemblikkerweg,Wieringerwerf,,52.80342,5.04899,PM10 PM25
+nl,NL10550,Haarlem-Schipholweg,Haarlem,,52.37052,4.64231,PM10
+nl,NL10617,Biddinghuizen-Kuilweg,Biddinghuizen,,52.42321,5.59338,PM10
+nl,NL10633,Zegveld-Oude Meije,Zegveld,,52.13795,4.83819,PM10
+nl,NL10636,Utrecht-Kardinaal de Jongweg,Utrecht,,52.10506,5.12444,PM10 PM25
+nl,NL10639,Utrecht-Constant Erzeijstraat,Utrecht,,52.06775,5.12051,PM10
+nl,NL10641,Breukelen-Snelweg,Nieuwersluis,,52.20151,4.98737,PM10 PM25
+nl,NL10643,Utrecht-Griftpark,Utrecht,,52.10133,5.12821,PM25
+nl,NL10644,Cabauw-Wielsekade,Cabauw,,51.97449,4.9233,PM10 PM25
+nl,NL10722,Eibergen-Lintveldseweg,Eibergen,,52.09174,6.60535,PM10
+nl,NL10738,Wekerom-Riemterdijk,Wekerom,,52.11162,5.70842,PM10 PM25
+nl,NL10741,Nijmegen-Graafseweg,Nijmegen,,51.84138,5.85777,PM10 PM25
+nl,NL10742,Nijmegen-Ruyterstraat,Nijmegen,,51.83822,5.85694,PM25
+nl,NL10807,Hellendoorn-Luttenbergerweg,Hellendoorn,,52.38829,6.4029,PM10
+nl,NL10818,Barsbeek-De Veenen,Barsbeek,,52.65415,6.01761,PM10
+nl,NL10821,Enschede-Winkelhorst,Enschede,,52.23453,6.91945,PM25
+nl,NL10918,Balk-Trophornsterweg,Balk,,52.91694,5.57354,PM10
+nl,NL10929,Valthermond-Noorderdiep,Valthermond,,52.87572,6.93269,PM10
+nl,NL10934,Kollumerwaard-Hooge Zuidwal,Kollumerwaard,,53.33042,6.27694,PM10 PM25
+nl,NL10937,Groningen-Europaweg,Groningen,,53.21783,6.57889,PM10 PM25
+nl,NL10938,Groningen-Nijensteinheerd,Groningen,,53.2465,6.60904,PM25
+nl,NL49007,Amsterdam-Einsteinweg,Amsterdam,,52.38133,4.84523,PM10 PM25
+nl,NL49012,Amsterdam-Van Diemenstraat,Amsterdam,,52.38998,4.88781,PM10 PM25
+nl,NL49014,Amsterdam-Vondelpark,Amsterdam,,52.35971,4.86621,PM10 PM25
+nl,NL49016,Amsterdam-Westerpark,Amsterdam,,52.39397,4.87016,PM10 PM25
+nl,NL49017,Amsterdam-Stadhouderskade,Amsterdam,,52.35804,4.8997,PM10 PM25
+nl,NL49020,Amsterdam-Jan van Galenstraat,Amsterdam,,52.37479,4.86032,PM10
+nl,NL49546,Zaanstad-Hemkade,Zaandam,,52.42023,4.83206,PM10
+nl,NL49551,IJmuiden-Kanaaldijk,IJmuiden,,52.46304,4.60178,PM10 PM25
+nl,NL49553,Wijk aan Zee-Burgemeester Rothestraat,Wijk aan Zee,,52.494,4.60238,PM10 PM25
+nl,NL49556,De Rijp-Oostdijkje,De Rijp,,52.56364,4.86164,PM10 PM25
+nl,NL49557,Wijk aan Zee-Bosweg,Wijk aan Zee,,52.49005,4.59931,PM10 PM25
+nl,NL49561,Badhoevedorp-Sloterweg,Badhoevedorp,,52.33362,4.77347,PM10 PM25
+nl,NL49564,Hoofddorp-Hoofdweg,Hoofddorp,,52.32746,4.71501,PM10
+nl,NL49565,Oude Meer-Aalsmeerderdijk,Schiphol-Rijk,,52.27995,4.77067,PM10
+nl,NL49570,Beverwijk West-Creutzberglaan,Beverwijk,,52.48927,4.64054,PM10 PM25
+nl,NL49572,Velsen-Staalstraat,Velsen-Noord,,52.4744,4.62852,PM10 PM25
+nl,NL49573,Velsen-Reijndersweg,Velsen-Noord,,52.478,4.57877,PM10 PM25
+nl,NL49680,Almere-Boomgaardweg,Almere,,52.37357,5.23926,PM10 PM25
+nl,NL49701,Zaandam-Wagenschotpad,Zaandam,,52.44801,4.81671,PM10 PM25
+nl,NL49703,Amsterdam-Spaarnwoude,Halfweg NH,,52.39857,4.72859,PM10 PM25
+nl,NL49704,Amsterdam-Hoogtij,Amsterdam,,52.42806,4.77322,PM10 PM25
+nl,NL49980,Baamsum- Oude Ae,Termunten,,53.29032,7.03889,PM10 PM25
+nl,NL53001,Ossendrecht Burgermeester Voetenstraat,Ossendrecht,,51.39326,4.32024,PM10 PM25
+nl,NL53004,Moerdijk Julianastraat,Moerdijk,,51.69941,4.62371,PM10 PM25
+nl,NL53015,Klundert Kerkweg,Moerdijk,,51.66883,4.54156,PM10 PM25
+nl,NL53016,Zevenbergen Galgenweg,Moerdijk,,51.65279,4.59448,PM10 PM25
+nl,NL53020,Strijensas Buitendijk,Moerdijk,,51.71339,4.58533,PM10 PM25
