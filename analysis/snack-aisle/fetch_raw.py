@@ -41,7 +41,7 @@ BRANDS = [
     ("Mars", "Milky Way", ["milky-way"]),
     ("Mars", "Maltesers", ["maltesers"]),
     ("Mars", "Galaxy", ["galaxy"]),
-    ("Mars", "Dove (chocolate)", ["dove-chocolate", "dove"]),
+    ("Mars", "Dove (chocolate)", ["dove-chocolate"]),
     ("Mars", "Skittles", ["skittles"]),
     ("Mars", "Starburst", ["starburst"]),
     ("Mars", "Extra (gum)", ["extra", "wrigley-s-extra"]),
@@ -75,11 +75,12 @@ def get(params: dict, tries: int = 5) -> dict:
 def fetch_tag(tag: str) -> list[dict]:
     products, page = [], 1
     while True:
-        data = get({"brands_tags": tag, "fields": FIELDS, "page_size": 1000, "page": page})
+        # The search API returns at most 100 products a page.
+        data = get({"brands_tags": tag, "fields": FIELDS, "page_size": 100, "page": page})
         batch = data.get("products", [])
         products += batch
         time.sleep(7)  # search API allows ~10 requests a minute
-        if len(batch) < 1000 or page >= 10:
+        if not batch or page * 100 >= int(data.get("count") or 0) or page >= 40:
             return products
         page += 1
 
