@@ -79,12 +79,17 @@ def fetch(url: str, body: dict | None = None, tries: int = 4, timeout: int = 180
 
 def quakes(out: Path) -> None:
     end = dt.date.today() + dt.timedelta(days=1)
-    q = urllib.parse.urlencode({
-        "starttime": "1986-01-01", "endtime": end.isoformat(),
-        "minlatitude": 50.5, "maxlatitude": 54.0,
-        "minlongitude": 2.5, "maxlongitude": 7.5,
-        "format": "text",
-    })
+    q = urllib.parse.urlencode(
+        {
+            "starttime": "1986-01-01",
+            "endtime": end.isoformat(),
+            "minlatitude": 50.5,
+            "maxlatitude": 54.0,
+            "minlongitude": 2.5,
+            "maxlongitude": 7.5,
+            "format": "text",
+        }
+    )
     raw = fetch(f"{FDSN}?{q}")
     (out / "quakes.txt").write_bytes(raw)
     text = raw.decode("utf-8", "replace")
@@ -98,8 +103,13 @@ def production(out: Path) -> None:
     this_year = dt.date.today().year
     for y0 in range(2003, this_year + 1, 6):
         y1 = min(y0 + 5, this_year)
-        body = {"yearStart": y0, "yearEnd": y1, "product": "Gas",
-                "production": "Produced", "location": "L"}
+        body = {
+            "yearStart": y0,
+            "yearEnd": y1,
+            "product": "Gas",
+            "production": "Produced",
+            "location": "L",
+        }
         try:
             raw = fetch(PROD, body)
         except RuntimeError as e:
@@ -115,11 +125,16 @@ def wfs(out: Path) -> None:
     d = out / "wfs"
     d.mkdir(exist_ok=True)
     for name, layer in LAYERS.items():
-        q = urllib.parse.urlencode({
-            "service": "WFS", "version": "1.1.0", "request": "GetFeature",
-            "typeName": layer, "outputFormat": "application/json",
-            "srsName": "EPSG:4326",
-        })
+        q = urllib.parse.urlencode(
+            {
+                "service": "WFS",
+                "version": "1.1.0",
+                "request": "GetFeature",
+                "typeName": layer,
+                "outputFormat": "application/json",
+                "srsName": "EPSG:4326",
+            }
+        )
         try:
             raw = fetch(f"{WFS}?{q}")
         except RuntimeError as e:

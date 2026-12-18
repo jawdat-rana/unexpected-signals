@@ -149,6 +149,7 @@ def simplify_ring(ring: list, tol: float) -> list:
 def clip_ring(ring: list, box: tuple) -> list:
     """Sutherland-Hodgman clip of one ring to a lon/lat box."""
     x0, y0, x1, y1 = box
+
     def at_x(x: float):
         return lambda a, b: (x, a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]))
 
@@ -189,8 +190,10 @@ def rnd(ring: list, nd: int = 3) -> list:
 
 def orient(rings: list) -> list:
     """D3's winding: exterior ring clockwise, holes counter-clockwise (lon/lat plane)."""
+
     def area(r: list) -> float:
         return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(r, r[1:] + r[:1], strict=True))
+
     out = []
     for j, r in enumerate(rings):
         clockwise = area(r) < 0
@@ -215,8 +218,13 @@ def land_module(cache: Path) -> str:
             rings = [rnd(simplify_ring(clip_ring(r, BOX), 0.002)) for r in poly]
             rings = orient([r + [r[0]] for r in rings if len(r) >= 3])
             if rings:
-                feats.append({"type": "Feature", "properties": {"kind": "land"},
-                              "geometry": {"type": "Polygon", "coordinates": rings}})
+                feats.append(
+                    {
+                        "type": "Feature",
+                        "properties": {"kind": "land"},
+                        "geometry": {"type": "Polygon", "coordinates": rings},
+                    }
+                )
     for ft in download("ne_10m_admin_0_boundary_lines_land.geojson", cache)["features"]:
         names = {ft["properties"].get("ADM0_LEFT"), ft["properties"].get("ADM0_RIGHT")}
         if not {"Netherlands", "Germany"} <= names:
@@ -226,13 +234,21 @@ def land_module(cache: Path) -> str:
         for line in lines:
             kept = [p for p in line if BOX[0] <= p[0] <= BOX[2] and BOX[1] <= p[1] <= BOX[3]]
             if len(kept) > 1:
-                feats.append({"type": "Feature", "properties": {"kind": "border"},
-                              "geometry": {"type": "LineString", "coordinates": rnd(kept)}})
-    return ("// Land and the Dutch-German border around the Groningen gas field, clipped\n"
-            "// from Natural Earth 1:10m (public domain, naturalearthdata.com).\n"
-            "// Made by analysis/groningen-quakes/prepare.py.\n"
-            "export default " + json.dumps({"type": "FeatureCollection", "features": feats},
-                                           separators=(",", ":")) + ";\n")
+                feats.append(
+                    {
+                        "type": "Feature",
+                        "properties": {"kind": "border"},
+                        "geometry": {"type": "LineString", "coordinates": rnd(kept)},
+                    }
+                )
+    return (
+        "// Land and the Dutch-German border around the Groningen gas field, clipped\n"
+        "// from Natural Earth 1:10m (public domain, naturalearthdata.com).\n"
+        "// Made by analysis/groningen-quakes/prepare.py.\n"
+        "export default "
+        + json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":"))
+        + ";\n"
+    )
 
 
 def parse_quakes(raw: Path, field: list) -> tuple[list, list]:
@@ -249,8 +265,9 @@ def parse_quakes(raw: Path, field: list) -> tuple[list, list]:
             if not in_field(lon, lat, field):
                 continue
             t = dt.datetime.fromisoformat(p[1][:19])
-            events.append({"id": p[0], "t": t, "lat": lat, "lon": lon, "mag": round(mag, 1),
-                           "place": p[12]})
+            events.append(
+                {"id": p[0], "t": t, "lat": lat, "lon": lon, "mag": round(mag, 1), "place": p[12]}
+            )
     events.sort(key=lambda e: e["t"])
     return events, [e for e in events if e["mag"] >= MIN_MAG]
 
@@ -268,7 +285,8 @@ def main() -> None:
 
     # --- Production per well and month, Groningen field only -----------------
     prod: dict[str, dict[str, float]] = collections.defaultdict(
-        lambda: collections.defaultdict(float))
+        lambda: collections.defaultdict(float)
+    )
     reported = ""  # latest month NLOG has published for any onshore field
     for f in sorted(glob.glob(str(raw / "production" / "*.json"))):
         for r in json.loads(Path(f).read_text()):
@@ -294,8 +312,9 @@ def main() -> None:
     missing = []
     for well, months in prod.items():
         name = re.sub(r"-\d+\w*$", "", well).title().replace("'T ", "'t ")
-        c = clusters.setdefault(name, {"name": name, "wells": [], "pts": [],
-                                       "gas": collections.defaultdict(float)})
+        c = clusters.setdefault(
+            name, {"name": name, "wells": [], "pts": [], "gas": collections.defaultdict(float)}
+        )
         c["wells"].append(well)
         if pos.get(well):
             c["pts"].append(pos[well][0])
@@ -322,9 +341,16 @@ def main() -> None:
         lat = sum(p[1] for p in c["pts"]) / len(c["pts"])
         # million m3 per day, per month
         series = [round(c["gas"].get(k, 0) / 1000 / days[k], 2) for k in all_months]
-        cl_out.append({"name": c["name"], "lon": round(lon, 4), "lat": round(lat, 4),
-                       "wells": len(c["wells"]), "gas": series,
-                       "inside": in_polygon(lon, lat, field)})
+        cl_out.append(
+            {
+                "name": c["name"],
+                "lon": round(lon, 4),
+                "lat": round(lat, 4),
+                "wells": len(c["wells"]),
+                "gas": series,
+                "inside": in_polygon(lon, lat, field),
+            }
+        )
 
     # --- Quakes -----------------------------------------------------------------
     allq, quakes = parse_quakes(raw, field)
@@ -334,7 +360,8 @@ def main() -> None:
     # --- Weekly rows ---------------------------------------------------------------
     rows = []
     q_by_week = collections.Counter(
-        week_of(e["t"].date()) for e in quakes if e["t"].date() >= START)
+        week_of(e["t"].date()) for e in quakes if e["t"].date() >= START
+    )
     for w in range(n_weeks):
         d = START + dt.timedelta(days=7 * w)
         mk = f"{d.year:04d}-{d.month:02d}"
@@ -348,8 +375,16 @@ def main() -> None:
         wr.writeheader()
         wr.writerows(rows)
 
-    q_out = [{"t": e["t"].strftime("%Y-%m-%dT%H:%M"), "lon": round(e["lon"], 3),
-              "lat": round(e["lat"], 3), "m": e["mag"], "place": e["place"]} for e in quakes]
+    q_out = [
+        {
+            "t": e["t"].strftime("%Y-%m-%dT%H:%M"),
+            "lon": round(e["lon"], 3),
+            "lat": round(e["lat"], 3),
+            "m": e["mag"],
+            "place": e["place"],
+        }
+        for e in quakes
+    ]
     meta = {
         "start": START.isoformat(),
         "months": all_months,
@@ -364,8 +399,10 @@ def main() -> None:
         "// from NLOG.NL), quakes of magnitude 1.5 and up inside the field (KNMI, CC BY\n"
         "// 4.0), the field outline (NLOG.NL) and jump-to moments.\n"
         "// Made by analysis/groningen-quakes/prepare.py.\n"
-        + "".join(f"export const {k} = {json.dumps(v, separators=(',', ':'))};\n"
-                  for k, v in meta.items()))
+        + "".join(
+            f"export const {k} = {json.dumps(v, separators=(',', ':'))};\n" for k, v in meta.items()
+        )
+    )
     (OUT / "charts" / "land.js").write_text(land_module(cache))
 
     # --- Summary ----------------------------------------------------------------------
@@ -373,18 +410,23 @@ def main() -> None:
     for k, v in total.items():
         yearly_gas[int(k[:4])] += v
     yearly_q = collections.Counter(e["t"].year for e in quakes)
-    lines = ["# Groningen quakes replay: numbers", "",
-             f"Built {today}. Quakes: induced, inside the NLOG field outline "
-             f"or within {EDGE_KM} km, M>={MIN_MAG}.",
-             f"Gas: NLOG monthly production, wells in field GRONINGEN, {first} to {last}.", "",
-             f"- Clusters: {len(cl_out)}, wells with production: {len(prod)}, "
-             f"wells without a position: {len(missing)} {missing[:5]}",
-             f"- Clusters outside the outline: {[c['name'] for c in cl_out if not c['inside']]}",
-             f"- Induced events inside field, any magnitude: {len(allq)}; "
-             f"M>={MIN_MAG}: {len(quakes)}",
-             f"- First M>={MIN_MAG}: {quakes[0]['t']} {quakes[0]['place']} M{quakes[0]['mag']}",
-             f"- M>={MIN_MAG} before 2003: {sum(1 for e in quakes if e['t'].year < 2003)}",
-             "", "Biggest quakes:", ""]
+    lines = [
+        "# Groningen quakes replay: numbers",
+        "",
+        f"Built {today}. Quakes: induced, inside the NLOG field outline "
+        f"or within {EDGE_KM} km, M>={MIN_MAG}.",
+        f"Gas: NLOG monthly production, wells in field GRONINGEN, {first} to {last}.",
+        "",
+        f"- Clusters: {len(cl_out)}, wells with production: {len(prod)}, "
+        f"wells without a position: {len(missing)} {missing[:5]}",
+        f"- Clusters outside the outline: {[c['name'] for c in cl_out if not c['inside']]}",
+        f"- Induced events inside field, any magnitude: {len(allq)}; M>={MIN_MAG}: {len(quakes)}",
+        f"- First M>={MIN_MAG}: {quakes[0]['t']} {quakes[0]['place']} M{quakes[0]['mag']}",
+        f"- M>={MIN_MAG} before 2003: {sum(1 for e in quakes if e['t'].year < 2003)}",
+        "",
+        "Biggest quakes:",
+        "",
+    ]
     for e in sorted(quakes, key=lambda e: -e["mag"])[:12]:
         lines.append(f"- {e['t']:%Y-%m-%d %H:%M} M{e['mag']} {e['place']}")
     lines += ["", "| year | gas (bn Nm3) | quakes M>=1.5 | M>=2.5 |", "|---|---|---|---|"]
@@ -393,9 +435,12 @@ def main() -> None:
         g = f"{yearly_gas[yr] / 1e6:.1f}" if yr in yearly_gas else ""
         lines.append(f"| {yr} | {g} | {yearly_q.get(yr, 0)} | {big} |")
     peak = max(all_months, key=lambda k: total[k] / days[k])
-    lines += ["", f"- Peak month: {peak}, {total[peak] / 1000 / days[peak]:.0f} million Nm3/day",
-              f"- Last month with gas: {max(k for k in all_months if total[k] > 0)}",
-              f"- Last month reported: {last}"]
+    lines += [
+        "",
+        f"- Peak month: {peak}, {total[peak] / 1000 / days[peak]:.0f} million Nm3/day",
+        f"- Last month with gas: {max(k for k in all_months if total[k] > 0)}",
+        f"- Last month reported: {last}",
+    ]
     SUMMARY.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
