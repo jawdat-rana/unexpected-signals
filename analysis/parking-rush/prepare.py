@@ -52,6 +52,8 @@ TOWN = {
     "'s-Hertogenbosch": "Den Bosch",
 }
 CITIES_SHOWN = 12
+# A garage counts as full at this share of spaces taken (barriers close early).
+FULL_AT = 97
 MOMENTS = [
     ("A normal Tuesday", "2026-12-01T07:00"),
     ("Black Friday", "2026-11-27T07:00"),
@@ -70,7 +72,9 @@ def load(data: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     return snaps, catalogue
 
 
-def main(data: Path, last_day: str | None) -> None:
+def occupancy(data: Path, last_day: str | None) -> tuple[pd.DataFrame, pd.DataFrame, pd.Timestamp]:
+    """% of spaces taken per garage on a 10-minute UTC clock, the garages kept
+    (catalogue rows with tidy city and spaces), and the end of the period."""
     snaps, cat = load(data)
     end = (
         pd.Timestamp(last_day, tz="Europe/Amsterdam") + pd.Timedelta(days=1)
@@ -117,14 +121,18 @@ def main(data: Path, last_day: str | None) -> None:
     cat = cat.loc[full.columns]
     cat["city"] = cat.city.replace(TOWN)
     cat["spaces"] = spaces[full.columns].astype(int)
+    return full, cat, end
 
+
+def write(full: pd.DataFrame, cat: pd.DataFrame, out_dir: Path) -> tuple[pd.DataFrame, list, list]:
+    """Write data/occupancy.csv for a replay; return it with garages and cities."""
     order = cat.sort_values(["city", "name"]).index
     keys = {fid: f"g{i}" for i, fid in enumerate(order)}
     out = full[order].round().astype("Int64").rename(columns=keys)
     out.index = out.index.strftime("%Y-%m-%dT%H:%MZ")
     out.index.name = "t"
-    (OUT / "data").mkdir(parents=True, exist_ok=True)
-    out.to_csv(OUT / "data" / "occupancy.csv")
+    (out_dir / "data").mkdir(parents=True, exist_ok=True)
+    out.to_csv(out_dir / "data" / "occupancy.csv")
 
     garages = [
         {
@@ -139,6 +147,12 @@ def main(data: Path, last_day: str | None) -> None:
     ]
     by_city = cat.groupby("city").spaces.sum().sort_values(ascending=False)
     cities = [c for c in by_city.index if (cat.city == c).sum() >= 2][:CITIES_SHOWN]
+    return out, garages, cities
+
+
+def main(data: Path, last_day: str | None) -> None:
+    full, cat, end = occupancy(data, last_day)
+    out, garages, cities = write(full, cat, OUT)
     moments = [
         {"label": label, "t": pd.Timestamp(t, tz="Europe/Amsterdam").isoformat()}
         for label, t in MOMENTS
