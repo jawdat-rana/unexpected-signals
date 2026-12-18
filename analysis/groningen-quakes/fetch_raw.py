@@ -87,7 +87,8 @@ def quakes(out: Path) -> None:
     })
     raw = fetch(f"{FDSN}?{q}")
     (out / "quakes.txt").write_bytes(raw)
-    lines = [l for l in raw.decode("utf-8", "replace").splitlines() if l and not l.startswith("#")]
+    text = raw.decode("utf-8", "replace")
+    lines = [line for line in text.splitlines() if line and not line.startswith("#")]
     say(f"KNMI: {len(lines)} events, {len(raw):,} bytes")
 
 

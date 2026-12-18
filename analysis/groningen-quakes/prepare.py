@@ -107,7 +107,7 @@ def km_to_edge(x: float, y: float, rings: list) -> float:
     kx, ky = 111.32 * math.cos(math.radians(y)), 110.57
     best = float("inf")
     for ring in rings:
-        for a, b in zip(ring, ring[1:]):
+        for a, b in zip(ring, ring[1:], strict=False):
             ax, ay = (a[0] - x) * kx, (a[1] - y) * ky
             dx, dy = (b[0] - a[0]) * kx, (b[1] - a[1]) * ky
             t = max(0.0, min(1.0, -(ax * dx + ay * dy) / ((dx * dx + dy * dy) or 1e-12)))
@@ -149,11 +149,17 @@ def simplify_ring(ring: list, tol: float) -> list:
 def clip_ring(ring: list, box: tuple) -> list:
     """Sutherland-Hodgman clip of one ring to a lon/lat box."""
     x0, y0, x1, y1 = box
+    def at_x(x: float):
+        return lambda a, b: (x, a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]))
+
+    def at_y(y: float):
+        return lambda a, b: (a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]), y)
+
     edges = [
-        (lambda p: p[0] >= x0, lambda a, b: (x0, a[1] + (b[1] - a[1]) * (x0 - a[0]) / (b[0] - a[0]))),
-        (lambda p: p[0] <= x1, lambda a, b: (x1, a[1] + (b[1] - a[1]) * (x1 - a[0]) / (b[0] - a[0]))),
-        (lambda p: p[1] >= y0, lambda a, b: (a[0] + (b[0] - a[0]) * (y0 - a[1]) / (b[1] - a[1]), y0)),
-        (lambda p: p[1] <= y1, lambda a, b: (a[0] + (b[0] - a[0]) * (y1 - a[1]) / (b[1] - a[1]), y1)),
+        (lambda p: p[0] >= x0, at_x(x0)),
+        (lambda p: p[0] <= x1, at_x(x1)),
+        (lambda p: p[1] >= y0, at_y(y0)),
+        (lambda p: p[1] <= y1, at_y(y1)),
     ]
     out = [tuple(p[:2]) for p in ring]
     for inside, cross in edges:
@@ -184,7 +190,7 @@ def rnd(ring: list, nd: int = 3) -> list:
 def orient(rings: list) -> list:
     """D3's winding: exterior ring clockwise, holes counter-clockwise (lon/lat plane)."""
     def area(r: list) -> float:
-        return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(r, r[1:] + r[:1]))
+        return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(r, r[1:] + r[:1], strict=True))
     out = []
     for j, r in enumerate(rings):
         clockwise = area(r) < 0
@@ -261,7 +267,8 @@ def main() -> None:
     outline = orient([r for r in outline if len(r) > 3])
 
     # --- Production per well and month, Groningen field only -----------------
-    prod: dict[str, dict[str, float]] = collections.defaultdict(lambda: collections.defaultdict(float))
+    prod: dict[str, dict[str, float]] = collections.defaultdict(
+        lambda: collections.defaultdict(float))
     reported = ""  # latest month NLOG has published for any onshore field
     for f in sorted(glob.glob(str(raw / "production" / "*.json"))):
         for r in json.loads(Path(f).read_text()):
@@ -326,7 +333,8 @@ def main() -> None:
 
     # --- Weekly rows ---------------------------------------------------------------
     rows = []
-    q_by_week = collections.Counter(week_of(e["t"].date()) for e in quakes if e["t"].date() >= START)
+    q_by_week = collections.Counter(
+        week_of(e["t"].date()) for e in quakes if e["t"].date() >= START)
     for w in range(n_weeks):
         d = START + dt.timedelta(days=7 * w)
         mk = f"{d.year:04d}-{d.month:02d}"
@@ -366,11 +374,14 @@ def main() -> None:
         yearly_gas[int(k[:4])] += v
     yearly_q = collections.Counter(e["t"].year for e in quakes)
     lines = ["# Groningen quakes replay: numbers", "",
-             f"Built {today}. Quakes: induced, inside the NLOG field outline or within {EDGE_KM} km, M>={MIN_MAG}.",
+             f"Built {today}. Quakes: induced, inside the NLOG field outline "
+             f"or within {EDGE_KM} km, M>={MIN_MAG}.",
              f"Gas: NLOG monthly production, wells in field GRONINGEN, {first} to {last}.", "",
-             f"- Clusters: {len(cl_out)}, wells with production: {len(prod)}, wells without a position: {len(missing)} {missing[:5]}",
+             f"- Clusters: {len(cl_out)}, wells with production: {len(prod)}, "
+             f"wells without a position: {len(missing)} {missing[:5]}",
              f"- Clusters outside the outline: {[c['name'] for c in cl_out if not c['inside']]}",
-             f"- Induced events inside field, any magnitude: {len(allq)}; M>={MIN_MAG}: {len(quakes)}",
+             f"- Induced events inside field, any magnitude: {len(allq)}; "
+             f"M>={MIN_MAG}: {len(quakes)}",
              f"- First M>={MIN_MAG}: {quakes[0]['t']} {quakes[0]['place']} M{quakes[0]['mag']}",
              f"- M>={MIN_MAG} before 2003: {sum(1 for e in quakes if e['t'].year < 2003)}",
              "", "Biggest quakes:", ""]
