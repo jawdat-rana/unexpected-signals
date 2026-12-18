@@ -24,10 +24,20 @@ import time
 from pathlib import Path
 
 DUMP = "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet"
-COUNTRIES = {"en:netherlands": "NL", "en:united-states": "US", "en:united-kingdom": "GB",
-             "en:germany": "DE", "en:france": "FR"}
-NUTRIENTS = {"energy-kcal": "energy-kcal_100g", "energy": "energy_100g", "sugars": "sugars_100g",
-             "proteins": "proteins_100g", "fiber": "fiber_100g"}
+COUNTRIES = {
+    "en:netherlands": "NL",
+    "en:united-states": "US",
+    "en:united-kingdom": "GB",
+    "en:germany": "DE",
+    "en:france": "FR",
+}
+NUTRIENTS = {
+    "energy-kcal": "energy-kcal_100g",
+    "energy": "energy_100g",
+    "sugars": "sugars_100g",
+    "proteins": "proteins_100g",
+    "fiber": "fiber_100g",
+}
 
 # owner, brand, Open Food Facts brand tags (unioned by barcode)
 BRANDS = [
@@ -56,8 +66,6 @@ BRANDS = [
 ]
 
 
-
-
 def load(tags: list[str]) -> dict[str, list[dict]]:
     """All products whose brands_tags hit one of tags, grouped by tag."""
     import duckdb
@@ -65,17 +73,47 @@ def load(tags: list[str]) -> dict[str, list[dict]]:
     # Hugging Face answers 429 to DuckDB's many small range requests, so download
     # the file once (a few GB) and query it locally.
     local = "/tmp/food.parquet"
-    subprocess.run(["curl", "-sSL", "--retry", "8", "--retry-delay", "30", "--retry-all-errors",
-                    "-o", local, DUMP], check=True)
+    subprocess.run(
+        [
+            "curl",
+            "-sSL",
+            "--retry",
+            "8",
+            "--retry-delay",
+            "30",
+            "--retry-all-errors",
+            "-o",
+            local,
+            DUMP,
+        ],
+        check=True,
+    )
     print("downloaded", Path(local).stat().st_size // 1_000_000, "MB")
     DUMP_LOCAL = local
     con = duckdb.connect()
     schema = con.execute(f"DESCRIBE SELECT * FROM read_parquet('{DUMP_LOCAL}')").fetchall()
     print("columns:", [(r[0], r[1][:60]) for r in schema])
     names = {r[0] for r in schema}
-    pick = [c for c in ("code", "brands", "brands_tags", "countries_tags", "quantity", "product_quantity",
-                        "serving_size", "serving_quantity", "nutriscore_grade", "categories_tags",
-                        "data_sources_tags", "last_modified_t", "product_name", "nutriments") if c in names]
+    pick = [
+        c
+        for c in (
+            "code",
+            "brands",
+            "brands_tags",
+            "countries_tags",
+            "quantity",
+            "product_quantity",
+            "serving_size",
+            "serving_quantity",
+            "nutriscore_grade",
+            "categories_tags",
+            "data_sources_tags",
+            "last_modified_t",
+            "product_name",
+            "nutriments",
+        )
+        if c in names
+    ]
     tag_list = ", ".join("'" + t + "'" for t in tags)
     rows = con.execute(
         f"SELECT {', '.join(pick)} FROM read_parquet('{DUMP_LOCAL}') "
@@ -84,7 +122,7 @@ def load(tags: list[str]) -> dict[str, list[dict]]:
     print("rows:", len(rows))
     out: dict[str, list[dict]] = {t: [] for t in tags}
     for r in rows:
-        d = dict(zip(pick, r))
+        d = dict(zip(pick, r, strict=True))
         name = d.get("product_name")
         if isinstance(name, list):  # list of {lang, text}
             texts = [x.get("text") for x in name if isinstance(x, dict) and x.get("text")]
@@ -148,11 +186,17 @@ def stats(products: list[dict]) -> dict:
         "serving_pct": pct(serving),
         "serving_text_pct": pct(serving_text),
         "pack_pct": pct(pack),
-        "nutriscore_pct": pct(sum((p.get("nutriscore_grade") or "") in list("abcde") for p in products)),
+        "nutriscore_pct": pct(
+            sum((p.get("nutriscore_grade") or "") in list("abcde") for p in products)
+        ),
         "category_pct": pct(sum(bool(p.get("categories_tags")) for p in products)),
-        "producer_pct": pct(sum(any("producer" in t for t in (p.get("data_sources_tags") or [])) for p in products)),
+        "producer_pct": pct(
+            sum(any("producer" in t for t in (p.get("data_sources_tags") or [])) for p in products)
+        ),
         "odd_serving": odd,
-        "updated_2024_pct": pct(sum((p.get("last_modified_t") or 0) >= 1704067200 for p in products)),
+        "updated_2024_pct": pct(
+            sum((p.get("last_modified_t") or 0) >= 1704067200 for p in products)
+        ),
     }
 
 
@@ -179,27 +223,52 @@ def main(out: str) -> None:
         for scope, items in scopes.items():
             rows.append({"owner": owner, "brand": brand, "scope": scope, **stats(items)})
 
-    cols = ["owner", "brand", "scope", "products", "named_pct", "energy_pct", "sugars_pct",
-            "protein_pct", "fibre_pct", "serving_pct", "serving_text_pct", "pack_pct",
-            "nutriscore_pct", "category_pct", "producer_pct", "odd_serving", "updated_2024_pct"]
+    cols = [
+        "owner",
+        "brand",
+        "scope",
+        "products",
+        "named_pct",
+        "energy_pct",
+        "sugars_pct",
+        "protein_pct",
+        "fibre_pct",
+        "serving_pct",
+        "serving_text_pct",
+        "pack_pct",
+        "nutriscore_pct",
+        "category_pct",
+        "producer_pct",
+        "odd_serving",
+        "updated_2024_pct",
+    ]
     with open(root / "coverage.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, restval="")
         w.writeheader()
         w.writerows(rows)
 
-    lines = ["# Open Food Facts coverage, Mars + Kellanova", "",
-             f"Fetched {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. % of products with each field.", "",
-             "| Brand | World | NL | US | GB | Sugars | Protein | Fibre | Serving g | Pack g | Nutri-Score | Odd servings |",
-             "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
-    for owner, brand, _ in BRANDS:
+    lines = [
+        "# Open Food Facts coverage, Mars + Kellanova",
+        "",
+        f"Fetched {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. "
+        "% of products with each field.",
+        "",
+        "| Brand | World | NL | US | GB | Sugars | Protein | Fibre | Serving g | Pack g "
+        "| Nutri-Score | Odd servings |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for _owner, brand, _ in BRANDS:
         r = {x["scope"]: x for x in rows if x["brand"] == brand}
         w_ = r["World"]
         if not w_["products"]:
             lines.append(f"| {brand} | 0 | 0 | 0 | 0 | | | | | | | |")
             continue
-        lines.append(f"| {brand} | {w_['products']} | {r['NL']['products']} | {r['US']['products']} | "
-                     f"{r['GB']['products']} | {w_['sugars_pct']} | {w_['protein_pct']} | {w_['fibre_pct']} | "
-                     f"{w_['serving_pct']} | {w_['pack_pct']} | {w_['nutriscore_pct']} | {w_['odd_serving']} |")
+        lines.append(
+            f"| {brand} | {w_['products']} | {r['NL']['products']} | {r['US']['products']} | "
+            f"{r['GB']['products']} | {w_['sugars_pct']} | {w_['protein_pct']} | "
+            f"{w_['fibre_pct']} | {w_['serving_pct']} | {w_['pack_pct']} | "
+            f"{w_['nutriscore_pct']} | {w_['odd_serving']} |"
+        )
     (root / "coverage.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("done")
 
