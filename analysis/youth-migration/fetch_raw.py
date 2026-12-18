@@ -62,7 +62,7 @@ WPP_URLS = [
 ]
 
 
-def get(url: str, tries: int = 4) -> bytes:
+def get(url: str, tries: int = 6) -> bytes:
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
@@ -74,7 +74,7 @@ def get(url: str, tries: int = 4) -> bytes:
             if attempt == tries - 1:
                 raise
             print(f"  retry {url}: {exc}")
-            time.sleep(5 * (attempt + 1))
+            time.sleep(20 * (attempt + 1))  # the World Bank API has bursts of 502s
     raise RuntimeError("unreachable")
 
 
@@ -138,6 +138,11 @@ def main(out: Path) -> int:
         w = csv.writer(fh)
         w.writerow(["file", "source", "bytes", "status"])
         w.writerows(manifest)
+    # A partial fetch must not replace a complete one on the raw branch.
+    failed = [row[0] for row in manifest if str(row[3]).startswith("failed")]
+    if failed:
+        print("Failed: " + ", ".join(failed))
+        return 1
     return 0
 
 
