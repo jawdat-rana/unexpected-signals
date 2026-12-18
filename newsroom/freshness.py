@@ -4,11 +4,15 @@ Flags a feed when its newest *source* timestamp (not just our fetch time) is
 older than its limit, or when the last few snapshots are identical (frozen
 feed that still answers). Run from the repo:  python freshness.py [ref]
 """
-import csv, io, subprocess, sys
-from datetime import datetime, timedelta, timezone
+
+import csv
+import io
+import subprocess
+import sys
+from datetime import UTC, datetime, timedelta
 
 REF = sys.argv[1] if len(sys.argv) > 1 else "origin/data"
-NOW = datetime.now(timezone.utc)
+NOW = datetime.now(UTC)
 # feed: (source time column, limit, columns that should change between snapshots)
 FEEDS = {
     "ovfiets": ("feed_time", 6, ["location", "bikes"]),
@@ -20,8 +24,10 @@ FEEDS = {
     "traffic_summary": ("fetched_at", 2, None),
 }
 
+
 def git(*a):
     return subprocess.run(["git", *a], capture_output=True, text=True, check=True).stdout
+
 
 def ts(s):
     try:
@@ -29,9 +35,11 @@ def ts(s):
     except Exception:
         return None
 
+
 problems = []
 for feed, (col, limit, change_cols) in FEEDS.items():
-    files = [f for f in git("ls-tree", "-r", "--name-only", REF, f"data/{feed}/").split() if f.endswith(".csv")]
+    listing = git("ls-tree", "-r", "--name-only", REF, f"data/{feed}/").split()
+    files = [f for f in listing if f.endswith(".csv")]
     rows = []
     for f in files[-2:]:
         rows += list(csv.DictReader(io.StringIO(git("show", f"{REF}:{f}"))))

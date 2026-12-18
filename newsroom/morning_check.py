@@ -3,7 +3,12 @@
 Run by .github/workflows/morning.yml. Prints a report; exits 1 if anything needs a look.
 Re-dispatches pages.yml once when today's piece is not live, then waits for it.
 """
-import subprocess, sys, time, tomllib, urllib.request
+
+import subprocess
+import sys
+import time
+import tomllib
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -12,12 +17,14 @@ today = datetime.now(ZoneInfo("Europe/Amsterdam")).date()
 base = tomllib.loads(Path("newsroom/site.toml").read_text())["base_url"].rstrip("/") + "/"
 problems = []
 
+
 def live(url):
     try:
         with urllib.request.urlopen(url, timeout=20) as r:
             return r.status == 200
     except Exception:
         return False
+
 
 due = []
 for kind in ("stories", "replays"):
@@ -39,13 +46,14 @@ for title, url in due:
         time.sleep(60)
         if live(url):
             print(f"live after re-dispatch: {title}")
-            problems.append(f"{title} was not live at check time; pages.yml re-dispatched and it came up")
+            problems.append(f"{title} was not live at check time; re-dispatched pages.yml, now up")
             break
     else:
         problems.append(f"{title} still not live after re-dispatch: {url}")
 
 print("\n== Feed freshness ==")
-r = subprocess.run([sys.executable, "newsroom/freshness.py", "origin/data"], capture_output=True, text=True)
+cmd = [sys.executable, "newsroom/freshness.py", "origin/data"]
+r = subprocess.run(cmd, capture_output=True, text=True)
 print(r.stdout + r.stderr)
 if r.returncode:
     problems.append("Feed freshness:\n```\n" + r.stdout.strip() + "\n```")
