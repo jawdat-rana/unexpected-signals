@@ -1,0 +1,133 @@
+owner,brand,scope,products,named_pct,energy_pct,sugars_pct,protein_pct,fibre_pct,serving_pct,serving_text_pct,pack_pct,nutriscore_pct,category_pct,producer_pct,odd_serving,updated_2024_pct
+Mars,M&M's,World,97,95,73,71,72,54,47,47,26,33,42,0,0,25
+Mars,M&M's,NL,1,100,100,100,100,0,100,100,100,100,100,0,0,0
+Mars,M&M's,US,65,100,85,85,85,80,57,57,18,42,46,0,0,20
+Mars,M&M's,GB,0,,,,,,,,,,,,,
+Mars,M&M's,DE,0,,,,,,,,,,,,,
+Mars,M&M's,FR,0,,,,,,,,,,,,,
+Mars,Snickers,World,120,95,79,77,75,51,51,52,15,34,46,0,2,24
+Mars,Snickers,NL,0,,,,,,,,,,,,,
+Mars,Snickers,US,74,100,91,92,89,73,55,57,5,45,51,0,0,26
+Mars,Snickers,GB,2,100,0,0,0,0,0,0,0,0,50,0,0,0
+Mars,Snickers,DE,0,,,,,,,,,,,,,
+Mars,Snickers,FR,0,,,,,,,,,,,,,
+Mars,Twix,World,37,92,54,51,51,22,27,30,16,16,24,0,0,32
+Mars,Twix,NL,1,100,100,100,100,0,100,100,0,100,100,0,0,100
+Mars,Twix,US,19,95,63,63,58,37,32,37,11,26,32,0,0,26
+Mars,Twix,GB,5,80,0,0,0,0,0,0,0,0,0,0,0,40
+Mars,Twix,DE,0,,,,,,,,,,,,,
+Mars,Twix,FR,0,,,,,,,,,,,,,
+Mars,Mars (bar),World,83,86,46,40,46,18,36,36,33,17,34,0,0,37
+Mars,Mars (bar),NL,4,100,50,25,50,0,25,25,75,25,75,0,0,25
+Mars,Mars (bar),US,27,93,70,67,70,48,63,63,26,30,33,0,0,41
+Mars,Mars (bar),GB,16,69,0,0,0,0,0,0,12,0,12,0,0,19
+Mars,Mars (bar),DE,0,,,,,,,,,,,,,
+Mars,Mars (bar),FR,0,,,,,,,,,,,,,
+Mars,Bounty,World,9,89,78,78,67,22,44,44,44,22,44,0,0,44
+Mars,Bounty,NL,1,0,0,0,0,0,0,0,0,0,100,0,0,0
+Mars,Bounty,US,0,,,,,,,,,,,,,
+Mars,Bounty,GB,0,,,,,,,,,,,,,
+Mars,Bounty,DE,0,,,,,,,,,,,,,
+Mars,Bounty,FR,0,,,,,,,,,,,,,
+Mars,Milky Way,World,7,100,43,43,43,43,57,57,14,14,29,0,0,43
+Mars,Milky Way,NL,0,,,,,,,,,,,,,
+Mars,Milky Way,US,4,100,75,75,75,75,100,100,25,25,50,0,0,50
+Mars,Milky Way,GB,3,100,0,0,0,0,0,0,0,0,0,0,0,33
+Mars,Milky Way,DE,0,,,,,,,,,,,,,
+Mars,Milky Way,FR,0,,,,,,,,,,,,,
+Mars,Maltesers,World,31,94,42,42,42,6,19,19,32,16,39,0,0,10
+Mars,Maltesers,NL,1,100,0,0,0,0,0,0,0,0,100,0,0,0
+Mars,Maltesers,US,0,,,,,,,,,,,,,
+Mars,Maltesers,GB,8,88,0,0,0,0,0,0,12,0,38,0,0,0
+Mars,Maltesers,DE,0,,,,,,,,,,,,,
+Mars,Maltesers,FR,0,,,,,,,,,,,,,
+Mars,Galaxy,World,47,94,45,43,43,23,32,32,34,9,28,0,1,64
+Mars,Galaxy,NL,1,100,100,100,100,0,100,100,0,0,0,0,0,100
+Mars,Galaxy,US,3,100,67,67,67,33,33,33,67,33,67,0,0,67
+Mars,Galaxy,GB,11,91,0,0,0,0,0,0,9,0,27,0,0,64
+Mars,Galaxy,DE,0,,,,,,,,,,,,,
+Mars,Galaxy,FR,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),World,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),NL,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),US,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),GB,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),DE,0,,,,,,,,,,,,,
+Mars,Dove (chocolate),FR,0,,,,,,,,,,,,,
+Mars,Skittles,World,81,91,73,72,70,21,27,27,20,26,64,0,1,32
+Mars,Skittles,NL,0,,,,,,,,,,,,,
+Mars,Skittles,US,54,96,94,94,93,30,35,35,15,35,70,0,0,24
+Mars,Skittles,GB,5,100,0,0,0,0,0,0,20,0,0,0,0,40
+Mars,Skittles,DE,0,,,,,,,,,,,,,
+Mars,Skittles,FR,0,,,,,,,,,,,,,
+Mars,Starburst,World,24,75,50,46,46,17,38,38,17,17,50,0,1,50
+Mars,Starburst,NL,0,,,,,,,,,,,,,
+Mars,Starburst,US,10,90,90,80,90,40,70,70,10,20,20,0,1,70
+Mars,Starburst,GB,2,50,0,0,0,0,0,0,0,0,0,0,0,0
+Mars,Starburst,DE,0,,,,,,,,,,,,,
+Mars,Starburst,FR,0,,,,,,,,,,,,,
+Mars,Extra (gum),World,10,100,70,50,60,10,60,60,10,0,10,0,1,80
+Mars,Extra (gum),NL,0,,,,,,,,,,,,,
+Mars,Extra (gum),US,1,100,100,0,0,0,100,100,0,0,0,0,0,100
+Mars,Extra (gum),GB,0,,,,,,,,,,,,,
+Mars,Extra (gum),DE,0,,,,,,,,,,,,,
+Mars,Extra (gum),FR,0,,,,,,,,,,,,,
+Mars,Orbit,World,16,88,19,19,19,0,6,6,19,0,12,0,0,38
+Mars,Orbit,NL,0,,,,,,,,,,,,,
+Mars,Orbit,US,3,100,100,100,100,0,33,33,0,0,0,0,0,33
+Mars,Orbit,GB,0,,,,,,,,,,,,,
+Mars,Orbit,DE,0,,,,,,,,,,,,,
+Mars,Orbit,FR,0,,,,,,,,,,,,,
+Mars,KIND,World,280,99,91,88,91,74,51,51,18,49,51,0,2,21
+Mars,KIND,NL,0,,,,,,,,,,,,,
+Mars,KIND,US,256,100,94,93,94,75,52,52,18,53,54,0,0,17
+Mars,KIND,GB,1,0,0,0,0,0,0,0,0,0,0,0,0,100
+Mars,KIND,DE,0,,,,,,,,,,,,,
+Mars,KIND,FR,0,,,,,,,,,,,,,
+Kellanova,Pringles,World,201,94,76,74,76,64,50,51,12,43,51,0,1,22
+Kellanova,Pringles,NL,0,,,,,,,,,,,,,
+Kellanova,Pringles,US,120,99,90,90,90,81,70,70,6,62,66,0,0,11
+Kellanova,Pringles,GB,9,78,0,0,0,0,0,0,22,0,44,0,0,44
+Kellanova,Pringles,DE,0,,,,,,,,,,,,,
+Kellanova,Pringles,FR,0,,,,,,,,,,,,,
+Kellanova,Cheez-It,World,7,100,86,57,86,86,86,86,29,14,14,0,0,71
+Kellanova,Cheez-It,NL,0,,,,,,,,,,,,,
+Kellanova,Cheez-It,US,6,100,83,67,83,83,83,83,33,17,17,0,0,67
+Kellanova,Cheez-It,GB,0,,,,,,,,,,,,,
+Kellanova,Cheez-It,DE,0,,,,,,,,,,,,,
+Kellanova,Cheez-It,FR,0,,,,,,,,,,,,,
+Kellanova,Pop-Tarts,World,22,100,95,91,95,91,73,73,27,55,55,0,2,55
+Kellanova,Pop-Tarts,NL,0,,,,,,,,,,,,,
+Kellanova,Pop-Tarts,US,21,100,95,90,95,90,71,71,29,57,57,0,2,52
+Kellanova,Pop-Tarts,GB,0,,,,,,,,,,,,,
+Kellanova,Pop-Tarts,DE,0,,,,,,,,,,,,,
+Kellanova,Pop-Tarts,FR,0,,,,,,,,,,,,,
+Kellanova,Rice Krispies Treats,World,3,100,100,100,100,67,100,100,0,33,33,0,0,100
+Kellanova,Rice Krispies Treats,NL,0,,,,,,,,,,,,,
+Kellanova,Rice Krispies Treats,US,3,100,100,100,100,67,100,100,0,33,33,0,0,100
+Kellanova,Rice Krispies Treats,GB,0,,,,,,,,,,,,,
+Kellanova,Rice Krispies Treats,DE,0,,,,,,,,,,,,,
+Kellanova,Rice Krispies Treats,FR,0,,,,,,,,,,,,,
+Kellanova,RXBAR,World,65,98,94,89,94,82,49,49,3,22,25,0,2,23
+Kellanova,RXBAR,NL,0,,,,,,,,,,,,,
+Kellanova,RXBAR,US,53,98,96,94,96,83,43,43,4,26,30,0,1,19
+Kellanova,RXBAR,GB,0,,,,,,,,,,,,,
+Kellanova,RXBAR,DE,0,,,,,,,,,,,,,
+Kellanova,RXBAR,FR,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,World,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,NL,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,US,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,GB,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,DE,0,,,,,,,,,,,,,
+Kellanova,Nutri-Grain,FR,0,,,,,,,,,,,,,
+Kellanova,Special K,World,28,89,75,71,75,71,71,75,14,43,57,0,2,14
+Kellanova,Special K,NL,0,,,,,,,,,,,,,
+Kellanova,Special K,US,18,100,100,100,100,94,94,94,11,61,67,0,1,11
+Kellanova,Special K,GB,0,,,,,,,,,,,,,
+Kellanova,Special K,DE,0,,,,,,,,,,,,,
+Kellanova,Special K,FR,0,,,,,,,,,,,,,
+Mars,Hotel Chocolat,World,26,85,8,8,8,8,8,8,8,4,15,0,0,31
+Mars,Hotel Chocolat,NL,0,,,,,,,,,,,,,
+Mars,Hotel Chocolat,US,2,100,0,0,0,0,0,0,0,0,0,0,0,0
+Mars,Hotel Chocolat,GB,19,95,0,0,0,0,0,0,5,0,5,0,0,16
+Mars,Hotel Chocolat,DE,0,,,,,,,,,,,,,
+Mars,Hotel Chocolat,FR,0,,,,,,,,,,,,,
