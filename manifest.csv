@@ -3,9 +3,9 @@ imf/aradata.xlsx,ok,"14,161,069 bytes from https://www.imf.org/external/datamapp
 imf/sdmx_dataflows.xml,ok,"466,636 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/all/all/latest"
 imf/sdmx_irfcl_structure.xml,ok,"4,191,581 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IRFCL/latest?references=all"
 imf/sdmx_ifs_structure.xml,ok,0 bytes from https://api.imf.org/external/sdmx/2.1/dataflow/IMF.STA/IFS/latest?references=all
-imf/irfcl_IRFCLDT1_IRFCL65_USD.csv,ok,"22,306,073 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL65_USD..M?startPeriod=2018-01"
-imf/irfcl_IRFCLDT1_IRFCL56_USD.csv,ok,"21,129,601 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56_USD..M?startPeriod=2018-01"
-imf/irfcl_IRFCLDT1_IRFCL56V_FTO.csv,ok,"20,121,196 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56V_FTO..M?startPeriod=2018-01"
+imf/irfcl_IRFCLDT1_IRFCL65_USD.csv,ok,"22,307,968 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL65_USD..M?startPeriod=2018-01"
+imf/irfcl_IRFCLDT1_IRFCL56_USD.csv,ok,"21,131,480 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56_USD..M?startPeriod=2018-01"
+imf/irfcl_IRFCLDT1_IRFCL56V_FTO.csv,ok,"20,123,076 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56V_FTO..M?startPeriod=2018-01"
 imf/pcps_gold.xml,ok,"48,610 bytes from https://api.imf.org/external/sdmx/2.1/data/IMF.RES,PCPS/.PGOLD.USD.M?startPeriod=2000"
 worldbank/FI.RES.TOTL.CD.csv,ok,"8246 rows, updated 2026-12-16"
 worldbank/FI.RES.XGLD.CD.csv,ok,"8246 rows, updated 2026-12-16"
