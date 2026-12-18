@@ -1,0 +1,12 @@
+# Raw-data fetch for the New Year's night replay, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand on the morning of
+# 1 January: gh workflow run fetch -f name=new-years-air, or edit seasons.txt.
+
+[[fetch]]
+name = "new-years-air"
+run = "python -u analysis/new-years-air/fetch_raw.py raw"
+watch = ["analysis/new-years-air/fetch_raw.py", "analysis/new-years-air/stations.csv",
+         "analysis/new-years-air/seasons.txt"]
+keep = true
+timeout = 60
+summary = "log.md"
