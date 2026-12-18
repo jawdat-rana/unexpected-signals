@@ -78,8 +78,9 @@ def main(data: Path, last_day: str) -> None:
     (OUT / "charts" / "meta.js").write_text(meta)
 
     # The numbers the story quotes.
-    print(f"{len(garages)} garages, {int(spaces.sum()):,} spaces; "
-          f"Saturdays: {', '.join(saturdays)}")
+    print(
+        f"{len(garages)} garages, {int(spaces.sum()):,} spaces; Saturdays: {', '.join(saturdays)}"
+    )
     is_full = full >= FULL_AT
     by_city = cat.groupby("city").groups
     for d in saturdays:
