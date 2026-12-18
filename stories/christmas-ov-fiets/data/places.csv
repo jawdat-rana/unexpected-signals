@@ -1,0 +1,112 @@
+location,size,dry_normal_weekday,dry_holiday,name,city,latitude,longitude
+ah003,26.0,0.342,,OV-ebike Arnhem Centrum,Arnhem,51.9834,5.90139
+asdz003,37.0,0.322,,Amsterdam Zuid Mahlerplein,Amsterdam,52.336448,4.873438
+amf002,73.0,0.178,,Amersfoort Mondriaanplein,Amersfoort,52.15446,5.37339
+rtb001,23.0,0.174,,Rotterdam Blaak,Rotterdam,51.920017,4.488638
+asb002,29.0,0.158,,Amsterdam Bijlmer ArenA,Amsterdam,52.311914,4.948114
+hdr002,41.0,0.149,,Den Helder,Den Helder,52.95674,4.76071
+ah001,340.0,0.138,,Arnhem Centrum,Arnhem,51.984,5.9013
+hvsp001,27.0,0.134,,Hilversum Sportpark,Hilversum,52.21633,5.18768
+hgv003,40.0,0.132,,Hoogeveen,Hoogeveen,52.73309,6.47358
+klp001,33.0,0.129,,Veenendaal-De klomp,,52.045557,5.573761
+amf001,275.0,0.109,,Amersfoort Centraal,Amersfoort,52.15293,5.37481
+ehv002,149.0,0.107,,Eindhoven Centraal centrumzijde,Eindhoven,51.442199,5.480273
+zbm002,32.0,0.102,,Zaltbommel,Zaltbommel,51.80812,5.26288
+zl003,36.0,0.097,,Zwolle Hanzeland,Zwolle,52.503322,6.089361
+wt003,29.0,0.091,,Weert,Weert,51.2493,5.70558
+ut021,80.0,0.087,,Utrecht Centraal Knoop,Utrecht,52.087374,5.109469
+bnk001,23.0,0.086,,Bunnik,Bunnik,52.063375,5.195902
+lls003,28.0,0.085,,Lelystad Centrum,Lelystad,52.50801,5.47328
+ztm003,25.0,0.084,,Zoetermeer Driemanspolder,Zoetermeer,52.04909,4.47663
+had003,26.0,0.083,,Heemstede-Aerdenhout,Heemstede,52.35899,4.60547
+utvr001,91.0,0.082,,Utrecht Vaartsche Rijn Oosterkade,Utrecht,52.078023,5.122392
+cl003,31.0,0.078,,Culemborg,Culemborg,51.94704,5.22713
+hvs001,227.0,0.074,,Hilversum,Hilversum,52.22626,5.18076
+gs003,28.0,0.071,,Goes,Goes,51.49874,3.88823
+asdl001,21.0,0.07,,Amsterdam Lelyplein,Amsterdam,52.35864,4.8339
+amfs001,44.0,0.065,,Amersfoort Schothorst,Amersfoort,52.1746,5.40462
+gerp002,50.0,0.063,,Groningen Europapark,Groningen,53.20479,6.58617
+bhv002,63.0,0.063,,Bilthoven,Bilthoven,52.12949,5.20514
+asdm001,46.0,0.058,,Amsterdam Muiderpoort,Amsterdam,52.3604,4.93093
+mas003,37.0,0.052,,Maarssen,Maarssen,52.135651,5.03139
+hlm002,172.0,0.047,,Haarlem Fiets Inn,Haarlem,52.38763,4.63832
+bd003,236.0,0.047,,Breda Centrum,Breda,51.59502,4.779437
+db001,150.0,0.046,,Driebergen-Zeist,Driebergen-Zeist,52.065057,5.259785
+rai001,34.0,0.044,,Amsterdam RAI,Amsterdam,52.33725,4.89075
+wd001,59.0,0.042,,Woerden,Woerden,52.08536,4.89283
+ledn002,69.0,0.04,,"Leiden Centraal, Centrumzijde",Leiden,52.16557,4.48259
+htn001,61.0,0.039,,Houten,Houten,52.03487,5.16663
+aml002,33.0,0.03,,Almelo,Almelo,52.35614,6.65732
+dt002,374.0,0.028,,"Delft, Fietsenstalling",Delft,52.006473,4.35744
+hgl002,34.0,0.028,,Hengelo,Hengelo,52.26239,6.7936
+bd002,239.0,0.027,,Breda Belcrum,Breda,51.596338,4.77892
+ut020,870.0,0.026,,Utrecht Centraal Stationsplein,Utrecht,52.090746,5.110702
+bv002,38.0,0.024,,Beverwijk,Beverwijk,52.47875,4.65448
+uto002,47.0,0.022,,Utrecht Overvecht,Utrecht,52.109965,5.123593
+zd002,51.0,0.022,,Zaandam,Zaandam,52.438795,4.815877
+apn001,49.0,0.021,,Alphen aan den Rijn,Alphen aan Den Rijn,52.12492,4.65789
+ass001,155.0,0.021,,Amsterdam Sloterdijk,Amsterdam,52.38903,4.83707
+asdz001,216.0,0.02,,Amsterdam Zuid Zuidplein,Amsterdam,52.340294,4.873381
+hfd002,48.0,0.02,,Hoofddorp,Hoofddorp,52.2933,4.69816
+ut016,522.0,0.019,,Utrecht Centraal Jaarbeursplein,Utrecht,52.08895,5.10756
+brn002,38.0,0.018,,Baarn,Baarn,52.20787,5.28219
+brd002,26.0,0.018,,Barendrecht,Barendrecht,51.853419,4.554166
+apd001,363.0,0.017,,Apeldoorn,Apeldoorn,52.209578,5.9692
+wp001,49.0,0.017,,Weesp,Weesp,52.31266,5.04215
+asn001,185.0,0.015,,Assen,Assen,52.99185,6.570329
+mdb002,25.0,0.015,,Middelburg,Middelburg,51.49517,3.61768
+hor001,20.0,0.014,,Hollandse Rading,Hollandsche Rading,52.17815,5.17915
+ht001,297.0,0.014,,s-Hertogenbosch,'s-Hertogenbosch,51.690526,5.295283
+hn001,43.0,0.014,,Hoorn,Hoorn,52.64469,5.05501
+ed004,191.0,0.011,,Ede-Wageningen Zuidzijde,Eindhoven,52.026909,5.671663
+hwd003,27.0,0.01,,Heerhugowaard,Heerhugowaard,52.66929,4.82352
+bet001,36.0,0.009,,Best,Best,51.50841,5.38957
+tb003,238.0,0.009,,Tilburg Centraal Zuid,Tilburg,51.5602,5.086418
+ddr001,105.0,0.009,,Dordrecht,Dordrecht,51.80781,4.66785
+sdm002,40.0,0.007,,Schiedam,Schiedam,51.921491,4.40774
+hm001,26.0,0.006,,Helmond,Helmond,51.4761,5.661
+zwd003,23.0,0.005,,Zwijndrecht,Zwijndrecht,51.81608,4.64041
+gn004,26.0,0.005,,OV-ebike Groningen,Groningen,53.21155,6.5666
+o002,29.0,0.005,,Oss,Oss,51.76537,5.53079
+ndb003,56.0,0.003,,Naarden-Bussum,Bussum,52.28132,5.15793
+alm001,58.0,0.0,,Almere Centrum Landdrostdreef,Almere,52.37453,5.22016
+bgn002,35.0,0.0,,Bergen op Zoom,Bergen op Zoom,51.49517,4.29575
+asd010,515.0,0.0,,Amsterdam Centraal Stationsplein,,52.378482,4.897678
+bkl001,26.0,0.0,,Breukelen,Breukelen,52.170482,4.991444
+amrn002,21.0,0.0,,Alkmaar Noord,Alkmaar,52.64396,4.76371
+amr001,150.0,0.0,,Alkmaar,Alkmaar,52.63753,4.73985
+asa001,262.0,0.0,,Amsterdam Amstel,Amsterdam,52.34701,4.91875
+asd002,208.0,0.0,,Amsterdam Centraal Oost,Amsterdam,52.37785,4.902062
+asd008,341.0,0.0,,Amsterdam Centraal IJzijde West,Amsterdam,52.380095,4.898784
+gn001,412.0,0.0,,Groningen,Groningen,53.21155,6.5665
+gd001,134.0,0.0,,Gouda,Gouda,52.01803,4.705
+es003,101.0,0.0,,Enschede,Enschede,52.22169,6.88984
+dv001,148.0,0.0,,Deventer,Deventer,52.25645,6.160837
+ck001,23.0,0.0,,Cuijk,Cuijk,51.72659,5.87423
+cas002,37.0,0.0,,Castricum,Castricum,52.54554,4.65954
+btl001,28.0,0.0,,Boxtel,Boxtel,51.58515,5.318988
+db003,32.0,0.0,,OV-ebike Driebergen-Zeist,Driebergen-Zeist,52.065057,5.2599
+hd001,70.0,0.0,,Harderwijk,Harderwijk,52.3377,5.619034
+gvc021,649.0,0.0,,Den Haag Centraal Koningin Julianaplein,Den Haag,52.08129,4.323001
+gv001,121.0,0.0,,Den Haag HS,'s-Gravenhage ,52.069582,4.320696
+lw001,193.0,0.0,,Leeuwarden,Leeuwarden,53.19678,5.79636
+htnc001,31.0,0.0,,Houten Castellum,Houten,52.01759,5.18015
+ledn001,403.0,0.0,,"Leiden Centraal,Uitgang LUMC",Leiden,52.165578,4.48155
+hr002,48.0,0.0,,Heerenveen,Heerenveen,52.96098,5.91617
+hrl002,22.0,0.0,,Heerlen,Heerlen,50.890641,5.973457
+mt003,21.0,0.0,,OV-ebike Maastricht,Maastricht,50.8497,5.7045
+mt001,184.0,0.0,,Maastricht,Maastricht,50.8497,5.7046
+mp002,33.0,0.0,,Meppel,Meppel,52.69232,6.19411
+tb002,72.0,0.0,,Tilburg Centraal Noord,Tilburg,51.56099,5.086718
+nm001,316.0,0.0,,Nijmegen,Nijmegen,51.842825,5.853375
+rm001,51.0,0.0,,Roermond,Roermond,51.192425,5.99353
+rsd002,60.0,0.0,,Roosendaal,Roosendaal,51.54078,4.46115
+rtd001,563.0,0.0,,Rotterdam Centraal,Rotterdam,51.923421,4.469738
+tbu001,27.0,0.0,,Tilburg West Universiteit,Tilburg,51.56519,5.052541
+tl003,30.0,0.0,,Tiel,Tiel,51.88973,5.42399
+std002,29.0,0.0,,Sittard,Sittard,51.00126,5.85969
+vb002,27.0,0.0,,Voorburg,Voorburg,52.06676,4.35956
+vl001,49.0,0.0,,Venlo,Venlo,51.365024,6.171608
+vs001,26.0,0.0,,Vlissingen,Vlissingen,51.44385,3.59536
+zp001,75.0,0.0,,Zutphen,Zutphen,52.14475,6.19585
+zl004,382.0,0.0,,Zwolle,Zwolle,52.505809,6.090895

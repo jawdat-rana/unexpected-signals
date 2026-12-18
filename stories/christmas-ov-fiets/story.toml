@@ -1,0 +1,41 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Where the OV-fiets ran out at Christmas"
+dek = "On a normal Tuesday more than half of NS's rental bikes are out of their racks by noon. Ten-minute snapshots of 300 pick-up points show what the Christmas holidays did to that, and where the racks still ran empty."
+date = 2027-01-02
+section = "Trains"
+series = ""
+status = "draft"
+open = [
+  "Refresh data through 1 January and fill the holiday numbers (⟨…⟩ in story.md)",
+  "Final headline and dek once the holiday numbers are in",
+  "Jawdat's sign-off",
+]
+tags = ["ns", "ov-fiets", "bikes", "christmas", "trains", "snapshots"]
+image = ""
+analysis = "analysis/ovfiets"
+
+[[sources]]
+name = "NS OV-fiets availability per pick-up point, via openOV's public mirror of the NS places API"
+url = "http://fiets.openov.nl/locaties.json"
+licence = "Data from NS; collected every 10 minutes by this repository"
+
+[[sources]]
+name = "Rijksoverheid: school holiday dates 2026–2027"
+url = "https://www.government.nl/topics/school-holidays/overview-of-school-holiday-dates-per-academic-year/school-holiday-dates-2026-2027"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "Treinreiziger.nl: 'Nieuw record OV-fiets – 35.000 meer ritten in 2024' (7 January 2025)"
+url = "https://www.treinreiziger.nl/nieuw-record-ov-fiets-35-000-meer-ritten-in-2024/"
+licence = "Facts cited with attribution"
+
+[[sources]]
+name = "CBS: 'Doordeweeks minder ingecheckt in openbaar vervoer, in weekend juist meer' (9 September 2025)"
+url = "https://www.cbs.nl/nl-nl/nieuws/2025/37/doordeweeks-minder-ingecheckt-in-openbaar-vervoer-in-weekend-juist-meer"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "Rover: 'Reizigerswensen OV-fiets' (23 April 2026)"
+url = "https://www.rover.nl/images/PDFs/20260423%20Reizigerswensen%20OV-fiets.pdf"
+licence = "Facts cited with attribution"
