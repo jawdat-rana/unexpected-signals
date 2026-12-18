@@ -61,7 +61,8 @@ def main(data: Path, last_day: str) -> None:
     # averaged by time of day, for the grey line under the Saturdays.
     spaces = cat.spaces[full.columns]
     national = share(full, spaces)
-    weekday = (local.dayofweek.isin([1, 2, 3])) & (local >= pd.Timestamp("2026-11-30", tz=TZ)) & in_hours
+    from_dec = local >= pd.Timestamp("2026-11-30", tz=TZ)
+    weekday = local.dayofweek.isin([1, 2, 3]) & from_dec & in_hours
     slot = local.hour * 60 + local.minute
     weekday_curve = national[weekday].groupby(slot[weekday]).mean().round(1)
     meta = (
@@ -77,7 +78,8 @@ def main(data: Path, last_day: str) -> None:
     (OUT / "charts" / "meta.js").write_text(meta)
 
     # The numbers the story quotes.
-    print(f"{len(garages)} garages, {int(spaces.sum()):,} spaces; Saturdays: {', '.join(saturdays)}")
+    print(f"{len(garages)} garages, {int(spaces.sum()):,} spaces; "
+          f"Saturdays: {', '.join(saturdays)}")
     is_full = full >= FULL_AT
     by_city = cat.groupby("city").groups
     for d in saturdays:
@@ -95,7 +97,8 @@ def main(data: Path, last_day: str) -> None:
         for city in cities:
             ids = list(by_city[city])
             peaks[city] = share(full.loc[day, ids], spaces[ids]).max()
-        print("   cities: " + ", ".join(f"{c} {v:.0f}%" for c, v in sorted(peaks.items(), key=lambda kv: -kv[1])))
+        ranked = sorted(peaks.items(), key=lambda kv: -kv[1])
+        print("   cities: " + ", ".join(f"{c} {v:.0f}%" for c, v in ranked))
     print(f"\nordinary weekday peak {weekday_curve.max():.0f}%")
 
 
