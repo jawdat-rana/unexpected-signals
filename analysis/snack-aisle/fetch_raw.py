@@ -18,6 +18,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -61,9 +62,15 @@ def load(tags: list[str]) -> dict[str, list[dict]]:
     """All products whose brands_tags hit one of tags, grouped by tag."""
     import duckdb
 
+    # Hugging Face answers 429 to DuckDB's many small range requests, so download
+    # the file once (a few GB) and query it locally.
+    local = "/tmp/food.parquet"
+    subprocess.run(["curl", "-sSL", "--retry", "8", "--retry-delay", "30", "--retry-all-errors",
+                    "-o", local, DUMP], check=True)
+    print("downloaded", Path(local).stat().st_size // 1_000_000, "MB")
+    DUMP_LOCAL = local
     con = duckdb.connect()
-    con.execute("INSTALL httpfs; LOAD httpfs;")
-    schema = con.execute(f"DESCRIBE SELECT * FROM read_parquet('{DUMP}')").fetchall()
+    schema = con.execute(f"DESCRIBE SELECT * FROM read_parquet('{DUMP_LOCAL}')").fetchall()
     print("columns:", [(r[0], r[1][:60]) for r in schema])
     names = {r[0] for r in schema}
     pick = [c for c in ("code", "brands", "brands_tags", "countries_tags", "quantity", "product_quantity",
@@ -71,7 +78,7 @@ def load(tags: list[str]) -> dict[str, list[dict]]:
                         "data_sources_tags", "last_modified_t", "product_name", "nutriments") if c in names]
     tag_list = ", ".join("'" + t + "'" for t in tags)
     rows = con.execute(
-        f"SELECT {', '.join(pick)} FROM read_parquet('{DUMP}') "
+        f"SELECT {', '.join(pick)} FROM read_parquet('{DUMP_LOCAL}') "
         f"WHERE len(list_intersect(brands_tags, [{tag_list}])) > 0"
     ).fetchall()
     print("rows:", len(rows))
