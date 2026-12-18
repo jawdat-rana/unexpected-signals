@@ -58,8 +58,8 @@ SPECIAL = {
     "2026-12-31": "New Year's Eve",
     "2027-01-01": "New Year's Day",
 }
-BIG = 20          # bikes a "bigger" pick-up point normally holds
-DRY_STEPS = 3     # 3 x 10 minutes = 30 minutes at zero
+BIG = 20  # bikes a "bigger" pick-up point normally holds
+DRY_STEPS = 3  # 3 x 10 minutes = 30 minutes at zero
 MAX_GAP = pd.Timedelta("60min")
 DAY_HOURS = (7, 20)
 
@@ -74,7 +74,9 @@ def load(data_dir: Path, last_day: str | None) -> tuple[pd.DataFrame, pd.DataFra
     # Closed or unknown counts become missing values, then carry forward like any reading.
     raw.loc[raw["open"].eq("No"), "bikes"] = float("nan")
 
-    wide = raw.pivot_table(index="t", columns="location", values="bikes", aggfunc="last", dropna=False)
+    wide = raw.pivot_table(
+        index="t", columns="location", values="bikes", aggfunc="last", dropna=False
+    )
     seen = raw.drop_duplicates("t")["t"].sort_values()
     grid = pd.date_range(seen.min(), seen.max(), freq=STEP)
     wide = wide.reindex(grid).ffill()
@@ -121,29 +123,44 @@ def main(data_dir: Path, last_day: str | None) -> None:
     for day, idx in wide.groupby(days.values).groups.items():
         t = total.loc[idx]
         dt = daytime[wide.index.isin(idx)]
-        if t[dt].notna().sum() < 0.8 * 6 * (DAY_HOURS[1] - DAY_HOURS[0]) or t[t.index.hour == 4].isna().all():
+        if (
+            t[dt].notna().sum() < 0.8 * 6 * (DAY_HOURS[1] - DAY_HOURS[0])
+            or t[t.index.hour == 4].isna().all()
+        ):
             continue
         zero = (wide.loc[idx, big][dt] == 0).sum()
-        rows.append({
-            "date": day.isoformat(),
-            "weekday": pd.Timestamp(day).day_name(),
-            "kind": kind(day),
-            "label": SPECIAL.get(day.isoformat(), ""),
-            "racks_0400": int(t[t.index.hour == 4].mean()),
-            "racks_low": int(t[dt].min()),
-            "dry_points": int((zero >= DRY_STEPS).sum()),
-        })
+        rows.append(
+            {
+                "date": day.isoformat(),
+                "weekday": pd.Timestamp(day).day_name(),
+                "kind": kind(day),
+                "label": SPECIAL.get(day.isoformat(), ""),
+                "racks_0400": int(t[t.index.hour == 4].mean()),
+                "racks_low": int(t[dt].min()),
+                "dry_points": int((zero >= DRY_STEPS).sum()),
+            }
+        )
         minutes = t.index.hour * 60 + t.index.minute
-        profiles.append(pd.DataFrame({"date": day.isoformat(), "kind": kind(day),
-                                      "weekday": day.weekday(), "minute": minutes, "racks": t.values}))
+        profiles.append(
+            pd.DataFrame(
+                {
+                    "date": day.isoformat(),
+                    "kind": kind(day),
+                    "weekday": day.weekday(),
+                    "minute": minutes,
+                    "racks": t.values,
+                }
+            )
+        )
 
     daily = pd.DataFrame(rows)
     prof = pd.concat(profiles)
     series = {
         "Normal weekday": prof[(prof.kind == "weekday")],
         "Normal Saturday": prof[(prof.kind == "weekend") & (prof.weekday == 5)],
-        "Holiday weekday": prof[(prof.kind == "holiday") & (prof.weekday < 5)
-                                & ~prof.date.isin(SPECIAL)],
+        "Holiday weekday": prof[
+            (prof.kind == "holiday") & (prof.weekday < 5) & ~prof.date.isin(SPECIAL)
+        ],
     }
     for day, name in SPECIAL.items():
         series[name] = prof[prof.date == day]
@@ -165,11 +182,13 @@ def main(data_dir: Path, last_day: str | None) -> None:
         part = frame[dt]
         return (part == 0).sum() / part.notna().sum()
 
-    places = pd.DataFrame({
-        "size": size.round(),
-        "dry_normal_weekday": dry_share(wd).round(3),
-        "dry_holiday": dry_share(hol).round(3) if len(hol) else float("nan"),
-    }).join(cat[["name", "city", "latitude", "longitude"]])
+    places = pd.DataFrame(
+        {
+            "size": size.round(),
+            "dry_normal_weekday": dry_share(wd).round(3),
+            "dry_holiday": dry_share(hol).round(3) if len(hol) else float("nan"),
+        }
+    ).join(cat[["name", "city", "latitude", "longitude"]])
     places = places[places["size"] >= BIG].dropna(subset=["latitude"])
     places.index.name = "location"
     places["name"] = places["name"].str.strip().str.replace(r"^OV-fiets\s+", "", regex=True)
@@ -179,7 +198,8 @@ def main(data_dir: Path, last_day: str | None) -> None:
     profile.to_csv(OUT / "profile.csv", index=False)
     places.sort_values("dry_normal_weekday", ascending=False).to_csv(OUT / "places.csv")
     pd.DataFrame({"t": hourly.index.strftime("%Y-%m-%dT%H:%M"), "racks": hourly.values}).to_csv(
-        OUT / "racks.csv", index=False)
+        OUT / "racks.csv", index=False
+    )
     print(daily.to_string(index=False))
     print(f"\n{len(big)} bigger pick-up points; places.csv has {len(places)}")
 
