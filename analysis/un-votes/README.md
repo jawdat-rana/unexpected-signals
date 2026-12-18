@@ -2,7 +2,8 @@
 
 Data for the "UN votes" series:
 [The year the UN stopped agreeing](../../stories/the-year-the-un-stopped-agreeing/) and
-[Alone against the world](../../stories/alone-against-the-world/).
+[Alone against the world](../../stories/alone-against-the-world/) and
+[The empty seats](../../stories/the-empty-seats/).
 
 1. `fetch_raw.py` downloads the UN Dag Hammarskjöld Library's bulk voting datasets
    (General Assembly votes, General Assembly outcomes, Security Council votes) and
