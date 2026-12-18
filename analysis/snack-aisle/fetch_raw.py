@@ -58,7 +58,10 @@ BRANDS = [
 ]
 
 
-def get(params: dict, tries: int = 5) -> dict:
+FAILED: list[str] = []
+
+
+def get(params: dict, tries: int = 10) -> dict:
     url = API + "?" + urllib.parse.urlencode(params)
     for attempt in range(tries):
         try:
@@ -66,7 +69,7 @@ def get(params: dict, tries: int = 5) -> dict:
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.load(r)
         except Exception as e:  # noqa: BLE001
-            wait = 15 * (attempt + 1)
+            wait = min(30 * (attempt + 1), 180)  # the search API often answers 503 for a while
             print(f"  retry in {wait}s: {e}")
             time.sleep(wait)
     raise RuntimeError(f"failed: {url}")
@@ -76,10 +79,15 @@ def fetch_tag(tag: str) -> list[dict]:
     products, page = [], 1
     while True:
         # The search API returns at most 100 products a page.
-        data = get({"brands_tags": tag, "fields": FIELDS, "page_size": 100, "page": page})
+        try:
+            data = get({"brands_tags": tag, "fields": FIELDS, "page_size": 100, "page": page})
+        except RuntimeError as e:
+            print(f"  GAVE UP on {tag} page {page}: {e}")
+            FAILED.append(f"{tag} p{page}")
+            return products
         batch = data.get("products", [])
         products += batch
-        time.sleep(7)  # search API allows ~10 requests a minute
+        time.sleep(10)  # search API allows ~10 requests a minute
         if not batch or page * 100 >= int(data.get("count") or 0) or page >= 40:
             return products
         page += 1
@@ -183,6 +191,8 @@ def main(out: str) -> None:
         lines.append(f"| {brand} | {w_['products']} | {r['NL']['products']} | {r['US']['products']} | "
                      f"{r['GB']['products']} | {w_['sugars_pct']} | {w_['protein_pct']} | {w_['fibre_pct']} | "
                      f"{w_['serving_pct']} | {w_['pack_pct']} | {w_['nutriscore_pct']} | {w_['odd_serving']} |")
+    if FAILED:
+        lines += ["", "Incomplete (API errors): " + ", ".join(FAILED)]
     (root / "coverage.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("done")
 
