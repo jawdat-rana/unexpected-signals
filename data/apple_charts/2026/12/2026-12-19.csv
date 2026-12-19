@@ -4999,3 +4999,1003 @@ fetched_at,country,chart,rank,id,name,artist,genre,released
 2026-12-19T14:05:38Z,us,songs,98,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
 2026-12-19T14:05:38Z,us,songs,99,1537186681,All I Want For Christmas Is You,Kelly Clarkson,Holiday,2021-10-15
 2026-12-19T14:05:38Z,us,songs,100,6848496871,Pledge Allegiance,Jeezy,Hip-Hop/Rap,2026-12-18
+2026-12-19T17:05:51Z,nl,apps-free,1,6760173601,Muse van Meta,"Meta Platforms, Inc.",,2026-12-06
+2026-12-19T17:05:51Z,nl,apps-free,2,6473753684,Claude by Anthropic,Anthropic PBC,,2024-05-13
+2026-12-19T17:05:51Z,nl,apps-free,3,1223471316,"Shop: volg, betaal, ontdek",Shopify Inc.,,2019-10-08
+2026-12-19T17:05:51Z,nl,apps-free,4,6448311069,ChatGPT,"OpenAI OpCo, LLC",,2023-05-30
+2026-12-19T17:05:51Z,nl,apps-free,5,368677368,Uber - Vraag een rit aan,"Uber Technologies, Inc.",,2010-05-21
+2026-12-19T17:05:51Z,nl,apps-free,6,1238611143,Lidl Plus,Lidl Digital International GmbH & Co. KG,,2019-10-07
+2026-12-19T17:05:51Z,nl,apps-free,7,6478014710,ParkBee - Parkeer in de stad,ParkBee B.V.,,2024-04-21
+2026-12-19T17:05:51Z,nl,apps-free,8,6477489729,Google Gemini,Google,,2024-11-13
+2026-12-19T17:05:51Z,nl,apps-free,9,1530944632,Mijn DHL,DHL eCommerce (Netherlands) B.V.,,2021-01-20
+2026-12-19T17:05:51Z,nl,apps-free,10,1605760107,Woolsocks: The money app,Woolsocks AG,,2022-06-29
+2026-12-19T17:05:51Z,nl,apps-free,11,1500855883,CapCut: Video & Photo Editor,Bytedance Pte. Ltd,Foto en video,2020-04-14
+2026-12-19T17:05:51Z,nl,apps-free,12,395524977,Praxis,Maxeda DIY,Winkelen,2010-10-19
+2026-12-19T17:05:51Z,nl,apps-free,13,1217507712,McDonald's,McDonald's Global Markets LLC,Eten en drinken,2018-08-15
+2026-12-19T17:05:51Z,nl,apps-free,14,1452164827,IKEA,Inter IKEA Systems B.V.,Winkelen,2019-07-04
+2026-12-19T17:05:51Z,nl,apps-free,15,370362301,NS,NS Reizigers B.V.,Reizen,2010-05-03
+2026-12-19T17:05:51Z,nl,apps-free,16,513218878,PostNL,PostNL Holding B.V.,Lifestyle,2012-04-04
+2026-12-19T17:05:51Z,nl,apps-free,17,1515695401,NPO Luister,Stichting Nederlandse Publieke Omroep,Muziek,2020-09-30
+2026-12-19T17:05:51Z,nl,apps-free,18,675033630,Bolt: een rit aanvragen,BOLT TECHNOLOGY OU,Reizen,2013-07-24
+2026-12-19T17:05:51Z,nl,apps-free,19,6740224837,"Joybuy-Don't just buy, Joybuy!",Joybuy,Winkelen,2025-03-10
+2026-12-19T17:05:51Z,nl,apps-free,20,6444912481,UK ETA,Home Office,Diensten,2023-10-23
+2026-12-19T17:05:51Z,nl,apps-free,21,354936286,Flitsmeister,Flitsmeister B.V.,Navigatie,2010-02-14
+2026-12-19T17:05:51Z,nl,apps-free,22,6746480339,vanHaren Schoenen,Deichmann SE,Winkelen,2025-07-01
+2026-12-19T17:05:51Z,nl,apps-free,23,1288723196,Microsoft Edge,Microsoft Corporation,Diensten,2018-06-11
+2026-12-19T17:05:51Z,nl,apps-free,24,1112935685,Tikkie,ABN AMRO Bank N.V.,Financiën,2016-06-22
+2026-12-19T17:05:51Z,nl,apps-free,25,6480136315,Suno - AI Songs & Music Maker,"Suno, Inc.",Muziek,2024-10-27
+2026-12-19T17:05:51Z,nl,apps-free,26,1462636376,C&A - Fashion Shopping Online,C&A Mode GmbH & Co. KG,Winkelen,2021-01-19
+2026-12-19T17:05:51Z,nl,apps-free,27,983156458,Microsoft Authenticator,Microsoft Corporation,Productiviteit,2015-05-30
+2026-12-19T17:05:51Z,nl,apps-free,28,1179744119,Frameo,Frameo A/S,Foto en video,2016-12-08
+2026-12-19T17:05:51Z,nl,apps-free,29,383091814,EasyPark x Parkmobile,EasyPark B.V,Reizen,2010-08-02
+2026-12-19T17:05:51Z,nl,apps-free,30,904894760,bol,bol.com,Winkelen,2014-09-10
+2026-12-19T17:05:51Z,nl,apps-free,31,936150402,Jumbo,Jumbo Supermarkten,Eten en drinken,2014-12-17
+2026-12-19T17:05:51Z,nl,apps-free,32,1477955834,Q-Park,Q-Park Operations,Reizen,2019-12-09
+2026-12-19T17:05:51Z,nl,apps-free,33,1199780189,Lime - #RideGreen,Neutron Holdings. Inc.,Reizen,2017-07-29
+2026-12-19T17:05:51Z,nl,apps-free,34,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,Amusement,2023-04-18
+2026-12-19T17:05:51Z,nl,apps-free,35,585027354,Google Maps,Google,Navigatie,2012-12-13
+2026-12-19T17:05:51Z,nl,apps-free,36,932493382,Revolut — Meer dan een bank,Revolut Ltd,Financiën,2015-03-01
+2026-12-19T17:05:51Z,nl,apps-free,37,632064380,Vinted: tweedehandsplatform,Vinted Limited,Winkelen,2013-04-11
+2026-12-19T17:05:51Z,nl,apps-free,38,6446425595,Green SM: Electric Mobility,GSM GREEN AND SMART MOBILITY JOINT STOCK COMPANY,Reizen,2023-04-30
+2026-12-19T17:05:51Z,nl,apps-free,39,932002377,Lootjestrekken.nl | Drawnames,Meetrix Online,Lifestyle,2021-10-04
+2026-12-19T17:05:51Z,nl,apps-free,40,6514312894,FlickReels - AI Story & Drama,FARSUN PTE. LTD.,Amusement,2024-07-17
+2026-12-19T17:05:51Z,nl,apps-free,41,6817187484,Untraced: Find the Suspect,XUAN TUNG NGO,Amusement,2026-10-22
+2026-12-19T17:05:51Z,nl,apps-free,42,327535329,Albert Heijn supermarkt,Albert Heijn,Winkelen,2009-11-12
+2026-12-19T17:05:51Z,nl,apps-free,43,535886823,Google Chrome,Google,Diensten,2012-06-28
+2026-12-19T17:05:51Z,nl,apps-free,44,496189385,Vodafone & Ziggo,Vodafone Libertel B.V.,Lifestyle,2012-02-28
+2026-12-19T17:05:51Z,nl,apps-free,45,1571987104,myDPD,GEOPOST,Productiviteit,2022-01-24
+2026-12-19T17:05:51Z,nl,apps-free,46,531631058,Kruidvat app,Kruidvat Retail BV,Winkelen,2012-06-12
+2026-12-19T17:05:51Z,nl,apps-free,47,881910771,EVENTIM NL/BE,CTS Eventim Nederland B.V.,Amusement,2014-06-23
+2026-12-19T17:05:51Z,nl,apps-free,48,545519333,Amazon Prime Video,AMZN Mobile LLC,Amusement,2016-12-14
+2026-12-19T17:05:51Z,nl,apps-free,49,1476236310,SNIPES - sneaker & streetwear,Snipes SE,Winkelen,2021-01-26
+2026-12-19T17:05:51Z,nl,apps-free,50,680819774,Google Home,Google,Lifestyle,2013-10-17
+2026-12-19T17:05:51Z,nl,apps-free,51,1531860284,Action,Action Service & Distributie BV.,Winkelen,2021-04-06
+2026-12-19T17:05:51Z,nl,apps-free,52,1115120118,Klarna: Slimmer met je geld,Klarna Bank AB,Financiën,2016-06-22
+2026-12-19T17:05:51Z,nl,apps-free,53,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Amusement,2022-09-18
+2026-12-19T17:05:51Z,nl,apps-free,54,284815942,Google,Google,Diensten,2019-02-12
+2026-12-19T17:05:51Z,nl,apps-free,55,1222822904,SmartThings,"Samsung Electronics Co., Ltd.",Lifestyle,2017-06-20
+2026-12-19T17:05:51Z,nl,apps-free,56,6447582581,Netflix Game Controller,"Netflix, Inc.",Amusement,2023-08-07
+2026-12-19T17:05:51Z,nl,apps-free,57,6448176203,GoodShort - Short Dramas Hub,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,Amusement,2023-06-12
+2026-12-19T17:05:51Z,nl,apps-free,58,503092645,Pathé Nederland,Pathe Cinemas Services,Amusement,2012-03-05
+2026-12-19T17:05:51Z,nl,apps-free,59,947925763,Polarsteps,Polarsteps B.V.,Reizen,2015-03-23
+2026-12-19T17:05:51Z,nl,apps-free,60,373963365,Marktplaats - koop en verkoop,Marktplaats BV,Winkelen,2010-06-03
+2026-12-19T17:05:51Z,nl,apps-free,61,910898851,Social Deal - Dé beste deals,Social Deal,Reizen,2014-08-28
+2026-12-19T17:05:51Z,nl,apps-free,62,323229106,Waze-navigatie en live verkeer,Waze Inc.,Navigatie,2009-08-01
+2026-12-19T17:05:51Z,nl,apps-free,63,1570409180,Videoland,RTL Nederland B.V.,Amusement,2022-03-04
+2026-12-19T17:05:51Z,nl,apps-free,64,324684580,Spotify: Muziek en podcasts,Spotify,Muziek,2010-05-17
+2026-12-19T17:05:51Z,nl,apps-free,65,1290736653,Landal,Landal Greenparks BV,Reizen,2017-11-02
+2026-12-19T17:05:51Z,nl,apps-free,66,1424956516,Anker eufy,Power Mobile Life LLC,Lifestyle,2018-10-29
+2026-12-19T17:05:51Z,nl,apps-free,67,501658692,ANWB Onderweg & Wegenwacht,ANWB,Navigatie,2012-08-01
+2026-12-19T17:05:51Z,nl,apps-free,68,335187483,Amazon Shopping,Amazon,Winkelen,2011-01-03
+2026-12-19T17:05:51Z,nl,apps-free,69,388497605,Google Authenticator,Google,Diensten,2010-09-20
+2026-12-19T17:05:51Z,nl,apps-free,70,897446215,Canva: foto en video bewerken,Canva,Foto en video,2014-10-15
+2026-12-19T17:05:51Z,nl,apps-free,71,660294353,HEMA,HEMA B.V.,Winkelen,2013-06-20
+2026-12-19T17:05:51Z,nl,apps-free,72,570060128,Duolingo - Taallessen,Duolingo,Onderwijs,2012-11-13
+2026-12-19T17:05:51Z,nl,apps-free,73,1446075923,Disney+,Disney,Amusement,2019-09-11
+2026-12-19T17:05:51Z,nl,apps-free,74,391732065,KLM - Boek een vlucht,KLM Koninklijke Luchtvaart Maatschappij N.V.,Reizen,2010-09-17
+2026-12-19T17:05:51Z,nl,apps-free,75,556557690,9292 reisplanner OV + e-ticket,9292,Reizen,2012-09-06
+2026-12-19T17:05:51Z,nl,apps-free,76,1542164084,OVpay,Trans Link Systems B.V.,Reizen,2023-01-03
+2026-12-19T17:05:51Z,nl,apps-free,77,6839538233,Playout: Geld verdienen,TesterMAX,Amusement,2026-12-11
+2026-12-19T17:05:51Z,nl,apps-free,78,384830320,Locatie delen met Life360,Life360,Sociaal netwerken,2010-08-10
+2026-12-19T17:05:51Z,nl,apps-free,79,367003839,Booking.com Reisdeals,Booking.com,Reizen,2010-04-14
+2026-12-19T17:05:51Z,nl,apps-free,80,6758667154,VibeShort: AI Short Dramas,AGILE QUADRANT MEDIA LIMITED,Amusement,2026-02-25
+2026-12-19T17:05:51Z,nl,apps-free,81,586447913,Microsoft Word,Microsoft Corporation,Productiviteit,2014-03-27
+2026-12-19T17:05:51Z,nl,apps-free,82,949829216,GAMMA Bouwmarkt,Intergamma B.V.,Winkelen,2015-01-20
+2026-12-19T17:05:51Z,nl,apps-free,83,1208460960,DigiD,Rijksoverheid,Productiviteit,2017-03-28
+2026-12-19T17:05:51Z,nl,apps-free,84,6768593043,BlinkDrama - HD Short Dramas,Atlas Ventures Culture & Technology Limited,Amusement,2026-05-29
+2026-12-19T17:05:51Z,nl,apps-free,85,484527651,Île-de-France Mobilités,Ile de France Mobilites,Navigatie,2012-01-27
+2026-12-19T17:05:51Z,nl,apps-free,86,1446452053,ACV,ACV-Groep,Diensten,2018-12-14
+2026-12-19T17:05:51Z,nl,apps-free,87,422689480,Gmail - E-mail van Google,Google,Productiviteit,2011-11-02
+2026-12-19T17:05:51Z,nl,apps-free,88,1488977981,Sonos,"Sonos, Inc.",Muziek,2020-06-08
+2026-12-19T17:05:51Z,nl,apps-free,89,1064216828,Reddit: Vind echte antwoorden,"REDDIT, INC.",Nieuws,2016-05-18
+2026-12-19T17:05:51Z,nl,apps-free,90,6743859258,Postcode Loterij,Postcode Loterij N.V.,Amusement,2025-06-17
+2026-12-19T17:05:51Z,nl,apps-free,91,429047995,Pinterest,"Pinterest, Inc.",Lifestyle,2011-04-28
+2026-12-19T17:05:51Z,nl,apps-free,92,389801252,Instagram,"Instagram, Inc.",Foto en video,2010-10-06
+2026-12-19T17:05:51Z,nl,apps-free,93,329472759,Thuisbezorgd.nl,Takeaway.com Central Core B.V.,Eten en drinken,2009-09-10
+2026-12-19T17:05:51Z,nl,apps-free,94,1154059529,WieBetaaltWat - Splitser,Splitser B.V.,Financiën,2016-10-05
+2026-12-19T17:05:51Z,nl,apps-free,95,1117424833,Joom: your online marketplace,Joom,Winkelen,2016-06-12
+2026-12-19T17:05:51Z,nl,apps-free,96,6473259774,Visma Authenticator,Visma,Productiviteit,2024-09-05
+2026-12-19T17:05:51Z,nl,apps-free,97,6738967378,Edits: Video-editor,"Instagram, Inc.",Foto en video,2025-04-22
+2026-12-19T17:05:51Z,nl,apps-free,98,835599320,TikTok,TikTok Ltd.,Amusement,2014-04-02
+2026-12-19T17:05:51Z,nl,apps-free,99,541164041,Microsoft Copilot,Microsoft Corporation,Productiviteit,2013-06-18
+2026-12-19T17:05:51Z,nl,apps-free,100,727498391,Efteling,Efteling,Reizen,2013-11-18
+2026-12-19T17:05:51Z,nl,songs,1,585972803,All I Want for Christmas Is You,Mariah Carey,Muziek,1994-10-28
+2026-12-19T17:05:51Z,nl,songs,2,202117984,Last Christmas (Single Version),Wham!,Feestdagen,1984-12-01
+2026-12-19T17:05:51Z,nl,songs,3,1831874211,It's Beginning to Look a Lot like Christmas,Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,4,1440098017,Snowman,Sia,Feestdagen,2017-11-09
+2026-12-19T17:05:51Z,nl,songs,5,1537216368,Underneath the Tree,Kelly Clarkson,Feestdagen,2013-10-25
+2026-12-19T17:05:51Z,nl,songs,6,1358462132,Jingle Bell Rock,Bobby Helms,Feestdagen,1957-12-02
+2026-12-19T17:05:51Z,nl,songs,7,171434594,It's the Most Wonderful Time of the Year,Andy Williams,Muziek,1963-10-14
+2026-12-19T17:05:51Z,nl,songs,8,1309544023,Driving Home for Christmas,Chris Rea,Pop,1986-01-01
+2026-12-19T17:05:51Z,nl,songs,9,255615879,Feliz Navidad,José Feliciano,Feestdagen,1970-11-01
+2026-12-19T17:05:51Z,nl,songs,10,1440830243,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,Muziek,1959-11-16
+2026-12-19T17:05:51Z,nl,songs,11,1444319982,Santa Tell Me,Ariana Grande,Feestdagen,2013-12-13
+2026-12-19T17:05:51Z,nl,songs,12,1434774881,Rockin' Around the Christmas Tree (Single Version),Brenda Lee,Feestdagen,1991-01-01
+2026-12-19T17:05:51Z,nl,songs,13,1597450885,Merry Christmas,Ed Sheeran & Elton John,Feestdagen,2021-12-03
+2026-12-19T17:05:51Z,nl,songs,14,336037282,Sleigh Ride,The Ronettes,Muziek,1963-11-22
+2026-12-19T17:05:51Z,nl,songs,15,635815759,Please Come Home for Christmas,Eagles,Feestdagen,1978-11-27
+2026-12-19T17:05:51Z,nl,songs,16,6812477273,Flower In A Hurricane,"Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",Alternative,2026-11-20
+2026-12-19T17:05:51Z,nl,songs,17,1831874220,Holly Jolly Christmas,Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,18,1445001424,Do They Know It's Christmas? (Original 1984 Version),Band Aid,Muziek,1984-12-03
+2026-12-19T17:05:51Z,nl,songs,19,1484999360,Step into Christmas,Elton John,Pop,1973-10-05
+2026-12-19T17:05:51Z,nl,songs,20,1749926433,What Christmas Means To Me,Stevie Wonder,Feestdagen,1967-11-27
+2026-12-19T17:05:51Z,nl,songs,21,1425235073,White Christmas,Bing Crosby,Feestdagen,1945-12-01
+2026-12-19T17:05:51Z,nl,songs,22,693526009,Christmas Lights,Coldplay,Feestdagen,2010-12-01
+2026-12-19T17:05:51Z,nl,songs,23,6822497774,Housewife,Tate McRae,Pop,2026-10-15
+2026-12-19T17:05:51Z,nl,songs,24,923608497,Santa Claus Is Comin' to Town,Frank Sinatra,Muziek,1947-12-28
+2026-12-19T17:05:51Z,nl,songs,25,336037344,Christmas (Baby Please Come Home),Darlene Love,Muziek,1963-11-22
+2026-12-19T17:05:51Z,nl,songs,26,425847943,Winter Wonderland,Aretha Franklin,Muziek,1964-11-16
+2026-12-19T17:05:51Z,nl,songs,27,697229920,Lonely This Christmas,Mud,Pop,1974-01-01
+2026-12-19T17:05:51Z,nl,songs,28,347010852,Merry Christmas Everyone,Shakin' Stevens,Feestdagen,1985-11-25
+2026-12-19T17:05:51Z,nl,songs,29,1440953990,Wonderful Christmastime (Full Length Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,nl,songs,30,6794168373,Babydoll,Jamie Miller,Pop,2026-08-07
+2026-12-19T17:05:51Z,nl,songs,31,186748283,Here Comes Santa Claus (Down Santa Claus Lane),Doris Day,Muziek,1949-01-01
+2026-12-19T17:05:51Z,nl,songs,32,1802742277,Christmas Every Day,Son Savage,Pop,2023-12-01
+2026-12-19T17:05:51Z,nl,songs,33,1831874378,Let It Snow! (10th Anniversary),Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,34,6795697687,Stop The Wedding!,Ashe,Pop,2026-08-07
+2026-12-19T17:05:51Z,nl,songs,35,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,nl,songs,36,52576042,Fairytale of New York (feat. Kirsty MacColl),The Pogues,Feestdagen,1987-11-23
+2026-12-19T17:05:51Z,nl,songs,37,281714391,This Christmas,Donny Hathaway,Feestdagen,1971-04-02
+2026-12-19T17:05:51Z,nl,songs,38,299701862,"Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",Bruce Springsteen,Muziek,1985-01-01
+2026-12-19T17:05:51Z,nl,songs,39,1440667795,Mistletoe,Justin Bieber,Feestdagen,2011-10-17
+2026-12-19T17:05:51Z,nl,songs,40,1440856020,Little Saint Nick,The Beach Boys,Feestdagen,1964-11-09
+2026-12-19T17:05:51Z,nl,songs,41,1438552410,"Baby, It's Cold Outside (feat. Meghan Trainor)",Brett Eldredge,Feestdagen,2016-10-28
+2026-12-19T17:05:51Z,nl,songs,42,1168801383,Santa Baby,Kylie Minogue,Pop,2016-11-25
+2026-12-19T17:05:51Z,nl,songs,43,1889992123,the cure,Olivia Rodrigo,Pop,2026-05-22
+2026-12-19T17:05:51Z,nl,songs,44,731437256,One More Sleep,Leona Lewis,Muziek,2013-11-29
+2026-12-19T17:05:51Z,nl,songs,45,171434558,Happy Holiday / The Holiday Season,Andy Williams,Muziek,1963-10-14
+2026-12-19T17:05:51Z,nl,songs,46,919420123,(There's No Place Like) Home for the Holidays (1954 Version),Perry Como,Muziek,1954-01-01
+2026-12-19T17:05:51Z,nl,songs,47,1443210201,The Christmas Song (Alternate Take),"Nat ""King"" Cole",Muziek,2014-05-23
+2026-12-19T17:05:51Z,nl,songs,48,1817609507,So Easy (To Fall In Love),Olivia Dean,Pop,2025-09-25
+2026-12-19T17:05:51Z,nl,songs,49,1484366486,Here (For Christmas),Lukas Graham,Feestdagen,2019-11-08
+2026-12-19T17:05:51Z,nl,songs,50,1831874372,Frosty the Snowman (feat. The Puppini Sisters),Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,51,1844932150,Choosin' Texas,Ella Langley,Country,2025-10-17
+2026-12-19T17:05:51Z,nl,songs,52,6842594052,VOGUE (feat. Tame Impala & FKA twigs),Don Toliver,Hiphop/Rap,2026-12-03
+2026-12-19T17:05:51Z,nl,songs,53,1749926250,Someday At Christmas,Stevie Wonder,Feestdagen,1967-11-27
+2026-12-19T17:05:51Z,nl,songs,54,676288368,Blue Christmas,Elvis Presley,Muziek,1957-10-15
+2026-12-19T17:05:51Z,nl,songs,55,1443832242,Run Rudolph Run,Chuck Berry,Rock,1958-01-01
+2026-12-19T17:05:51Z,nl,songs,56,669854833,Santa Claus Is Coming To Town,Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,57,6769552411,Great Expectation,SIENNA SPIRO,Pop,2026-07-02
+2026-12-19T17:05:51Z,nl,songs,58,669854834,Jingle Bells (feat. The Puppini Sisters),Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,59,1889992115,stupid song,Olivia Rodrigo,Pop,2026-06-12
+2026-12-19T17:05:51Z,nl,songs,60,6796864754,BbY WOW,"KAROL G, Judeline & rusowsky",Muziek,2026-08-05
+2026-12-19T17:05:51Z,nl,songs,61,1440953981,Wonderful Christmastime (Edited Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,nl,songs,62,255902643,2000 Miles,Pretenders,Muziek,1984-01-21
+2026-12-19T17:05:51Z,nl,songs,63,1365040125,Stop the Cavalry,Jona Lewie,Rock,1982-06-01
+2026-12-19T17:05:51Z,nl,songs,64,6819742169,Spijt Komt Later,Isabèl Usher & Kraantje Pappie,Pop,2026-10-30
+2026-12-19T17:05:51Z,nl,songs,65,1586039529,"Santa, Can't You Hear Me",Kelly Clarkson & Ariana Grande,Feestdagen,2021-10-15
+2026-12-19T17:05:51Z,nl,songs,66,1434927132,Have Yourself A Merry Little Christmas,Judy Garland,Pop,1994-01-01
+2026-12-19T17:05:51Z,nl,songs,67,269573364,Billie Jean,Michael Jackson,Pop,1982-11-29
+2026-12-19T17:05:51Z,nl,songs,68,1793663645,Ordinary,Alex Warren,Pop,2024-09-26
+2026-12-19T17:05:51Z,nl,songs,69,1452949759,I Saw Mommy Kissing Santa Claus,Jackson 5,Feestdagen,1970-10-01
+2026-12-19T17:05:51Z,nl,songs,70,6781238591,Merry Xmas Everybody,Slade,Rock,1973-12-07
+2026-12-19T17:05:51Z,nl,songs,71,185717604,Africa,Toto,Rock,1982-04-08
+2026-12-19T17:05:51Z,nl,songs,72,1442931465,Winter Wonderland (Bonus Track),Jason Mraz,Feestdagen,2005-01-01
+2026-12-19T17:05:51Z,nl,songs,73,1820918468,Rein Me In,Sam Fender & Olivia Dean,Alternative,2025-10-17
+2026-12-19T17:05:51Z,nl,songs,74,1440098013,Santa's Coming For Us,Sia,Feestdagen,2017-10-30
+2026-12-19T17:05:51Z,nl,songs,75,6768469976,Dai Dai,Shakira & Burna Boy,Pop,2026-05-14
+2026-12-19T17:05:51Z,nl,songs,76,669854848,I'll Be Home For Christmas,Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,77,736799871,Somewhere Only We Know,Lily Allen,Feestdagen,2013-11-10
+2026-12-19T17:05:51Z,nl,songs,78,1535473482,Christmas Without You,Ava Max,Feestdagen,2020-01-01
+2026-12-19T17:05:51Z,nl,songs,79,1537659110,My Only Wish (This Year),Britney Spears,Muziek,2000-11-14
+2026-12-19T17:05:51Z,nl,songs,80,6769070199,Movin' To The Sun,"HUGEL, Imael Angel & Ultra Naté",Elektronisch,2026-05-22
+2026-12-19T17:05:51Z,nl,songs,81,1833328840,The Fate of Ophelia,Taylor Swift,Pop,2025-10-03
+2026-12-19T17:05:51Z,nl,songs,82,696354552,I Wish It Could Be Christmas Everyday (2006 Remastered Version),Wizzard,Pop,1973-12-01
+2026-12-19T17:05:51Z,nl,songs,83,293005700,Silver Bells (feat. Count Basie and His Big Band),Tony Bennett,Feestdagen,2008-10-14
+2026-12-19T17:05:51Z,nl,songs,84,6792884101,Ain't In LA,ADÉLA,Pop,2026-07-23
+2026-12-19T17:05:51Z,nl,songs,85,585972807,Christmas (Baby Please Come Home),Mariah Carey,Muziek,1994-10-28
+2026-12-19T17:05:51Z,nl,songs,86,6809508003,100 Tranen,"Qlas, Antoon & Boef",Hiphop/Rap,2026-09-17
+2026-12-19T17:05:51Z,nl,songs,87,1425235224,Mele Kalikimaka (Merry Christmas),Bing Crosby & The Andrews Sisters,Feestdagen,1945-12-01
+2026-12-19T17:05:51Z,nl,songs,88,268456213,It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra),Perry Como & The Fontane Sisters,Muziek,2004-11-02
+2026-12-19T17:05:51Z,nl,songs,89,342414723,Rockin' Around the Christmas Tree (Re-Recorded Version),Brenda Lee,Muziek,1991-09-13
+2026-12-19T17:05:51Z,nl,songs,90,923608498,Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Frank Sinatra,Muziek,1950-01-01
+2026-12-19T17:05:51Z,nl,songs,91,200304082,Up On The House Top (Ho Ho Ho) [with Carl Cotner and His Orchestra],Gene Autry,Muziek,2004-01-01
+2026-12-19T17:05:51Z,nl,songs,92,1838737598,WHERE IS MY HUSBAND!,RAYE,Pop,2025-09-19
+2026-12-19T17:05:51Z,nl,songs,93,1201058113,Lush Life,Zara Larsson,Pop,2017-03-17
+2026-12-19T17:05:51Z,nl,songs,94,6781074080,My Body Isn't Ready,sombr,Pop,2026-06-25
+2026-12-19T17:05:51Z,nl,songs,95,6812477282,Go Easy,Dua Lipa,Pop,2026-11-20
+2026-12-19T17:05:51Z,nl,songs,96,6844988094,My Only Vice,Justice & The Weeknd,Elektronisch,2026-12-11
+2026-12-19T17:05:51Z,nl,songs,97,669854843,Christmas (Baby Please Come Home),Michael Bublé,Feestdagen,2011-10-14
+2026-12-19T17:05:51Z,nl,songs,98,635770202,Hotel California,Eagles,Rock,1976-12-08
+2026-12-19T17:05:51Z,nl,songs,99,1526194192,Mr. Brightside,The Killers,Rock,2003-09-29
+2026-12-19T17:05:51Z,nl,songs,100,202272624,Dreams,Fleetwood Mac,Rock,1987-04-14
+2026-12-19T17:05:51Z,be,apps-free,1,6760173601,Muse from Meta,"Meta Platforms, Inc.",,2026-12-06
+2026-12-19T17:05:51Z,be,apps-free,2,449594317,EasyPark - Parking made easy,Easy Park AS,,2011-07-25
+2026-12-19T17:05:51Z,be,apps-free,3,6473753684,Claude by Anthropic,Anthropic PBC,,2024-05-13
+2026-12-19T17:05:51Z,be,apps-free,4,1223471316,"Shop: Track, Pay, Discover",Shopify Inc.,,2019-10-08
+2026-12-19T17:05:51Z,be,apps-free,5,6764878003,Kinepolis Belgium,Kinepolis Group N.V.,,2026-10-26
+2026-12-19T17:05:51Z,be,apps-free,6,6514312894,FlickReels - AI Story & Drama,FARSUN PTE. LTD.,,2024-07-17
+2026-12-19T17:05:51Z,be,apps-free,7,932002377,Drawnames | Secret Santa app,Meetrix Online,,2021-12-13
+2026-12-19T17:05:51Z,be,apps-free,8,6448311069,ChatGPT,"OpenAI OpCo, LLC",,2023-05-30
+2026-12-19T17:05:51Z,be,apps-free,9,368677368,"Uber: Rides, eats, and more","Uber Technologies, Inc.",,2010-05-21
+2026-12-19T17:05:51Z,be,apps-free,10,1504870215,SNCB/NMBS: Timetable & tickets,NMBS / SNCB,,2020-09-08
+2026-12-19T17:05:51Z,be,apps-free,11,6504407951,Pluxee,Pluxee International,Lifestyle,2025-07-30
+2026-12-19T17:05:51Z,be,apps-free,12,1531860284,Action,Action Service & Distributie BV.,Shopping,2022-10-18
+2026-12-19T17:05:51Z,be,apps-free,13,6477489729,Google Gemini,Google,Productivity,2024-11-13
+2026-12-19T17:05:51Z,be,apps-free,14,6839538233,Playout: Get Rewarded,TesterMAX,Entertainment,2026-12-11
+2026-12-19T17:05:51Z,be,apps-free,15,1279683771,My bpost,bpost,Utilities,2018-12-17
+2026-12-19T17:05:51Z,be,apps-free,16,1238611143,Lidl Plus,Lidl Digital International GmbH & Co. KG,Shopping,2020-01-28
+2026-12-19T17:05:51Z,be,apps-free,17,1629511999,MyGov.be,Belgium,Utilities,2024-05-13
+2026-12-19T17:05:51Z,be,apps-free,18,983156458,Microsoft Authenticator,Microsoft Corporation,Productivity,2015-05-30
+2026-12-19T17:05:51Z,be,apps-free,19,1500855883,CapCut: Video & Photo Editor,Bytedance Pte. Ltd,Photo & Video,2020-04-14
+2026-12-19T17:05:51Z,be,apps-free,20,773081156,ALDI België,ALDI Einkauf SE & Co. oHG,Shopping,2014-03-11
+2026-12-19T17:05:51Z,be,apps-free,21,1462636376,C&A Fashion Online Shop,C&A Mode GmbH & Co. KG,Shopping,2019-05-08
+2026-12-19T17:05:51Z,be,apps-free,22,1118862745,Xtra,Colruyt Group Services,Shopping,2017-03-31
+2026-12-19T17:05:51Z,be,apps-free,23,6670430706,DramaWave - Dramas & Reels,SKYWORK AI PTE LTD,Entertainment,2024-10-02
+2026-12-19T17:05:51Z,be,apps-free,24,1452164827,IKEA,Inter IKEA Systems B.V.,Shopping,2021-04-26
+2026-12-19T17:05:51Z,be,apps-free,25,335187483,Amazon Shopping,Amazon,Shopping,2011-01-03
+2026-12-19T17:05:51Z,be,apps-free,26,932493382,Revolut — Mobile Finance,Revolut Ltd,Finance,2015-03-01
+2026-12-19T17:05:51Z,be,apps-free,27,582957484,Monizze,MONIZZE,Finance,2015-04-11
+2026-12-19T17:05:51Z,be,apps-free,28,6737405927,Telenet Play Sports,Telenet,Sports,2025-04-24
+2026-12-19T17:05:51Z,be,apps-free,29,904894760,bol,bol.com,Shopping,2014-09-10
+2026-12-19T17:05:51Z,be,apps-free,30,585027354,Google Maps,Google,Navigation,2012-12-13
+2026-12-19T17:05:51Z,be,apps-free,31,632064380,Vinted: Shop & sell pre-loved,Vinted Limited,Shopping,2013-04-11
+2026-12-19T17:05:51Z,be,apps-free,32,323229106,Waze Navigation & Live Traffic,Waze Inc.,Navigation,2009-08-01
+2026-12-19T17:05:51Z,be,apps-free,33,545519333,Amazon Prime Video,AMZN Mobile LLC,Entertainment,2016-12-14
+2026-12-19T17:05:51Z,be,apps-free,34,1181309300,itsme,Belgian Mobile ID SA,Utilities,2017-05-29
+2026-12-19T17:05:51Z,be,apps-free,35,1058959277,Uber Eats: Food & Groceries,"Uber Technologies, Inc.",Food & Drink,2016-06-06
+2026-12-19T17:05:51Z,be,apps-free,36,1605760107,Woolsocks: The money app,Woolsocks AG,Finance,2022-07-14
+2026-12-19T17:05:51Z,be,apps-free,37,535886823,Google Chrome,Google,Utilities,2012-06-28
+2026-12-19T17:05:51Z,be,apps-free,38,1463175036,My Delhaize,Delhaize Group,Shopping,2019-05-28
+2026-12-19T17:05:51Z,be,apps-free,39,1488269261,"Whatnot: Shop, Sell, Connect",Whatnot Inc.,Shopping,2019-12-06
+2026-12-19T17:05:51Z,be,apps-free,40,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,Entertainment,2023-04-18
+2026-12-19T17:05:51Z,be,apps-free,41,1446075923,Disney+,Disney,Entertainment,2020-09-14
+2026-12-19T17:05:51Z,be,apps-free,42,675033630,Bolt: Request a Ride,BOLT TECHNOLOGY OU,Travel,2013-07-24
+2026-12-19T17:05:51Z,be,apps-free,43,284815942,Google - More ways to search,Google,Utilities,2019-02-12
+2026-12-19T17:05:51Z,be,apps-free,44,6480136315,Suno: Songs & Music Maker,"Suno, Inc.",Music,2024-10-27
+2026-12-19T17:05:51Z,be,apps-free,45,6737068251,Moose Bar,Anykrowd,Entertainment,2024-10-21
+2026-12-19T17:05:51Z,be,apps-free,46,363590051,Netflix,"Netflix, Inc.",Entertainment,2014-09-11
+2026-12-19T17:05:51Z,be,apps-free,47,1288723196,Microsoft Edge,Microsoft Corporation,Utilities,2018-01-10
+2026-12-19T17:05:51Z,be,apps-free,48,1294194004,MyEdenred Belgium,Edenred Belgium,Utilities,2018-10-29
+2026-12-19T17:05:51Z,be,apps-free,49,1151434781,Kruidvat,Kruidvat Retail BV,Shopping,2016-09-16
+2026-12-19T17:05:51Z,be,apps-free,50,570060128,Duolingo: Language & Chess,Duolingo,Education,2012-11-13
+2026-12-19T17:05:51Z,be,apps-free,51,324684580,Spotify: Music and Podcasts,Spotify,Music,2011-11-15
+2026-12-19T17:05:51Z,be,apps-free,52,1566524584,ONLY STORES,ONLY STORES A/S,Shopping,2021-09-27
+2026-12-19T17:05:51Z,be,apps-free,53,970053203,Doccle,Doccle,Productivity,2015-06-17
+2026-12-19T17:05:51Z,be,apps-free,54,626702792,My Orange BE,Orange BE,Utilities,2013-04-16
+2026-12-19T17:05:51Z,be,apps-free,55,456910787,De Lijn,De Lijn,Travel,2011-09-14
+2026-12-19T17:05:51Z,be,apps-free,56,500003565,"Ticketmaster－Buy, Sell Tickets",Ticketmaster,Entertainment,2025-05-05
+2026-12-19T17:05:51Z,be,apps-free,57,422689480,Gmail - Email by Google,Google,Productivity,2011-11-02
+2026-12-19T17:05:51Z,be,apps-free,58,503451073,Alibaba.com B2B Trade App,ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.,Shopping,2012-02-24
+2026-12-19T17:05:51Z,be,apps-free,59,6742833029,Myhealth BE,RIZIV-INAMI,Health & Fitness,2026-03-02
+2026-12-19T17:05:51Z,be,apps-free,60,1462744119,Brico App,Maxeda DIY,Shopping,2019-10-07
+2026-12-19T17:05:51Z,be,apps-free,61,6740224837,"Joybuy-Don't just buy, Joybuy!",Joybuy,Shopping,2025-03-10
+2026-12-19T17:05:51Z,be,apps-free,62,429047995,Pinterest: Lifestyle Ideas,"Pinterest, Inc.",Lifestyle,2011-04-28
+2026-12-19T17:05:51Z,be,apps-free,63,1364967778,ING Banking,ING BELGIUM,Finance,2019-12-09
+2026-12-19T17:05:51Z,be,apps-free,64,6444912481,UK ETA,Home Office,Utilities,2023-10-23
+2026-12-19T17:05:51Z,be,apps-free,65,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,2022-09-18
+2026-12-19T17:05:51Z,be,apps-free,66,663780975,4411 – Parking & Mobility,Be-Mobile,Navigation,2013-08-22
+2026-12-19T17:05:51Z,be,apps-free,67,6472827673,HBO Max: Stream Movies & TV,"WarnerMedia Global Digital Services, LLC",Entertainment,2024-06-10
+2026-12-19T17:05:51Z,be,apps-free,68,585629514,Zalando – fashion & clothing,Zalando SE,Shopping,2014-06-12
+2026-12-19T17:05:51Z,be,apps-free,69,1562119194,ENGIE Smart App,Electrabel,Utilities,2021-06-16
+2026-12-19T17:05:51Z,be,apps-free,70,333214143,Takeaway.com - Belgium,Takeaway.com Central Core B.V.,Food & Drink,2009-10-07
+2026-12-19T17:05:51Z,be,apps-free,71,1564419343,Dreamehome,"Dreame Innovation Technology (Suzhou) Co., Ltd.",Utilities,2021-10-21
+2026-12-19T17:05:51Z,be,apps-free,72,686449807,Telegram Messenger,Telegram FZ-LLC,Social Networking,2013-08-14
+2026-12-19T17:05:51Z,be,apps-free,73,484527651,Île-de-France Mobilités,Ile de France Mobilites,Navigation,2012-01-27
+2026-12-19T17:05:51Z,be,apps-free,74,388497605,Google Authenticator,Google,Utilities,2010-09-20
+2026-12-19T17:05:51Z,be,apps-free,75,1536598997,Mijn CM,Mutualites Chretiennes - Christelijke Mutualiteiten,Health & Fitness,2020-12-21
+2026-12-19T17:05:51Z,be,apps-free,76,1337574835,VRT MAX,VRT,Entertainment,2018-08-06
+2026-12-19T17:05:51Z,be,apps-free,77,1115120118,Klarna: Smarter everyday money,Klarna Bank AB,Finance,2016-06-22
+2026-12-19T17:05:51Z,be,apps-free,78,389801252,Instagram,"Instagram, Inc.",Photo & Video,2010-10-06
+2026-12-19T17:05:51Z,be,apps-free,79,1222822904,SmartThings,"Samsung Electronics Co., Ltd.",Lifestyle,2017-06-20
+2026-12-19T17:05:51Z,be,apps-free,80,1673567402,Freecash - Get Rewarded,Freecash - Get Paid Real Money,Entertainment,2025-11-03
+2026-12-19T17:05:51Z,be,apps-free,81,680819774,Google Home,Google,Lifestyle,2013-10-17
+2026-12-19T17:05:51Z,be,apps-free,82,367003839,Booking.com Travel Deals,Booking.com,Travel,2010-04-14
+2026-12-19T17:05:51Z,be,apps-free,83,327535329,Albert Heijn supermarkt,Albert Heijn,Shopping,2009-11-12
+2026-12-19T17:05:51Z,be,apps-free,84,835599320,"TikTok - Videos, Music & LIVE",TikTok Ltd.,Entertainment,2014-04-02
+2026-12-19T17:05:51Z,be,apps-free,85,1397865865,Package Tracking - pkge Mobile,DARADDO APPS,Business,2018-07-25
+2026-12-19T17:05:51Z,be,apps-free,86,547951480,ZARA,"Industria de Diseno Textil, S.A.",Shopping,2012-08-01
+2026-12-19T17:05:51Z,be,apps-free,87,1261812151,Notino: perfumes and cosmetics,Notino,Shopping,2023-09-04
+2026-12-19T17:05:51Z,be,apps-free,88,1510944943,Cleanup: Clean Storage Space,CODEWAY TECHNOLOGIES - FZCO,Utilities,2020-12-17
+2026-12-19T17:05:51Z,be,apps-free,89,897446215,Canva: AI Video & Photo Editor,Canva,Photo & Video,2014-10-15
+2026-12-19T17:05:51Z,be,apps-free,90,311785642,AutoScout24: Buying & leasing,AutoScout24 GmbH,Productivity,2009-08-16
+2026-12-19T17:05:51Z,be,apps-free,91,6446901002,Threads,"Instagram, Inc.",Social Networking,2023-12-14
+2026-12-19T17:05:51Z,be,apps-free,92,513218878,PostNL,PostNL Holding B.V.,Lifestyle,2012-04-04
+2026-12-19T17:05:51Z,be,apps-free,93,349866256,tricount: Split & Settle Bills,Tricount,Finance,2010-02-01
+2026-12-19T17:05:51Z,be,apps-free,94,284882215,Facebook,"Meta Platforms, Inc.",Social Networking,2019-02-05
+2026-12-19T17:05:51Z,be,apps-free,95,483589694,Proximus: all in one place,Proximus,Utilities,2011-12-21
+2026-12-19T17:05:51Z,be,apps-free,96,910898851,Social Deal - The best deals,Social Deal,Travel,2014-08-28
+2026-12-19T17:05:51Z,be,apps-free,97,507874739,Google Drive – online backup,Google,Productivity,2012-06-28
+2026-12-19T17:05:51Z,be,apps-free,98,309735670,Indeed Job Search,Indeed Inc.,Business,2010-01-28
+2026-12-19T17:05:51Z,be,apps-free,99,6749936320,ReelyGo - Stream Short Dramas,TITIAN PTE. LTD.,Entertainment,2025-09-17
+2026-12-19T17:05:51Z,be,apps-free,100,1217507712,McDonald's,McDonald's Global Markets LLC,Food & Drink,2018-10-24
+2026-12-19T17:05:51Z,be,songs,1,585972803,All I Want for Christmas Is You,Mariah Carey,Music,1994-10-28
+2026-12-19T17:05:51Z,be,songs,2,202117984,Last Christmas (Single Version),Wham!,Christmas,1984-12-01
+2026-12-19T17:05:51Z,be,songs,3,6829004300,Dedans,L2B,Hip-Hop/Rap,2026-11-06
+2026-12-19T17:05:51Z,be,songs,4,1358462132,Jingle Bell Rock,Bobby Helms,Christmas,1957-12-02
+2026-12-19T17:05:51Z,be,songs,5,1537216368,Underneath the Tree,Kelly Clarkson,Christmas,2013-10-25
+2026-12-19T17:05:51Z,be,songs,6,1440830243,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,Music,1959-11-16
+2026-12-19T17:05:51Z,be,songs,7,1831874211,It's Beginning to Look a Lot like Christmas,Michael Bublé,Christmas,2011-10-14
+2026-12-19T17:05:51Z,be,songs,8,171434594,It's the Most Wonderful Time of the Year,Andy Williams,Music,1963-10-14
+2026-12-19T17:05:51Z,be,songs,9,1890501765,Chaussures Roses,TeddyBear,Pop,2026-04-24
+2026-12-19T17:05:51Z,be,songs,10,1434774881,Rockin' Around the Christmas Tree (Single Version),Brenda Lee,Christmas,1991-01-01
+2026-12-19T17:05:51Z,be,songs,11,255615879,Feliz Navidad,José Feliciano,Christmas,1970-11-01
+2026-12-19T17:05:51Z,be,songs,12,6803864930,12,Mauvais Djo,Hip-Hop/Rap,2026-09-04
+2026-12-19T17:05:51Z,be,songs,13,6812477273,Flower In A Hurricane,"Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",Alternative,2026-11-20
+2026-12-19T17:05:51Z,be,songs,14,6809781929,Fille à Papa,Vacra & La Rvfleuze,Hip-Hop/Rap,2026-09-18
+2026-12-19T17:05:51Z,be,songs,15,6809755256,Jet Lag,Tiakola & Jorja Smith,Music,2026-09-23
+2026-12-19T17:05:51Z,be,songs,16,6775967738,Mélo Décalé,Tiakola,Hip-Hop/Rap,2026-06-12
+2026-12-19T17:05:51Z,be,songs,17,6822497774,Housewife,Tate McRae,Pop,2026-10-15
+2026-12-19T17:05:51Z,be,songs,18,6794168373,Babydoll,Jamie Miller,Pop,2026-08-07
+2026-12-19T17:05:51Z,be,songs,19,6774091989,Tchiki,Aya Nakamura,Music,2026-05-30
+2026-12-19T17:05:51Z,be,songs,20,6816216709,ÇA CHAUFFE,SDM,Hip-Hop/Rap,2026-11-13
+2026-12-19T17:05:51Z,be,songs,21,1802742277,Christmas Every Day,Son Savage,Pop,2023-12-01
+2026-12-19T17:05:51Z,be,songs,22,186748283,Here Comes Santa Claus (Down Santa Claus Lane),Doris Day,Music,1949-01-01
+2026-12-19T17:05:51Z,be,songs,23,1536468983,Tout en Gucci,Ninho,Hip-Hop/Rap,2020-03-07
+2026-12-19T17:05:51Z,be,songs,24,425847943,Winter Wonderland,Aretha Franklin,Music,1964-11-16
+2026-12-19T17:05:51Z,be,songs,25,6795697687,Stop The Wedding!,Ashe,Pop,2026-08-07
+2026-12-19T17:05:51Z,be,songs,26,6841193829,Naomi Campbell,Bouss,Hip-Hop/Rap,2026-10-16
+2026-12-19T17:05:51Z,be,songs,27,923608497,Santa Claus Is Comin' to Town,Frank Sinatra,Music,1947-12-28
+2026-12-19T17:05:51Z,be,songs,28,1840188177,melodrama,disiz & Theodora,Pop,2025-09-26
+2026-12-19T17:05:51Z,be,songs,29,6812268638,4,Mauvais Djo,Music,2026-09-04
+2026-12-19T17:05:51Z,be,songs,30,1565402015,Sur paname,Ninho,Hip-Hop/Rap,2021-05-14
+2026-12-19T17:05:51Z,be,songs,31,1749926433,What Christmas Means To Me,Stevie Wonder,Christmas,1967-11-27
+2026-12-19T17:05:51Z,be,songs,32,6796864754,BbY WOW,"KAROL G, Judeline & rusowsky",Music,2026-08-05
+2026-12-19T17:05:51Z,be,songs,33,6773819547,Bodycount,Le Crime & TK,Hip-Hop/Rap,2026-06-11
+2026-12-19T17:05:51Z,be,songs,34,6810726350,Le Plus Beau,TeddyBear,Pop,2026-09-17
+2026-12-19T17:05:51Z,be,songs,35,1157195547,Dis-moi que tu m'aimes,Ninho,Hip-Hop/Rap,2016-10-21
+2026-12-19T17:05:51Z,be,songs,36,6830218966,Gandhi,Mous-K & Lagui,Hip-Hop/Rap,2026-12-04
+2026-12-19T17:05:51Z,be,songs,37,1597121344,Jefe,Ninho,Hip-Hop/Rap,2021-12-03
+2026-12-19T17:05:51Z,be,songs,38,1885121091,"À l'aise (feat. L2B, MC YOSHI, Mauvais Djo & Kokosvoice)",TRIANGLE DES BERMUDES,Music,2026-04-03
+2026-12-19T17:05:51Z,be,songs,39,6764794375,Sexy Nana,Aya Nakamura & La Rvfleuze,Music,2025-11-21
+2026-12-19T17:05:51Z,be,songs,40,1597121648,VVS,Ninho,Hip-Hop/Rap,2021-12-03
+2026-12-19T17:05:51Z,be,songs,41,336037282,Sleigh Ride,The Ronettes,Music,1963-11-22
+2026-12-19T17:05:51Z,be,songs,42,1425235073,White Christmas,Bing Crosby,Christmas,1945-12-01
+2026-12-19T17:05:51Z,be,songs,43,6804638350,Maladie,Mauvais Djo,Hip-Hop/Rap,2026-03-20
+2026-12-19T17:05:51Z,be,songs,44,1757803302,CARTIER SANTOS,SDM,Hip-Hop/Rap,2024-09-27
+2026-12-19T17:05:51Z,be,songs,45,1826530261,UNETHICAL,Faouzia,Pop,2025-08-01
+2026-12-19T17:05:51Z,be,songs,46,6769552411,Great Expectation,SIENNA SPIRO,Pop,2026-07-02
+2026-12-19T17:05:51Z,be,songs,47,6816216698,BANTU MENTALITÉ,SDM & Ninho,Hip-Hop/Rap,2026-11-13
+2026-12-19T17:05:51Z,be,songs,48,1666897006,Parfum quartier,Jul,Hip-Hop/Rap,2017-09-24
+2026-12-19T17:05:51Z,be,songs,49,6842370546,Chambre d'hôtel,Rsko & Mauvais Djo,Hip-Hop/Rap,2026-12-14
+2026-12-19T17:05:51Z,be,songs,50,1302388764,De l'autre côté (feat. Nekfeu),Ninho,Hip-Hop/Rap,2017-09-08
+2026-12-19T17:05:51Z,be,songs,51,635815759,Please Come Home for Christmas,Eagles,Christmas,1978-11-27
+2026-12-19T17:05:51Z,be,songs,52,6813131671,Pilé,Mauvais Djo,Hip-Hop/Rap,2025-08-15
+2026-12-19T17:05:51Z,be,songs,53,1440098017,Snowman,Sia,Christmas,2017-11-09
+2026-12-19T17:05:51Z,be,songs,54,1707807608,Tu connais,Werenoi,Hip-Hop/Rap,2023-09-22
+2026-12-19T17:05:51Z,be,songs,55,1581451369,Scarface,Werenoi,Hip-Hop/Rap,2021-08-17
+2026-12-19T17:05:51Z,be,songs,56,6844085064,Today,Guy2Bezbar & Mauvais Djo,Music,2026-12-10
+2026-12-19T17:05:51Z,be,songs,57,1443210201,The Christmas Song (Alternate Take),"Nat ""King"" Cole",Music,2014-05-23
+2026-12-19T17:05:51Z,be,songs,58,1484366486,Here (For Christmas),Lukas Graham,Christmas,2019-11-08
+2026-12-19T17:05:51Z,be,songs,59,6773813572,La pétasse,Aya Nakamura,Music,2026-05-30
+2026-12-19T17:05:51Z,be,songs,60,1768971934,Laboratoire,Werenoi,Hip-Hop/Rap,2023-03-09
+2026-12-19T17:05:51Z,be,songs,61,6841193536,Maniac,Bouss,Hip-Hop/Rap,2026-10-16
+2026-12-19T17:05:51Z,be,songs,62,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,be,songs,63,6830219235,Criminel (feat. SDM),Mous-K,Hip-Hop/Rap,2026-12-04
+2026-12-19T17:05:51Z,be,songs,64,1484999360,Step into Christmas,Elton John,Pop,1973-10-05
+2026-12-19T17:05:51Z,be,songs,65,1879523794,Pocahontas,PLK,Hip-Hop/Rap,2026-03-13
+2026-12-19T17:05:51Z,be,songs,66,1440953990,Wonderful Christmastime (Full Length Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,be,songs,67,1440856020,Little Saint Nick,The Beach Boys,Christmas,1964-11-09
+2026-12-19T17:05:51Z,be,songs,68,6809755258,La Nocturne,Tiakola & Theodora,Music,2026-09-23
+2026-12-19T17:05:51Z,be,songs,69,336037344,Christmas (Baby Please Come Home),Darlene Love,Music,1963-11-22
+2026-12-19T17:05:51Z,be,songs,70,6828537514,Shotta's.,Season 25,R&B/Soul,2026-09-20
+2026-12-19T17:05:51Z,be,songs,71,6768469976,Dai Dai,Shakira & Burna Boy,Pop,2026-05-14
+2026-12-19T17:05:51Z,be,songs,72,1889992123,the cure,Olivia Rodrigo,Pop,2026-05-22
+2026-12-19T17:05:51Z,be,songs,73,1885121096,"Balek (feat. Aya Nakamura, MC YOSHI, Mauvais Djo & Kokosvoice)",TRIANGLE DES BERMUDES,Music,2026-04-03
+2026-12-19T17:05:51Z,be,songs,74,6841193914,Mosseba,Bouss,Hip-Hop/Rap,2026-10-16
+2026-12-19T17:05:51Z,be,songs,75,919420123,(There's No Place Like) Home for the Holidays (1954 Version),Perry Como,Music,1954-01-01
+2026-12-19T17:05:51Z,be,songs,76,6818551658,CYBERTESLA,L2B,Hip-Hop/Rap,2026-10-08
+2026-12-19T17:05:51Z,be,songs,77,6826164995,Kiffeuse,Leto & Aya Nakamura,Hip-Hop/Rap,2026-11-27
+2026-12-19T17:05:51Z,be,songs,78,6836810683,Roulette Russe,Lagui,Hip-Hop/Rap,2026-11-26
+2026-12-19T17:05:51Z,be,songs,79,6781074080,My Body Isn't Ready,sombr,Pop,2026-06-25
+2026-12-19T17:05:51Z,be,songs,80,269573364,Billie Jean,Michael Jackson,Pop,1982-11-29
+2026-12-19T17:05:51Z,be,songs,81,1621517615,Meuda,Tiakola,Hip-Hop/Rap,2022-05-27
+2026-12-19T17:05:51Z,be,songs,82,1847992612,Raindance,Dave & Tems,Hip-Hop/Rap,2025-10-24
+2026-12-19T17:05:51Z,be,songs,83,1453399179,La vie qu'on mène,Ninho,Hip-Hop/Rap,2019-03-22
+2026-12-19T17:05:51Z,be,songs,84,1831874372,Frosty the Snowman (feat. The Puppini Sisters),Michael Bublé,Christmas,2011-10-14
+2026-12-19T17:05:51Z,be,songs,85,1440650961,Beauty and a Beat (feat. Nicki Minaj),Justin Bieber,Pop,2012-06-15
+2026-12-19T17:05:51Z,be,songs,86,1444319982,Santa Tell Me,Ariana Grande,Christmas,2013-12-13
+2026-12-19T17:05:51Z,be,songs,87,1440888904,Θ. Macarena,Damso,Hip-Hop/Rap,2017-04-28
+2026-12-19T17:05:51Z,be,songs,88,1597122248,Mood,Ninho,Hip-Hop/Rap,2021-12-03
+2026-12-19T17:05:51Z,be,songs,89,1854190356,Triste everyday,Jul,Hip-Hop/Rap,2025-12-05
+2026-12-19T17:05:51Z,be,songs,90,299701862,"Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",Bruce Springsteen,Music,1985-01-01
+2026-12-19T17:05:51Z,be,songs,91,1793663645,Ordinary,Alex Warren,Pop,2024-09-26
+2026-12-19T17:05:51Z,be,songs,92,1883679876,Jamaican (Bam Bam),HUGEL & SOLTO (FR),Music,2025-11-07
+2026-12-19T17:05:51Z,be,songs,93,1719591445,J'fais plaisir à la zone (feat. SDM),Jul,Hip-Hop/Rap,2023-12-08
+2026-12-19T17:05:51Z,be,songs,94,1445001424,Do They Know It's Christmas? (Original 1984 Version),Band Aid,Music,1984-12-03
+2026-12-19T17:05:51Z,be,songs,95,6816893848,J'assume,RnBoi,R&B/Soul,2026-10-16
+2026-12-19T17:05:51Z,be,songs,96,171434558,Happy Holiday / The Holiday Season,Andy Williams,Music,1963-10-14
+2026-12-19T17:05:51Z,be,songs,97,1771385253,Pétunias,Werenoi,Hip-Hop/Rap,2024-02-16
+2026-12-19T17:05:51Z,be,songs,98,1876522627,Argent Sale - A COLORS SHOW,La Rvfleuze,Music,2026-02-16
+2026-12-19T17:05:51Z,be,songs,99,1830026308,PARISIENNE,GIMS & La Mano 1.9,Hip-Hop/Rap,2025-02-20
+2026-12-19T17:05:51Z,be,songs,100,6769070199,Movin' To The Sun,"HUGEL, Imael Angel & Ultra Naté",Electronic,2026-05-22
+2026-12-19T17:05:51Z,de,apps-free,1,6760173601,Muse von Meta,"Meta Platforms, Inc.",,2026-12-06
+2026-12-19T17:05:51Z,de,apps-free,2,6742321547,i-Kfz,Kraftfahrt-Bundesamt,,2025-11-05
+2026-12-19T17:05:51Z,de,apps-free,3,6473753684,Claude by Anthropic,Anthropic PBC,,2024-05-13
+2026-12-19T17:05:51Z,de,apps-free,4,6737608605,AOK Ident,AOK Mein Leben GbR,,2025-01-15
+2026-12-19T17:05:51Z,de,apps-free,5,1223471316,"Shop: Tracken, Zahlen, Finden",Shopify Inc.,,2019-10-08
+2026-12-19T17:05:51Z,de,apps-free,6,1331065474,Nect Wallet,Nect,,2018-10-08
+2026-12-19T17:05:51Z,de,apps-free,7,329315203,Post & DHL,Deutsche Post AG,,2009-11-20
+2026-12-19T17:05:51Z,de,apps-free,8,948660805,AusweisApp Bund,Governikus Service GmbH,,2019-09-26
+2026-12-19T17:05:51Z,de,apps-free,9,1238611143,Lidl Plus,Lidl Digital International GmbH & Co. KG,,2019-06-12
+2026-12-19T17:05:51Z,de,apps-free,10,634957574,DEICHMANN Schuhe,Deichmann SE,,2013-05-31
+2026-12-19T17:05:51Z,de,apps-free,11,1272688648,EDEKA,EDEKA ZENTRALE Stiftung & Co. KG,Essen und Trinken,2017-10-26
+2026-12-19T17:05:51Z,de,apps-free,12,6477489729,Google Gemini,Google,Produktivität,2024-11-13
+2026-12-19T17:05:51Z,de,apps-free,13,6448311069,ChatGPT,"OpenAI OpCo, LLC",Produktivität,2023-05-24
+2026-12-19T17:05:51Z,de,apps-free,14,368677368,Uber: Ride-Hailing & Taxis,"Uber Technologies, Inc.",Reisen,2010-05-21
+2026-12-19T17:05:51Z,de,apps-free,15,1462636376,C&A Mode Online Shop,C&A Mode GmbH & Co. KG,Shopping,2019-09-04
+2026-12-19T17:05:51Z,de,apps-free,16,1087780386,Kaufland: deine XTRA Vorteile,Schwarz Digits IT KG,Shopping,2016-04-05
+2026-12-19T17:05:51Z,de,apps-free,17,1500855883,CapCut: Video- und Fotoeditor,Bytedance Pte. Ltd,Foto und Video,2020-04-14
+2026-12-19T17:05:51Z,de,apps-free,18,379404334,Netto plus,Netto Marken-Discount Stiftung & Co. KG,Lifestyle,2010-07-14
+2026-12-19T17:05:51Z,de,apps-free,19,449594317,EasyPark parken - Park App,Easy Park AS,Reisen,2011-07-25
+2026-12-19T17:05:51Z,de,apps-free,20,1034309353,Rossmann,Dirk Rossmann GmbH - Drogerie,Lifestyle,2015-09-13
+2026-12-19T17:05:51Z,de,apps-free,21,714121079,REWE - Supermarkt,REWE Markt GmbH,Essen und Trinken,2013-10-01
+2026-12-19T17:05:51Z,de,apps-free,22,6670430706,DramaWave - Drama & Reel,SKYWORK AI PTE LTD,Unterhaltung,2024-10-02
+2026-12-19T17:05:51Z,de,apps-free,23,1186271926,Mein dm,dm-drogerie markt GmbH + Co. KG,Shopping,2019-11-10
+2026-12-19T17:05:51Z,de,apps-free,24,632064380,Vinted: Secondhand-Marktplatz,Vinted Limited,Shopping,2013-04-11
+2026-12-19T17:05:51Z,de,apps-free,25,585027354,Google Maps,Google,Navigation,2012-12-13
+2026-12-19T17:05:51Z,de,apps-free,26,404844644,OTTO - Online Shopping & Möbel,Otto GmbH & Co. KGaA,Shopping,2010-11-30
+2026-12-19T17:05:51Z,de,apps-free,27,6514312894,FlickReels - AI Story & Drama,FARSUN PTE. LTD.,Unterhaltung,2024-07-17
+2026-12-19T17:05:51Z,de,apps-free,28,284815942,Google,Google,Dienst­programme,2019-02-12
+2026-12-19T17:05:51Z,de,apps-free,29,343555245,DB Navigator,Deutsche Bahn,Reisen,2009-12-15
+2026-12-19T17:05:51Z,de,apps-free,30,348712880,Amazon,Amazon,Shopping,2010-01-13
+2026-12-19T17:05:51Z,de,apps-free,31,1452164827,IKEA,Inter IKEA Systems B.V.,Shopping,2020-06-01
+2026-12-19T17:05:51Z,de,apps-free,32,407932476,MeinMagenta: Handy & Festnetz,Telekom Deutschland GmbH,Dienst­programme,2010-12-15
+2026-12-19T17:05:51Z,de,apps-free,33,1096204041,PENNY Coupons & Angebote,PENNY Markt GmbH,Lifestyle,2016-03-30
+2026-12-19T17:05:51Z,de,apps-free,34,1516484066,Müller,Mueller Handels GmbH & Co. KG,Shopping,2020-06-25
+2026-12-19T17:05:51Z,de,apps-free,35,6480136315,Suno - Musik Machen mit KI,"Suno, Inc.",Musik,2024-10-27
+2026-12-19T17:05:51Z,de,apps-free,36,583713833,CEWE Fotowelt: Fotobuch & mehr,CEWE Stiftung & Co. KGaA,Foto und Video,2012-12-19
+2026-12-19T17:05:51Z,de,apps-free,37,6777471316,mise – Essensplaner,TEGS LABS LTD,Essen und Trinken,2026-06-10
+2026-12-19T17:05:51Z,de,apps-free,38,283646709,"PayPal: Geld senden, verwalten","PayPal, Inc.",Finanzen,2019-02-03
+2026-12-19T17:05:51Z,de,apps-free,39,324684580,Spotify Musik und Podcasts,Spotify,Musik,2012-03-13
+2026-12-19T17:05:51Z,de,apps-free,40,524943492,McDonald’s Deutschland,McDonald's Deutschland LLC,Essen und Trinken,2012-05-15
+2026-12-19T17:05:51Z,de,apps-free,41,1410703839,Trade Republic: Broker & Bank,Trade Republic Bank GmbH,Finanzen,2018-08-04
+2026-12-19T17:05:51Z,de,apps-free,42,6797975926,IMO Car Wash,IMO CAR WASH,Shopping,2026-12-02
+2026-12-19T17:05:51Z,de,apps-free,43,1115120118,Klarna: Verwalte Geld smarter,Klarna Bank AB,Finanzen,2016-06-22
+2026-12-19T17:05:51Z,de,apps-free,44,6759037657,BA-Secure,Bundesagentur für Arbeit,Dienst­programme,2026-04-13
+2026-12-19T17:05:51Z,de,apps-free,45,408601891,EVENTIM DE: Tickets für Events,CTS EVENTIM AG,Unterhaltung,2010-12-15
+2026-12-19T17:05:51Z,de,apps-free,46,983156458,Microsoft Authenticator,Microsoft Corporation,Produktivität,2015-05-30
+2026-12-19T17:05:51Z,de,apps-free,47,6839538233,Playout: Geld verdienen,TesterMAX,Unterhaltung,2026-12-11
+2026-12-19T17:05:51Z,de,apps-free,48,535886823,Google Chrome,Google,Dienst­programme,2012-06-28
+2026-12-19T17:05:51Z,de,apps-free,49,925339063,Doctolib - Die Gesundheits-App,Doctolib,Medizin,2017-03-07
+2026-12-19T17:05:51Z,de,apps-free,50,388497605,Google Authenticator,Google,Dienst­programme,2010-09-20
+2026-12-19T17:05:51Z,de,apps-free,51,570060128,Duolingo: Sprachen und Schach,Duolingo,Bildung,2012-11-13
+2026-12-19T17:05:51Z,de,apps-free,52,382596778,Kleinanzeigen: Dein Marktplatz,Marktplaats BV,Shopping,2010-08-12
+2026-12-19T17:05:51Z,de,apps-free,53,563488727,S-pushTAN,Star Finanz GmbH,Finanzen,2012-10-23
+2026-12-19T17:05:51Z,de,apps-free,54,6740224837,"Joybuy-Don't just buy, Joybuy!",Joybuy,Shopping,2025-03-10
+2026-12-19T17:05:51Z,de,apps-free,55,943905271,Wolt - Essen Bestellen & mehr,Wolt Oy,Essen und Trinken,2015-06-24
+2026-12-19T17:05:51Z,de,apps-free,56,389801252,Instagram,"Instagram, Inc.",Foto und Video,2010-10-06
+2026-12-19T17:05:51Z,de,apps-free,57,422689480,Gmail – E-Mail von Google,Google,Produktivität,2011-12-20
+2026-12-19T17:05:51Z,de,apps-free,58,386304604,MediaMarkt Deutschland,MMS E-Commerce GmbH,Shopping,2010-08-11
+2026-12-19T17:05:51Z,de,apps-free,59,835599320,"TikTok - Videos, Shop und LIVE",TikTok Ltd.,Unterhaltung,2014-04-02
+2026-12-19T17:05:51Z,de,apps-free,60,429047995,Pinterest,"Pinterest, Inc.",Lifestyle,2011-04-28
+2026-12-19T17:05:51Z,de,apps-free,61,6744290388,Splash - Party Spiele,Cranberry Apps,Unterhaltung,2025-04-12
+2026-12-19T17:05:51Z,de,apps-free,62,363126964,PAYBACK - Karte und Coupons,PAYBACK GmbH,Shopping,2010-04-29
+2026-12-19T17:05:51Z,de,apps-free,63,394685685,Douglas - Beauty & Parfüm,Parfümerie Douglas GmbH,Shopping,2010-10-05
+2026-12-19T17:05:51Z,de,apps-free,64,6445905219,DramaBox - Filme und Dramen,STORYMATRIX PTE. LTD.,Unterhaltung,2023-04-18
+2026-12-19T17:05:51Z,de,apps-free,65,1224607890,ARD Sounds,"Sudwestrundfunk, Anstalt des offentlichen Rechts",Unterhaltung,2017-10-13
+2026-12-19T17:05:51Z,de,apps-free,66,686449807,Telegram Messenger,Telegram FZ-LLC,Soziale Netze,2013-08-14
+2026-12-19T17:05:51Z,de,apps-free,67,1397865865,Sendungsverfolgung - pkge app,DARADDO APPS,Wirtschaft,2018-07-25
+2026-12-19T17:05:51Z,de,apps-free,68,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Unterhaltung,2022-09-18
+2026-12-19T17:05:51Z,de,apps-free,69,6446901002,Threads,"Instagram, Inc.",Soziale Netze,2023-12-14
+2026-12-19T17:05:51Z,de,apps-free,70,1488269261,"Whatnot: Shop, Sell, Connect",Whatnot Inc.,Shopping,2019-12-06
+2026-12-19T17:05:51Z,de,apps-free,71,1476536126,flaconi: Der Beauty-Onlineshop,Flaconi GMBH,Shopping,2020-12-14
+2026-12-19T17:05:51Z,de,apps-free,72,419724490,Lieferando.de,Takeaway.com Central Core B.V.,Essen und Trinken,2011-02-18
+2026-12-19T17:05:51Z,de,apps-free,73,1446075923,Disney+,Disney,Unterhaltung,2020-03-23
+2026-12-19T17:05:51Z,de,apps-free,74,1058959277,"Uber Eats: Essen, Lieferdienst","Uber Technologies, Inc.",Essen und Trinken,2016-06-06
+2026-12-19T17:05:51Z,de,apps-free,75,1116091166,Meine Allianz,Allianz Deutschland AG,Wirtschaft,2016-12-08
+2026-12-19T17:05:51Z,de,apps-free,76,1570110927,Takko Friends,Takko Holding GmbH,Shopping,2021-10-20
+2026-12-19T17:05:51Z,de,apps-free,77,1224592987,METRO Companion,Metro Digital GmbH,Shopping,2019-05-13
+2026-12-19T17:05:51Z,de,apps-free,78,1462875428,Roborock,"Beijing Roborock Technology Co., Ltd.",Lifestyle,2019-06-18
+2026-12-19T17:05:51Z,de,apps-free,79,6749303003,WayShot:Aesthetic Photo Editor,Romangic Lab LLC,Foto und Video,2025-08-10
+2026-12-19T17:05:51Z,de,apps-free,80,533140250,Parkster - Einfach parken,Parkster,Reisen,2016-12-15
+2026-12-19T17:05:51Z,de,apps-free,81,932493382,Revolut — Mehr als eine Bank,Revolut Ltd,Finanzen,2015-03-01
+2026-12-19T17:05:51Z,de,apps-free,82,897446215,Canva: KI-Foto- & Video-Editor,Canva,Foto und Video,2014-10-15
+2026-12-19T17:05:51Z,de,apps-free,83,544007664,YouTube,Google,Foto und Video,2012-09-24
+2026-12-19T17:05:51Z,de,apps-free,84,675033630,Bolt: Fahrten anfordern,BOLT TECHNOLOGY OU,Reisen,2013-07-24
+2026-12-19T17:05:51Z,de,apps-free,85,367003839,Booking.com: Hotel Angebote,Booking.com,Reisen,2010-04-14
+2026-12-19T17:05:51Z,de,apps-free,86,6480469576,Wero Wallet,European Payments Initiative,Finanzen,2024-11-25
+2026-12-19T17:05:51Z,de,apps-free,87,320599923,Sparkasse Ihre mobile Filiale,Star Finanz GmbH,Finanzen,2009-07-28
+2026-12-19T17:05:51Z,de,apps-free,88,6738967378,Edits: Videobearbeitung,"Instagram, Inc.",Foto und Video,2025-04-22
+2026-12-19T17:05:51Z,de,apps-free,89,545519333,Amazon Prime Video,AMZN Mobile LLC,Unterhaltung,2017-12-06
+2026-12-19T17:05:51Z,de,apps-free,90,1579060331,ElsterSecure,Bayerisches Landesamt fuer Steuern,Finanzen,2022-11-26
+2026-12-19T17:05:51Z,de,apps-free,91,1531860284,Action,Action Service & Distributie BV.,Shopping,2023-09-04
+2026-12-19T17:05:51Z,de,apps-free,92,284882215,Facebook,"Meta Platforms, Inc.",Soziale Netze,2019-02-05
+2026-12-19T17:05:51Z,de,apps-free,93,1222822904,SmartThings,"Samsung Electronics Co., Ltd.",Lifestyle,2017-06-20
+2026-12-19T17:05:51Z,de,apps-free,94,944011620,Amazon Alexa,AMZN Mobile LLC,Lifestyle,2016-10-24
+2026-12-19T17:05:51Z,de,apps-free,95,1064216828,Reddit,"REDDIT, INC.",Nachrichten,2016-06-01
+2026-12-19T17:05:51Z,de,apps-free,96,1566524584,ONLY STORES,ONLY STORES A/S,Shopping,2024-09-26
+2026-12-19T17:05:51Z,de,apps-free,97,595287172,Hinge Dating App: Date & Meet,"Hinge, Inc.",Lifestyle,2013-02-06
+2026-12-19T17:05:51Z,de,apps-free,98,497702817,Fever: Events & Tickets,"Fever Labs, Inc.",Unterhaltung,2012-05-25
+2026-12-19T17:05:51Z,de,apps-free,99,1104967519,Shop Apotheke: E-Rezept & mehr,Shop-Apotheke Service B.V.,Medizin,2016-05-12
+2026-12-19T17:05:51Z,de,apps-free,100,874139669,Signal – Sicherer Messenger,"Signal Messenger, LLC",Soziale Netze,2014-07-29
+2026-12-19T17:05:51Z,de,songs,1,585972803,All I Want for Christmas Is You,Mariah Carey,Musik,1994-10-28
+2026-12-19T17:05:51Z,de,songs,2,1444319982,Santa Tell Me,Ariana Grande,Musik,2013-12-13
+2026-12-19T17:05:51Z,de,songs,3,282658482,Last Christmas,Wham!,Pop,1984-01-01
+2026-12-19T17:05:51Z,de,songs,4,347010852,Merry Christmas Everyone,Shakin' Stevens,Musik,1985-11-25
+2026-12-19T17:05:51Z,de,songs,5,1831874211,It's Beginning to Look a Lot like Christmas,Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,6,1440098017,Snowman,Sia,Musik,2017-11-09
+2026-12-19T17:05:51Z,de,songs,7,1446856966,Wonderful Dream (Holidays Are Coming),Melanie Thornton,Pop,2001-05-07
+2026-12-19T17:05:51Z,de,songs,8,255615879,Feliz Navidad,José Feliciano,Musik,1970-11-01
+2026-12-19T17:05:51Z,de,songs,9,1537216368,Underneath the Tree,Kelly Clarkson,Musik,2013-10-25
+2026-12-19T17:05:51Z,de,songs,10,1440667795,Mistletoe,Justin Bieber,Musik,2011-10-17
+2026-12-19T17:05:51Z,de,songs,11,1852298517,Happy Christmas,Rea Garvey,Musik,2026-10-13
+2026-12-19T17:05:51Z,de,songs,12,1485796558,Like It's Christmas,Jonas Brothers,Musik,2019-11-08
+2026-12-19T17:05:51Z,de,songs,13,1309544023,Driving Home for Christmas,Chris Rea,Pop,1986-01-01
+2026-12-19T17:05:51Z,de,songs,14,1586039529,"Santa, Can't You Hear Me",Kelly Clarkson & Ariana Grande,Musik,2021-10-15
+2026-12-19T17:05:51Z,de,songs,15,1831874220,Holly Jolly Christmas,Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,16,1597450885,Merry Christmas,Ed Sheeran & Elton John,Musik,2021-12-03
+2026-12-19T17:05:51Z,de,songs,17,6831647702,365,Sampagne,Musik,2026-11-12
+2026-12-19T17:05:51Z,de,songs,18,1444400808,Do They Know It's Christmas? (1984 Version),Band Aid,Rock,1984-12-03
+2026-12-19T17:05:51Z,de,songs,19,1484999360,Step into Christmas,Elton John,Pop,1973-10-05
+2026-12-19T17:05:51Z,de,songs,20,1444032015,Rockin' Around the Christmas Tree (Single),Brenda Lee,Musik,1958-01-01
+2026-12-19T17:05:51Z,de,songs,21,6841149864,Christmas Came Early,LISA,Musik,2026-12-03
+2026-12-19T17:05:51Z,de,songs,22,1358462132,Jingle Bell Rock,Bobby Helms,Musik,1957-12-02
+2026-12-19T17:05:51Z,de,songs,23,1440830243,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,Musik,1959-11-16
+2026-12-19T17:05:51Z,de,songs,24,1536494812,You Make It Feel Like Christmas (feat. Blake Shelton),Gwen Stefani,Musik,2017-09-22
+2026-12-19T17:05:51Z,de,songs,25,1771020689,Your Christmas,Tokio Hotel,Pop,2023-11-07
+2026-12-19T17:05:51Z,de,songs,26,6781461599,Thank God It's Christmas,Queen,Rock,1984-02-27
+2026-12-19T17:05:51Z,de,songs,27,1440953981,Wonderful Christmastime (Edited Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,de,songs,28,1537659110,My Only Wish (This Year),Britney Spears,Musik,2000-11-14
+2026-12-19T17:05:51Z,de,songs,29,669854833,Santa Claus Is Coming To Town,Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,30,6812477273,Flower In A Hurricane,"Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",Alternative,2026-11-20
+2026-12-19T17:05:51Z,de,songs,31,1535473482,Christmas Without You,Ava Max,Musik,2020-01-01
+2026-12-19T17:05:51Z,de,songs,32,1490369895,Christmas Tree Farm,Taylor Swift,Pop,2019-12-06
+2026-12-19T17:05:51Z,de,songs,33,1442537950,Christmas Time,Bryan Adams,Musik,2007-01-01
+2026-12-19T17:05:51Z,de,songs,34,336037282,Sleigh Ride,The Ronettes,Musik,1963-11-22
+2026-12-19T17:05:51Z,de,songs,35,6822497774,Housewife,Tate McRae,Pop,2026-10-15
+2026-12-19T17:05:51Z,de,songs,36,1711473978,Dear Santa,OneRepublic,Musik,2023-10-20
+2026-12-19T17:05:51Z,de,songs,37,6794168373,Babydoll,Jamie Miller,Pop,2026-08-07
+2026-12-19T17:05:51Z,de,songs,38,1527742022,Happy Xmas (War Is Over) [The Ultimate Mix],John Lennon & Yoko Ono,Rock,1971-11-24
+2026-12-19T17:05:51Z,de,songs,39,635815759,Please Come Home for Christmas,Eagles,Musik,1978-11-27
+2026-12-19T17:05:51Z,de,songs,40,1435551062,The Christmas Song (Merry Christmas to You),"Nat ""King"" Cole",Musik,1955-11-15
+2026-12-19T17:05:51Z,de,songs,41,1440797564,In der Weihnachtsbäckerei,Rolf Zuckowski und seine Freunde,Musik für Kinder,1987-01-01
+2026-12-19T17:05:51Z,de,songs,42,202117984,Last Christmas (Single Version),Wham!,Musik,1984-12-01
+2026-12-19T17:05:51Z,de,songs,43,6824513842,WAS HAST DU MIT MIR GEMACHT,Helene Fischer,Schlager,2026-12-03
+2026-12-19T17:05:51Z,de,songs,44,693526009,Christmas Lights,Coldplay,Musik,2010-12-01
+2026-12-19T17:05:51Z,de,songs,45,669854836,All I Want For Christmas Is You,Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,46,1647391542,Jingle Bell Rock,Daryl Hall & John Oates,Musik,1990-01-01
+2026-12-19T17:05:51Z,de,songs,47,6844284371,HER,LACAZETTE & Juju,Hip-Hop/Rap,2026-12-18
+2026-12-19T17:05:51Z,de,songs,48,1440098013,Santa's Coming For Us,Sia,Musik,2017-10-30
+2026-12-19T17:05:51Z,de,songs,49,6781238591,Merry Xmas Everybody,Slade,Rock,1973-12-07
+2026-12-19T17:05:51Z,de,songs,50,171434594,It's the Most Wonderful Time of the Year,Andy Williams,Musik,1963-10-14
+2026-12-19T17:05:51Z,de,songs,51,200299291,Rudolph the Red-Nosed Reindeer,Gene Autry,Musik,1949-09-01
+2026-12-19T17:05:51Z,de,songs,52,6769070199,Movin' To The Sun,"HUGEL, Imael Angel & Ultra Naté",Electronic,2026-05-22
+2026-12-19T17:05:51Z,de,songs,53,1526194192,Mr. Brightside,The Killers,Rock,2003-09-29
+2026-12-19T17:05:51Z,de,songs,54,6795697687,Stop The Wedding!,Ashe,Pop,2026-08-07
+2026-12-19T17:05:51Z,de,songs,55,1440789476,The Best Side of Life,Sarah Connor,Pop,2006-11-24
+2026-12-19T17:05:51Z,de,songs,56,1772689126,Beste Zeit im Jahr,Wincent Weiss,Pop,2023-11-30
+2026-12-19T17:05:51Z,de,songs,57,186748283,Here Comes Santa Claus (Down Santa Claus Lane),Doris Day,Musik,1949-01-01
+2026-12-19T17:05:51Z,de,songs,58,1742830149,Santa Baby,Eartha Kitt,Musik,1953-01-01
+2026-12-19T17:05:51Z,de,songs,59,1434774881,Rockin' Around the Christmas Tree (Single Version),Brenda Lee,Musik,1991-01-01
+2026-12-19T17:05:51Z,de,songs,60,1484609636,Cozy Little Christmas,Katy Perry,Musik,2018-11-15
+2026-12-19T17:05:51Z,de,songs,61,6822034898,Christmas Wouldn't Be The Same Without You,Rea Garvey,Musik,2026-11-27
+2026-12-19T17:05:51Z,de,songs,62,1539183910,Time for Change,Robbie Williams,Pop,2019-11-22
+2026-12-19T17:05:51Z,de,songs,63,1749926433,What Christmas Means To Me,Stevie Wonder,Musik,1967-11-27
+2026-12-19T17:05:51Z,de,songs,64,6831576247,Music All Over Her Body,Finn Askew,Alternative,2026-09-16
+2026-12-19T17:05:51Z,de,songs,65,669854839,Santa Baby,Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,66,1444213351,A Holly Jolly Christmas (Single Version),Burl Ives,Musik,1964-11-01
+2026-12-19T17:05:51Z,de,songs,67,6796864754,BbY WOW,"KAROL G, Judeline & rusowsky",Musik,2026-08-05
+2026-12-19T17:05:51Z,de,songs,68,6801468864,ISSA,Sido,Hip-Hop/Rap,2026-08-20
+2026-12-19T17:05:51Z,de,songs,69,1648314895,Ring Out The Bells,Sarah Connor,Pop,2022-11-18
+2026-12-19T17:05:51Z,de,songs,70,731437257,Winter Wonderland,Leona Lewis,Musik,2013-11-29
+2026-12-19T17:05:51Z,de,songs,71,6841846831,Nirvana,Bonez MC & RAF Camora,Musik,2026-12-07
+2026-12-19T17:05:51Z,de,songs,72,6822035171,I Wish You Were Here,Rea Garvey,Musik,2026-11-06
+2026-12-19T17:05:51Z,de,songs,73,6792884101,Ain't In LA,ADÉLA,Pop,2026-07-23
+2026-12-19T17:05:51Z,de,songs,74,1649934464,Wonderful Christmastime,Emilio,Pop,2022-10-28
+2026-12-19T17:05:51Z,de,songs,75,731437256,One More Sleep,Leona Lewis,Musik,2013-11-29
+2026-12-19T17:05:51Z,de,songs,76,6814997425,Patient Zero,Taylor Swift,Pop,2026-09-24
+2026-12-19T17:05:51Z,de,songs,77,1877803360,Self Aware,Temper City,Alternative,2026-02-15
+2026-12-19T17:05:51Z,de,songs,78,1541405918,Oh Santa! (feat. Ariana Grande & Jennifer Hudson),Mariah Carey,Musik,2010-10-01
+2026-12-19T17:05:51Z,de,songs,79,1889992123,the cure,Olivia Rodrigo,Pop,2026-05-22
+2026-12-19T17:05:51Z,de,songs,80,1651348947,Please Come Home For Christmas,Alicia Keys,Musik,2022-11-04
+2026-12-19T17:05:51Z,de,songs,81,939015076,I'll Be Home,Meghan Trainor,Musik,2014-11-17
+2026-12-19T17:05:51Z,de,songs,82,336037344,Christmas (Baby Please Come Home),Darlene Love,Musik,1963-11-22
+2026-12-19T17:05:51Z,de,songs,83,1712521184,Christmas Train (Destination Hope),Sarah Connor,Pop,2022-11-18
+2026-12-19T17:05:51Z,de,songs,84,281714391,This Christmas,Donny Hathaway,Musik,1971-04-02
+2026-12-19T17:05:51Z,de,songs,85,1440650961,Beauty and a Beat (feat. Nicki Minaj),Justin Bieber,Pop,2012-06-15
+2026-12-19T17:05:51Z,de,songs,86,1425235073,White Christmas,Bing Crosby,Musik,1945-12-01
+2026-12-19T17:05:51Z,de,songs,87,1443832242,Run Rudolph Run,Chuck Berry,Rock,1958-01-01
+2026-12-19T17:05:51Z,de,songs,88,1439640622,Christmas Day,Dido,Musik,2000-11-14
+2026-12-19T17:05:51Z,de,songs,89,6768469976,Dai Dai,Shakira & Burna Boy,Pop,2026-05-14
+2026-12-19T17:05:51Z,de,songs,90,6842594052,VOGUE (feat. Tame Impala & FKA twigs),Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,de,songs,91,1591113017,Officially Christmas,Dan + Shay,Musik,2021-07-16
+2026-12-19T17:05:51Z,de,songs,92,6828537514,Shotta's.,Season 25,R&B/Soul,2026-09-20
+2026-12-19T17:05:51Z,de,songs,93,6812477282,Go Easy,Dua Lipa,Pop,2026-11-20
+2026-12-19T17:05:51Z,de,songs,94,1831874372,Frosty the Snowman (feat. The Puppini Sisters),Michael Bublé,Musik,2011-10-14
+2026-12-19T17:05:51Z,de,songs,95,6814520214,What Christmas Means to Me,Joy Denalane,Pop,2026-11-20
+2026-12-19T17:05:51Z,de,songs,96,1452949489,Santa Claus Is Coming To Town,Jackson 5,Musik,1970-10-01
+2026-12-19T17:05:51Z,de,songs,97,1201058113,Lush Life,Zara Larsson,Pop,2017-03-17
+2026-12-19T17:05:51Z,de,songs,98,1434927132,Have Yourself A Merry Little Christmas,Judy Garland,Pop,1994-01-01
+2026-12-19T17:05:51Z,de,songs,99,1833328840,The Fate of Ophelia,Taylor Swift,Pop,2025-10-03
+2026-12-19T17:05:51Z,de,songs,100,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,gb,apps-free,1,6760173601,Muse from Meta,"Meta Platforms, Inc.",,2026-11-23
+2026-12-19T17:05:51Z,gb,apps-free,2,1591214233,InPost UK,InPost UK Ltd,,2021-11-23
+2026-12-19T17:05:51Z,gb,apps-free,3,6737119425,GOV.UK One Login,Government Digital Service,,2025-06-09
+2026-12-19T17:05:51Z,gb,apps-free,4,6762010774,CrownCards - Trading Cards,CrownCards,,2026-06-03
+2026-12-19T17:05:51Z,gb,apps-free,5,1223471316,"Shop: Track, Pay, Discover",Shopify Inc.,,2018-09-23
+2026-12-19T17:05:51Z,gb,apps-free,6,6473753684,Claude by Anthropic,Anthropic PBC,,2024-05-01
+2026-12-19T17:05:51Z,gb,apps-free,7,6448311069,ChatGPT,"OpenAI OpCo, LLC",,2023-05-24
+2026-12-19T17:05:51Z,gb,apps-free,8,538410698,"M&S - Fashion, Food & Homeware",Marks and Spencer plc,,2012-07-03
+2026-12-19T17:05:51Z,gb,apps-free,9,919226668,Morrisons More Card,Morrisons,,2014-10-05
+2026-12-19T17:05:51Z,gb,apps-free,10,1435168829,Royal Mail,Royal Mail Group Ltd,,2018-09-14
+2026-12-19T17:05:51Z,gb,apps-free,11,1488269261,"Whatnot: Shop, Sell, Connect",Whatnot Inc.,Shopping,2019-12-06
+2026-12-19T17:05:51Z,gb,apps-free,12,6514312894,FlickReels - AI Story & Drama,FARSUN PTE. LTD.,Entertainment,2024-07-17
+2026-12-19T17:05:51Z,gb,apps-free,13,368677368,"Uber: Rides, eats, and more","Uber Technologies, Inc.",Travel,2010-05-21
+2026-12-19T17:05:51Z,gb,apps-free,14,675033630,Bolt: Request a Ride,BOLT TECHNOLOGY OU,Travel,2013-07-24
+2026-12-19T17:05:51Z,gb,apps-free,15,1500855883,CapCut: Video & Photo Editor,Bytedance Pte. Ltd,Photo & Video,2020-04-14
+2026-12-19T17:05:51Z,gb,apps-free,16,385266473,Nectar: Shop & Collect Points,Nectar 360 Ltd,Shopping,2010-08-16
+2026-12-19T17:05:51Z,gb,apps-free,17,384830320,Life360: Family Safety & GPS,Life360,Social Networking,2010-08-10
+2026-12-19T17:05:51Z,gb,apps-free,18,6477489729,Google Gemini,Google,Productivity,2024-11-13
+2026-12-19T17:05:51Z,gb,apps-free,19,389581236,Tesco Grocery & Clubcard,Tesco,Shopping,2010-09-09
+2026-12-19T17:05:51Z,gb,apps-free,20,6817187484,Untraced: Find the Suspect,XUAN TUNG NGO,Entertainment,2026-10-22
+2026-12-19T17:05:51Z,gb,apps-free,21,6797975926,IMO Car Wash,IMO CAR WASH,Shopping,2026-12-07
+2026-12-19T17:05:51Z,gb,apps-free,22,1238611143,Lidl Plus,Lidl Digital International GmbH & Co. KG,Shopping,2020-08-04
+2026-12-19T17:05:51Z,gb,apps-free,23,1446461114,Evri,EVRI LIMITED,Lifestyle,2019-02-21
+2026-12-19T17:05:51Z,gb,apps-free,24,585027354,Google Maps,Google,Navigation,2012-12-13
+2026-12-19T17:05:51Z,gb,apps-free,25,6447582581,Netflix Game Controller,"Netflix, Inc.",Entertainment,2023-08-07
+2026-12-19T17:05:51Z,gb,apps-free,26,469964520,Lloyds Mobile Banking,Lloyds Banking Group,Finance,2011-10-10
+2026-12-19T17:05:51Z,gb,apps-free,27,342898717,RingGo: Mobile Car Parking App,RingGo Ltd,Travel,2009-12-17
+2026-12-19T17:05:51Z,gb,apps-free,28,1082476620,McDonald’s U.K.,McDonald's Restaurants,Food & Drink,2017-03-14
+2026-12-19T17:05:51Z,gb,apps-free,29,1018640620,One4all Gift Cards,GVS GIFT VOUCHER SHOP DESIGNATED ACTIVITY COMPANY,Lifestyle,2023-06-16
+2026-12-19T17:05:51Z,gb,apps-free,30,284815942,Google - More ways to search,Google,Utilities,2019-02-12
+2026-12-19T17:05:51Z,gb,apps-free,31,335187483,Amazon Shopping,Amazon,Shopping,2009-10-24
+2026-12-19T17:05:51Z,gb,apps-free,32,334235181,Trainline: Train & Bus Tickets,thetrainline,Travel,2009-10-15
+2026-12-19T17:05:51Z,gb,apps-free,33,880993267,Boots: Beauty & Pharmacy,Boots,Shopping,2014-06-22
+2026-12-19T17:05:51Z,gb,apps-free,34,6839538233,Playout: Get Rewarded,TesterMAX,Entertainment,2026-12-11
+2026-12-19T17:05:51Z,gb,apps-free,35,1001501844,Deliveroo: Food & Shopping,Deliveroo,Food & Drink,2015-07-02
+2026-12-19T17:05:51Z,gb,apps-free,36,632064380,Vinted: Shop & sell pre-loved,Vinted Limited,Shopping,2013-04-11
+2026-12-19T17:05:51Z,gb,apps-free,37,1052238659,Monzo Bank - Mobile Banking,Monzo Bank Limited,Finance,2016-02-04
+2026-12-19T17:05:51Z,gb,apps-free,38,932493382,Revolut — Mobile Finance,Revolut Ltd,Finance,2015-03-01
+2026-12-19T17:05:51Z,gb,apps-free,39,1115120118,Klarna: Smarter everyday money,Klarna Bank AB,Finance,2016-06-22
+2026-12-19T17:05:51Z,gb,apps-free,40,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,Entertainment,2023-04-18
+2026-12-19T17:05:51Z,gb,apps-free,41,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,2022-09-18
+2026-12-19T17:05:51Z,gb,apps-free,42,514561561,HMRC,HMRC,Finance,2012-05-28
+2026-12-19T17:05:51Z,gb,apps-free,43,1086056964,Sainsbury's,Sainsbury's,Shopping,2016-05-12
+2026-12-19T17:05:51Z,gb,apps-free,44,422689480,Gmail - Email by Google,Google,Productivity,2011-11-02
+2026-12-19T17:05:51Z,gb,apps-free,45,6449736895,JD STATUS,JD Sports Fashion Plc,Shopping,2023-08-15
+2026-12-19T17:05:51Z,gb,apps-free,46,983156458,Microsoft Authenticator,Microsoft Corporation,Productivity,2015-05-30
+2026-12-19T17:05:51Z,gb,apps-free,47,1098233626,Greggs App - Food & Drink,Greggs,Food & Drink,2016-05-11
+2026-12-19T17:05:51Z,gb,apps-free,48,323229106,Waze Navigation & Live Traffic,Waze Inc.,Navigation,2009-08-01
+2026-12-19T17:05:51Z,gb,apps-free,49,1064977107,DPD,DPDgroup,Lifestyle,2016-05-14
+2026-12-19T17:05:51Z,gb,apps-free,50,680819774,Google Home,Google,Lifestyle,2013-10-17
+2026-12-19T17:05:51Z,gb,apps-free,51,448474183,PayByPhone Parking,PayByPhone Technologies Inc.,Travel,2011-07-15
+2026-12-19T17:05:51Z,gb,apps-free,52,686449807,Telegram Messenger,Telegram FZ-LLC,Social Networking,2013-08-14
+2026-12-19T17:05:51Z,gb,apps-free,53,6446901002,Threads,"Instagram, Inc.",Social Networking,2023-07-05
+2026-12-19T17:05:51Z,gb,apps-free,54,324684580,Spotify: Music and Podcasts,Spotify,Music,2009-09-07
+2026-12-19T17:05:51Z,gb,apps-free,55,1388411277,NHS App,NHS Digital,Medical,2018-12-31
+2026-12-19T17:05:51Z,gb,apps-free,56,535886823,Google Chrome,Google,Utilities,2012-06-28
+2026-12-19T17:05:51Z,gb,apps-free,57,370371087,"Argos - Shop Tech, Toys & More",Argos Ltd.,Shopping,2010-05-22
+2026-12-19T17:05:51Z,gb,apps-free,58,1058959277,Uber Eats: Food & Groceries,"Uber Technologies, Inc.",Food & Drink,2016-06-06
+2026-12-19T17:05:51Z,gb,apps-free,59,1411737922,TrainPal: Cheap train tickets,Trainpal B.V.,Travel,2018-08-04
+2026-12-19T17:05:51Z,gb,apps-free,60,835599320,"TikTok - Videos, Music & LIVE",TikTok Ltd.,Entertainment,2014-04-02
+2026-12-19T17:05:51Z,gb,apps-free,61,6740224837,"Joybuy-Don't just buy, Joybuy!",Joybuy,Shopping,2025-02-19
+2026-12-19T17:05:51Z,gb,apps-free,62,6758667154,VibeShort: AI Drama Series,AGILE QUADRANT MEDIA LIMITED,Entertainment,2026-02-25
+2026-12-19T17:05:51Z,gb,apps-free,63,389801252,Instagram,"Instagram, Inc.",Photo & Video,2010-10-06
+2026-12-19T17:05:51Z,gb,apps-free,64,519652671,JustPark Parking,JustPark Parking Ltd,Travel,2012-04-23
+2026-12-19T17:05:51Z,gb,apps-free,65,6768593043,BlinkDrama - HD Short Dramas,Atlas Ventures Culture & Technology Limited,Entertainment,2026-05-29
+2026-12-19T17:05:51Z,gb,apps-free,66,6448176203,GoodShort - Short Dramas Hub,SINGAPORE NEW READING TECHNOLOGY PTE. LTD.,Entertainment,2023-06-12
+2026-12-19T17:05:51Z,gb,apps-free,67,1288723196,Microsoft Edge,Microsoft Corporation,Utilities,2017-11-30
+2026-12-19T17:05:51Z,gb,apps-free,68,1666653815,HBO Max: Watch Movies & TV,"WarnerMedia Global Digital Services, LLC",Entertainment,2026-03-26
+2026-12-19T17:05:51Z,gb,apps-free,69,1448677674,Morrisons Grocery Shopping,Morrisons,Shopping,2019-03-22
+2026-12-19T17:05:51Z,gb,apps-free,70,566347057,Just Eat: Food and Shops,Just-Eat.com,Food & Drink,2012-11-01
+2026-12-19T17:05:51Z,gb,apps-free,71,926252661,Ring - Always Home,Ring.com,Lifestyle,2014-11-19
+2026-12-19T17:05:51Z,gb,apps-free,72,1064216828,Reddit,"REDDIT, INC.",News,2016-04-07
+2026-12-19T17:05:51Z,gb,apps-free,73,1673567402,Freecash - Get Rewarded,Freecash - Get Paid Real Money,Entertainment,2024-04-13
+2026-12-19T17:05:51Z,gb,apps-free,74,6479604296,Subway - UK & I,SUBWAY Restaurants,Food & Drink,2024-05-15
+2026-12-19T17:05:51Z,gb,apps-free,75,333903271,X,X Corp.,News,2009-10-09
+2026-12-19T17:05:51Z,gb,apps-free,76,1397865865,Package Tracking - pkge Mobile,DARADDO APPS,Business,2018-07-25
+2026-12-19T17:05:51Z,gb,apps-free,77,486502369,John Lewis & Partners,John Lewis Partnership,Shopping,2011-12-09
+2026-12-19T17:05:51Z,gb,apps-free,78,284882215,Facebook,"Meta Platforms, Inc.",Social Networking,2019-02-05
+2026-12-19T17:05:51Z,gb,apps-free,79,436672029,AliExpress Shopping App,Alibaba,Shopping,2011-05-27
+2026-12-19T17:05:51Z,gb,apps-free,80,690602681,JD Sports: Clothing & Shoes,JD Sports Fashion Plc,Shopping,2013-10-01
+2026-12-19T17:05:51Z,gb,apps-free,81,6444340959,Creation Finance,Creation Consumer Finance Limited,Finance,2023-01-10
+2026-12-19T17:05:51Z,gb,apps-free,82,1446075923,Disney+,Disney,Entertainment,2020-03-23
+2026-12-19T17:05:51Z,gb,apps-free,83,1510944943,Cleanup: Clean Storage Space,CODEWAY TECHNOLOGIES - FZCO,Utilities,2020-12-05
+2026-12-19T17:05:51Z,gb,apps-free,84,1472718009,TP-Link Tapo,TP-Link Systems Inc.,Lifestyle,2019-09-16
+2026-12-19T17:05:51Z,gb,apps-free,85,681752345,"Trip.com: Flight, Hotel, Train",Trip.com Travel Singapore Pte. Ltd.,Travel,2013-08-05
+2026-12-19T17:05:51Z,gb,apps-free,86,1297987541,"Greene King: Eat, Drink & Save",Greene King Brewing and Retailing Limited,Food & Drink,2017-10-31
+2026-12-19T17:05:51Z,gb,apps-free,87,1587003570,Debenhams,DBZ MARKETPLACE LIMITED,Shopping,2021-11-09
+2026-12-19T17:05:51Z,gb,apps-free,88,544007664,YouTube,Google,Photo & Video,2012-09-11
+2026-12-19T17:05:51Z,gb,apps-free,89,1641486558,Temu: Shop Like a Billionaire,Temu,Shopping,2022-08-31
+2026-12-19T17:05:51Z,gb,apps-free,90,283646709,"PayPal - Send, Manage, Pay","PayPal, Inc.",Finance,2019-02-03
+2026-12-19T17:05:51Z,gb,apps-free,91,429047995,Pinterest: Lifestyle Ideas,"Pinterest, Inc.",Lifestyle,2011-04-28
+2026-12-19T17:05:51Z,gb,apps-free,92,1060683933,Too Good To Go: End Food Waste,Too Good To Go,Food & Drink,2015-12-08
+2026-12-19T17:05:51Z,gb,apps-free,93,1003707932,Wetherspoon,JD Wetherspoon plc,Food & Drink,2015-07-16
+2026-12-19T17:05:51Z,gb,apps-free,94,401626263,Airbnb,"Airbnb, Inc.",Travel,2010-11-10
+2026-12-19T17:05:51Z,gb,apps-free,95,504270602,Ryanair,Ryanair Ltd.,Travel,2012-03-13
+2026-12-19T17:05:51Z,gb,apps-free,96,1445703716,Zable - Mobile Finance,Lendable Operations Ltd,Finance,2020-07-02
+2026-12-19T17:05:51Z,gb,apps-free,97,1612215379,Frasers Plus,Tymit LTD,Finance,2022-09-27
+2026-12-19T17:05:51Z,gb,apps-free,98,6776649399,JD Gyms New App,JD Sports Fashion Plc,Health & Fitness,2026-11-03
+2026-12-19T17:05:51Z,gb,apps-free,99,578627826,Costa Coffee Club,Costa Coffee,Food & Drink,2012-12-06
+2026-12-19T17:05:51Z,gb,apps-free,100,1483464108,ODEON,Odeon Cinemas Limited,Entertainment,2019-11-19
+2026-12-19T17:05:51Z,gb,songs,1,202117984,Last Christmas (Single Version),Wham!,Music,1984-12-01
+2026-12-19T17:05:51Z,gb,songs,2,585972803,All I Want for Christmas Is You,Mariah Carey,Music,1994-10-28
+2026-12-19T17:05:51Z,gb,songs,3,347010852,Merry Christmas Everyone,Shakin' Stevens,Music,1985-11-25
+2026-12-19T17:05:51Z,gb,songs,4,1484999360,Step into Christmas,Elton John,Pop,1973-10-05
+2026-12-19T17:05:51Z,gb,songs,5,52576042,Fairytale of New York (feat. Kirsty MacColl),The Pogues,Music,1987-11-23
+2026-12-19T17:05:51Z,gb,songs,6,1537216368,Underneath the Tree,Kelly Clarkson,Music,2013-10-25
+2026-12-19T17:05:51Z,gb,songs,7,731437256,One More Sleep,Leona Lewis,Music,2013-11-29
+2026-12-19T17:05:51Z,gb,songs,8,1444319982,Santa Tell Me,Ariana Grande,Music,2013-12-13
+2026-12-19T17:05:51Z,gb,songs,9,1831874211,It's Beginning to Look a Lot like Christmas,Michael Bublé,Music,2011-10-14
+2026-12-19T17:05:51Z,gb,songs,10,1309544023,Driving Home for Christmas,Chris Rea,Pop,1986-01-01
+2026-12-19T17:05:51Z,gb,songs,11,171434594,It's the Most Wonderful Time of the Year,Andy Williams,Music,1963-10-14
+2026-12-19T17:05:51Z,gb,songs,12,1444400808,Do They Know It's Christmas? (1984 Version),Band Aid,Rock,1984-12-03
+2026-12-19T17:05:51Z,gb,songs,13,1597450885,Merry Christmas,Ed Sheeran & Elton John,Music,2021-12-03
+2026-12-19T17:05:51Z,gb,songs,14,6794168373,Babydoll,Jamie Miller,Pop,2026-08-07
+2026-12-19T17:05:51Z,gb,songs,15,6781238591,Merry Xmas Everybody,Slade,Rock,1973-12-07
+2026-12-19T17:05:51Z,gb,songs,16,1440098017,Snowman,Sia,Music,2017-11-09
+2026-12-19T17:05:51Z,gb,songs,17,1440830243,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,Music,1959-11-16
+2026-12-19T17:05:51Z,gb,songs,18,1440667795,Mistletoe,Justin Bieber,Music,2011-10-17
+2026-12-19T17:05:51Z,gb,songs,19,336037344,Christmas (Baby Please Come Home),Darlene Love,Music,1963-11-22
+2026-12-19T17:05:51Z,gb,songs,20,1434774881,Rockin' Around the Christmas Tree (Single Version),Brenda Lee,Music,1991-01-01
+2026-12-19T17:05:51Z,gb,songs,21,336037282,Sleigh Ride,The Ronettes,Music,1963-11-22
+2026-12-19T17:05:51Z,gb,songs,22,190859558,Feliz Navidad,José Feliciano,Music,1970-11-01
+2026-12-19T17:05:51Z,gb,songs,23,1358462132,Jingle Bell Rock,Bobby Helms,Music,1957-12-02
+2026-12-19T17:05:51Z,gb,songs,24,1365040125,Stop the Cavalry,Jona Lewie,Rock,1982-06-01
+2026-12-19T17:05:51Z,gb,songs,25,1440953981,Wonderful Christmastime (Edited Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,gb,songs,26,696354552,I Wish It Could Be Christmas Everyday (2006 Remastered Version),Wizzard,Pop,1973-12-01
+2026-12-19T17:05:51Z,gb,songs,27,6795697687,Stop The Wedding!,Ashe,Pop,2026-08-07
+2026-12-19T17:05:51Z,gb,songs,28,1831874220,Holly Jolly Christmas,Michael Bublé,Music,2011-10-14
+2026-12-19T17:05:51Z,gb,songs,29,1452949489,Santa Claus Is Coming To Town,Jackson 5,Music,1970-10-01
+2026-12-19T17:05:51Z,gb,songs,30,1049529730,Carol of the Bells,John Williams,Soundtrack,1990-12-04
+2026-12-19T17:05:51Z,gb,songs,31,923608498,Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Frank Sinatra,Music,1950-01-01
+2026-12-19T17:05:51Z,gb,songs,32,6812477273,Flower In A Hurricane,"Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",Alternative,2026-11-20
+2026-12-19T17:05:51Z,gb,songs,33,693526009,Christmas Lights,Coldplay,Music,2010-12-01
+2026-12-19T17:05:51Z,gb,songs,34,585972807,Christmas (Baby Please Come Home),Mariah Carey,Music,1994-10-28
+2026-12-19T17:05:51Z,gb,songs,35,268456213,It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra),Perry Como & The Fontane Sisters,Music,2004-11-02
+2026-12-19T17:05:51Z,gb,songs,36,6829976181,take me home (4 christmas),Olivia Rodrigo,Pop,2026-11-05
+2026-12-19T17:05:51Z,gb,songs,37,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,gb,songs,38,1820918468,Rein Me In,Sam Fender & Olivia Dean,Alternative,2025-10-17
+2026-12-19T17:05:51Z,gb,songs,39,1749926433,What Christmas Means To Me,Stevie Wonder,Music,1967-11-27
+2026-12-19T17:05:51Z,gb,songs,40,1586039529,"Santa, Can't You Hear Me",Kelly Clarkson & Ariana Grande,Music,2021-10-15
+2026-12-19T17:05:51Z,gb,songs,41,6769070199,Movin' To The Sun,"HUGEL, Imael Angel & Ultra Naté",Electronic,2026-05-22
+2026-12-19T17:05:51Z,gb,songs,42,6822497774,Housewife,Tate McRae,Pop,2026-10-15
+2026-12-19T17:05:51Z,gb,songs,43,1537659110,My Only Wish (This Year),Britney Spears,Music,2000-11-14
+2026-12-19T17:05:51Z,gb,songs,44,255902643,2000 Miles,Pretenders,Music,1984-01-21
+2026-12-19T17:05:51Z,gb,songs,45,6769552411,Great Expectation,SIENNA SPIRO,Pop,2026-07-02
+2026-12-19T17:05:51Z,gb,songs,46,6781074080,My Body Isn't Ready,sombr,Pop,2026-06-25
+2026-12-19T17:05:51Z,gb,songs,47,299701862,"Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",Bruce Springsteen,Music,1985-01-01
+2026-12-19T17:05:51Z,gb,songs,48,1844932150,Choosin' Texas,Ella Langley,Country,2025-10-17
+2026-12-19T17:05:51Z,gb,songs,49,1439640326,Mary's Boy Child / Oh My Lord,Boney M.,Music,1978-11-01
+2026-12-19T17:05:51Z,gb,songs,50,1313407184,Stay Another Day,East 17,Pop,1994-10-13
+2026-12-19T17:05:51Z,gb,songs,51,1541406007,All Alone on Christmas,Darlene Love,Music,1992-02-12
+2026-12-19T17:05:51Z,gb,songs,52,6768830564,The Sun Will Never Settle,Kingfishr,Alternative,2026-05-26
+2026-12-19T17:05:51Z,gb,songs,53,1889992115,stupid song,Olivia Rodrigo,Pop,2026-06-12
+2026-12-19T17:05:51Z,gb,songs,54,669854833,Santa Claus Is Coming To Town,Michael Bublé,Music,2011-10-14
+2026-12-19T17:05:51Z,gb,songs,55,697229920,Lonely This Christmas,Mud,Pop,1974-01-01
+2026-12-19T17:05:51Z,gb,songs,56,1527742022,Happy Xmas (War Is Over) [The Ultimate Mix],John Lennon & Yoko Ono,Rock,1971-11-24
+2026-12-19T17:05:51Z,gb,songs,57,1889992123,the cure,Olivia Rodrigo,Pop,2026-05-22
+2026-12-19T17:05:51Z,gb,songs,58,6831576247,Music All Over Her Body,Finn Askew,Alternative,2026-09-16
+2026-12-19T17:05:51Z,gb,songs,59,1443832242,Run Rudolph Run,Chuck Berry,Rock,1958-01-01
+2026-12-19T17:05:51Z,gb,songs,60,1742830149,Santa Baby,Eartha Kitt,Music,1953-01-01
+2026-12-19T17:05:51Z,gb,songs,61,1536494812,You Make It Feel Like Christmas (feat. Blake Shelton),Gwen Stefani,Music,2017-09-22
+2026-12-19T17:05:51Z,gb,songs,62,1435551063,Deck the Hall,"Nat ""King"" Cole",Music,1959-01-01
+2026-12-19T17:05:51Z,gb,songs,63,793046501,Christmas Wrapping (Single Edit),The Waitresses,Pop,1981-01-01
+2026-12-19T17:05:51Z,gb,songs,64,1435551062,The Christmas Song (Merry Christmas to You),"Nat ""King"" Cole",Music,1955-11-15
+2026-12-19T17:05:51Z,gb,songs,65,96164396,Christmas Time (Don't Let the Bells End),The Darkness,Music,2004-09-27
+2026-12-19T17:05:51Z,gb,songs,66,1442396577,Run Away with Me,Carly Rae Jepsen,Pop,2015-06-24
+2026-12-19T17:05:51Z,gb,songs,67,1525726366,I Believe in Father Christmas (Without Orchestra),"Emerson, Lake & Palmer",Rock,1977-11-01
+2026-12-19T17:05:51Z,gb,songs,68,1884403093,Boston,STELLA LEFTY,Country,2026-03-27
+2026-12-19T17:05:51Z,gb,songs,69,676288368,Blue Christmas,Elvis Presley,Music,1957-10-15
+2026-12-19T17:05:51Z,gb,songs,70,1407886434,A Spaceman Came Travelling,Chris de Burgh,Pop,1975-01-01
+2026-12-19T17:05:51Z,gb,songs,71,736799871,Somewhere Only We Know,Lily Allen,Music,2013-11-10
+2026-12-19T17:05:51Z,gb,songs,72,1438301150,Winter Wonderland (Remastered 2006),Bing Crosby,Music,1962-01-01
+2026-12-19T17:05:51Z,gb,songs,73,1793663645,Ordinary,Alex Warren,Pop,2024-09-26
+2026-12-19T17:05:51Z,gb,songs,74,1425235073,White Christmas,Bing Crosby,Music,1945-12-01
+2026-12-19T17:05:51Z,gb,songs,75,1484609636,Cozy Little Christmas,Katy Perry,Music,2018-11-15
+2026-12-19T17:05:51Z,gb,songs,76,1526194192,Mr. Brightside,The Killers,Rock,2003-09-29
+2026-12-19T17:05:51Z,gb,songs,77,200299248,Here Comes Santa Claus (Right Down Santa Claus Lane) [1947 Version],Gene Autry,Music,1947-01-01
+2026-12-19T17:05:51Z,gb,songs,78,1847992612,Raindance,Dave & Tems,Hip-Hop/Rap,2025-10-24
+2026-12-19T17:05:51Z,gb,songs,79,1452949759,I Saw Mommy Kissing Santa Claus,Jackson 5,Music,1970-10-01
+2026-12-19T17:05:51Z,gb,songs,80,1440856020,Little Saint Nick,The Beach Boys,Music,1964-11-09
+2026-12-19T17:05:51Z,gb,songs,81,6796030715,XMAS,Kylie Minogue,Music,2025-11-05
+2026-12-19T17:05:51Z,gb,songs,82,6822944296,Lies (feat. Lana Del Rey),Zach Bryan & Lana Del Rey,Country,2026-10-15
+2026-12-19T17:05:51Z,gb,songs,83,1485796558,Like It's Christmas,Jonas Brothers,Music,2019-11-08
+2026-12-19T17:05:51Z,gb,songs,84,6792884088,Nicole Kidman,ADÉLA,Pop,2026-09-04
+2026-12-19T17:05:51Z,gb,songs,85,1773396393,Santa Baby,Laufey,Jazz,2024-11-01
+2026-12-19T17:05:51Z,gb,songs,86,1817609507,So Easy (To Fall In Love),Olivia Dean,Pop,2025-09-25
+2026-12-19T17:05:51Z,gb,songs,87,904024074,Mistletoe & Wine,Cliff Richard,Pop,1988-01-01
+2026-12-19T17:05:51Z,gb,songs,88,1871595253,Homewrecker,sombr,Pop,2026-02-05
+2026-12-19T17:05:51Z,gb,songs,89,336037273,Frosty the Snowman,The Ronettes,Music,1963-11-22
+2026-12-19T17:05:51Z,gb,songs,90,1884730735,Free Your Mind,"Prospa, Sybil & Cloonee",Dance,2026-03-27
+2026-12-19T17:05:51Z,gb,songs,91,1440862184,Jingle Bells,Frank Sinatra,Music,1957-09-21
+2026-12-19T17:05:51Z,gb,songs,92,1482952073,Peace On Earth / The Little Drummer Boy,"Bing Crosby, David Bowie & London Symphony Orchestra",Music,2019-11-22
+2026-12-19T17:05:51Z,gb,songs,93,192877465,8 Days of Christmas,Destiny's Child,Music,2001-10-30
+2026-12-19T17:05:51Z,gb,songs,94,1838737598,WHERE IS MY HUSBAND!,RAYE,Pop,2025-09-19
+2026-12-19T17:05:51Z,gb,songs,95,400695132,Hallelujah,Alexandra Burke,Pop,2008-12-14
+2026-12-19T17:05:51Z,gb,songs,96,1525933490,Wonderwall (Remastered),Oasis,Music,1995-10-02
+2026-12-19T17:05:51Z,gb,songs,97,1773436008,You’re Christmas To Me (From ''Your Christmas or Mine 2''),Sam Ryder,Soundtrack,2023-11-07
+2026-12-19T17:05:51Z,gb,songs,98,6842594052,VOGUE (feat. Tame Impala & FKA twigs),Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,gb,songs,99,6814997425,Patient Zero,Taylor Swift,Pop,2026-09-24
+2026-12-19T17:05:51Z,gb,songs,100,6812888327,Babydoll,Jamie Miller & Antonio Cipriano,Pop,2026-09-18
+2026-12-19T17:05:51Z,us,apps-free,1,6753807741,frenzy - friends only,Fire Apps Ltd,,2025-12-12
+2026-12-19T17:05:51Z,us,apps-free,2,6760173601,Muse from Meta,"Meta Platforms, Inc.",,2026-09-08
+2026-12-19T17:05:51Z,us,apps-free,3,6741796873,TikTok Pro - Events,TikTok Ltd.,,2026-06-03
+2026-12-19T17:05:51Z,us,apps-free,4,6448311069,ChatGPT,"OpenAI OpCo, LLC",,2023-05-18
+2026-12-19T17:05:51Z,us,apps-free,5,6473753684,Claude by Anthropic,Anthropic PBC,,2024-05-01
+2026-12-19T17:05:51Z,us,apps-free,6,6754134922,PineDrama - Short Dramas,TikTok Ltd.,,2025-12-23
+2026-12-19T17:05:51Z,us,apps-free,7,1223471316,"Shop: Track, Pay, Discover",Shopify Inc.,,2017-11-16
+2026-12-19T17:05:51Z,us,apps-free,8,632064380,Vinted: Pre-loved marketplace,Vinted Limited,,2013-04-11
+2026-12-19T17:05:51Z,us,apps-free,9,6447582581,Netflix Game Controller,"Netflix, Inc.",,2023-08-07
+2026-12-19T17:05:51Z,us,apps-free,10,1500855883,CapCut: Video & Photo Editor,Bytedance Pte. Ltd,,2020-04-14
+2026-12-19T17:05:51Z,us,apps-free,11,1089294040,Capital One Shopping: Save Now,"Wikibuy, LLC",Shopping,2016-09-04
+2026-12-19T17:05:51Z,us,apps-free,12,6767364919,Trump Accounts: Official App,U.S. Department of the Treasury,Finance,2026-05-27
+2026-12-19T17:05:51Z,us,apps-free,13,6477489729,Google Gemini,Google,Productivity,2024-11-13
+2026-12-19T17:05:51Z,us,apps-free,14,6800382207,DFAS myPay,Defense Finance & Accounting Service,Finance,2026-12-05
+2026-12-19T17:05:51Z,us,apps-free,15,284815942,Google,Google,Utilities,2019-02-12
+2026-12-19T17:05:51Z,us,apps-free,16,585027354,Google Maps,Google,Navigation,2012-12-13
+2026-12-19T17:05:51Z,us,apps-free,17,310633997,WhatsApp,WhatsApp Inc.,Social Networking,2009-05-04
+2026-12-19T17:05:51Z,us,apps-free,18,6446901002,Threads,"Instagram, Inc.",Social Networking,2023-07-05
+2026-12-19T17:05:51Z,us,apps-free,19,6768593043,BlinkDrama - HD Short Dramas,Atlas Ventures Culture & Technology Limited,Entertainment,2026-05-29
+2026-12-19T17:05:51Z,us,apps-free,20,835599320,"TikTok - Videos, Shop & LIVE",TikTok Ltd.,Entertainment,2014-04-02
+2026-12-19T17:05:51Z,us,apps-free,21,422689480,Gmail - Email by Google,Google,Productivity,2011-11-02
+2026-12-19T17:05:51Z,us,apps-free,22,338137227,Walmart: Shopping & Savings,Walmart,Shopping,2009-11-02
+2026-12-19T17:05:51Z,us,apps-free,23,1488269261,"Whatnot: Shop, Sell, Connect",Whatnot Inc.,Shopping,2019-12-06
+2026-12-19T17:05:51Z,us,apps-free,24,333903271,X,X Corp.,News,2009-10-09
+2026-12-19T17:05:51Z,us,apps-free,25,719972451,"DoorDash: Food, Grocery, More","DoorDash, Inc.",Food & Drink,2013-10-10
+2026-12-19T17:05:51Z,us,apps-free,26,686449807,Telegram Messenger,Telegram FZ-LLC,Social Networking,2013-08-14
+2026-12-19T17:05:51Z,us,apps-free,27,535886823,Google Chrome,Google,Utilities,2012-06-28
+2026-12-19T17:05:51Z,us,apps-free,28,384830320,Life360: Family Safety & GPS,Life360,Social Networking,2010-08-10
+2026-12-19T17:05:51Z,us,apps-free,29,368677368,"Uber - Rides, Eats, Hotels","Uber Technologies, Inc.",Travel,2010-05-21
+2026-12-19T17:05:51Z,us,apps-free,30,324684580,Spotify: Music and Podcasts,Spotify,Music,2011-07-14
+2026-12-19T17:05:51Z,us,apps-free,31,6484505984,Whee - TikTok Chat,TikTok Ltd.,Social Networking,2026-10-23
+2026-12-19T17:05:51Z,us,apps-free,32,1064216828,Reddit,"REDDIT, INC.",News,2016-04-07
+2026-12-19T17:05:51Z,us,apps-free,33,389801252,Instagram,"Instagram, Inc.",Photo & Video,2010-10-06
+2026-12-19T17:05:51Z,us,apps-free,34,1636235979,ReelShort - Stream Drama & TV,NewLeaf Publishing,Entertainment,2022-08-24
+2026-12-19T17:05:51Z,us,apps-free,35,297606951,Amazon Shopping,AMZN Mobile LLC,Shopping,2008-12-03
+2026-12-19T17:05:51Z,us,apps-free,36,1641486558,Temu: Shop Like a Billionaire,Temu,Shopping,2022-08-31
+2026-12-19T17:05:51Z,us,apps-free,37,6803276000,Claude Duet by Anthropic,Anthropic PBC,Productivity,2026-10-26
+2026-12-19T17:05:51Z,us,apps-free,38,1632713844,Kalshi: Trade Sports & Events,KalshiEX LLC,Finance,2022-09-16
+2026-12-19T17:05:51Z,us,apps-free,39,6514312894,FlickReels - AI Story & Drama,FARSUN PTE. LTD.,Entertainment,2024-07-17
+2026-12-19T17:05:51Z,us,apps-free,40,544007664,YouTube,Google,Photo & Video,2012-09-11
+2026-12-19T17:05:51Z,us,apps-free,41,284882215,Facebook,"Meta Platforms, Inc.",Social Networking,2019-02-05
+2026-12-19T17:05:51Z,us,apps-free,42,6817187484,Untraced: Find the Suspect,XUAN TUNG NGO,Entertainment,2026-10-22
+2026-12-19T17:05:51Z,us,apps-free,43,6768240254,FreeDrama: Watch Short Stories,Kuku Technologies Limited,Entertainment,2026-06-14
+2026-12-19T17:05:51Z,us,apps-free,44,297430070,Target: Shop. Style. Save.,Target,Shopping,2008-11-25
+2026-12-19T17:05:51Z,us,apps-free,45,407558537,Capital One Mobile,Capital One,Finance,2010-12-13
+2026-12-19T17:05:51Z,us,apps-free,46,1343524838,Waymo,Waymo LLC,Travel,2019-12-05
+2026-12-19T17:05:51Z,us,apps-free,47,6745274862,DealSeek: Coupons & Discounts,DealSeek LLC,Shopping,2025-06-19
+2026-12-19T17:05:51Z,us,apps-free,48,518684914,Depop - Buy & Sell Clothes,Depop Ltd,Shopping,2012-08-01
+2026-12-19T17:05:51Z,us,apps-free,49,6472232952,Koupon: Promo Codes & Deals,Koupon Inc.,Shopping,2023-11-29
+2026-12-19T17:05:51Z,us,apps-free,50,545519333,Amazon Prime Video,AMZN Mobile LLC,Entertainment,2012-07-31
+2026-12-19T17:05:51Z,us,apps-free,51,6839538233,Playout: Get Rewarded,TesterMAX,Entertainment,2026-12-11
+2026-12-19T17:05:51Z,us,apps-free,52,283646709,"PayPal - Pay, Send, Save","PayPal, Inc.",Finance,2019-02-03
+2026-12-19T17:05:51Z,us,apps-free,53,711923939,Cash App,"Block, Inc.",Finance,2013-10-16
+2026-12-19T17:05:51Z,us,apps-free,54,983156458,Microsoft Authenticator,Microsoft Corporation,Productivity,2015-05-30
+2026-12-19T17:05:51Z,us,apps-free,55,6744257048,Tesla Robotaxi,"Tesla, Inc.",Travel,2025-09-03
+2026-12-19T17:05:51Z,us,apps-free,56,1558240027,Meta AI,"Meta Platforms, Inc.",Productivity,2021-09-09
+2026-12-19T17:05:51Z,us,apps-free,57,6670324846,Grok,X Corp.,Productivity,2025-01-08
+2026-12-19T17:05:51Z,us,apps-free,58,447188370,Snapchat,"Snap, Inc.",Photo & Video,2011-07-13
+2026-12-19T17:05:51Z,us,apps-free,59,314855255,Best Buy: Tech Deals & Savings,"Best Buy Co., Inc.",Shopping,2009-05-16
+2026-12-19T17:05:51Z,us,apps-free,60,1446075923,Disney+,Disney,Entertainment,2019-11-11
+2026-12-19T17:05:51Z,us,apps-free,61,680819774,Google Home,Google,Lifestyle,2013-08-27
+2026-12-19T17:05:51Z,us,apps-free,62,1673567402,Freecash - Get Rewarded,Freecash - Get Paid Real Money,Entertainment,2024-04-01
+2026-12-19T17:05:51Z,us,apps-free,63,6758667154,VibeShort: AI Short Dramas,AGILE QUADRANT MEDIA LIMITED,Entertainment,2026-02-25
+2026-12-19T17:05:51Z,us,apps-free,64,529379082,Lyft,"Lyft, Inc.",Travel,2012-05-31
+2026-12-19T17:05:51Z,us,apps-free,65,429047995,Pinterest,"Pinterest, Inc.",Lifestyle,2011-04-28
+2026-12-19T17:05:51Z,us,apps-free,66,1054033219,VIZIO Remote (Official),VIZIO,Entertainment,2016-03-21
+2026-12-19T17:05:51Z,us,apps-free,67,509199715,AMC Theatres: Movies & More,"American Multi-Cinema, Inc",Entertainment,2012-03-20
+2026-12-19T17:05:51Z,us,apps-free,68,1527063669,"Four | Buy Now, Pay Later","Four Technologies, Inc",Shopping,2020-10-23
+2026-12-19T17:05:51Z,us,apps-free,69,985746746,"Discord - Talk, Play, Hang Out",Discord Inc.,Social Networking,2015-05-21
+2026-12-19T17:05:51Z,us,apps-free,70,922103212,McDonald's,McDonald's USA,Food & Drink,2014-10-25
+2026-12-19T17:05:51Z,us,apps-free,71,6445905219,DramaBox - Stream Drama Shorts,STORYMATRIX PTE. LTD.,Entertainment,2023-04-18
+2026-12-19T17:05:51Z,us,apps-free,72,1115120118,Klarna: Smarter everyday money,Klarna Bank AB,Finance,2016-06-22
+2026-12-19T17:05:51Z,us,apps-free,73,6751921248,Rips by Triumph,Triumph Arcade,Shopping,2025-10-22
+2026-12-19T17:05:51Z,us,apps-free,74,1494523953,OnePay – Mobile Banking,"One Finance, Inc.",Finance,2020-03-25
+2026-12-19T17:05:51Z,us,apps-free,75,363590051,Netflix,"Netflix, Inc.",Entertainment,2010-04-01
+2026-12-19T17:05:51Z,us,apps-free,76,6738967378,Edits: Video Editor,"Instagram, Inc.",Photo & Video,2025-04-22
+2026-12-19T17:05:51Z,us,apps-free,77,1510944943,Cleanup: Phone Storage Cleaner,CODEWAY TECHNOLOGIES - FZCO,Utilities,2020-12-05
+2026-12-19T17:05:51Z,us,apps-free,78,482066631,Roku Remote (Official),ROKU INC,Entertainment,2011-12-15
+2026-12-19T17:05:51Z,us,apps-free,79,351727428,Venmo,Venmo,Finance,2010-04-03
+2026-12-19T17:05:51Z,us,apps-free,80,1370293473,VPN - Super Unlimited Proxy,Mobile Jump Pte Ltd,Productivity,2018-05-15
+2026-12-19T17:05:51Z,us,apps-free,81,1662982304,Partiful: Party Invite Maker,Partiful,Lifestyle,2023-08-21
+2026-12-19T17:05:51Z,us,apps-free,82,6762023973,7 Brew Coffee,"Brew Culture, LLC",Food & Drink,2026-08-11
+2026-12-19T17:05:51Z,us,apps-free,83,570060128,Duolingo: Learn Languages,Duolingo,Education,2012-11-13
+2026-12-19T17:05:51Z,us,apps-free,84,309735670,Indeed Job Search,Indeed Inc.,Business,2009-06-08
+2026-12-19T17:05:51Z,us,apps-free,85,497387361,Taco Bell Fast Food & Delivery,Taco Bell,Food & Drink,2012-01-26
+2026-12-19T17:05:51Z,us,apps-free,86,507874739,Google Drive,Google,Productivity,2012-06-28
+2026-12-19T17:05:51Z,us,apps-free,87,1111876388,T-Life,T-Mobile,Lifestyle,2016-06-06
+2026-12-19T17:05:51Z,us,apps-free,88,6760536822,Health100,Health100 LLC,Medical,2026-07-01
+2026-12-19T17:05:51Z,us,apps-free,89,1397865865,Package Tracker - pkge Mobile,DARADDO APPS,Business,2018-07-25
+2026-12-19T17:05:51Z,us,apps-free,90,6480136315,Suno - AI Songs & Music Maker,"Suno, Inc.",Music,2024-07-01
+2026-12-19T17:05:51Z,us,apps-free,91,388497605,Google Authenticator,Google,Utilities,2010-09-20
+2026-12-19T17:05:51Z,us,apps-free,92,561930308,Ulta Beauty: Makeup & Skincare,"Ulta Salon, Cosmetics & Fragrance, Inc",Shopping,2012-11-11
+2026-12-19T17:05:51Z,us,apps-free,93,488818252,Chick-fil-A,"Chick-fil-A, Inc.",Food & Drink,2011-12-16
+2026-12-19T17:05:51Z,us,apps-free,94,436672029,AliExpress - Shopping App,Alibaba,Shopping,2011-05-27
+2026-12-19T17:05:51Z,us,apps-free,95,535509415,Costco,Costco Wholesale Corporation,Shopping,2012-07-06
+2026-12-19T17:05:51Z,us,apps-free,96,6746114452,CrimeRadar by TownTalk,TownTalk Labs LLC,News,2025-05-27
+2026-12-19T17:05:51Z,us,apps-free,97,502912815,Regal: Movie Tickets Made Easy,Regal Cinemas,Entertainment,2012-03-07
+2026-12-19T17:05:51Z,us,apps-free,98,967040652,"Affirm: Buy now, pay over time","Affirm, Inc.",Shopping,2015-08-24
+2026-12-19T17:05:51Z,us,apps-free,99,6794501026,Grok Bot,X Corp.,Productivity,2026-08-11
+2026-12-19T17:05:51Z,us,apps-free,100,1017492454,YouTube Music,Google,Music,2015-11-12
+2026-12-19T17:05:51Z,us,songs,1,585972803,All I Want for Christmas Is You,Mariah Carey,Music,1994-10-28
+2026-12-19T17:05:51Z,us,songs,2,1358462132,Jingle Bell Rock,Bobby Helms,Holiday,1957-12-02
+2026-12-19T17:05:51Z,us,songs,3,1537216368,Underneath the Tree,Kelly Clarkson,Holiday,2013-10-25
+2026-12-19T17:05:51Z,us,songs,4,336037282,Sleigh Ride,The Ronettes,Music,1963-11-22
+2026-12-19T17:05:51Z,us,songs,5,1444032015,Rockin' Around the Christmas Tree (Single),Brenda Lee,Holiday,1958-01-01
+2026-12-19T17:05:51Z,us,songs,6,200299291,Rudolph the Red-Nosed Reindeer,Gene Autry,Music,1949-09-01
+2026-12-19T17:05:51Z,us,songs,7,1435551062,The Christmas Song (Merry Christmas to You),"Nat ""King"" Cole",Holiday,1955-11-15
+2026-12-19T17:05:51Z,us,songs,8,1440830243,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,Music,1959-11-16
+2026-12-19T17:05:51Z,us,songs,9,171434594,It's the Most Wonderful Time of the Year,Andy Williams,Music,1963-10-14
+2026-12-19T17:05:51Z,us,songs,10,202117984,Last Christmas (Single Version),Wham!,Holiday,1984-12-01
+2026-12-19T17:05:51Z,us,songs,11,1485796558,Like It's Christmas,Jonas Brothers,Holiday,2019-11-08
+2026-12-19T17:05:51Z,us,songs,12,1844932150,Choosin' Texas,Ella Langley,Country,2025-10-17
+2026-12-19T17:05:51Z,us,songs,13,1444319982,Santa Tell Me,Ariana Grande,Holiday,2013-12-13
+2026-12-19T17:05:51Z,us,songs,14,6842594052,VOGUE (feat. Tame Impala & FKA twigs),Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,15,1831874211,It's Beginning to Look a Lot like Christmas,Michael Bublé,Holiday,2011-10-14
+2026-12-19T17:05:51Z,us,songs,16,1484999360,Step into Christmas,Elton John,Pop,1973-10-05
+2026-12-19T17:05:51Z,us,songs,17,1440640717,Mistletoe,Justin Bieber,Holiday,2011-10-17
+2026-12-19T17:05:51Z,us,songs,18,336037344,Christmas (Baby Please Come Home),Darlene Love,Music,1963-11-22
+2026-12-19T17:05:51Z,us,songs,19,635815759,Please Come Home for Christmas,Eagles,Holiday,1978-11-27
+2026-12-19T17:05:51Z,us,songs,20,1444213351,A Holly Jolly Christmas (Single Version),Burl Ives,Music,1964-11-01
+2026-12-19T17:05:51Z,us,songs,21,1648587330,In A Minute,Lil Baby,Hip-Hop/Rap,2022-04-08
+2026-12-19T17:05:51Z,us,songs,22,1440929293,Freestyle,Lil Baby,Hip-Hop/Rap,2017-12-01
+2026-12-19T17:05:51Z,us,songs,23,6769568596,Janice STFU,Drake,Hip-Hop/Rap,2026-05-15
+2026-12-19T17:05:51Z,us,songs,24,1443832242,Run Rudolph Run,Chuck Berry,Rock,1958-01-01
+2026-12-19T17:05:51Z,us,songs,25,6842594061,MSG (feat. SZA),Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,26,6796864754,BbY WOW,"KAROL G, Judeline & rusowsky",Music,2026-08-05
+2026-12-19T17:05:51Z,us,songs,27,282658482,Last Christmas,Wham!,Pop,1984-01-01
+2026-12-19T17:05:51Z,us,songs,28,1621119447,WAIT FOR U (feat. Drake & Tems),Future,Hip-Hop/Rap,2022-04-29
+2026-12-19T17:05:51Z,us,songs,29,255615879,Feliz Navidad,José Feliciano,Holiday,1970-11-01
+2026-12-19T17:05:51Z,us,songs,30,1621803969,LIKE ME (feat. 42 Dugg & Lil Baby),Future,Hip-Hop/Rap,2022-05-02
+2026-12-19T17:05:51Z,us,songs,31,6812477290,Last Thing You Need,Morgan Wallen,Country,2026-09-17
+2026-12-19T17:05:51Z,us,songs,32,1591113017,Officially Christmas,Dan + Shay,Holiday,2021-07-16
+2026-12-19T17:05:51Z,us,songs,33,1749926433,What Christmas Means To Me,Stevie Wonder,Holiday,1967-11-27
+2026-12-19T17:05:51Z,us,songs,34,1452017954,Best I Ever Had,Drake,Hip-Hop/Rap,2009-02-13
+2026-12-19T17:05:51Z,us,songs,35,1742830149,Santa Baby,Eartha Kitt,Music,1953-01-01
+2026-12-19T17:05:51Z,us,songs,36,6792676860,Been By Now,Morgan Wallen,Country,2026-07-24
+2026-12-19T17:05:51Z,us,songs,37,1490369895,Christmas Tree Farm,Taylor Swift,Pop,2019-12-06
+2026-12-19T17:05:51Z,us,songs,38,186748283,Here Comes Santa Claus (Down Santa Claus Lane),Doris Day,Music,1949-01-01
+2026-12-19T17:05:51Z,us,songs,39,1440642743,Marvins Room,Drake,Hip-Hop/Rap,2011-06-28
+2026-12-19T17:05:51Z,us,songs,40,1452949489,Santa Claus Is Coming To Town,Jackson 5,Holiday,1970-10-01
+2026-12-19T17:05:51Z,us,songs,41,1484609636,Cozy Little Christmas,Katy Perry,Holiday,2018-11-15
+2026-12-19T17:05:51Z,us,songs,42,1889992123,the cure,Olivia Rodrigo,Pop,2026-05-22
+2026-12-19T17:05:51Z,us,songs,43,1506297772,March Madness,Future,Hip-Hop/Rap,2015-03-21
+2026-12-19T17:05:51Z,us,songs,44,1621207921,Frozen,Lil Baby,Hip-Hop/Rap,2022-04-29
+2026-12-19T17:05:51Z,us,songs,45,281714391,This Christmas,Donny Hathaway,Holiday,1971-04-02
+2026-12-19T17:05:51Z,us,songs,46,1425235073,White Christmas,Bing Crosby,Holiday,1945-12-01
+2026-12-19T17:05:51Z,us,songs,47,1530123009,Kacey Talk,YoungBoy Never Broke Again,Hip-Hop/Rap,2020-08-13
+2026-12-19T17:05:51Z,us,songs,48,1556670532,Wants and Needs (feat. Lil Baby),Drake,Hip-Hop/Rap,2021-03-05
+2026-12-19T17:05:51Z,us,songs,49,1529510489,Power Trip (feat. Miguel),J. Cole,Hip-Hop/Rap,2013-02-14
+2026-12-19T17:05:51Z,us,songs,50,1536494812,You Make It Feel Like Christmas (feat. Blake Shelton),Gwen Stefani,Holiday,2017-09-22
+2026-12-19T17:05:51Z,us,songs,51,6822497774,Housewife,Tate McRae,Pop,2026-10-15
+2026-12-19T17:05:51Z,us,songs,52,1621119426,I'M DAT N***A,Future,Hip-Hop/Rap,2022-04-29
+2026-12-19T17:05:51Z,us,songs,53,1889992115,stupid song,Olivia Rodrigo,Pop,2026-06-12
+2026-12-19T17:05:51Z,us,songs,54,1017055092,Stick Talk,Future,Music,2015-07-17
+2026-12-19T17:05:51Z,us,songs,55,1534816484,Sum 2 Prove,Lil Baby,Hip-Hop/Rap,2020-01-10
+2026-12-19T17:05:51Z,us,songs,56,1597450885,Merry Christmas,Ed Sheeran & Elton John,Holiday,2021-12-03
+2026-12-19T17:05:51Z,us,songs,57,1056384020,No Flockin,Kodak Black,Music,2014-07-06
+2026-12-19T17:05:51Z,us,songs,58,1560735548,deja vu,Olivia Rodrigo,Pop,2021-04-01
+2026-12-19T17:05:51Z,us,songs,59,1713814120,Now Who,YoungBoy Never Broke Again,Hip-Hop/Rap,2023-10-26
+2026-12-19T17:05:51Z,us,songs,60,6790569133,Dead Fresh,Lil Baby,Hip-Hop/Rap,2026-07-17
+2026-12-19T17:05:51Z,us,songs,61,1440098017,Snowman,Sia,Holiday,2017-11-09
+2026-12-19T17:05:51Z,us,songs,62,1618153473,Right On,Lil Baby,Hip-Hop/Rap,2022-04-08
+2026-12-19T17:05:51Z,us,songs,63,1714908987,Wicked Games,The Weeknd,R&B/Soul,2011-03-21
+2026-12-19T17:05:51Z,us,songs,64,1584281787,Knife Talk (feat. 21 Savage & Project Pat),Drake,Hip-Hop/Rap,2021-09-03
+2026-12-19T17:05:51Z,us,songs,65,6842594067,Party With The Boys,Don Toliver,Hip-Hop/Rap,2026-10-29
+2026-12-19T17:05:51Z,us,songs,66,6818209989,Solar Eclipse,Drake & Don Toliver,R&B/Soul,2026-10-02
+2026-12-19T17:05:51Z,us,songs,67,1586039529,"Santa, Can't You Hear Me",Kelly Clarkson & Ariana Grande,Holiday,2021-10-15
+2026-12-19T17:05:51Z,us,songs,68,1802103970,I'm The Problem,Morgan Wallen,Country,2025-01-31
+2026-12-19T17:05:51Z,us,songs,69,6829976181,take me home (4 christmas),Olivia Rodrigo,Pop,2026-11-05
+2026-12-19T17:05:51Z,us,songs,70,1817609514,A Couple Minutes,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,us,songs,71,6842594063,DONCHELLA,Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,72,1440953981,Wonderful Christmastime (Edited Version),Paul McCartney,Rock,1980-05-16
+2026-12-19T17:05:51Z,us,songs,73,6842594054,"$100,000,000",Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,74,6812477273,Flower In A Hurricane,"Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",Alternative,2026-11-20
+2026-12-19T17:05:51Z,us,songs,75,6842594070,2 MUCH $ (feat. THE-DREAM),Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,76,1537015680,Under The Mistletoe,Kelly Clarkson & Brett Eldredge,Holiday,2020-10-28
+2026-12-19T17:05:51Z,us,songs,77,6763091996,I Can't Love You Anymore,Ella Langley & Morgan Wallen,Country,2026-04-24
+2026-12-19T17:05:51Z,us,songs,78,1657869492,Snooze,SZA,R&B/Soul,2022-12-08
+2026-12-19T17:05:51Z,us,songs,79,1438765134,Girls Need Love,Summer Walker,R&B/Soul,2018-07-26
+2026-12-19T17:05:51Z,us,songs,80,1869436845,Be Her,Ella Langley,Country,2026-02-13
+2026-12-19T17:05:51Z,us,songs,81,1468618077,Money In The Grave (feat. Rick Ross),Drake,Hip-Hop/Rap,2019-06-15
+2026-12-19T17:05:51Z,us,songs,82,1617171238,Vette Motors,YoungBoy Never Broke Again,Hip-Hop/Rap,2021-08-05
+2026-12-19T17:05:51Z,us,songs,83,1418213269,God's Plan,Drake,Hip-Hop/Rap,2018-01-19
+2026-12-19T17:05:51Z,us,songs,84,1813021660,Broken Window Serenade,Whiskey Myers,Country,2011-04-26
+2026-12-19T17:05:51Z,us,songs,85,1440856020,Little Saint Nick,The Beach Boys,Holiday,1964-11-09
+2026-12-19T17:05:51Z,us,songs,86,6842594051,CENTERSTAGE,Don Toliver,Hip-Hop/Rap,2026-12-03
+2026-12-19T17:05:51Z,us,songs,87,1749926250,Someday At Christmas,Stevie Wonder,Holiday,1967-11-27
+2026-12-19T17:05:51Z,us,songs,88,6822944296,Lies (feat. Lana Del Rey),Zach Bryan & Lana Del Rey,Country,2026-10-15
+2026-12-19T17:05:51Z,us,songs,89,1796270267,30 For 30 (with Kendrick Lamar),SZA,R&B/Soul,2025-02-08
+2026-12-19T17:05:51Z,us,songs,90,6792884088,Nicole Kidman,ADÉLA,Pop,2026-09-04
+2026-12-19T17:05:51Z,us,songs,91,1534816500,Low Down,Lil Baby,Hip-Hop/Rap,2020-05-01
+2026-12-19T17:05:51Z,us,songs,92,6795697687,Stop The Wedding!,Ashe,Pop,2026-08-07
+2026-12-19T17:05:51Z,us,songs,93,6848496871,Pledge Allegiance,Jeezy,Hip-Hop/Rap,2026-12-18
+2026-12-19T17:05:51Z,us,songs,94,1818424212,Last Night,Morgan Wallen,Country,2023-02-02
+2026-12-19T17:05:51Z,us,songs,95,1239976610,Broken Clocks,SZA,R&B/Soul,2017-06-02
+2026-12-19T17:05:51Z,us,songs,96,1802104400,Don't We,Morgan Wallen,Country,2025-05-16
+2026-12-19T17:05:51Z,us,songs,97,1817609509,Man I Need,Olivia Dean,Pop,2025-09-26
+2026-12-19T17:05:51Z,us,songs,98,6810716062,So Good (feat. Kendrick Lamar),Jhené Aiko,R&B/Soul,2026-09-11
+2026-12-19T17:05:51Z,us,songs,99,1569712108,How It Feels,Lil Baby & Lil Durk,Hip-Hop/Rap,2021-06-04
+2026-12-19T17:05:51Z,us,songs,100,6842594062,Are You In Love?,Don Toliver,Hip-Hop/Rap,2026-12-03
