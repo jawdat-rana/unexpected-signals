@@ -8,6 +8,7 @@ that pages.yml makes, and links the preview pages already built in <site>/previe
 Writes <site>/preview/index.html (noindex).
 """
 
+import datetime
 import html
 import sys
 import tomllib
@@ -15,6 +16,7 @@ from pathlib import Path
 
 site = Path(sys.argv[1])
 base = tomllib.loads(Path("newsroom/site.toml").read_text())["base_url"].rstrip("/") + "/"
+today = datetime.date.today()
 rows = {}  # (kind, slug) -> dict, later sources (PRs) win
 
 for root, label in [(Path("."), "main")] + [(Path(p), f"PR #{Path(p).name}") for p in sys.argv[2:]]:
@@ -30,9 +32,13 @@ for root, label in [(Path("."), "main")] + [(Path(p), f"PR #{Path(p).name}") for
 
 page_rows = []
 for (kind, slug), m in sorted(rows.items(), key=lambda kv: str(kv[1].get("date"))):
-    if m.get("status") == "published":
-        continue
     left = list(m.get("open", []))
+    # "ready" stays in story.toml after a story goes live, so a ready piece whose date has
+    # passed and has nothing open counts as live (the build applies the same rule).
+    if m.get("status") == "published" or (
+        m.get("status") == "ready" and m.get("date") <= today and not left
+    ):
+        continue
     link = ""
     if (site / "preview" / slug / "index.html").exists():
         link = f'<a href="{slug}/">preview</a>'
