@@ -1,6 +1,6 @@
 name: wikipedia-fetch
 
-# Downloads Wikimedia pageviews by country per language edition for the
+# Downloads Wikimedia pageviews by country per Wikipedia edition (sampled days, differential-privacy dataset) for the
 # "which Wikipedia does a country read" story and commits the CSV to the
 # `raw-wikipedia` branch.
 
