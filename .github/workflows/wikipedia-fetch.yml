@@ -1,0 +1,46 @@
+name: wikipedia-fetch
+
+# Downloads Wikimedia pageviews by country per language edition for the
+# "which Wikipedia does a country read" story and commits the CSV to the
+# `raw-wikipedia` branch.
+
+on:
+  push:
+    paths:
+      - "analysis/wikipedia-languages/fetch_raw.py"
+      - ".github/workflows/wikipedia-fetch.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: raw-wikipedia
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download
+        run: |
+          if git fetch -q origin raw-wikipedia; then
+            git worktree add -B raw-wikipedia raw FETCH_HEAD
+          else
+            git worktree add --orphan -b raw-wikipedia raw
+          fi
+          python analysis/wikipedia-languages/fetch_raw.py raw
+      - name: Push to raw-wikipedia
+        working-directory: raw
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "unchanged"; exit 0; fi
+          git commit -q -m "raw: wikipedia pageviews by country $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin HEAD:raw-wikipedia
