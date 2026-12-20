@@ -1,0 +1,28 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Empires that still trade, and empires that don't"
+dek = "Portugal sells four times more to its old colonies than a neutral exporter would. The Netherlands sells to Indonesia exactly what it sells to Thailand. What decides whether trade still remembers an empire?"
+date = 2027-01-08
+section = "Trade"
+series = ""
+status = "draft"
+open = ["Publication date is for the schedule thread to set", "Jawdat to read the 'what the data can't tell you' section and the peer-check claims"]
+after = ""
+tags = ["trade", "colonialism", "Netherlands", "Portugal", "Indonesia", "Brazil", "CEPII"]
+image = ""
+analysis = "analysis/colonial-trade"
+
+[[sources]]
+name = "CEPII, Gravity database V202211 (Conte, Cotterlaz and Mayer, 2022, 'The CEPII Gravity database'); trade flows from BACI"
+url = "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=8"
+licence = "Etalab open licence 2.0, attribution to CEPII"
+
+[[sources]]
+name = "CEPII, BACI international trade database (Gaulier and Zignago, 2010)"
+url = "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+licence = "Etalab open licence 2.0, attribution to CEPII"
+
+[[sources]]
+name = "D3 (Mike Bostock and contributors), used for the charts"
+url = "https://d3js.org/"
+licence = "ISC"
