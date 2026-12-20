@@ -72,6 +72,8 @@ jobs:
             python newsroom/build.py previews --stories "pr/$number/stories" --only "$slugs" \
               --out _site/preview | sed "s/^/PR #$number: /" || echo "PR #$number: previews failed"
           done < prs.txt
+          # One page listing everything not yet live, with status and preview links.
+          python newsroom/schedule_page.py _site $(ls -d pr/* 2>/dev/null)
       - name: Newsroom list
         run: |
           {
