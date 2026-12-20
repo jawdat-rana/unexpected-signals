@@ -15,10 +15,3 @@ watch = ["analysis/un-votes/fetch_vetoes.py"]
 timeout = 15
 summary = "manifest.csv"
 
-
-[[fetch]]
-name = "un-explanations"
-run = "python -u analysis/un-votes/fetch_explanations.py raw"
-watch = ["analysis/un-votes/fetch_explanations.py"]
-timeout = 10
-summary = "manifest.csv"
