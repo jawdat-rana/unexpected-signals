@@ -1,12 +1,11 @@
 # Replay metadata. Same fields as a story; the build puts it under /replays/.
 
 title = "The last Saturday before Christmas"
-dek = "Every 10 minutes, 120 city-centre garages on the last shopping Saturday of 2026, next to every Saturday since Black Friday: did the final rush beat them all?"
+dek = "Every 10 minutes, 120 city-centre garages on the last shopping Saturday of 2026, next to every Saturday since Black Friday: it matched the busiest, but did not beat them."
 date = 2026-12-24
 section = "Cities"
 status = "ready"
 open = [
-  "Re-run analysis/parking-rush/saturdays.py with data to 19 Dec and fill in the numbers (Sun 20 Dec)",
   "Jawdat's sign-off",
 ]
 tags = ["rdw", "parking", "shopping", "christmas", "replay", "maps"]
