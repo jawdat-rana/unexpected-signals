@@ -9,9 +9,9 @@ GEO0B_MONI_034,MONI_034,,2,52.726757,6.795799,connectingCarriageway
 GEO0B_MONI_041,MONI_041,,1,52.950512,5.9433737,exitSlipRoad
 GEO0B_MONI_042,MONI_042,,1,52.9503,5.942498,entrySlipRoad
 GEO0B_MONI_043,MONI_043,,1,52.95485,5.941141,entrySlipRoad
-GEO0B_MONI_044,MONI_044,,1,52.954754,5.9403768,exitSlipRoad
+GEO0B_MONI_044,MONI_044,,2,52.954754,5.9403768,exitSlipRoad
 GEO0B_MONI_047,MONI_047,,1,52.9637,5.935522,exitSlipRoad
-GEO0B_MONI_048,MONI_048,,1,52.96375,5.934358,entrySlipRoad
+GEO0B_MONI_048,MONI_048,,2,52.96375,5.934358,entrySlipRoad
 GEO0B_MONI_049,MONI_049,,1,52.96657,5.9310584,exitSlipRoad
 GEO0B_MONI_050,MONI_050,,1,53.04679,5.847013,exitSlipRoad
 GEO0B_MONI_051,MONI_051,,1,53.04658,5.8455815,entrySlipRoad
@@ -72,13 +72,13 @@ GEO0B_MONI_166,MONI_166,,1,53.169865,6.761507,exitSlipRoad
 GEO0B_MONI_167,MONI_167,,1,53.167564,6.8043256,exitSlipRoad
 GEO0B_MONI_168,MONI_168,,1,53.168056,6.804307,entrySlipRoad
 GEO0B_MONI_169,MONI_169,,1,53.1674,6.8144326,entrySlipRoad
-GEO0B_MONI_170,MONI_170,,1,53.167843,6.814433,exitSlipRoad
+GEO0B_MONI_170,MONI_170,,1,53.16783,6.8144307,exitSlipRoad
 GEO0B_MONI_173,MONI_173,,1,53.16829,6.857761,exitSlipRoad
 GEO0B_MONI_174,MONI_174,,1,53.168655,6.8576956,entrySlipRoad
 GEO0B_MONI_175,MONI_175,,1,53.1686,6.8656764,entrySlipRoad
 GEO0B_MONI_176,MONI_176,,1,53.16904,6.86548,exitSlipRoad
-GEO0B_MONI_179,MONI_179,,1,53.170486,6.8933806,mainCarriageway
-GEO0B_MONI_180,MONI_180,,1,53.18744,6.969692,mainCarriageway
+GEO0B_MONI_179,MONI_179,,2,53.170486,6.8933806,mainCarriageway
+GEO0B_MONI_180,MONI_180,,2,53.18744,6.969692,mainCarriageway
 GEO0B_MONI_181,MONI_181,,1,53.170723,6.9977293,exitSlipRoad
 GEO0B_MONI_182,MONI_182,,1,53.17116,6.998494,entrySlipRoad
 GEO0B_MONI_183,MONI_183,,1,53.167435,7.0049877,entrySlipRoad
@@ -110,7 +110,7 @@ GEO0B_R_0_RWSTI363369,033vwc033500,,3,53.079834,6.8832607,exitSlipRoad
 GEO0B_R_0_RWSTI363386,033vwa045850,,1,53.1893,6.8940635,exitSlipRoad
 GEO0B_R_0_RWSTI363388,033vws044300,,1,53.175117,6.8935,connectingCarriageway
 GEO0B_R_0_RWSTI363389,033vwc046594,,1,53.19563,6.892976,exitSlipRoad
-GEO0B_R_0_RWSTI363424,007vwa229185,,1,53.188145,6.9646506,exitSlipRoad
+GEO0B_R_0_RWSTI363424,007vwa229185,,1,53.188156,6.9646554,exitSlipRoad
 GEO0B_R_0_RWSTI363468,037vwc040206,,1,52.7306,7.038259,exitSlipRoad
 GEO0B_R_0_RWSTI363509,033vwc062520,,1,53.317894,6.8814096,exitSlipRoad
 GEO0B_R_0_RWSTI_357551,044vwa012650,,1,52.20498,4.4872375,mainCarriageway
@@ -650,10 +650,10 @@ GEO0C_MONI_067,MONI_067,,2,51.390865,6.194947,entrySlipRoad
 GEO0C_MONI_069,MONI_069,,2,51.555454,4.6093545,mainCarriageway
 GEO0C_MONI_070,MONI_070,,2,51.55556,4.6094484,mainCarriageway
 GEO0C_MONI_071,MONI_071,,2,51.66918,5.9003015,mainCarriageway
-GEO0C_MONI_072,MONI_072,,2,51.55855,4.5842533,entrySlipRoad
-GEO0C_MONI_073,MONI_073,,2,51.559982,4.5833,exitSlipRoad
-GEO0C_MONI_074,MONI_074,,3,51.558945,4.5817585,entrySlipRoad
-GEO0C_MONI_075,MONI_075,,3,51.558605,4.5819783,exitSlipRoad
+GEO0C_MONI_072,MONI_072,,1,51.55855,4.5842533,entrySlipRoad
+GEO0C_MONI_073,MONI_073,,1,51.559982,4.5833,exitSlipRoad
+GEO0C_MONI_074,MONI_074,,1,51.558945,4.5817585,entrySlipRoad
+GEO0C_MONI_075,MONI_075,,1,51.558605,4.5819783,exitSlipRoad
 GEO0C_MONI_078,MONI_078,,1,51.538387,4.4857717,exitSlipRoad
 GEO0C_MONI_079,MONI_079,,1,51.538055,4.4860854,entrySlipRoad
 GEO0C_MONI_080,MONI_080,,1,51.732594,5.847669,mainCarriageway
@@ -672,7 +672,7 @@ GEO0C_MONI_093,MONI_093,,2,51.674664,4.822241,mainCarriageway
 GEO0C_MONI_094,MONI_094,,2,51.67459,4.822427,mainCarriageway
 GEO0C_MONI_098,MONI_098,,1,51.68009,4.8465114,mainCarriageway
 GEO0C_MONI_104,MONI_104,,1,51.851723,5.744524,mainCarriageway
-GEO0C_MONI_106,MONI_106,,1,51.432384,4.2822566,mainCarriageway
+GEO0C_MONI_106,MONI_106,,2,51.432384,4.2822566,mainCarriageway
 GEO0C_MONI_138,MONI_138,,1,51.313496,5.6041927,exitSlipRoad
 GEO0C_MONI_139,MONI_139,,2,51.312935,5.605442,mainCarriageway
 GEO0C_MONI_140,MONI_140,,1,51.31069,5.60825,exitSlipRoad
@@ -685,7 +685,7 @@ GEO0C_MONI_156,MONI_156,,2,51.23571,5.7934065,mainCarriageway
 GEO0C_MONI_157,MONI_157,,1,51.23565,5.793267,mainCarriageway
 GEO0C_MONI_163,MONI_163,,2,51.626343,4.3831234,mainCarriageway
 GEO0C_MONI_164,MONI_164,,2,51.626293,4.3828626,mainCarriageway
-GEO0C_MONI_171,MONI_171,,1,51.59697,4.3459344,mainCarriageway
+GEO0C_MONI_171,MONI_171,,2,51.59697,4.3459344,mainCarriageway
 GEO0C_MONI_172,MONI_172,,1,51.59711,4.3457904,mainCarriageway
 GEO0C_MONI_177,MONI_177,,1,51.588036,4.292651,mainCarriageway
 GEO0C_MONI_178,MONI_178,,1,51.588,4.2923775,mainCarriageway
@@ -702,10 +702,10 @@ GEO0C_MONI_196,MONI_196,,2,51.439934,4.308004,mainCarriageway
 GEO0C_MONI_197,MONI_197,,1,51.42867,4.277082,connectingCarriageway
 GEO0C_MONI_198,MONI_198,,1,51.42869,4.2769384,connectingCarriageway
 GEO0C_MONI_199,MONI_199,,1,51.4282,4.276416,mainCarriageway
-GEO0C_MONI_200,MONI_200,,1,51.39476,4.289954,mainCarriageway
+GEO0C_MONI_200,MONI_200,,2,51.39476,4.289954,mainCarriageway
 GEO0C_MONI_201,MONI_201,,1,50.893734,5.744059,exitSlipRoad
-GEO0C_MONI_202,MONI_202,,2,50.891094,5.743945,entrySlipRoad
-GEO0C_MONI_203,MONI_203,,2,50.89032,5.7426863,mainCarriageway
+GEO0C_MONI_202,MONI_202,,1,50.891094,5.743945,entrySlipRoad
+GEO0C_MONI_203,MONI_203,,3,50.89032,5.7426863,mainCarriageway
 GEO0C_R_RWSTI4073,003hrr001500,,2,51.829376,4.70534,mainCarriageway
 GEO0C_R_RWSTI4079,057hrr004100,,2,51.896473,4.2024927,mainCarriageway
 GEO0C_R_RWSTI4080,057hrl004021,,2,51.89632,4.202437,mainCarriageway
@@ -1951,8 +1951,8 @@ GEO0K_Z_RWSTI765,059vwc156805,,1,51.73703,5.5776024,exitSlipRoad
 GEO0K_Z_RWSTI766,059vwd156300,,1,51.733986,5.5727515,entrySlipRoad
 GEO0K_Z_RWSTI77,002hrl191000,,2,51.282528,5.6973224,mainCarriageway
 GEO0K_Z_RWSTI790,059hrl130800,,2,51.713215,5.2711325,mainCarriageway
-GEO0K_Z_RWSTI835,059vwc102400,,1,51.686447,4.878353,exitSlipRoad
-GEO0K_Z_RWSTI836,059vwd102297,,1,51.685745,4.874664,entrySlipRoad
+GEO0K_Z_RWSTI835,059vwc102400,,1,51.68645,4.878351,exitSlipRoad
+GEO0K_Z_RWSTI836,059vwd102297,,1,51.685745,4.8746634,entrySlipRoad
 GEO0K_Z_RWSTI852,059hrl056400,,1,51.660744,4.4195933,mainCarriageway
 GEO0K_Z_RWSTI96,029hrr102500,,2,51.672028,4.425509,mainCarriageway
 GEO0K_Z_RWSTI97,029vwg103400,,2,51.664368,4.4225373,connectingCarriageway
@@ -2163,7 +2163,7 @@ GEO1A_MONI_099,MONI_099,,1,51.82242,5.7724752,entrySlipRoad
 GEO1A_MONI_100,MONI_100,,2,52.312244,5.32955,mainCarriageway
 GEO1A_MONI_101,MONI_101,,2,52.313133,5.33087,mainCarriageway
 GEO1A_MONI_102,MONI_102,,1,51.85167,5.7511253,exitSlipRoad
-GEO1A_MONI_103,MONI_103,,2,51.851284,5.746585,mainCarriageway
+GEO1A_MONI_103,MONI_103,,1,51.851284,5.746585,mainCarriageway
 GEO1A_MONI_111,MONI_111,,2,51.81326,5.6790476,mainCarriageway
 GEO1A_MONI_118,MONI_118,,2,51.917347,5.687646,mainCarriageway
 GEO1A_R_RWSTI0532,027hrr103200,,2,52.276085,5.264887,mainCarriageway
@@ -2285,7 +2285,7 @@ GEO2A_R_RWSTI362058,001vwb079900,,1,52.181175,5.9194856,entrySlipRoad
 GEO2A_R_RWSTI362063,001vwa079750,,1,52.181557,5.917338,exitSlipRoad
 GEO2A_R_RWSTI362064,001vwc079460,,1,52.1825,5.913512,exitSlipRoad
 GEO2A_R_RWSTI362065,050HRR248000,,1,52.531662,5.9129353,mainCarriageway
-GEO2A_R_RWSTI362069,050HRR245021,,2,52.51215,5.9396553,mainCarriageway
+GEO2A_R_RWSTI362069,050HRR245021,,2,52.51215,5.9396577,mainCarriageway
 GEO2A_R_RWSTI362214,028HRL083312,,2,52.47515,6.001883,mainCarriageway
 GEO2A_R_RWSTI362216,028vwa083300,,1,52.474945,6.002269,exitSlipRoad
 GEO2A_R_RWSTI362217,028vwd083312,,1,52.475315,6.001696,entrySlipRoad
@@ -2392,7 +2392,7 @@ GEO2A_R_RWSTI363074,036vwa006650,,1,52.366142,6.6120987,exitSlipRoad
 GEO2A_R_RWSTI363077,036vwb006982,,1,52.368454,6.609232,entrySlipRoad
 GEO2A_R_RWSTI363083,036HRL009200,,1,52.385517,6.613361,mainCarriageway
 GEO2A_R_RWSTI363084,036HRR009700,,1,52.388073,6.6190634,mainCarriageway
-GEO2A_R_RWSTI363085,036HRL009700,,1,52.388138,6.6190314,mainCarriageway
+GEO2A_R_RWSTI363085,036HRL009700,,1,52.388138,6.619035,mainCarriageway
 GEO2A_R_RWSTI363086,036vwc019350,,1,52.467346,6.623787,exitSlipRoad
 GEO2A_R_RWSTI363087,036HRL019350,,1,52.467464,6.624118,mainCarriageway
 GEO2A_R_RWSTI363090,036vwd019170,,1,52.465607,6.6245327,entrySlipRoad
@@ -2739,13 +2739,13 @@ HBR01_170-88060-170,VBV Willem Barentszstraat west-oost,,1,51.868645,4.4254756,m
 HBR01_177-84070-177,VBV Waalhaven z.z. west-oost,,2,51.87878,4.4455733,mainCarriageway
 HBR01_178-89020-178,VBV Waalhavenweg zuid-noord,,2,51.881664,4.4302416,mainCarriageway
 HBR01_179-142-179,VBV Doklaan oost-west,,1,51.894695,4.4649568,mainCarriageway
-HBR01_180-89020-180,VBV Droogdokweg noord-zuid,,1,51.89199,4.425377,mainCarriageway
+HBR01_180-89020-180,VBV Droogdokweg noord-zuid,,1,51.89199,4.4253764,mainCarriageway
 HBR01_181-89020-181,VBV Eemhavenweg west-oost,,1,51.890182,4.4203124,mainCarriageway
 HBR01_182-97250-182,VBV Europaweg zuid-noord,,2,51.938194,4.03044,mainCarriageway
 HBR01_185n-185z-185,VBV Dardanellenstraat noord-zuid,,2,51.947174,4.0117216,mainCarriageway
 HBR01_185z-185n-185,VBV Dardanellenstraat zuid-noord,,2,51.947186,4.0119023,mainCarriageway
 HBR01_187-187B-187,VBV Droogdokweg zuid-noord,,1,51.893456,4.424146,mainCarriageway
-HBR01_187A-187-187,VBV Droogdokweg noord-zuid,,1,51.893456,4.424146,mainCarriageway
+HBR01_187A-187-187,VBV Droogdokweg noord-zuid,,1,51.893456,4.4241457,mainCarriageway
 HBR01_188-188B-188,VBV Waalhavenweg zuid-noord,,1,51.88661,4.426167,mainCarriageway
 HBR01_188A-188-188,VBV Waalhavenweg noord-zuid,,1,51.886494,4.4259934,mainCarriageway
 HBR01_191-191B-191,VBV Reeweg zuid-noord,,2,51.876446,4.4320045,mainCarriageway
@@ -2792,7 +2792,7 @@ HBR01_97250-182-182,VBV Europaweg noord-zuid,,2,51.938118,4.030219,mainCarriagew
 HBR01_97290-97030-153,VBV BotlekwegBotlekstraat noord-zuid,,1,51.891083,4.2618675,mainCarriageway
 HBR01_97290-97060-149,VBV Botlekweg zuid-noord,,1,51.892105,4.262517,mainCarriageway
 HBR01_A143-143-143,VBV Vondelingenweg oost-west,N143,1,51.870106,4.435036,mainCarriageway
-HBR01_A146_146_146,Petroleumweg noord-zuid,N146,2,51.876953,4.3571134,mainCarriageway
+HBR01_A146_146_146,Petroleumweg noord-zuid,N146,2,51.876945,4.357116,mainCarriageway
 HBR01_A147-147-147,VBV Jan Olieslagersweg west-oost,N147,1,51.873272,4.453785,mainCarriageway
 HBR01_A155-155-155,VBV Neckarweg zuid-noord,N155,1,51.89743,4.22576,mainCarriageway
 HBR01_A156-156-156,VBV Elbeweg west-oost,N156,1,51.935196,4.1490555,mainCarriageway
@@ -2812,8 +2812,8 @@ HBR01_A194-194-194,Theemsweg west-oost,N194,1,51.882996,4.257634,mainCarriageway
 HBR01_A291_291_291,Bodaanweg west-oost,N291,2,51.87504,4.4332495,mainCarriageway
 HBR01_A292_292_292,Van Wenaeweg noord-zuid,N292,1,51.84674,4.6787333,mainCarriageway
 HBR01_A293_293_293,Maasvlakteweg oost-west,N293,2,51.93565,4.0051646,connectingCarriageway
-HBR01_A295_295_295,Mijlweg oost-west,N295,2,51.791653,4.647545,mainCarriageway
-HBR01_A296_296_296,Van Leeuwenhoekweg oost-west,N296,1,51.79787,4.646249,mainCarriageway
+HBR01_A295_295_295,Mijlweg oost-west,N295,2,51.791653,4.6475396,mainCarriageway
+HBR01_A296_296_296,Van Leeuwenhoekweg oost-west,N296,1,51.79787,4.6462493,mainCarriageway
 HBR01_A585_585_585,Mekongweg hmp 13.8 Noord naar Zuid,N585,1,51.959602,3.9661565,mainCarriageway
 HBR01_A586_586_586,Mekongweg hmp 14.25 Noord naar Zuid,N586,1,51.95548,3.9673796,mainCarriageway
 HBR01_B143-143-143,VBV Vondelingenweg west-oost,,1,51.870106,4.4350367,mainCarriageway
@@ -2837,10 +2837,10 @@ HBR01_B194-194-194,Theemsweg oost-west,,1,51.882996,4.257634,mainCarriageway
 HBR01_B291_291_291,Bodaanweg oost-west,,2,51.875095,4.4333453,mainCarriageway
 HBR01_B292_292_292,Van Wenaeweg zuid-noord,,1,51.846703,4.6787567,mainCarriageway
 HBR01_B293_293_293,Maasvlakteweg west-oost,,2,51.935493,4.00513,connectingCarriageway
-HBR01_B296_296_296,Van Leeuwenhoekweg west-oost,,1,51.79787,4.646249,mainCarriageway
+HBR01_B296_296_296,Van Leeuwenhoekweg west-oost,,1,51.79787,4.6462493,mainCarriageway
 HBR01_B585_585_585,Mekongweg hmp 13.8 Zuid naar Noord,,1,51.959576,3.966193,mainCarriageway
 HBR01_B586_586_586,Mekongweg hmp 14.25 Zuid naar Noord,,1,51.955513,3.96744,mainCarriageway
-HBR01_B_295_295_295,Mijlweg west-oost,,2,51.791573,4.6475782,mainCarriageway
+HBR01_B_295_295_295,Mijlweg west-oost,,2,51.791576,4.6475883,mainCarriageway
 PFL01_TI01,PFL01_001,,2,52.381153,5.5527635,mainCarriageway
 PFL01_TI02,PFL01_002,,2,52.381363,5.552719,mainCarriageway
 PFL01_TI03,PFL01_003,,2,52.3631,5.613673,mainCarriageway
@@ -3369,7 +3369,7 @@ PGL10_N317-02_hmp_2.49_Li_HTN2575,Doesburg,N317,1,52.023136,6.1204863,mainCarria
 PGL10_N317-02_hmp_2.49_Re_HTN2575,Doesburg,N317,1,52.02309,6.120593,mainCarriageway
 PGL10_N317-07_hmp_7.74_Li_HTN2745,Drempt,N317,1,52.00305,6.185537,mainCarriageway
 PGL10_N317-07_hmp_7.74_Re_HTN2745,Drempt,N317,1,52.00305,6.185537,mainCarriageway
-PGL10_N317-15_hmp_13.71_Li_HTN2579,Langerak,N317,1,51.98144,6.2614117,mainCarriageway
+PGL10_N317-15_hmp_13.71_Li_HTN2579,Langerak,N317,1,51.98144,6.261411,mainCarriageway
 PGL10_N317-15_hmp_13.71_Re_HTN2579,Langerak,N317,1,51.981415,6.261428,mainCarriageway
 PGL10_N317-19_hmp_50.75_Li_HTN2576,Slingerparallel,N317,1,51.938377,6.313667,mainCarriageway
 PGL10_N317-19_hmp_50.75_Re_HTN2576,Slingerparallel,N317,1,51.938377,6.313667,mainCarriageway
@@ -3848,8 +3848,8 @@ PLB02_266130_LP,Brugstraat - N275,N275,1,51.281723,5.7545114,mainCarriageway
 PLB02_266130_RP,N275 - Brugstraat,N275,1,51.281708,5.754536,mainCarriageway
 PLB02_266140_LP,Schoolstraat - Brugstraat,,1,51.285164,5.7539563,mainCarriageway
 PLB02_266140_RP,Brugstraat - Schoolstraat,,1,51.285152,5.7539573,mainCarriageway
-PLB02_266150_LP,Peelsteeg richting Bosserstraat,,1,51.293957,5.752476,mainCarriageway
-PLB02_266150_RP,Bosserstraat richting Peelsteeg,,1,51.293957,5.752476,mainCarriageway
+PLB02_266150_LP,Peelsteeg richting Bosserstraat,,1,51.293953,5.7524757,mainCarriageway
+PLB02_266150_RP,Bosserstraat richting Peelsteeg,,1,51.293957,5.7524757,mainCarriageway
 PLB02_270150_LP,N277 richting Meerselsepeel,N277,1,51.495205,5.8815823,mainCarriageway
 PLB02_270150_RP,Meerselsepeel richting N277,N277,1,51.495205,5.88159,mainCarriageway
 PLB02_270250_LP,Heidenschoolweg richting Ossendijk,,1,51.505154,5.9273734,mainCarriageway
@@ -3858,7 +3858,7 @@ PLB02_270270_LP,A73 - Leunseweg,A73,1,51.51775,5.990483,mainCarriageway
 PLB02_270270_RP,Leunseweg - A73,A73,1,51.51775,5.990481,mainCarriageway
 PLB02_270330_LP,Nobelstraat - A73,A73,2,51.522068,6.00762,mainCarriageway
 PLB02_270330_RP,A73 - Nobelstraat,A73,2,51.522003,6.0077085,mainCarriageway
-PLB02_270340_LP,Witte Vennenweg - Nobelstraat,,1,51.523785,6.015499,mainCarriageway
+PLB02_270340_LP,Witte Vennenweg - Nobelstraat,,1,51.523785,6.0154986,mainCarriageway
 PLB02_270340_RP,Nobelstraat - Witte Vennenweg,,1,51.52379,6.0155187,mainCarriageway
 PLB02_270350_LI,Buskensven richting Witte Vennenweg,,1,51.527,6.029283,mainCarriageway
 PLB02_270350_RI,Witte Vennenweg richting Buskensven,,1,51.527,6.0292764,mainCarriageway
@@ -3866,35 +3866,35 @@ PLB02_270450_LP,Sint Leonardsweg - Venrayseweg,,1,51.53885,6.065914,mainCarriage
 PLB02_270450_RP,Venrayseweg - Sint Leonardsweg,,1,51.538853,6.065924,mainCarriageway
 PLB02_270550_LP,N271 - Driesstraat,N271,1,51.54016,6.096998,mainCarriageway
 PLB02_270550_RP,Driesstraat - N271,N271,1,51.540134,6.096926,mainCarriageway
-PLB02_271040_LP,Karbindersstraat - Weselseweg,,2,51.3844,6.179749,mainCarriageway
+PLB02_271040_LP,Karbindersstraat - Weselseweg,,2,51.3844,6.1797485,mainCarriageway
 PLB02_271040_RP,Weselseweg - Karbindersstraat,,2,51.384457,6.179908,mainCarriageway
-PLB02_271060_LP,A67 - Hakkestraat,A67,2,51.393333,6.1732926,mainCarriageway
+PLB02_271060_LP,A67 - Hakkestraat,A67,2,51.393333,6.173293,mainCarriageway
 PLB02_271060_RP,Hakkestraat - A67,A67,2,51.393383,6.1734896,mainCarriageway
 PLB02_271160_LP,Markt - Komgrens Velden,,1,51.410786,6.165954,mainCarriageway
 PLB02_271160_RP,Komgrens Velden - Markt,,1,51.410786,6.1659536,mainCarriageway
 PLB02_271170_LP,Vilgert - Markt,,1,51.4177,6.1665792,mainCarriageway
 PLB02_271170_RP,Markt - Vilgert,,1,51.41771,6.166581,mainCarriageway
-PLB02_271250_LP,Spikweien richting Voort,,1,51.44379,6.172992,mainCarriageway
-PLB02_271250_RP,Voort richting Spikweien,,1,51.44379,6.172992,mainCarriageway
+PLB02_271250_LP,Spikweien richting Voort,,1,51.44379,6.1729918,mainCarriageway
+PLB02_271250_RP,Voort richting Spikweien,,1,51.44379,6.1729918,mainCarriageway
 PLB02_271260_LP,Maasstraat - Lingsforterweg,,1,51.482334,6.190721,mainCarriageway
 PLB02_271260_RP,Lingsforterweg - Maasstraat,,1,51.48229,6.190744,mainCarriageway
 PLB02_271270_LP,N270 - Maasstraat,N270,1,51.541836,6.119458,mainCarriageway
 PLB02_271270_RP,Maasstraat - N270,N270,1,51.541813,6.1194725,mainCarriageway
 PLB02_271350_LP,Elsterendijk richting t Zand,,1,51.561844,6.089514,mainCarriageway
-PLB02_271350_RP,t Zand richting Elsterendijk,,1,51.561832,6.0895233,mainCarriageway
-PLB02_271360_LP,Kerkstraat - Asseldonkstraat,,1,51.601204,6.049477,mainCarriageway
+PLB02_271350_RP,t Zand richting Elsterendijk,,1,51.561832,6.089524,mainCarriageway
+PLB02_271360_LP,Kerkstraat - Asseldonkstraat,,1,51.601204,6.0494766,mainCarriageway
 PLB02_271360_RP,Asseldonkstraat - Kerkstraat,,1,51.60118,6.049494,mainCarriageway
-PLB02_271370_LP,Veerweg richting Eckeltsedijk,,1,51.633038,6.0096326,mainCarriageway
-PLB02_271370_RP,Eckeltsedijk richting Veerweg,,1,51.63303,6.009647,mainCarriageway
+PLB02_271370_LP,Veerweg richting Eckeltsedijk,,1,51.633038,6.009632,mainCarriageway
+PLB02_271370_RP,Eckeltsedijk richting Veerweg,,1,51.63303,6.0096464,mainCarriageway
 PLB02_271460_LP,A77 - De Grens,A77,2,51.66351,5.9868064,mainCarriageway
 PLB02_271460_RP,De Grens - A77,A77,2,51.66351,5.987055,mainCarriageway
 PLB02_271550_LP,Hoofdstraat richting A77,A77,2,51.680645,5.982306,mainCarriageway
 PLB02_271550_RP,A77 richting Hoofdstraat,A77,2,51.680717,5.982484,mainCarriageway
-PLB02_271650_LP,N291 richting N264,N291,2,51.70343,5.9650054,mainCarriageway
-PLB02_271650_RP,N264 richting N291,N264,2,51.703396,5.9652085,mainCarriageway
+PLB02_271650_LP,N291 richting N264,N291,2,51.70343,5.965005,mainCarriageway
+PLB02_271650_RP,N264 richting N291,N264,2,51.703396,5.965209,mainCarriageway
 PLB02_271745_LP,Pastoorsdijk - Zwarteweg,,1,51.72722,5.942713,mainCarriageway
-PLB02_271745_RP,Zwarteweg - Pastoorsdijk,,1,51.727196,5.9427433,mainCarriageway
-PLB02_271750_LP,Cuijksesteeg richting Startsedijk,,1,51.7457,5.8964634,mainCarriageway
+PLB02_271745_RP,Zwarteweg - Pastoorsdijk,,1,51.727196,5.942744,mainCarriageway
+PLB02_271750_LP,Cuijksesteeg richting Startsedijk,,1,51.7457,5.896464,mainCarriageway
 PLB02_271750_RP,Startsedijk richting Hoverhofweg,,1,51.745686,5.8964906,mainCarriageway
 PLB02_271760_LP,Groesbeekseweg - Cuijksestreeg,,1,51.74847,5.8883166,mainCarriageway
 PLB02_271760_RP,Cuijksesteeg - Groesbeekseweg,,1,51.748466,5.888331,mainCarriageway
@@ -3904,37 +3904,37 @@ PLB02_273130_LP,Thornerstraat - Belgische grens,,1,51.16247,5.814598,mainCarriag
 PLB02_273130_RP,Belgische grens - Thornerstraat,,1,51.16248,5.8146005,mainCarriageway
 PLB02_273140_LP,Torenweg - Thornerstraat,,1,51.17304,5.832203,mainCarriageway
 PLB02_273140_RP,Thornerstraat - Torenweg,,1,51.173046,5.832221,mainCarriageway
-PLB02_273250_LP,Brugstraat - A2 (Grathem),A2,1,51.182552,5.8541512,mainCarriageway
+PLB02_273250_LP,Brugstraat - A2 (Grathem),A2,1,51.182556,5.8541512,mainCarriageway
 PLB02_273250_RP,A2 (Grathem) - Brugstraat,A2,1,51.182564,5.8541703,mainCarriageway
 PLB02_273350_LP,N279 - N280,N279,1,51.213295,5.921102,mainCarriageway
-PLB02_273350_RP,N280 - N279,N280,1,51.213318,5.921143,mainCarriageway
+PLB02_273350_RP,N280 - N279,N280,1,51.213318,5.9211426,mainCarriageway
 PLB02_273444_LP,Burgemeester Aquariusstraat - Galgenbergweg,,1,51.22984,5.959325,mainCarriageway
 PLB02_273444_RP,Galgenbergweg - Burgemeester Aquariusstraat,,1,51.229855,5.9593387,mainCarriageway
 PLB02_273446_LP,Terbetenweg - Burgemeester Aquariusstraat,,1,51.23777,5.9655576,mainCarriageway
 PLB02_273446_RP,Burgemeester Aquariusstraat - Terbetenweg,,1,51.23779,5.965573,mainCarriageway
-PLB02_273470_LP,Heldenseweg - Leudalweg,,1,51.26115,5.984583,mainCarriageway
+PLB02_273470_LP,Heldenseweg - Leudalweg,,1,51.26115,5.9845834,mainCarriageway
 PLB02_273470_RP,Leudalweg - Heldenseweg,,1,51.261173,5.9846025,mainCarriageway
 PLB02_273480_LP,Kessel - BBK Neer Noord,,1,51.27506,6.0080433,mainCarriageway
 PLB02_273480_RP,BBK Neer Noord - Kessel,,1,51.27507,6.0080624,mainCarriageway
-PLB02_273550_LP,Komgrens Baarlo Zd - N277,N277,1,51.306786,6.0641026,mainCarriageway
+PLB02_273550_LP,Komgrens Baarlo Zd - N277,N277,1,51.306786,6.064103,mainCarriageway
 PLB02_273550_RP,N277 - Komgrens Baarlo Zd,N277,1,51.306805,6.0641255,mainCarriageway
 PLB02_273600_LP,Veldstraat- Bong,,1,51.332863,6.093117,mainCarriageway
 PLB02_273600_RP,Bong - Veldstraat,,1,51.332897,6.093156,mainCarriageway
 PLB02_273650_LP,Hout Blerick - Komgrens Baarlo Nrd,,1,51.34941,6.111284,mainCarriageway
 PLB02_273650_RP,Komgrens Baarlo Nrd - Hout Blerick,,1,51.349396,6.1115026,mainCarriageway
-PLB02_273760_LP,N275 - Hoverhofweg,N275,1,51.36029,6.1215916,mainCarriageway
+PLB02_273760_LP,N275 - Hoverhofweg,N275,1,51.36029,6.121592,mainCarriageway
 PLB02_273760_RP,Hoverhofweg - N275,N275,1,51.360264,6.1216836,mainCarriageway
 PLB02_273850_LP,Mulkenshofweg - A73 Noord,A73,1,51.369595,6.1262393,mainCarriageway
-PLB02_273850_RP,A73 Noord - Mulkenshofweg,A73,1,51.369583,6.1263347,mainCarriageway
+PLB02_273850_RP,A73 Noord - Mulkenshofweg,A73,1,51.369583,6.126334,mainCarriageway
 PLB02_274060_LP,N300 - Haefland,N300,1,50.959076,5.9736867,mainCarriageway
 PLB02_274060_RP,Haefland - N300,N300,1,50.959076,5.973837,mainCarriageway
 PLB02_274120_LI,Brunssummerstraat - N300,N300,2,50.962,5.973301,mainCarriageway
-PLB02_274120_RI,N300 - Brunssummerstraat,N300,2,50.962,5.973448,mainCarriageway
+PLB02_274120_RI,N300 - Brunssummerstraat,N300,2,50.962,5.9734473,mainCarriageway
 PLB02_274130_LP,N580 (Jabekerweg) - Brunssummerstraat,N580,1,50.969902,5.971438,mainCarriageway
-PLB02_274130_RP,Brunssummerstraat - N580 (Jabekerweg),N580,1,50.969894,5.97144,mainCarriageway
+PLB02_274130_RP,Brunssummerstraat - N580 (Jabekerweg),N580,1,50.969894,5.9714394,mainCarriageway
 PLB02_274250_LP,Komgrens Koningsbosch - Neutraleweg,,1,51.045704,5.953437,mainCarriageway
 PLB02_274250_RP,Neutraleweg - Komgrens Koningsbosch,,1,51.045715,5.953448,mainCarriageway
-PLB02_274350_LP,Annendaalderweg - Waldfeuchterbaan,,1,51.077084,5.979112,mainCarriageway
+PLB02_274350_LP,Annendaalderweg - Waldfeuchterbaan,,1,51.077084,5.9791117,mainCarriageway
 PLB02_274350_RP,Waldfeuchterbaan - Annendaalderweg,,1,51.077095,5.979121,mainCarriageway
 PLB02_274370_LP,N293 - Annendaalsedijk,N293,1,51.117153,6.0446715,mainCarriageway
 PLB02_274370_RP,Annendaalsedijk - N293 (Provinciale weg),N293,1,51.117165,6.044689,mainCarriageway
@@ -3942,7 +3942,7 @@ PLB02_275170_LP,Pastoor Leursstraat - Zandberg,,1,51.35492,6.0472283,mainCarriag
 PLB02_275170_RP,Zandberg - Pastoor Leursstraat,,1,51.35492,6.0472126,mainCarriageway
 PLB02_275190_LP,Meyelseweg - N560,N560,1,51.341793,5.950834,mainCarriageway
 PLB02_275190_RP,N560 - Meyelseweg,N560,1,51.34179,5.950823,mainCarriageway
-PLB02_275200_LP,De Brentjes - N275 (Middenpeelweg),N275,1,51.360703,5.9753156,mainCarriageway
+PLB02_275200_LP,De Brentjes - N275 (Middenpeelweg),N275,1,51.360703,5.975315,mainCarriageway
 PLB02_275200_RP,N277 (Middenpeelweg) - De Brentjes,N277,1,51.360683,5.9753046,mainCarriageway
 PLB02_275250_LP,N279 - Industrieterrein,N279,1,51.32227,5.894413,mainCarriageway
 PLB02_275250_RP,Industrieterrein - N279 (Roggelsedijk),N279,1,51.322266,5.8944016,mainCarriageway
@@ -3964,29 +3964,29 @@ PLB02_276270_LP,Westelijke Randweg Geleen - Heerlenerweg,,1,50.982246,5.852442,m
 PLB02_276270_RP,Heerlenerweg - Westelijke Randweg Geleen,,1,50.982246,5.8524485,mainCarriageway
 PLB02_276275_LP,N294 - Westelijke Randweg Geleen,N294,1,50.98954,5.8388815,mainCarriageway
 PLB02_276275_RP,Westelijke Randweg Geleen - N294,N294,1,50.989513,5.838891,mainCarriageway
-PLB02_276350_LP,Limbrichterweg - N294,N294,1,51.000793,5.8402143,mainCarriageway
-PLB02_276350_RP,N294 (Urmonderbaan) - Limbrichterweg,N294,1,51.000805,5.8402195,mainCarriageway
+PLB02_276350_LP,Limbrichterweg - N294,N294,1,51.000793,5.8402147,mainCarriageway
+PLB02_276350_RP,N294 (Urmonderbaan) - Limbrichterweg,N294,1,51.000805,5.84022,mainCarriageway
 PLB02_276360_LP,Hoogveld - Limbrichterweg,,1,51.011543,5.8480945,mainCarriageway
 PLB02_276360_RP,Limbrichterweg - Hoogveld,,1,51.011562,5.848113,mainCarriageway
 PLB02_276370_LP,Dr. Nolenslaan - Hoogveld,,1,51.015198,5.851467,mainCarriageway
-PLB02_276370_RP,Hoogveld - Dr. Nolenslaan,,1,51.015232,5.8514986,mainCarriageway
+PLB02_276370_RP,Hoogveld - Dr. Nolenslaan,,1,51.015232,5.851499,mainCarriageway
 PLB02_276380_LP,N297 - Dr. Nolenslaan,N297,1,51.025898,5.854082,mainCarriageway
 PLB02_276380_RP,Dr. Nolenslaan - N297 (Gelders Eind),N297,1,51.025898,5.8541737,mainCarriageway
-PLB02_276420_LP,Aan de Linde - N297,N297,1,51.03166,5.8512325,mainCarriageway
-PLB02_276420_RP,N297 (Gelders Eind) - Aan de Linde,N297,1,51.03165,5.8512344,mainCarriageway
+PLB02_276420_LP,Aan de Linde - N297,N297,1,51.03166,5.851233,mainCarriageway
+PLB02_276420_RP,N297 (Gelders Eind) - Aan de Linde,N297,1,51.03165,5.851235,mainCarriageway
 PLB02_276450_LP,Oude Rijksweg Zuid - Holtummerweg,,1,51.05279,5.8445306,mainCarriageway
-PLB02_276450_RP,Holtummerweg - Oude Rijksweg Zuid,,1,51.05281,5.8445363,mainCarriageway
+PLB02_276450_RP,Holtummerweg - Oude Rijksweg Zuid,,1,51.05281,5.844537,mainCarriageway
 PLB02_276460_LP,N296 - Oude Rijksweg Zuid,N296,1,51.064777,5.845356,mainCarriageway
 PLB02_276460_RP,Oude Rijksweg Zuid - N296 (Maaseikerweg),N296,1,51.0648,5.8453717,mainCarriageway
 PLB02_276540_LP,Oude Rijksweg Noord - N296,N296,1,51.071907,5.854831,mainCarriageway
 PLB02_276540_RP,N296 (Maaseikerweg) - Oude Rijksweg Noord,N296,1,51.07191,5.854846,mainCarriageway
 PLB02_276550_LP,Kleefstraat - Oude Rijksweg Noord,,1,51.084435,5.875097,mainCarriageway
-PLB02_276550_RP,Oude Rijksweg Noord - Kleefstraat,,1,51.084454,5.8751173,mainCarriageway
-PLB02_276620_LP,Wilhelminalaan - Bosstraat,,1,51.10032,5.8861785,mainCarriageway
+PLB02_276550_RP,Oude Rijksweg Noord - Kleefstraat,,1,51.084454,5.875117,mainCarriageway
+PLB02_276620_LP,Wilhelminalaan - Bosstraat,,1,51.10032,5.886178,mainCarriageway
 PLB02_276620_RP,Bosstraat - Wilhelminalaan,,1,51.100323,5.88618,mainCarriageway
-PLB02_276650_LP,A73 - Roermondseweg,A73,1,51.12914,5.9021697,mainCarriageway
+PLB02_276650_LP,A73 - Roermondseweg,A73,1,51.12914,5.90217,mainCarriageway
 PLB02_276650_RP,Roermondseweg - A73,A73,1,51.12915,5.902193,mainCarriageway
-PLB02_276750_LP,A2 - N271 (Vonderen),A2,2,51.13385,5.9014893,mainCarriageway
+PLB02_276750_LP,A2 - N271 (Vonderen),A2,2,51.133846,5.9014893,mainCarriageway
 PLB02_276750_RP,N271 (Vonderen) - A2,N271,2,51.133938,5.90156,mainCarriageway
 PLB02_277150_LP,Twistweg - Grens Noord Brabant,,1,51.539803,5.866082,mainCarriageway
 PLB02_277150_RP,Grens Noord Brabant - Twistweg,,1,51.539803,5.8660884,mainCarriageway
@@ -3996,23 +3996,23 @@ PLB02_277250_LI,Zwarte Plakweg - Griendveenseweg,,1,51.431915,5.950175,mainCarri
 PLB02_277250_RI,Griendveenseweg - Zwarte Plakweg,,1,51.43191,5.950176,mainCarriageway
 PLB02_277270_LP,Kleefsedijk - Peelstraat,,1,51.38851,5.97744,mainCarriageway
 PLB02_277270_RP,Peelstraat - Kleefsedijk,,1,51.388523,5.9774337,mainCarriageway
-PLB02_277280_LP,A67 - Kleefsedijk,A67,2,51.37903,5.9844236,mainCarriageway
+PLB02_277280_LP,A67 - Kleefsedijk,A67,2,51.37903,5.984424,mainCarriageway
 PLB02_277280_RP,Kleefsedijk - A67,A67,2,51.37902,5.9841633,mainCarriageway
-PLB02_277340_LP,N560 - A67,N560,2,51.375626,5.9846363,mainCarriageway
-PLB02_277340_RP,A67 - N560,A67,2,51.37664,5.984234,mainCarriageway
+PLB02_277340_LP,N560 - A67,N560,2,51.375626,5.984636,mainCarriageway
+PLB02_277340_RP,A67 - N560,A67,2,51.37664,5.9842343,mainCarriageway
 PLB02_277350_LP,N275 - N560,N275,1,51.36355,6.003575,mainCarriageway
 PLB02_277350_RP,N560 (Struiken) - N275 (Noordervaart),N560,1,51.36357,6.0035515,mainCarriageway
 PLB02_277450_LP,N273 - N275,N273,1,51.30617,6.0567813,mainCarriageway
 PLB02_277450_RP,N275 (Noordervaart) - N273 (Napoleonsbaan),N275,1,51.30619,6.0567617,mainCarriageway
-PLB02_278135_LP,Vendelweg - Limburgerstraat,,1,50.82654,5.7655125,mainCarriageway
+PLB02_278135_LP,Vendelweg - Limburgerstraat,,1,50.82654,5.765513,mainCarriageway
 PLB02_278135_RP,Limburgerstraat - Vendelweg,,1,50.826546,5.7654886,mainCarriageway
 PLB02_278150_LP,Pastoor Brouwersstraat - Kerkstraat,,1,50.822647,5.7931676,mainCarriageway
 PLB02_278150_RP,Kerkstraat (Cadier en Keer) - Past Brouwersstraat,,1,50.822647,5.7931604,mainCarriageway
 PLB02_278160_LP,Aan de Fremme - Pastoot Brouwersstraat,,1,50.817436,5.830095,mainCarriageway
 PLB02_278160_RP,Past Brouwerstraat - Aan de Fremme (Margraten),,1,50.817436,5.830081,mainCarriageway
-PLB02_278220_LP,Molenweg - Slenakerweg,,2,50.81268,5.883811,mainCarriageway
+PLB02_278220_LP,Molenweg - Slenakerweg,,2,50.81268,5.8838105,mainCarriageway
 PLB02_278220_RP,Slenakerweg - Molenweg (Gulpen),,1,50.812683,5.8838296,mainCarriageway
-PLB02_278240_LP,Dorpstraat - Ingbergrachtweg,,1,50.814415,5.8904314,mainCarriageway
+PLB02_278240_LP,Dorpstraat - Ingbergrachtweg,,1,50.814415,5.890432,mainCarriageway
 PLB02_278240_RP,Ingbergrachtweg - Dorpstraat,,1,50.814415,5.890429,mainCarriageway
 PLB02_278250_LP,N595 - Komgrens Gulpen,N595,1,50.81264,5.910021,mainCarriageway
 PLB02_278250_RP,Komgrens Gulpen - N595 (Wittemerallee),N595,1,50.81265,5.909992,mainCarriageway
@@ -4033,13 +4033,13 @@ PLB02_279156_RP,Walk - Noorderbaan,,1,51.253273,5.908736,mainCarriageway
 PLB02_279165_LP,Kerkveldweg - Kleine Laak,,1,51.262123,5.9198217,mainCarriageway
 PLB02_279165_RP,Kleine Laak - Kerkveldweg,,1,51.262108,5.9198256,mainCarriageway
 PLB02_279300_LP,Schoolstraat - Aan de Heibloem,,1,51.306305,5.8904233,mainCarriageway
-PLB02_279300_RP,Aan de Heibloem - Schoolstraat,,1,51.306293,5.8904305,mainCarriageway
+PLB02_279300_RP,Aan de Heibloem - Schoolstraat,,1,51.306293,5.89043,mainCarriageway
 PLB02_279330_LP,Jan Truijenstraat - Donk,,1,51.33829,5.883271,mainCarriageway
-PLB02_279330_RP,Donk - Jan Truijenstraat,,1,51.338272,5.8832774,mainCarriageway
+PLB02_279330_RP,Donk - Jan Truijenstraat,,1,51.338272,5.883278,mainCarriageway
 PLB02_279335_LP,Kalishoek - Jan Truijenstraat,,1,51.344814,5.8775764,mainCarriageway
 PLB02_279335_RP,Jan Truijenstraat - Kalishoek,,1,51.344803,5.8775964,mainCarriageway
 PLB02_279350_LP,Grens Noord-Brabant - Nederweerterdijk,,1,51.34803,5.8620515,mainCarriageway
-PLB02_279350_RP,Nederweerterdijk - grens Noord-Brabant,,1,51.348022,5.862066,mainCarriageway
+PLB02_279350_RP,Nederweerterdijk - grens Noord-Brabant,,1,51.348022,5.8620653,mainCarriageway
 PLB02_280140_LI,Ittervoorterweg - Komgrens Weert,,1,51.244564,5.7528844,mainCarriageway
 PLB02_280140_RI,Komgrens Weert - Ittervoorterweg,,1,51.244564,5.7528834,mainCarriageway
 PLB02_280150_LP,Molenbrugweg - Ittervoorterweg,,1,51.23943,5.771809,mainCarriageway
@@ -4067,26 +4067,26 @@ PLB02_280500_RP,Verbindingsweg N280 - St. Wirosingel,N280,1,51.20592,6.0179996,e
 PLB02_280550_LP,Duitse Grens - A73,A73,2,51.199253,6.0503635,mainCarriageway
 PLB02_280550_RP,A73 - Duitse Grens,A73,2,51.199158,6.050359,mainCarriageway
 PLB02_281150_LP,Banenheideweg - N278,N278,1,50.80868,5.9678836,mainCarriageway
-PLB02_281150_RP,N278 (Nijswillerweg) - Banenheideweg,N278,1,50.808693,5.967902,mainCarriageway
+PLB02_281150_RP,N278 (Nijswillerweg) - Banenheideweg,N278,1,50.808693,5.9679027,mainCarriageway
 PLB02_281170_LP,A76 - Nijswillerweg,A76,1,50.825417,5.9867916,mainCarriageway
 PLB02_281170_RP,Nijswillerweg - A76,A76,1,50.825306,5.986848,mainCarriageway
 PLB02_281200_LP,Avantis - A76,A76,3,50.837322,6.0138903,mainCarriageway
 PLB02_281200_RP,A76 - Avantis,A76,3,50.836308,6.0130816,mainCarriageway
-PLB02_281240_LP,Beitel - Avantis,,3,50.846397,6.011269,mainCarriageway
+PLB02_281240_LP,Beitel - Avantis,,3,50.846397,6.0112696,mainCarriageway
 PLB02_281240_RP,Avantis - Beitel,,3,50.846676,6.0112863,mainCarriageway
 PLB02_281250_LP,Imstenraderweg - Beitel,,3,50.85305,6.004225,mainCarriageway
-PLB02_281250_RP,Beitel - Imstenraderweg,,3,50.85314,6.0044374,mainCarriageway
-PLB02_281300_LP,John F Kennedylaan - Imstenraderweg,,2,50.862946,5.9898276,mainCarriageway
+PLB02_281250_RP,Beitel - Imstenraderweg,,3,50.85314,6.004438,mainCarriageway
+PLB02_281300_LP,John F Kennedylaan - Imstenraderweg,,2,50.862946,5.989828,mainCarriageway
 PLB02_281300_RP,Imstenraderweg - John F Kennedylaan,,2,50.862934,5.990198,mainCarriageway
-PLB02_281350_LP,A79 - John F. Kennedylaan,A79,2,50.873455,5.976195,mainCarriageway
+PLB02_281350_LP,A79 - John F. Kennedylaan,A79,2,50.873455,5.9761953,mainCarriageway
 PLB02_281350_RP,John F. Kennedylaan - A79,A79,2,50.873383,5.976484,mainCarriageway
 PLB02_281450_LP,Looierstraat - A79,A79,3,50.883713,5.971039,mainCarriageway
-PLB02_281450_RP,A79 - Looierstraat,A79,3,50.883427,5.9715,mainCarriageway
+PLB02_281450_RP,A79 - Looierstraat,A79,3,50.883427,5.9714994,mainCarriageway
 PLB02_281460_LP,Terworm - Looierstraat,,2,50.88785,5.9639597,mainCarriageway
 PLB02_281460_RP,Looierstraat - Terworm,,2,50.887882,5.964205,mainCarriageway
 PLB02_281470_LP,Beersdalweg - Terworm,,2,50.89534,5.9500656,mainCarriageway
-PLB02_281470_RP,Terworm - Beersdalweg,,2,50.895508,5.9500017,mainCarriageway
-PLB02_281550_LP,A76 - Beersdalweg,A76,2,50.90394,5.929409,mainCarriageway
+PLB02_281470_RP,Terworm - Beersdalweg,,2,50.895508,5.9500012,mainCarriageway
+PLB02_281550_LP,A76 - Beersdalweg,A76,2,50.90394,5.9294095,mainCarriageway
 PLB02_281550_RP,Beerdalweg - A76,A76,2,50.90405,5.929767,mainCarriageway
 PLB02_291140_LP,Siebengewaldseweg - Nijmeegseweg,,1,51.70277,5.9874697,mainCarriageway
 PLB02_291140_RP,Nijmeegseweg - Siebengewaldseweg,,1,51.702774,5.987474,mainCarriageway
@@ -4100,14 +4100,14 @@ PLB02_292170_LP,Belgische grens - Komgrens Stramproy,,1,51.187214,5.725648,mainC
 PLB02_292170_RP,Komgrens Stramproy - Belgische grens,,1,51.187195,5.7256427,mainCarriageway
 PLB02_293150_LP,Heinsbergerweg - Poortereind,,1,51.16827,6.0157,mainCarriageway
 PLB02_293150_RP,Poortereind - Heinsbergerweg,,1,51.168255,6.015682,mainCarriageway
-PLB02_293160_LP,Dorpsstraat - J.F.Kennedylaan,,1,51.158257,6.0080633,mainCarriageway
+PLB02_293160_LP,Dorpsstraat - J.F.Kennedylaan,,1,51.158257,6.008063,mainCarriageway
 PLB02_293160_RP,J.F.Kennedylaan - Dorpsstraat,,1,51.15825,6.008062,mainCarriageway
 PLB02_293175_LP,Schaapsweg - Komgrens Odilienberg,,1,51.144283,6.0060987,mainCarriageway
 PLB02_293175_RP,Komgrens Odilienberg - Schaapsweg,,1,51.144276,6.0060797,mainCarriageway
 PLB02_293250_LP,Vlodropperweg - Roermondseweg,,1,51.12704,6.0357795,mainCarriageway
 PLB02_293250_RP,Roermondseweg - Vlodropperweg,,1,51.127052,6.035746,mainCarriageway
 PLB02_293350_LP,Duitse grens - N274,N274,1,51.11892,6.0536604,mainCarriageway
-PLB02_293350_RP,N274 (Echterboschbaan) - Duitse grens,N274,1,51.11894,6.0536346,mainCarriageway
+PLB02_293350_RP,N274 (Echterboschbaan) - Duitse grens,N274,1,51.11894,6.053634,mainCarriageway
 PLB02_294150_LP,Burg. Lemmensstraat - Einighauserweg,,2,50.992447,5.819136,mainCarriageway
 PLB02_294150_RP,Einighauserweg - Burg. Lemmensstraat,,2,50.99256,5.819171,mainCarriageway
 PLB02_294250_LP,A2 - Oude Postbaan,A2,2,50.99039,5.78656,mainCarriageway
@@ -4116,17 +4116,17 @@ PLB02_295050_LP,A73 - Venrayseweg,A73,2,51.41485,6.125361,mainCarriageway
 PLB02_295050_RP,Venrayseweg - A73,A73,2,51.414932,6.1252365,mainCarriageway
 PLB02_295150_LP,Berkter Hei - A73,A73,2,51.411102,6.115306,mainCarriageway
 PLB02_295150_RP,A73 - Berkter Hei,A73,2,51.41124,6.1152596,mainCarriageway
-PLB02_296150_LP,Holtum-Noordweg - Bij de Molen,,1,51.075474,5.8407216,mainCarriageway
+PLB02_296150_LP,Holtum-Noordweg - Bij de Molen,,1,51.075474,5.840722,mainCarriageway
 PLB02_296150_RP,Bij de Molen - Holtum-Noordweg,,1,51.07546,5.8407307,mainCarriageway
 PLB02_296250_LP,Belgische grens - Ruitersbaan,,1,51.087936,5.8025994,mainCarriageway
 PLB02_296250_RP,Ruitersbaan - Belgische grens,,1,51.087925,5.8026104,mainCarriageway
-PLB02_296350_LP,A2 Roosteren noord - N296,A2,1,51.075718,5.83069,mainCarriageway
+PLB02_296350_LP,A2 Roosteren noord - N296,A2,1,51.075718,5.8306894,mainCarriageway
 PLB02_296350_RP,N296 - A2 Roosteren noord,N296,1,51.07571,5.830683,mainCarriageway
 PLB02_296360_LI,A2 Roosteren zuid - A2 Roosteren noord,A2,1,51.07272,5.822308,mainCarriageway
 PLB02_296360_RI,A2 Roosteren noord - A2 Roosteren zuid,A2,1,51.072716,5.8222976,mainCarriageway
 PLB02_297140_LP,H. v. Doorneweg - A2,A2,2,51.03947,5.8297744,mainCarriageway
 PLB02_297140_RP,A2 - H. v. Doorneweg,A2,2,51.039375,5.8297067,mainCarriageway
-PLB02_297150_LP,N276 - H.v.Doorneweg,N276,2,51.033653,5.842272,mainCarriageway
+PLB02_297150_LP,N276 - H.v.Doorneweg,N276,2,51.033653,5.8422723,mainCarriageway
 PLB02_297150_RP,H.v.Doorneweg - N276 (Op de Baan),N276,2,51.033596,5.842171,mainCarriageway
 PLB02_297250_LP,Nusterweg - N276,N276,1,51.028862,5.8644676,mainCarriageway
 PLB02_297250_RP,N276 (Op de Baan) - Nusterweg,N276,1,51.028835,5.8646255,mainCarriageway
@@ -4145,7 +4145,7 @@ PLB02_300001_LP,verkeersplein A76 richting rotonde Nutherweg,A76,2,50.93052,5.88
 PLB02_300002_RP,A76 richting Leeuwerweg,A76,2,50.925526,5.889143,mainCarriageway
 PLB02_300003_LP,Leeuwerweg richting A76,A76,2,50.925613,5.889239,mainCarriageway
 PLB02_300005_LP,BPL Allee richting Struikenweg,,2,50.930458,5.915482,mainCarriageway
-PLB02_300006_RP,BPL Struikenweg richting Allee,,2,50.93038,5.9156566,mainCarriageway
+PLB02_300006_RP,BPL Struikenweg richting Allee,,2,50.93038,5.915656,mainCarriageway
 PLB02_300007_LP,BPL N276 richting Brunssummerweg,N276,2,50.94058,5.9391465,mainCarriageway
 PLB02_300008_RP,BPL Brunssummerweg richting N276,N276,2,50.94046,5.939228,mainCarriageway
 PLB02_300009_LP,BPL N274 ri Europalaan,N274,2,50.95673,5.963346,mainCarriageway
@@ -4154,9 +4154,9 @@ PLB02_300011_LP,BPL Rimburgerweg richting N274,N274,2,50.953133,5.9921923,mainCa
 PLB02_300012_RP,BPL N274 richting Rimburgerweg,N274,2,50.955112,5.9896526,exitSlipRoad
 PLB02_300013_RP,BPL Rimburgerweg ri Reeweg/Brunssummerweg,,2,50.93245,6.004339,mainCarriageway
 PLB02_300014_LP,BPL Reeweg/Brunssummerweg ri Rimburgerweg,,2,50.93251,6.004478,mainCarriageway
-PLB02_300015_LP,BPL Hoogstraat ri Reeweg/Brunssummerweg,,3,50.91581,6.026724,mainCarriageway
+PLB02_300015_LP,BPL Hoogstraat ri Reeweg/Brunssummerweg,,3,50.91581,6.0267243,mainCarriageway
 PLB02_300016_RP,BPL Reeweg/Brunssummerstraat ri Hoogstraat,,2,50.91572,6.0266495,mainCarriageway
-PLB02_300017_RP,BPL Hoogstraat ri Gravenweg,,2,50.90284,6.0459127,mainCarriageway
+PLB02_300017_RP,BPL Hoogstraat ri Gravenweg,,2,50.90284,6.0459123,mainCarriageway
 PLB02_300018_LP,BPL Gravenweg ri Hoogstraat,,2,50.903168,6.0459766,mainCarriageway
 PLB02_300019_RP,BPL Landgraaf richting Kerkrade (Tunnelweg),,2,50.876713,6.043089,mainCarriageway
 PLB02_300020_LP,BPL Kerkrade (Tunnelweg) richting Landgraaf,,2,50.878162,6.0434856,mainCarriageway
@@ -4184,7 +4184,7 @@ PLB02_562146_LP,Heldenseweg - Gielenhofweg,,1,51.30551,5.9700317,mainCarriageway
 PLB02_562146_RP,Gielenhofweg - Heldenseweg,,1,51.30549,5.9700212,mainCarriageway
 PLB02_562150_LP,Heverstraat - Heldenseweg,,1,51.277782,5.938015,mainCarriageway
 PLB02_562150_RP,Heldenseweg - Heverstraat,,1,51.277767,5.937994,mainCarriageway
-PLB02_564150_LP,Kazernelaan - Komgrens Weert,,1,51.2477,5.6735086,mainCarriageway
+PLB02_564150_LP,Kazernelaan - Komgrens Weert,,1,51.2477,5.673508,mainCarriageway
 PLB02_564150_RP,Komgrens Weert - Kazernelaan,,1,51.247692,5.6734858,mainCarriageway
 PLB02_564170_LP,Belgische grens - Havenweg,,1,51.22171,5.597581,mainCarriageway
 PLB02_564170_RP,Havenweg - Belgische grens,,1,51.221706,5.5975738,mainCarriageway
@@ -4194,10 +4194,10 @@ PLB02_570130_LI,Energieweg - N293,N293,1,51.171978,6.031239,mainCarriageway
 PLB02_570130_RI,N293 (Heinbergerweg) - Energieweg,N293,1,51.17198,6.031232,mainCarriageway
 PLB02_570160_LP,Klifsbergweg - Stationsweg,,1,51.160053,6.0697427,mainCarriageway
 PLB02_570160_RP,Stationsweg - Klifsbergweg,,1,51.160053,6.06973,mainCarriageway
-PLB02_570170_LI,Duitse grens - Klifsbergweg,,1,51.142303,6.1103406,mainCarriageway
-PLB02_570170_RI,Klifsbergweg - Duitse grens,,1,51.142303,6.110351,mainCarriageway
+PLB02_570170_LI,Duitse grens - Klifsbergweg,,1,51.142303,6.11034,mainCarriageway
+PLB02_570170_RI,Klifsbergweg - Duitse grens,,1,51.142303,6.1103506,mainCarriageway
 PLB02_572150_LP,Annedaalderweg - Komgrens Echt,,1,51.08745,5.9229608,mainCarriageway
-PLB02_572150_RP,Komgrens Echt - Annedaalderweg,,1,51.087452,5.9229436,mainCarriageway
+PLB02_572150_RP,Komgrens Echt - Annedaalderweg,,1,51.087452,5.922944,mainCarriageway
 PLB02_572170_LP,N274 - Komgrens Koningsbosch,N274,1,51.054955,5.9538307,mainCarriageway
 PLB02_572170_RP,Komgrens Koningsbosch - N274 (Prinsenbaan),N274,1,51.054962,5.9538264,mainCarriageway
 PLB02_590150_LP,Komgrens Berg en Terblijt - Komgrens Maastricht,,1,50.857037,5.7497435,mainCarriageway
@@ -4205,17 +4205,17 @@ PLB02_590150_RP,Komgrens Maastricht - Komgrens Berg en Terblijt,,1,50.857037,5.7
 PLB02_590170_LP,Komgrens Vilt - Komgrens Berg en Terblijt,,1,50.85908,5.7927694,mainCarriageway
 PLB02_590170_RP,Komgrens Berg en Terblijt - Komgrens Vilt,,1,50.85908,5.7927637,mainCarriageway
 PLB02_595130_LP,Breeweg - Komgrens Oud Valkenburg,,1,50.853123,5.85765,mainCarriageway
-PLB02_595130_RP,Komgrens Oud Valkenburg - Breeweg,,1,50.853134,5.857634,mainCarriageway
+PLB02_595130_RP,Komgrens Oud Valkenburg - Breeweg,,1,50.853134,5.8576336,mainCarriageway
 PLB02_595155_LI,Elkenraderweg - Klapstraat,,1,50.83937,5.8888087,mainCarriageway
 PLB02_595155_RI,Klapstraat - Elkenraderweg,,1,50.83937,5.8888097,mainCarriageway
-PLB02_595160_LP,Brouwerijstraat - Elkenraderweg,,1,50.83265,5.8944063,mainCarriageway
-PLB02_595160_RP,Elkenraderweg - Brouwerijstraat,,1,50.832653,5.894406,mainCarriageway
+PLB02_595160_LP,Brouwerijstraat - Elkenraderweg,,1,50.83265,5.894406,mainCarriageway
+PLB02_595160_RP,Elkenraderweg - Brouwerijstraat,,1,50.832653,5.8944054,mainCarriageway
 PLB02_595180_LP,N278 - van Plettenbergweg,N278,1,50.813255,5.912599,mainCarriageway
 PLB02_595180_RP,van Plettenbergweg - N278 (Rijksweg),N278,1,50.813267,5.912584,mainCarriageway
-PLB02_598140_LP,Groeneweg - N278,N278,1,50.80624,5.8376713,mainCarriageway
+PLB02_598140_LP,Groeneweg - N278,N278,1,50.80624,5.837671,mainCarriageway
 PLB02_598140_RP,N278 (Rijksweg) - Groeneweg,N278,1,50.80623,5.8376575,mainCarriageway
 PLB02_598160_LP,Belgian border - Hoogcruts,,1,50.769108,5.8433275,mainCarriageway
-PLB02_598160_RP,Hoogcruts - Belgische grens,,1,50.769115,5.843325,mainCarriageway
+PLB02_598160_RP,Hoogcruts - Belgische grens,,1,50.769115,5.8433256,mainCarriageway
 PLB02_BKWG01_O,Lokale route Venray via (Nieuwe) maasheseweg en Noordasingel,,1,51.536076,5.949332,mainCarriageway
 PLB02_BKWG01_W,Lokale route Venray via (Nieuwe) maasheseweg en Noordasingel,,1,51.536076,5.949332,mainCarriageway
 PLB02_KLGNFR01_N,"Lokale route via Keulse Barriere, Klagenfurtlaan en Herungerberg Venlo",,1,51.364456,6.2058663,mainCarriageway
@@ -4329,7 +4329,7 @@ PLB02_SG025,Burgemeester Lemmensweg,,1,50.985317,5.804867,mainCarriageway
 PLB02_SG026,Burgemeester Lemmensweg,,1,50.985317,5.804867,mainCarriageway
 PLB02_WZRWG01_N,Wezerweg Well,,1,51.563435,6.1030955,mainCarriageway
 PLB02_WZRWG01_Z,Wezerweg Well,,1,51.563435,6.1030955,mainCarriageway
-PLB05_275180_li,Holtummerweg - Aan de Linde,,1,51.0429,5.8455353,mainCarriageway
+PLB05_275180_li,Holtummerweg - Aan de Linde,,1,51.0429,5.8455358,mainCarriageway
 PLB05_275180_ri,Aan de Linde - Holtummerweg,,1,51.042892,5.8455405,mainCarriageway
 PLB05_276440_li,N277 - Oude Heldenseweg,N277,1,51.35386,6.033192,mainCarriageway
 PLB05_276440_ri,Oude Heldenseweg - N277 (Sevenumsedijk),N277,1,51.35386,6.0331955,mainCarriageway
@@ -4871,7 +4871,7 @@ POV07_N34_Hmp_30.5_Re_HTN338,N34 Hmp 30.5,N34,1,52.56477,6.5725384,mainCarriagew
 POV07_N34_Hmp_40.2_Li_HTN358,Gramsbergen - grens Drenthe,N34,1,52.623474,6.6734004,mainCarriageway
 POV07_N34_Hmp_40.2_Re_HTN358,Gramsbergen - grens Drenthe,N34,1,52.623505,6.6734776,mainCarriageway
 POV07_N350_Hmp_1.3_Li_HTN363,N350 Hmp1.3,N350,1,52.27073,6.4459,mainCarriageway
-POV07_N350_Hmp_1.3_Re_HTN363,N350 Hmp1.3,N350,1,52.27073,6.4459004,mainCarriageway
+POV07_N350_Hmp_1.3_Re_HTN363,N350 Hmp1.3,N350,1,52.27073,6.4459,mainCarriageway
 POV07_N350_Hmp_11.390_Li_HTN347,N347 - Enterweg,N347,1,52.340324,6.5664496,mainCarriageway
 POV07_N350_Hmp_11.390_Re_HTN347,N347 - Enterweg,N347,1,52.340324,6.5664487,mainCarriageway
 POV07_N377_Hmp_10.986_Li_HTN373,A 28 - Nieuwleusen,A28,1,52.5901,6.2435317,mainCarriageway
@@ -4895,7 +4895,7 @@ POV07_N738_Hmp_7.93_Re_HTN397,Gammelkerstraat - Weerselo N343,N343,1,52.329212,6
 POV07_N739_Hmp_5.694_Li_HTN385,Beckummerweg - Beckum,N739,1,52.20697,6.7353597,mainCarriageway
 POV07_N739_Hmp_5.694_Re_HTN385,Beckummerweg - Beckum,N739,1,52.20697,6.7353597,mainCarriageway
 POV07_N73_Hmp_4.725_Li_HTN395,Beuningerstraat - A1,A1,1,52.315216,6.9986258,mainCarriageway
-POV07_N73_Hmp_4.725_Re_HTN395,Beuningerstraat - A1,A1,1,52.315216,6.9986253,mainCarriageway
+POV07_N73_Hmp_4.725_Re_HTN395,Beuningerstraat - A1,A1,1,52.315216,6.9986258,mainCarriageway
 POV07_N743_Hmp_51.8_Li_HTN333,Almelo - Zenderen,N743,1,52.333317,6.7055106,mainCarriageway
 POV07_N743_Hmp_51.8_Re_HTN333,Almelo - Zenderen,N743,1,52.333313,6.7055116,mainCarriageway
 POV07_N743_Hmp_56.003_Li_HTN374,Prins Bernhardlaan - Deurningerweg,N743,1,52.307743,6.7488256,mainCarriageway
@@ -4908,7 +4908,7 @@ POV07_N757_Hmp_5.212_Li_HTN370,Emmen - Rechterensedijk,N757,1,52.499146,6.241736
 POV07_N757_Hmp_5.212_Re_HTN370,Emmen - Rechterensedijk,N757,1,52.499146,6.2416906,mainCarriageway
 POV07_N758_Hmp_8.701_Li_HTN344,N758 Hmp 8.701,N758,1,52.562275,6.2542634,mainCarriageway
 POV07_N758_Hmp_8.701_Re_HTN344,N758 Hmp 8.701,N758,1,52.562286,6.2543154,mainCarriageway
-POV07_N759_Hmp_2.3_Li_HTN399,Hasselt - Genemuiden,N759,1,52.60485,6.064258,mainCarriageway
+POV07_N759_Hmp_2.3_Li_HTN399,Hasselt - Genemuiden,N759,1,52.60485,6.0642586,mainCarriageway
 POV07_N759_Hmp_2.3_Re_HTN399,Hasselt - Genemuiden,N759,1,52.60485,6.0642586,mainCarriageway
 POV07_N760_Hmp_9.6_Li_HTN390,Beckummerweg - Beckum,N760,1,52.608192,6.0234847,mainCarriageway
 POV07_N760_Hmp_9.6_Re_HTN390,Beckummerweg - Beckum,N760,1,52.608192,6.0234847,mainCarriageway
@@ -5074,14 +5074,14 @@ PZH01_MST_0092_01,N211 Km 14.855 Li,N211,1,52.03643,4.231138,mainCarriageway
 PZH01_MST_0093_00,N211 km 20.218 Re,N211,2,52.01247,4.2821403,mainCarriageway
 PZH01_MST_0094_00,N211 km 21.301 Re,N211,2,52.011448,4.2962976,mainCarriageway
 PZH01_MST_0094_02,N211 km 21.301 Li,N211,2,52.011448,4.2960362,mainCarriageway
-PZH01_MST_0095_00,N211 km 22.215 Re,N211,3,52.014343,4.307893,mainCarriageway
-PZH01_MST_0096_00,N211 km 22.216 Li,N211,3,52.014397,4.308073,mainCarriageway
+PZH01_MST_0095_00,N211 km 22.215 Re,N211,3,52.014347,4.3078895,mainCarriageway
+PZH01_MST_0096_00,N211 km 22.216 Li,N211,3,52.01439,4.3081055,mainCarriageway
 PZH01_MST_0099_00_,N213 km 7.6 Re,N213,3,51.9962,4.223743,mainCarriageway
 PZH01_MST_0099_01,N213 km 7.6 Li,N213,2,51.99626,4.2236037,mainCarriageway
 PZH01_MST_0100_00,N213 km 8.688 Re,N213,1,52.003735,4.214061,mainCarriageway
 PZH01_MST_0100_01,N213 km 8.688 Li,N213,1,52.00372,4.214078,mainCarriageway
 PZH01_MST_0101_00,N213 km 9.299 Re,N213,1,52.00846,4.213504,mainCarriageway
-PZH01_MST_0101_01,N213 km 9.299 Li,N213,1,52.00846,4.213504,mainCarriageway
+PZH01_MST_0101_01,N213 km 9.299 Li,N213,1,52.00846,4.2135,mainCarriageway
 PZH01_MST_0102_00,N213 km 10.369 Re,N213,1,52.017403,4.213933,mainCarriageway
 PZH01_MST_0102_01,N213 km 10.369 Li,N213,1,52.01754,4.213886,mainCarriageway
 PZH01_MST_0103_00,N214 km 2.38 Re,N214,1,51.84435,4.726188,mainCarriageway
@@ -5470,8 +5470,8 @@ PZH01_MST_0923_00,N496 km 9.7 Re,N496,1,51.90259,4.11555,mainCarriageway
 PZH01_MST_0923_01,N496 km 9.7 Li,N496,1,51.90259,4.11555,mainCarriageway
 PZH01_MST_0924_00,N497 km 12.757 Re,N497,1,51.83249,4.1084175,mainCarriageway
 PZH01_MST_0924_01,N497 km 12.757 Li,N497,1,51.83249,4.1084313,mainCarriageway
-PZH01_MST_0925_00,N498 km 27.187 Re,N498,1,51.700497,4.205,mainCarriageway
-PZH01_MST_0925_01,N498 km 27.187 Li,N498,1,51.700497,4.205,mainCarriageway
+PZH01_MST_0925_00,N498 km 27.187 Re,N498,1,51.700497,4.2050004,mainCarriageway
+PZH01_MST_0925_01,N498 km 27.187 Li,N498,1,51.700497,4.2050004,mainCarriageway
 PZH01_MST_0926_00,N498 km 33.201 Re,N498,1,51.69691,4.2822995,mainCarriageway
 PZH01_MST_0926_01,N498 km 33.201 Li,N498,1,51.696903,4.2822533,mainCarriageway
 PZH01_MST_0927_00,N207 km 15.400 Re,N207,1,51.998917,4.712107,mainCarriageway
@@ -6672,7 +6672,6 @@ RWS01_MONIBAS_0020vwc1942ra,0020vwc1942ra,A2,1,51.274338,5.7379704,exitSlipRoad
 RWS01_MONIBAS_0020vwc2062ra,0020vwc2062ra,A2,1,51.233505,5.796559,exitSlipRoad
 RWS01_MONIBAS_0020vwc2160ra,0020vwc2160ra,A2,1,51.166363,5.881065,exitSlipRoad
 RWS01_MONIBAS_0020vwc2203ra,0020vwc2203ra,A2,1,51.131916,5.8956184,exitSlipRoad
-RWS01_MONIBAS_0020vwc2246ra,0020vwc2246ra,A2,1,51.10456,5.8515234,exitSlipRoad
 RWS01_MONIBAS_0020vwc2287ra,0020vwc2287ra,A2,1,51.072815,5.8244658,exitSlipRoad
 RWS01_MONIBAS_0020vwc2327ra,0020vwc2327ra,A2,1,51.03697,5.8253183,exitSlipRoad
 RWS01_MONIBAS_0020vwc2390ra,0020vwc2390ra,A2,2,50.988106,5.784043,exitSlipRoad
@@ -13228,6 +13227,7 @@ RWS01_MONIBAS_0280vwn0924ra,0280vwn0924ra,A28,1,52.50984,6.071836,parallelCarria
 RWS01_MONIBAS_0280vwn0931ra,0280vwn0931ra,A28,1,52.514233,6.078253,parallelCarriageway
 RWS01_MONIBAS_0280vwn0931rb,0280vwn0931rb,A28,1,52.514256,6.078252,parallelCarriageway
 RWS01_MONIBAS_0280vwq0014ra,0280vwq0014ra,A28,1,52.093452,5.167526,connectingCarriageway
+RWS01_MONIBAS_0280vwr0270ra,0280vwr0270ra,A28,2,52.172203,5.424778,connectingCarriageway
 RWS01_MONIBAS_0280vwr0273ra,0280vwr0273ra,A28,2,52.173405,5.4286695,connectingCarriageway
 RWS01_MONIBAS_0280vwr0278ra,0280vwr0278ra,A28,2,52.1719,5.435161,connectingCarriageway
 RWS01_MONIBAS_0280vwr0280ra,0280vwr0280ra,A28,2,52.171005,5.437084,connectingCarriageway
@@ -13250,7 +13250,7 @@ RWS01_MONIBAS_0280vwx0025ra,0280vwx0025ra,A28,1,52.09228,5.183203,parallelCarria
 RWS01_MONIBAS_0280vwx0029ra,0280vwx0029ra,A28,2,52.092155,5.189131,parallelCarriageway
 RWS01_MONIBAS_0280vwx0035ra,0280vwx0035ra,A28,1,52.09253,5.1979094,parallelCarriageway
 RWS01_MONIBAS_0280vwx0267ra,0280vwx0267ra,A28,2,52.17014,5.4238696,parallelCarriageway
-RWS01_MONIBAS_0280vwx0270ra,0280vwx0270ra,A28,3,52.17215,5.425005,parallelCarriageway
+RWS01_MONIBAS_0280vwx0270ra,0280vwx0270ra,A28,1,52.17215,5.425005,parallelCarriageway
 RWS01_MONIBAS_0280vwx0273ra,0280vwx0273ra,A28,2,52.174313,5.4270997,parallelCarriageway
 RWS01_MONIBAS_0280vwx0274ra,0280vwx0274ra,A28,2,52.175114,5.428015,parallelCarriageway
 RWS01_MONIBAS_0280vwx0276ra,0280vwx0276ra,A28,2,52.176895,5.430048,parallelCarriageway
@@ -13494,7 +13494,8 @@ RWS01_MONIBAS_0281hrr0209ra,0281hrr0209ra,A28,4,52.155094,5.4175396,mainCarriage
 RWS01_MONIBAS_0281hrr0215ra,0281hrr0215ra,A28,3,52.160027,5.4193873,mainCarriageway
 RWS01_MONIBAS_0281hrr0218ra,0281hrr0218ra,A28,4,52.162666,5.420384,mainCarriageway
 RWS01_MONIBAS_0281hrr0221ra,0281hrr0221ra,A28,4,52.16502,5.421355,mainCarriageway
-RWS01_MONIBAS_0281hrr0224ra,0281hrr0224ra,A28,4,52.16785,5.422652,mainCarriageway
+RWS01_MONIBAS_0281hrr0224ra,0281hrr0224ra,A28,2,52.16785,5.422652,mainCarriageway
+RWS01_MONIBAS_0281hrr0224rb,0281hrr0224rb,A28,2,52.167835,5.4226456,mainCarriageway
 RWS01_MONIBAS_0281hrr0268ra,0281hrr0268ra,A28,2,52.171032,5.424072,mainCarriageway
 RWS01_MONIBAS_0281hrr0274ra,0281hrr0274ra,A28,2,52.17517,5.42782,mainCarriageway
 RWS01_MONIBAS_0281hrr0279ra,0281hrr0279ra,A28,2,52.17879,5.4319487,mainCarriageway
@@ -15615,12 +15616,18 @@ RWS01_MONICA_00D001061805D0070007,00D001061805D0070007,,1,52.207882,5.368397,mai
 RWS01_MONICA_00D001061805D007000B,00D001061805D007000B,,1,52.207882,5.368397,mainCarriageway
 RWS01_MONICA_00D001061805D007000F,00D001061805D007000F,,1,52.207882,5.368397,mainCarriageway
 RWS01_MONICA_00D00106184B10200005,00D00106184B10200005,,1,52.208107,5.3695664,exitSlipRoad
+RWS01_MONICA_00D001062028D0050005,00D001062028D0050005,,1,52.207684,5.3718677,mainCarriageway
+RWS01_MONICA_00D001062028D0050009,00D001062028D0050009,,1,52.207684,5.3718677,mainCarriageway
+RWS01_MONICA_00D001062028D0050305,00D001062028D0050305,,1,52.207684,5.3718677,mainCarriageway
+RWS01_MONICA_00D00106285FD0050005,00D00106285FD0050005,,1,52.207222,5.3754964,mainCarriageway
+RWS01_MONICA_00D00106285FD0050009,00D00106285FD0050009,,1,52.207222,5.3754964,mainCarriageway
+RWS01_MONICA_00D00106285FD0050305,00D00106285FD0050305,,1,52.207222,5.3754964,mainCarriageway
 RWS01_MONICA_00D00106300FD0070007,00D00106300FD0070007,,1,52.20676,5.377099,mainCarriageway
 RWS01_MONICA_00D00106300FD007000B,00D00106300FD007000B,,1,52.20676,5.377099,mainCarriageway
 RWS01_MONICA_00D00106300FD007000F,00D00106300FD007000F,,1,52.20676,5.377099,mainCarriageway
-RWS01_MONICA_00D001064055D0070007,00D001064055D0070007,,1,52.205208,5.383483,mainCarriageway
-RWS01_MONICA_00D001064055D007000B,00D001064055D007000B,,1,52.205208,5.383483,mainCarriageway
-RWS01_MONICA_00D001064055D007000F,00D001064055D007000F,,1,52.205208,5.383483,mainCarriageway
+RWS01_MONICA_00D001064041D0070007,00D001064041D0070007,,1,52.205265,5.383307,mainCarriageway
+RWS01_MONICA_00D001064041D007000B,00D001064041D007000B,,1,52.205265,5.383307,mainCarriageway
+RWS01_MONICA_00D001064041D007000F,00D001064041D007000F,,1,52.205265,5.383307,mainCarriageway
 RWS01_MONICA_00D001065428D0050005,00D001065428D0050005,,1,52.203197,5.3892565,mainCarriageway
 RWS01_MONICA_00D001065428D0050009,00D001065428D0050009,,1,52.203197,5.3892565,mainCarriageway
 RWS01_MONICA_00D001065850D0070007,00D001065850D0070007,,1,52.20224,5.3906946,mainCarriageway
@@ -15644,14 +15651,21 @@ RWS01_MONICA_00D00106A046D007000F,00D00106A046D007000F,,1,52.19024,5.4080424,mai
 RWS01_MONICA_00D00106A05AD0050005,00D00106A05AD0050005,,1,52.190174,5.4085283,mainCarriageway
 RWS01_MONICA_00D00106A05AD0050009,00D00106A05AD0050009,,1,52.190174,5.4085283,mainCarriageway
 RWS01_MONICA_00D00106A05AD0050085,00D00106A05AD0050085,,1,52.190174,5.4085283,mainCarriageway
+RWS01_MONICA_00D00106B800D0050005,00D00106B800D0050005,,1,52.18671,5.4133196,mainCarriageway
+RWS01_MONICA_00D00106B800D0050009,00D00106B800D0050009,,1,52.18671,5.4133196,mainCarriageway
 RWS01_MONICA_00D00106C00FD0070007,00D00106C00FD0070007,,1,52.185093,5.415051,mainCarriageway
 RWS01_MONICA_00D00106C00FD007000B,00D00106C00FD007000B,,1,52.185093,5.415051,mainCarriageway
 RWS01_MONICA_00D00106C00FD0070087,00D00106C00FD0070087,,1,52.185093,5.415051,mainCarriageway
 RWS01_MONICA_00D00106C00FD007008B,00D00106C00FD007008B,,1,52.185093,5.415051,mainCarriageway
+RWS01_MONICA_00D00106C823D0050005,00D00106C823D0050005,,1,52.183666,5.4172826,mainCarriageway
+RWS01_MONICA_00D00106C823D0050009,00D00106C823D0050009,,1,52.183666,5.4172826,mainCarriageway
 RWS01_MONICA_00D00106CC55D0070007,00D00106CC55D0070007,,1,52.182533,5.4185233,mainCarriageway
 RWS01_MONICA_00D00106CC55D007000B,00D00106CC55D007000B,,1,52.182533,5.4185233,mainCarriageway
 RWS01_MONICA_00D00106CC55D0070087,00D00106CC55D0070087,,1,52.182533,5.4185233,mainCarriageway
 RWS01_MONICA_00D00106CC55D007008B,00D00106CC55D007008B,,1,52.182533,5.4185233,mainCarriageway
+RWS01_MONICA_00D00106D85568200005,00D00106D85568200005,,1,52.180687,5.4216404,parallelCarriageway
+RWS01_MONICA_00D00106D855D0050005,00D00106D855D0050005,,1,52.18061,5.4215326,mainCarriageway
+RWS01_MONICA_00D00106D855D0050009,00D00106D855D0050009,,1,52.18061,5.4215326,mainCarriageway
 RWS01_MONICA_00D00106DC0A60200007,00D00106DC0A60200007,,1,52.180256,5.4214745,parallelCarriageway
 RWS01_MONICA_00D00106DC0A60200087,00D00106DC0A60200087,,1,52.180256,5.4214745,parallelCarriageway
 RWS01_MONICA_00D00106DC0A6020008B,00D00106DC0A6020008B,,1,52.180256,5.4214745,parallelCarriageway
@@ -15663,6 +15677,8 @@ RWS01_MONICA_00D00106E83260200007,00D00106E83260200007,,1,52.177948,5.424773,par
 RWS01_MONICA_00D00106EC3268200005,00D00106EC3268200005,,1,52.177536,5.42609,parallelCarriageway
 RWS01_MONICA_00D00106EC3268200009,00D00106EC3268200009,,1,52.177536,5.42609,parallelCarriageway
 RWS01_MONICA_00D00106F00050200005,00D00106F00050200005,,1,52.17731,5.4271564,connectingCarriageway
+RWS01_MONICA_00D00106F40020200007,00D00106F40020200007,,1,52.17553,5.425078,connectingCarriageway
+RWS01_MONICA_00D00106F4002020000B,00D00106F4002020000B,,1,52.17553,5.425078,connectingCarriageway
 RWS01_MONICA_00D00106F44660200007,00D00106F44660200007,,1,52.175808,5.427755,parallelCarriageway
 RWS01_MONICA_00D00106F44660200307,00D00106F44660200307,,1,52.175808,5.427755,parallelCarriageway
 RWS01_MONICA_00D00106F446D0070007,00D00106F446D0070007,,1,52.175903,5.4279284,mainCarriageway
@@ -15672,7 +15688,9 @@ RWS01_MONICA_00D00106F82868200009,00D00106F82868200009,,1,52.175552,5.429014,par
 RWS01_MONICA_00D00106F82868200305,00D00106F82868200305,,1,52.175552,5.429014,parallelCarriageway
 RWS01_MONICA_00D00106F828D0050005,00D00106F828D0050005,,1,52.175507,5.4287853,mainCarriageway
 RWS01_MONICA_00D00106F828D0050009,00D00106F828D0050009,,1,52.175507,5.4287853,mainCarriageway
+RWS01_MONICA_00D00106FC1948200007,00D00106FC1948200007,,1,52.17482,5.4293094,connectingCarriageway
 RWS01_MONICA_00D00106FC3228200005,00D00106FC3228200005,,1,52.175476,5.431707,connectingCarriageway
+RWS01_MONICA_00D00107001E20200007,00D00107001E20200007,,1,52.17858,5.424351,connectingCarriageway
 RWS01_MONICA_00D00107003260200007,00D00107003260200007,,1,52.174095,5.4307723,parallelCarriageway
 RWS01_MONICA_00D00107040028200005,00D00107040028200005,,1,52.174213,5.4321,connectingCarriageway
 RWS01_MONICA_00D001070C5A68200005,00D001070C5A68200005,,1,52.172405,5.435068,parallelCarriageway
@@ -16987,7 +17005,6 @@ RWS01_MONICA_00D002231432D005000D,00D002231432D005000D,,1,51.105297,5.8526564,ma
 RWS01_MONICA_00D002231446D0070007,00D002231446D0070007,,1,51.105312,5.8522296,mainCarriageway
 RWS01_MONICA_00D002231446D007000B,00D002231446D007000B,,1,51.105312,5.8522296,mainCarriageway
 RWS01_MONICA_00D002231446D007000F,00D002231446D007000F,,1,51.105312,5.8522296,mainCarriageway
-RWS01_MONICA_00D00223184110200005,00D00223184110200005,,1,51.10456,5.8515196,exitSlipRoad
 RWS01_MONICA_00D00224701ED0050005,00D00224701ED0050005,,1,51.03299,5.8234463,mainCarriageway
 RWS01_MONICA_00D00224701ED0050009,00D00224701ED0050009,,1,51.03299,5.8234463,mainCarriageway
 RWS01_MONICA_00D00224701ED005000D,00D00224701ED005000D,,1,51.03299,5.8234463,mainCarriageway
@@ -17496,9 +17513,6 @@ RWS01_MONICA_00D007048040D0070007,00D007048040D0070007,,1,52.63169,5.0067873,mai
 RWS01_MONICA_00D007048040D007000B,00D007048040D007000B,,1,52.63169,5.0067873,mainCarriageway
 RWS01_MONICA_00D007049840D0050005,00D007049840D0050005,,1,52.636574,5.0105376,mainCarriageway
 RWS01_MONICA_00D007049840D0050009,00D007049840D0050009,,1,52.636574,5.0105376,mainCarriageway
-RWS01_MONICA_00D00704B451D0070007,00D00704B451D0070007,,1,52.639793,5.019526,mainCarriageway
-RWS01_MONICA_00D00704B451D007000B,00D00704B451D007000B,,1,52.639793,5.019526,mainCarriageway
-RWS01_MONICA_00D00704B451D007000F,00D00704B451D007000F,,1,52.639793,5.019526,mainCarriageway
 RWS01_MONICA_00D00704F85FD0050005,00D00704F85FD0050005,,1,52.650414,5.036716,mainCarriageway
 RWS01_MONICA_00D00704F85FD0050009,00D00704F85FD0050009,,1,52.650414,5.036716,mainCarriageway
 RWS01_MONICA_00D00704FC37D0070007,00D00704FC37D0070007,,1,52.65087,5.0371513,mainCarriageway
@@ -19436,27 +19450,61 @@ RWS01_MONICA_00D01C03141ED007000B,00D01C03141ED007000B,,1,52.14471,5.4100585,mai
 RWS01_MONICA_00D01C03141ED007000F,00D01C03141ED007000F,,1,52.14471,5.4100585,mainCarriageway
 RWS01_MONICA_00D01C034455D0050305,00D01C034455D0050305,,1,52.15507,5.417319,mainCarriageway
 RWS01_MONICA_00D01C03445FD0070087,00D01C03445FD0070087,,1,52.15509,5.417538,mainCarriageway
+RWS01_MONICA_00D01C035C2DD0050005,00D01C035C2DD0050005,,1,52.15997,5.4191475,mainCarriageway
+RWS01_MONICA_00D01C035C2DD0050009,00D01C035C2DD0050009,,1,52.15997,5.4191475,mainCarriageway
+RWS01_MONICA_00D01C035C2DD005000D,00D01C035C2DD005000D,,1,52.15997,5.4191475,mainCarriageway
 RWS01_MONICA_00D01C035C2DD0050305,00D01C035C2DD0050305,,1,52.15998,5.4191527,mainCarriageway
 RWS01_MONICA_00D01C035C37D0070007,00D01C035C37D0070007,,1,52.160034,5.4193907,mainCarriageway
 RWS01_MONICA_00D01C035C37D007000B,00D01C035C37D007000B,,1,52.160034,5.4193907,mainCarriageway
 RWS01_MONICA_00D01C035C37D007000F,00D01C035C37D007000F,,1,52.160034,5.4193907,mainCarriageway
+RWS01_MONICA_00D01C03682DD0050005,00D01C03682DD0050005,,1,52.162594,5.420129,mainCarriageway
+RWS01_MONICA_00D01C03682DD0050009,00D01C03682DD0050009,,1,52.162594,5.420129,mainCarriageway
+RWS01_MONICA_00D01C03682DD005000D,00D01C03682DD005000D,,1,52.162594,5.420129,mainCarriageway
+RWS01_MONICA_00D01C03682DD0050305,00D01C03682DD0050305,,1,52.162594,5.420129,mainCarriageway
+RWS01_MONICA_00D01C036837D0070007,00D01C036837D0070007,,1,52.16265,5.4203777,mainCarriageway
+RWS01_MONICA_00D01C036837D007000B,00D01C036837D007000B,,1,52.16265,5.4203777,mainCarriageway
+RWS01_MONICA_00D01C036837D0070087,00D01C036837D0070087,,1,52.16265,5.4203777,mainCarriageway
+RWS01_MONICA_00D01C036837D007008B,00D01C036837D007008B,,1,52.16265,5.4203777,mainCarriageway
+RWS01_MONICA_00D01C03740FD0050005,00D01C03740FD0050005,,1,52.164932,5.421084,mainCarriageway
+RWS01_MONICA_00D01C03740FD0050009,00D01C03740FD0050009,,1,52.164932,5.421084,mainCarriageway
+RWS01_MONICA_00D01C03740FD005000D,00D01C03740FD005000D,,1,52.164932,5.421084,mainCarriageway
+RWS01_MONICA_00D01C03740FD0050305,00D01C03740FD0050305,,1,52.164932,5.421084,mainCarriageway
+RWS01_MONICA_00D01C037419D0070007,00D01C037419D0070007,,1,52.164997,5.421344,mainCarriageway
+RWS01_MONICA_00D01C037419D007000B,00D01C037419D007000B,,1,52.164997,5.421344,mainCarriageway
+RWS01_MONICA_00D01C037419D0070087,00D01C037419D0070087,,1,52.164997,5.421344,mainCarriageway
+RWS01_MONICA_00D01C037419D007008B,00D01C037419D007008B,,1,52.164997,5.421344,mainCarriageway
 RWS01_MONICA_00D01C03802DD0050005,00D01C03802DD0050005,,1,52.167812,5.422402,mainCarriageway
 RWS01_MONICA_00D01C03802DD0050009,00D01C03802DD0050009,,1,52.167812,5.422402,mainCarriageway
 RWS01_MONICA_00D01C03802DD005000D,00D01C03802DD005000D,,1,52.167812,5.422402,mainCarriageway
 RWS01_MONICA_00D01C03802DD0050305,00D01C03802DD0050305,,1,52.167812,5.422402,mainCarriageway
 RWS01_MONICA_00D01C038037D0070007,00D01C038037D0070007,,1,52.16784,5.4226465,mainCarriageway
 RWS01_MONICA_00D01C038037D007000B,00D01C038037D007000B,,1,52.16784,5.4226465,mainCarriageway
-RWS01_MONICA_00D01C038037D007000F,00D01C038037D007000F,,1,52.16784,5.4226465,mainCarriageway
-RWS01_MONICA_00D01C038037D0070013,00D01C038037D0070013,,1,52.16784,5.4226465,mainCarriageway
+RWS01_MONICA_00D01C038037D0070087,00D01C038037D0070087,,1,52.167835,5.4226456,mainCarriageway
+RWS01_MONICA_00D01C038037D007008B,00D01C038037D007008B,,1,52.167835,5.4226456,mainCarriageway
 RWS01_MONICA_00D01C042C19B8200007,00D01C042C19B8200007,,1,52.170094,5.423842,parallelCarriageway
-RWS01_MONICA_00D01C042C19B820000B,00D01C042C19B820000B,,1,52.170094,5.423842,parallelCarriageway
+RWS01_MONICA_00D01C042C19B8200087,00D01C042C19B8200087,,1,52.170097,5.4238443,parallelCarriageway
 RWS01_MONICA_00D01C04303CD0070007,00D01C04303CD0070007,,1,52.171295,5.4242096,mainCarriageway
 RWS01_MONICA_00D01C04303CD007000B,00D01C04303CD007000B,,1,52.171295,5.4242096,mainCarriageway
+RWS01_MONICA_00D01C04380F88200007,00D01C04380F88200007,,1,52.172203,5.424778,connectingCarriageway
+RWS01_MONICA_00D01C04380F8820000B,00D01C04380F8820000B,,1,52.172203,5.424778,connectingCarriageway
+RWS01_MONICA_00D01C04380FB8200007,00D01C04380FB8200007,,1,52.172146,5.4250035,parallelCarriageway
+RWS01_MONICA_00D01C043850D0050005,00D01C043850D0050005,,1,52.172855,5.4251146,mainCarriageway
+RWS01_MONICA_00D01C043850D0050009,00D01C043850D0050009,,1,52.172855,5.4251146,mainCarriageway
+RWS01_MONICA_00D01C043850D0050105,00D01C043850D0050105,,1,52.172855,5.4251146,mainCarriageway
+RWS01_MONICA_00D01C044400B8200007,00D01C044400B8200007,,1,52.174305,5.4270926,parallelCarriageway
+RWS01_MONICA_00D01C044400B820000B,00D01C044400B820000B,,1,52.174305,5.4270926,parallelCarriageway
 RWS01_MONICA_00D01C04441E88200007,00D01C04441E88200007,,1,52.173405,5.428634,connectingCarriageway
 RWS01_MONICA_00D01C04441E8820000B,00D01C04441E8820000B,,1,52.173405,5.428634,connectingCarriageway
 RWS01_MONICA_00D01C04443CB0200005,00D01C04443CB0200005,,1,52.175068,5.4269767,connectingCarriageway
 RWS01_MONICA_00D01C04443CC0200005,00D01C04443CC0200005,,1,52.174976,5.4270945,parallelCarriageway
+RWS01_MONICA_00D01C044800D0070007,00D01C044800D0070007,,1,52.175365,5.428042,mainCarriageway
+RWS01_MONICA_00D01C044800D007000B,00D01C044800D007000B,,1,52.175365,5.428042,mainCarriageway
+RWS01_MONICA_00D01C04480AB8200007,00D01C04480AB8200007,,1,52.175137,5.4280424,parallelCarriageway
+RWS01_MONICA_00D01C04480AB820000B,00D01C04480AB820000B,,1,52.175137,5.4280424,parallelCarriageway
 RWS01_MONICA_00D01C04500A90200005,00D01C04500A90200005,,1,52.177986,5.4282465,connectingCarriageway
+RWS01_MONICA_00D01C045032B8200007,00D01C045032B8200007,,1,52.176937,5.4300923,parallelCarriageway
+RWS01_MONICA_00D01C045032B820000B,00D01C045032B820000B,,1,52.176937,5.4300923,parallelCarriageway
+RWS01_MONICA_00D01C045046A8200007,00D01C045046A8200007,,1,52.176403,5.430683,connectingCarriageway
 RWS01_MONICA_00D01C045050C0200005,00D01C045050C0200005,,1,52.177284,5.4297276,parallelCarriageway
 RWS01_MONICA_00D01C045050D0050005,00D01C045050D0050005,,1,52.17726,5.4299893,mainCarriageway
 RWS01_MONICA_00D01C045050D0050009,00D01C045050D0050009,,1,52.17726,5.4299893,mainCarriageway
@@ -20424,9 +20472,6 @@ RWS01_MONICA_10D00205F41FD007000F,10D00205F41FD007000F,,1,52.27236,4.958078,main
 RWS01_MONICA_10D00205F41FD0070013,10D00205F41FD0070013,,1,52.27236,4.958078,mainCarriageway
 RWS01_MONICA_10D00205F41FD0070017,10D00205F41FD0070017,,1,52.27236,4.958078,mainCarriageway
 RWS01_MONICA_10D00205F41FD0070307,10D00205F41FD0070307,,1,52.27236,4.958078,mainCarriageway
-RWS01_MONICA_10D002060C00D0070013,10D002060C00D0070013,,1,52.267426,4.9604692,mainCarriageway
-RWS01_MONICA_10D002060C00D0070017,10D002060C00D0070017,,1,52.267426,4.9604692,mainCarriageway
-RWS01_MONICA_10D002060C00D0070307,10D002060C00D0070307,,1,52.267426,4.9604692,mainCarriageway
 RWS01_MONICA_10D00209281310200005,10D00209281310200005,,1,52.108124,5.056912,exitSlipRoad
 RWS01_MONICA_10D00209B03B18200005,10D00209B03B18200005,,1,52.080433,5.0764146,entrySlipRoad
 RWS01_MONICA_10D00209B03B18200009,10D00209B03B18200009,,1,52.080433,5.0764146,entrySlipRoad
