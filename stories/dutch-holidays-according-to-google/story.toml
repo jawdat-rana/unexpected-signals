@@ -8,7 +8,6 @@ series = ""
 status = "draft"
 open = [
   "Jawdat: sign off on the text",
-  "Re-fetch on 21 Dec so 2026 runs to the week before Christmas, then re-run prepare.py and update the 2026 numbers",
 ]
 after = ""
 tags = ["google-trends", "sinterklaas", "christmas", "fireworks", "search"]

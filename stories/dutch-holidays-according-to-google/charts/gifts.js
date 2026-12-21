@@ -9,7 +9,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   const y = d3.scaleLinear([0, d3.max(data, (d) => d.christmas)], [height - m.bottom, m.top]).nice();
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Christmas gift searches rose from 126 in 2016 to 241 in 2020 and stayed near 200 since; Sinterklaas gift searches stayed between 33 and 40.");
+    .attr("aria-label", "Christmas gift searches nearly doubled between 2016 and 2020 and stayed well above that level since; Sinterklaas gift searches stayed roughly flat.");
 
   svg.append("g").attr("class", "grid").attr("transform", `translate(${m.left},0)`)
     .call(d3.axisLeft(y).ticks(4).tickSize(-(width - m.left - m.right)).tickFormat(""));
@@ -32,7 +32,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
       .attr("x", narrow ? x(last.year) : x(last.year) + 8).attr("y", narrow ? y(last[s.key]) - 12 : y(last[s.key]))
       .attr("text-anchor", narrow ? "end" : "start").attr("dy", "0.35em").text(s.label);
   }
-  svg.append("text").attr("class", "annotation").attr("x", x(2020)).attr("y", y(241) - 10)
+  svg.append("text").attr("class", "annotation").attr("x", x(2020)).attr("y", y(data.find((d) => d.year === 2020).christmas) - 10)
     .attr("text-anchor", "middle").text("2020: the lockdown Christmas");
 
   svg.append("rect").attr("x", m.left).attr("y", m.top).attr("width", width - m.left - m.right)
