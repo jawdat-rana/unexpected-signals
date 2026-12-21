@@ -7,15 +7,14 @@ import outline from "./netherlands.js";
 
 const FIELDS = [
   ["it_power_kw", "Installed IT power", (v) => fmtPower(v)],
-  ["energy_kwh", "Electricity used in 2025", (v) => fmtEnergy(v)],
+  ["energy_kwh", "Energy used in 2025", (v) => fmtEnergy(v)],
   ["it_energy_kwh", "of which by the IT equipment", (v) => fmtEnergy(v)],
-  ["renewable_kwh", "Renewable electricity", (v) => fmtEnergy(v)],
+  ["renewable_kwh", "Renewable energy", (v) => fmtEnergy(v)],
   ["water_m3", "Water used", (v) => `${Math.round(v).toLocaleString("en-GB")} m³`],
   ["heat_reused_kwh", "Waste heat passed on for reuse", (v) => fmtEnergy(v)],
   ["floor_m2", "Floor area", (v) => `${Math.round(v).toLocaleString("en-GB")} m²`],
   ["computer_room_m2", "Computer room floor area", (v) => `${Math.round(v).toLocaleString("en-GB")} m²`],
 ];
-const NATIONAL_GWH = 5663; // CBS, 2025 provisional
 const STATUS = { all: "Published all 8 figures", some: "Published some", none: "Published none" };
 
 let selected = "NL-AMSESG1";
@@ -33,6 +32,7 @@ const status = (d) => (d.published === 8 ? "all" : d.published === 0 ? "none" : 
 const blank = (v) => v === null || v === undefined || v === "";
 
 export default function draw({ data, width, d3, theme, tooltip, table }) {
+  const publishedGwh = d3.sum(data, (d) => (blank(d.energy_kwh) ? 0 : d.energy_kwh)) / 1e6;
   const wide = width >= 760;
   const mapW = wide ? Math.round(width * 0.52) : width;
   const mapH = Math.round(Math.min(640, Math.max(420, mapW * 1.12)));
@@ -136,10 +136,11 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     const notes = [];
     if (!blank(d.energy_kwh)) {
       const gwh = d.energy_kwh / 1e6;
-      notes.push(`<li><strong>${(100 * gwh / NATIONAL_GWH).toFixed(gwh / NATIONAL_GWH >= 0.01 ? 0 : 1)}%</strong> of all electricity Dutch data centres used in 2025</li>`);
+      const share = gwh / publishedGwh;
+      notes.push(`<li><strong>${(100 * share).toFixed(share >= 0.1 ? 0 : 1)}%</strong> of all the energy use published in RVO's file (${publishedGwh.toLocaleString("en-GB", { maximumFractionDigits: 0 })} GWh)</li>`);
     }
     if (!blank(d.pue)) notes.push(`<li>Power usage effectiveness <strong>${d.pue.toFixed(2)}</strong>: for every kWh the servers use, ${(d.pue - 1).toFixed(2)} kWh more goes on cooling and the building</li>`);
-    if (!blank(d.renewable_pct)) notes.push(`<li><strong>${d.renewable_pct}%</strong> of its electricity reported as renewable (mostly certificates and contracts, not on-site)</li>`);
+    if (!blank(d.renewable_pct)) notes.push(`<li><strong>${d.renewable_pct}%</strong> of its energy reported as renewable (mostly certificates and contracts, not on-site)</li>`);
     if (!d.over_500kw) notes.push(`<li>Says it has under 500 kW of IT power, so it isn't obliged to report</li>`);
     const badge = { all: ["var(--ink-2)", "All 8 key figures published"],
       some: ["var(--signal-ink)", `${d.published} of 8 key figures published`],
@@ -172,7 +173,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     { key: "group", label: "Operator" },
     { key: "municipality", label: "Municipality" },
     { key: "published", label: "Key figures published (of 8)" },
-    { key: "energy_kwh", label: "Electricity (GWh)", format: (v) => (blank(v) ? "–" : (v / 1e6).toFixed(1)) },
+    { key: "energy_kwh", label: "Energy (GWh)", format: (v) => (blank(v) ? "–" : (v / 1e6).toFixed(1)) },
     { key: "water_m3", label: "Water (m³)", format: (v) => (blank(v) ? "–" : Math.round(v).toLocaleString("en-GB")) },
   ])];
 }

@@ -1,14 +1,14 @@
 # Story metadata. The build reads this file; it is not published.
 
-title = "The 5% we can't see"
-dek = "Dutch data centres used 5% of the country's electricity in 2025. The published site reports account for 42% of it, and almost half of that is one Microsoft campus."
+title = "Most Dutch data centres don't publish their energy use"
+dek = "RVO publishes energy reports for 106 Dutch data centres. Only 47 include an energy figure, and two companies account for 81% of what they report. A look at who publishes, who doesn't, and the Google data centre in Eemshaven."
 date = 2026-12-15
 section = "Energy"
 series = "Data centres"
 status = "draft"
 open = [
-  "Name the owner of Green Box Computing BV: the KVK extract (21 Dec) lists two directors and no shareholder, so check the 2025 annual accounts filed 30 Oct 2026",
   "RVO: email sent by Jawdat, waiting for the answer on whether a blank means 'confidential' or 'not answered'",
+  "Optional: ask Google's press office if it wants to comment on the Eemshaven paragraph",
   "Move the date: 15 Dec has passed",
 ]
 after = ""
@@ -40,3 +40,23 @@ licence = "CC BY-NC 4.0"
 name = "Natural Earth: country and lake outlines"
 url = "https://www.naturalearthdata.com/"
 licence = "Public domain"
+
+[[sources]]
+name = "Google Cloud: subprocessors (Google Group Subprocessors, Green Box Computing B.V., Eemshaven)"
+url = "https://cloud.google.com/terms/subprocessors"
+licence = "No licence stated; quoted facts only"
+
+[[sources]]
+name = "Rechtbank Amsterdam, 11 November 2026, ECLI:NL:RBAMS:2026:11266 (paragraphs 2.6 and 4.13)"
+url = "https://www.uitspraken.nl/uitspraak/rechtbank-amsterdam/civiel-recht/internationaal-privaatrecht/eerste-aanleg-enkelvoudig/ecli-nl-rbams-2026-11266"
+licence = "Public court judgment"
+
+[[sources]]
+name = "KVK Handelsregister: Green Box Computing B.V. (58465197), extract of 21 December 2026"
+url = "https://www.kvk.nl/"
+licence = "Public register; facts quoted"
+
+[[sources]]
+name = "EU Delegated Regulation 2024/1364 (data-centre reporting, definition of total energy consumption)"
+url = "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj"
+licence = "CC BY 4.0"

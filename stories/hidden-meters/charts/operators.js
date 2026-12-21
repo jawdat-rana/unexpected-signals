@@ -1,5 +1,5 @@
 // Operators with two or more data centres in RVO's 2025 reports: one square per
-// site, grey if it published its electricity use, signal colour if it didn't.
+// site, grey if it published its energy use, signal colour if it didn't.
 
 export default function draw({ data, width, d3, theme, tooltip, table }) {
   const narrow = width < 520;
@@ -32,7 +32,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
       .attr("fill", "transparent")
       .on("pointerenter pointermove", (event) => tooltip.show(event,
         `<strong>${tooltip.esc(d.group)}</strong><br>${d.sites} sites in the register<br>`
-        + `${d.with_energy} published their electricity use`
+        + `${d.with_energy} published their energy use`
         + (d.gwh ? `<br>${d.gwh.toLocaleString("en-GB")} GWh published` : "")))
       .on("pointerleave", () => tooltip.hide());
   });
@@ -40,13 +40,13 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   const key = document.createElement("div");
   key.style.cssText = "display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 8px;font-size:13px;color:var(--ink-2)";
   const sq = (c) => `<svg width="12" height="12" aria-hidden="true"><rect width="12" height="12" rx="2" fill="${c}"/></svg>`;
-  key.innerHTML = `<span style="display:inline-flex;gap:6px;align-items:center">${sq(theme.context)}Published its electricity use</span>`
+  key.innerHTML = `<span style="display:inline-flex;gap:6px;align-items:center">${sq(theme.context)}Published its energy use</span>`
     + `<span style="display:inline-flex;gap:6px;align-items:center">${sq(theme.signal)}Did not</span>`;
 
   return [key, svg.node(), table(rows, [
     { key: "group", label: "Operator" },
     { key: "sites", label: "Sites" },
-    { key: "with_energy", label: "Published electricity" },
+    { key: "with_energy", label: "Published energy" },
     { key: "gwh", label: "GWh published" },
   ])];
 }

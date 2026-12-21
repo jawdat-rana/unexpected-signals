@@ -1,8 +1,11 @@
 """Turn the RVO data-centre reports and CBS totals into the tables for
-"The 5% we can't see".
+"Most Dutch data centres don't publish their energy use".
 
 - CBS: electricity delivered to Dutch data centres, 2017-2025 (2025 provisional),
-  in GWh and as a share of national consumption.
+  in GWh and as a share of national consumption. Context only: it covers a different
+  set of sites and counts grid electricity, while RVO's "total energy consumption"
+  includes fuels and other energy used for cooling (EU Delegated Regulation 2024/1364),
+  so the two are never subtracted from each other.
 - RVO: the published EED reports for 2025 (publication of 5 October 2026, file
   dated November 2026). One row per data centre. A blank field means the
   operator did not publish that figure: either it marked the answer
@@ -45,9 +48,9 @@ CBS = [
 # The figures a reader would want for each site, in the order the report card shows them.
 FIELDS = [
     ("it_power_kw", "itPowerDemand Installed", "Installed IT power"),
-    ("energy_kwh", "totalEnergy Consumption", "Electricity used"),
+    ("energy_kwh", "totalEnergy Consumption", "Energy used"),
     ("it_energy_kwh", "totalEnergy ITEquipment Consumption", "Of which by IT equipment"),
-    ("renewable_kwh", "totalRenewable EnergyConsumption", "Renewable electricity"),
+    ("renewable_kwh", "totalRenewable EnergyConsumption", "Renewable energy"),
     ("water_m3", "total WaterInput", "Water used"),
     ("heat_reused_kwh", "wasteHeat Reused", "Waste heat reused"),
     ("floor_m2", "totalFloorArea", "Floor area"),
@@ -195,42 +198,40 @@ def main(raw: Path) -> None:
     operators.sort(key=lambda o: (-o["sites"], o["group"]))
     write("operators.csv", operators)
 
-    # How much of the CBS total can be traced to a named site.
-    cbs_2025 = CBS[-1][1] + CBS[-1][2]
-    micro = (
-        sum(s["energy_kwh"] for s in sites if s["group"] == "Microsoft" and s["energy_kwh"] != "")
-        / 1e6
-    )
-    other = (
-        sum(s["energy_kwh"] for s in sites if s["group"] != "Microsoft" and s["energy_kwh"] != "")
-        / 1e6
-    )
-    hidden = cbs_2025 - micro - other
+    # Who is behind the energy figures RVO publishes. Only RVO's own file is used here:
+    # CBS counts grid electricity at a different set of sites, so we don't subtract.
+    with_energy = [s for s in sites if s["energy_kwh"] != ""]
+    total = sum(s["energy_kwh"] for s in with_energy) / 1e6
+    micro = sum(s["energy_kwh"] for s in with_energy if s["group"] == "Microsoft") / 1e6
+    dr_sites = [s for s in with_energy if s["group"] == "Digital Realty / Interxion"]
+    dr = sum(s["energy_kwh"] for s in dr_sites) / 1e6
+    n_other = len(with_energy) - 2 - len(dr_sites)
+    other = total - micro - dr
     write(
-        "visible.csv",
+        "published.csv",
         [
             {
-                "part": "Microsoft's two sites in Middenmeer",
+                "part": "Microsoft's two buildings in Middenmeer",
                 "gwh": round(micro),
-                "pct": round(100 * micro / cbs_2025, 1),
+                "pct": round(100 * micro / total, 1),
             },
             {
-                "part": "45 other sites that published",
+                "part": f"Digital Realty / Interxion, {len(dr_sites)} sites",
+                "gwh": round(dr),
+                "pct": round(100 * dr / total, 1),
+            },
+            {
+                "part": f"The other {n_other} sites that published",
                 "gwh": round(other),
-                "pct": round(100 * other / cbs_2025, 1),
-            },
-            {
-                "part": "Not traceable to any site",
-                "gwh": round(hidden),
-                "pct": round(100 * hidden / cbs_2025, 1),
+                "pct": round(100 * other / total, 1),
             },
         ],
     )
-    n_energy = sum(s["energy_kwh"] != "" for s in sites)
+    n_obliged = sum(s["over_500kw"] == 1 for s in sites)
     print(
-        f"{len(sites)} sites, {n_energy} published electricity; "
-        f"visible {micro + other:,.0f} of {cbs_2025:,} GWh "
-        f"({100 * (micro + other) / cbs_2025:.0f}%)"
+        f"{len(sites)} sites, {len(with_energy)} published energy ({total:,.0f} GWh); "
+        f"{n_obliged} say they are over 500 kW; "
+        f"Microsoft {100 * micro / total:.1f}%, Digital Realty {100 * dr / total:.1f}%"
     )
     print("sites with none of the key figures:", sum(s["published"] == 0 for s in sites))
 
