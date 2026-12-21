@@ -9,3 +9,4 @@ run = "python -u analysis/holiday-searches/fetch_raw.py raw"
 watch = ["analysis/holiday-searches/fetch_raw.py", "analysis/holiday-searches/fetch.toml"]
 keep = true
 timeout = 120
+# Last refreshed for the 22 Dec story on 21 Dec 2026.
