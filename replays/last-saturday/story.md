@@ -8,7 +8,7 @@ Saturday 19 December was the last Saturday before Christmas, the day shops count
 - **Fewer garages were full at once.** At 13:40, 34 of the 120 garages were full at the same time, against 39 on the Saturday after Black Friday and 36 on 12 December. Sinterklaas had 20.
 - **Delft was fuller than on any other Saturday, Utrecht and Amsterdam were not.** Delft's garages reached 98% on 19 December, against 89% after Black Friday. Utrecht peaked at 78% (86% after Black Friday) and Amsterdam at 71% (77%). Deventer was full again at 100%, Arnhem at 96% and Nijmegen at 91%. Rotterdam, as ever, stayed low at 40%.
 - **The evening looked the same on every busy Saturday.** At 17:00 the garages were 58% full, exactly as on 28 November and 12 December, and 45% on Sinterklaas Saturday. All three busy Saturdays stayed above 60% for four to five hours.
-- **Every Saturday beat an ordinary weekday.** On a normal Tuesday to Thursday the garages peak at about 56%, in the early afternoon.
+- **Saturdays are simply busy, whatever the season.** Every Saturday beat an ordinary weekday. On a normal Tuesday to Thursday the garages peak at about 56%, in the early afternoon; the four Saturdays peaked at 60 to 72%. We started saving the feed on 23 November, so we have no Saturday from before the shopping season to compare with. These numbers show how busy the shopping Saturdays were, not how much of it is Black Friday or Christmas and how much is just a Saturday.
 
 ## How it was made
 
