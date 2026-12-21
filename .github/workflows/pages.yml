@@ -61,15 +61,15 @@ jobs:
           gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100&sort=created&direction=asc" \
             --jq '.[] | select(.head.repo.full_name == "${{ github.repository }}") | .number' > prs.txt
           while read -r number; do
-            # Only the stories this pull request changes, so an older branch's
+            # Only the stories and replays this pull request changes, so an older branch's
             # copy of another story never replaces main's.
             slugs=$(gh api "repos/${{ github.repository }}/pulls/$number/files?per_page=100" \
-              --jq '[.[].filename | select(startswith("stories/")) | split("/")[1]] | unique | join(",")')
+              --jq '[.[].filename | select(startswith("stories/") or startswith("replays/")) | split("/")[1]] | unique | join(",")')
             [ -z "$slugs" ] && continue
             git fetch -q --depth 1 origin "pull/$number/head:pr-$number" || continue
             git worktree add -q "pr/$number" "pr-$number"
             # Only story files are read from the pull request; main's build.py renders them.
-            python newsroom/build.py previews --stories "pr/$number/stories" --only "$slugs" \
+            python newsroom/build.py previews --stories "pr/$number/stories" --replays "pr/$number/replays" --only "$slugs" \
               --out _site/preview | sed "s/^/PR #$number: /" || echo "PR #$number: previews failed"
           done < prs.txt
           # One page listing everything not yet live, with status and preview links.
