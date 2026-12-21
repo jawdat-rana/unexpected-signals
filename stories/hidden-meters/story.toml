@@ -2,15 +2,11 @@
 
 title = "Most Dutch data centres don't publish their energy use"
 dek = "RVO publishes energy reports for 106 Dutch data centres. Only 47 include an energy figure, and two companies account for 81% of what they report. A look at who publishes, who doesn't, and the Google data centre in Eemshaven."
-date = 2026-12-15
+date = 2026-12-22
 section = "Energy"
 series = "Data centres"
-status = "draft"
-open = [
-  "RVO: email sent by Jawdat, waiting for the answer on whether a blank means 'confidential' or 'not answered'",
-  "Optional: ask Google's press office if it wants to comment on the Eemshaven paragraph",
-  "Move the date: 15 Dec has passed",
-]
+status = "ready"
+open = []
 after = ""
 tags = ["rvo", "cbs", "data-centres", "electricity", "transparency", "maps"]
 image = ""
