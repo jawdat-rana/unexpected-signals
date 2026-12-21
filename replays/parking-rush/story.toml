@@ -5,7 +5,6 @@ dek = "Every 10 minutes, 120 city-centre garages across the Netherlands, from Bl
 date = 2026-12-16
 section = "Cities"
 status = "ready"
-open = ["Refresh the data through Monday 14 December (prepare.py) and check the numbers in the text"]
 tags = ["rdw", "parking", "shopping", "black-friday", "replay", "maps"]
 image = ""
 analysis = "analysis/parking-rush"

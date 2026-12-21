@@ -222,6 +222,7 @@ export default function draw({ data, width, d3, theme, table, el, tooltip }) {
     .attr("height", tlHeight).style("cursor", "pointer").style("touch-action", "none")
     .attr("role", "slider").attr("aria-label", "Replay time").attr("tabindex", 0);
   // Weekends shaded; Black Friday marked.
+  let blackFriday = null;
   const days = d3.timeDay.range(d3.timeDay.floor(times[0]), times[n - 1]);
   for (const d of days) {
     const local = new Date(+d + 12 * 3600e3);
@@ -235,10 +236,12 @@ export default function draw({ data, width, d3, theme, table, el, tooltip }) {
     tl.append("rect").attr("x", x(from)).attr("width", x(to) - x(from))
       .attr("y", margin.top).attr("height", tlHeight - margin.top - margin.bottom)
       .attr("fill", key === "2026-11-27" ? S.alert : S.panel).attr("opacity", key === "2026-11-27" ? 0.18 : 1);
-    if (key === "2026-11-27" && !narrow) {
-      tl.append("text").attr("x", x(from) + 3).attr("y", margin.top + 10).attr("font-size", 10)
-        .attr("fill", S.alert).text("Black Friday");
-    }
+    if (key === "2026-11-27") blackFriday = from;
+  }
+  // Drawn after the weekend bands, so the Saturday band doesn't cover it.
+  if (blackFriday && !narrow) {
+    tl.append("text").attr("x", x(blackFriday) + 3).attr("y", margin.top + 10).attr("font-size", 10)
+      .attr("fill", S.alert).text("Black Friday");
   }
   tl.append("g").attr("transform", `translate(0,${tlHeight - margin.bottom})`)
     .call(d3.axisBottom(x).ticks(narrow ? 4 : 10).tickFormat(d3.timeFormat("%-d %b")).tickSizeOuter(0))
