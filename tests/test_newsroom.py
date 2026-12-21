@@ -237,7 +237,10 @@ def test_previews_build_unpublished_stories_with_noindex(tmp_path, monkeypatch):
     _story(stories, "live", "2026-11-01", status="published")
     _story(stories, "soon", "2026-12-08")
     _story(stories, "drafty", "2026-12-10", status="draft")
+    replays = tmp_path / "replays"
+    _story(replays, "later", "2026-12-12", status="draft")
     monkeypatch.setattr(newsroom, "STORIES", stories)
+    monkeypatch.setattr(newsroom, "REPLAYS", tmp_path / "no-replays")
     out = tmp_path / "preview"
 
     built = newsroom.build_previews(out, today=dt.date(2026, 11, 30))
@@ -245,6 +248,14 @@ def test_previews_build_unpublished_stories_with_noindex(tmp_path, monkeypatch):
     page = (out / "soon" / "index.html").read_text()
     assert '<meta name="robots" content="noindex, nofollow">' in page
     assert not (out / "live").exists()
+
+    # A pull request's replays get a preview with the replay look; its stories stay out.
+    built = newsroom.build_previews(
+        tmp_path / "pv2", stories_dir=tmp_path / "none", replays_dir=replays,
+        today=dt.date(2026, 11, 30),
+    )  # fmt: skip
+    assert [s.slug for s in built] == ["later"]
+    assert "replay-page" in (tmp_path / "pv2" / "later" / "index.html").read_text()
 
     other = tmp_path / "pr" / "stories"
     _story(other, "drafty", "2026-12-10", status="draft", body="Newer text.")
