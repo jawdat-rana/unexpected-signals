@@ -22,7 +22,7 @@ Openness depends far more on the operator than on the size of the site. Digital 
 
 It isn't only American companies. Among the 32 sites that published none of the eight key figures are a Belastingdienst data centre in Apeldoorn (registered under the government's property agency), two Radboud University sites, ING's data centre in Rotterdam and Swift's site in Zoeterwoude.
 
-And then there is Eemshaven. Google has said publicly that it runs a large data centre there, but no company called Google appears in RVO's file. What does appear is Green Box Computing BV, in Eemshaven, reporting a site with 173,000 m² of floor space and 2 million m³ of water a year, roughly 60 times what Microsoft's Middenmeer campus reported. Its electricity use is blank. ⟨Confirm the operator before naming it.⟩
+And then there is Eemshaven. Google has said publicly that it runs a large data centre there, but no company called Google appears in RVO's file. What does appear is Green Box Computing BV, at Oostpolder 4 in Eemshaven. The Chamber of Commerce register describes its business as "the operation of a data centre and related services", with €2.3 billion of paid-up capital and no employees on paper. It reports 173,000 m² of floor space and 2 million m³ of water a year, more than 60 times what Microsoft's Middenmeer campus reported, and leaves its electricity use blank. The register lists two directors and no owner, so it can't tell us whether this is Google's data centre. ⟨Owner: check the 2025 annual accounts, filed 30 October 2026.⟩
 
 ## Look up a data centre
 

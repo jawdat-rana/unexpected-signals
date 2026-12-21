@@ -7,8 +7,9 @@ section = "Energy"
 series = "Data centres"
 status = "draft"
 open = [
-  "Confirm who runs Green Box Computing BV (Oostpolder 4, Eemshaven) before naming Google in the text",
-  "Ask RVO whether a blank field means 'confidential' or 'not answered', and whether earlier years were published",
+  "Name the owner of Green Box Computing BV: the KVK extract (21 Dec) lists two directors and no shareholder, so check the 2025 annual accounts filed 30 Oct 2026",
+  "RVO: email sent by Jawdat, waiting for the answer on whether a blank means 'confidential' or 'not answered'",
+  "Move the date: 15 Dec has passed",
 ]
 after = ""
 tags = ["rvo", "cbs", "data-centres", "electricity", "transparency", "maps"]
