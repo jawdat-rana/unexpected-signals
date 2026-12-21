@@ -2,10 +2,11 @@
 
 title = "The last Saturday before Christmas"
 dek = "Every 10 minutes, 120 city-centre garages on the last shopping Saturday of 2026, next to every Saturday since Black Friday: it matched the busiest, but did not beat them."
-date = 2026-12-24
+date = 2027-01-25
 section = "Cities"
-status = "ready"
+status = "draft"
 open = [
+  "Wait for Saturdays 9, 16 and 23 Jan as an ordinary-Saturday baseline, then rewrite the findings against it (Jawdat, 21 Dec)",
   "Jawdat's sign-off",
 ]
 tags = ["rdw", "parking", "shopping", "christmas", "replay", "maps"]
