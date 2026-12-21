@@ -16,7 +16,7 @@ The Christmas tree waits for the Sint. Searches for a *kerstboom* peak on the we
 
 Then the meals. *Gourmetten*, the table-top grill where everyone cooks their own small bits of meat, peaked on Christmas Day itself in nine seasons out of ten. The Dutch, like the British with their turkey, look it up when the food is already in the fridge. *Tweede kerstdag*, Boxing Day, is searched on the day, every year: presumably to find out what's open.
 
-The last week is the most predictable of all. The oliebollen recipe peaked on 31 December in all ten seasons, and so did fireworks in nine. The one exception, 2017, peaked on Saturday 30 December, the last day of sale that year because the 31st was a Sunday. The New Year's dive and good resolutions both peak on 1 January.
+The last week is the most predictable of all. The oliebollen recipe peaked on 31 December in all ten seasons, and so did fireworks in nine. The one exception, 2017, peaked on Saturday 30 December, the last day of sale that year because the 31st was a Sunday. The New Year's dive peaked on 1 January in all ten seasons, and good resolutions in nine; in 2025 they peaked a day late, on 2 January.
 
 So far, 2026 has kept to the script: the surprise peaked on Saturday 28 November, the poem and pakjesavond on Saturday 5 December, and the tree on Sunday 6 December.
 
