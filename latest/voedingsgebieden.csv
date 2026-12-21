@@ -1,26 +1,26 @@
 voedingsgebied_id;jaar;aanwezige_transportcapaciteit_invoeding;aanwezige_transportcapaciteit_afname;benodigde_transportcapaciteit_invoeding;benodigde_transportcapaciteit_afname;unieke_verzoeken_invoeding;unieke_verzoeken_afname;wachtrij_invoeding;wachtrij_afname;voorspelde_capaciteit_invoeding;voorspelde_capaciteit_afname;info;congestie_url;jaartal_opgelost_invoeding;jaartal_opgelost_afname;start;eind;kwartaal;RNB;provincie
 118065277_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
-AMLM;2026;78,49;85,6;24,0400672818014;79,76469791975548;46,0;49,0;55,260999999999996;11,93;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Coteq, Enexis;Overijssel
-AMLU;2026;62,42;65,55;25,690332215275;54,45234109011126;33,0;17,0;34,262;5,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2026,0;;;;Coteq, Enexis;Overijssel
-ARI;2026;98,52;108,78;95,87351425674152;68,98312116617569;57,0;96,0;68,666;49,863;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+AMLM;2026;78,49;85,6;23,7437934014612;72,20713787119537;46,0;49,0;55,260999999999996;11,93;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Coteq, Enexis;Overijssel
+AMLU;2026;62,42;65,55;24,5374731836302;55,05768176335729;33,0;17,0;34,262;5,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Coteq, Enexis;Overijssel
+ARI;2026;98,52;108,78;94,76115866579421;69,28924678685301;57,0;97,0;68,666;49,877;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
 Amstelveen;2026;63,0;56,0;16,0;53,0;;33,0;;7,22094;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2032,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
 Amstelveen Bolwerk 10-1i + 10-2i;2026;;;;;;33,0;;4,92346;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
-BBS;2026;21,6;21,6;8,722592405418098;20,603040269497;15,0;34,0;29,932;6,093;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
-BD;2026;174,21;187,14;52,63942548862835;143,4785080937642;65,0;224,0;16,431;55,088;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
-BEEK;2026;85,99;86,39;22,7939499958154;33,40743021813064;30,0;44,0;8,727;19,121;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-BELF;2026;79,79;86,39;55,2992016736;42,23510156321694;21,0;49,0;7,254;13,971;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2026,0;;;;Enexis;Limburg
-BGMR;2026;82,45;94,07;35,2403661635767;57,19189318100879;55,0;36,0;55,854;19,747;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe
-BL;2026;173,24;173,24;57,546898463008;66,053040309821;35,0;36,0;70,838;21,394;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
-BLER;2026;110,19;122,44;22,592475146343;88,35924334691795;46,0;125,0;11,986;44,34;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2032,0;;;;Enexis;Limburg
-BOEK;2026;182,48;198,69;93,36147223998002;39,74659089385791;39,0;74,0;33,345;78,859;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-BORN;2026;140,41;140,81;45,88813707439999;57,81801390578597;29,0;54,0;19,827;73,167;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-BOSP;2026;41,0;43,19;15,0094491;23,13018726089667;10,0;17,0;1,864;8,13;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-BOZ;2026;175,05;177,96;36,90031230789189;76,09809956892462;46,0;80,0;44,7;62,451;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant, Zeeland
-BT;2026;90,17;101,05;54,0822397413512;79,19458678406986;51,0;138,0;16,826;43,552;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
-BUGG;2026;56,18;57,94;41,1021380733;134,880243649865;40,0;55,0;49,713;75,566;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2034,0;;;;Enexis;Limburg
-BXT;2026;42,25;44,1;17,6340834152481;38,7998449787147;13,0;45,0;9,778;24,463;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
+BBS;2026;21,6;21,6;8,5073171806668;20,91037805871428;15,0;36,0;29,932;6,289;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2030,0;;;;Enexis;Noord-Brabant
+BD;2026;174,21;187,14;51,70740110263354;146,5679584233347;65,0;225,0;16,431;55,046;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
+BEEK;2026;85,99;86,39;22,256784145054;33,61123779437978;30,0;45,0;8,727;19,121;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BELF;2026;79,79;86,39;54,107873488;42,83836017934712;21,0;49,0;7,254;13,771;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2026,0;;;;Enexis;Limburg
+BGMR;2026;82,45;94,07;34,0837809891761;59,78122572772725;55,0;36,0;55,854;19,747;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe
+BL;2026;173,24;173,24;45,51304487039999;53,79315828872286;35,0;36,0;70,838;21,394;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
+BLER;2026;110,19;122,44;21,9923990278032;89,83172616968723;46,0;126,0;11,986;44,415;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2032,0;;;;Enexis;Limburg
+BOEK;2026;182,48;198,69;93,33294051998001;41,72415454029273;39,0;74,0;33,345;78,859;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BORN;2026;140,41;140,81;45,34574557299999;57,83933702679784;29,0;54,0;19,827;73,033;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BOSP;2026;41,0;43,19;13,6636733291;22,68696974239489;10,0;17,0;1,864;8,13;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+BOZ;2026;175,05;177,96;36,6113940725932;76,09134653725562;46,0;81,0;44,7;62,063;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant, Zeeland
+BT;2026;90,17;101,05;52,9353965568658;83,97713226862432;51,0;138,0;16,826;43,161;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
+BUGG;2026;56,18;57,94;40,341824121;135,0317001444804;40,0;55,0;49,713;74,166;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2034,0;;;;Enexis;Limburg
+BXT;2026;42,25;44,1;17,1661471047897;39,52372773905317;13,0;45,0;9,778;24,463;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
 Bijlmer Noord 10kV totaal;2026;62,0;50,0;0,0;53,0;;36,0;;18,07466;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
-CALF;2026;66,21;79,44;54,907449;33,8076664823246;2,0;10,0;8,9;0,434;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Limburg
+CALF;2026;66,21;79,44;54,907449;33,807674311381;2,0;10,0;8,9;0,434;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Limburg
 CM00/86;2026;55,0;;94,426;;20,0;55,0;17,289;15,376;;;;;2030,0;2034,0;;;;Stedin;Zeeland
 CM07;2026;4,1;;7,096;;2,0;65,0;;4,58;;;;;2026,0;;;;;Stedin;Zuid-Holland
 CM08;2026;10,0;;16,2;;27,0;85,0;12,008;4,897;;;;;2026,0;;;;;Stedin;Zuid-Holland
@@ -80,76 +80,76 @@ CM79;2026;;;;;1,0;6,0;;155,951;;;;;2031,0;2033,0;;;;Stedin;Zeeland
 CM80;2026;;43,8;;36,7;0,0;53,0;0,0;12,525;;;;;;2036,0;;;;Stedin;Zeeland
 CM84;2026;;;;;0,0;131,0;0,0;16,594;;;;;;2029,0;;;;Stedin;Zuid-Holland
 CM85;2026;;;;;0,0;152,0;0,0;12,254;;;;;;2029,0;;;;Stedin;Zuid-Holland
-CU;2026;41,47;41,47;18,1390895330267;26,03682670363434;7,0;22,0;4,69;24,941;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2033,0;;;;Enexis;Noord-Brabant
-CVD;2026;155,58;157,4;99,3288165312;53,76162945916208;14,0;44,0;108,397;22,108;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
-DDV;2026;43,19;43,19;25,8591654431226;19,74325187207099;14,0;30,0;5,419;12,808;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
-DTO;2026;132,41;158,88;117,423383;80,80304132826669;12,0;26,0;53,569;60,477;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Noord-Brabant
-DVTB;2026;69,73;71,98;27,6650468831;48,7818970323642;45,0;58,0;9,047;13,687;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Gelderland, Overijssel
-DVTP;2026;62,44;62,44;16,7169494;42,35219234828485;24,0;20,0;4,304;4,26;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Overijssel
+CU;2026;41,47;41,47;18,0846229182388;26,3186595527495;7,0;22,0;4,69;24,881;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2033,0;;;;Enexis;Noord-Brabant
+CVD;2026;155,58;157,4;98,54188703540001;53,93719248787736;14,0;44,0;108,397;22,108;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
+DDV;2026;43,19;43,19;34,1588055798142;19,00277084148697;14,0;30,0;5,419;12,808;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Overijssel
+DTO;2026;132,41;158,88;95,63232699999999;83,29042402327131;12,0;26,0;53,569;60,477;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Noord-Brabant
+DVTB;2026;69,73;71,98;27,1713488003;49,80384440500134;45,0;58,0;9,047;13,687;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Gelderland, Overijssel
+DVTP;2026;62,44;62,44;16,1710334;43,64161959823199;24,0;21,0;4,304;4,282;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Overijssel
 De Lier;2026;315,0;315,0;240,0;104,0;0,0;0,0;0,0;0,0;;;;;;;;;;Westland;Zuid-Holland
-EHAVM;2026;345,54;350,09;171,2849595624405;122,0430451284114;4,0;8,0;6,215;11,445;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-EHAVO;2026;149,11;149,11;123,10021289;84,69956373986405;1,0;3,0;0,13;0,112;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-EHVN;2026;108,85;111,14;14,4346160930994;105,2200557777516;37,0;175,0;35,691;102,585;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
-EHVO;2026;190,21;210,92;50,4037418607092;143,9507965661896;47,0;158,0;8,008;56,511;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Noord-Brabant
-EHVW;2026;66,63;76,88;25,9896940758;84,4279336645312;71,0;141,0;47,741;60,95;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;;;;;Enexis;Noord-Brabant
-EHVZ;2026;166,74;178,01;15,869072997905;127,1209035615354;31,0;80,0;6,154;27,442;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2031,0;;;;Enexis;Noord-Brabant
-EMW;2026;43,44;45,26;35,4854081098652;36,14004918153191;17,0;8,0;27,326;5,103;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe, Groningen
-ERD;2026;145,22;154,5;108,9453343158516;145,1151365689676;108,0;189,0;97,439;84,389;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
-ESDH;2026;69,08;69,08;2,8904741909538;47,20586773282591;19,0;47,0;1,772;11,648;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2030,0;;;;Enexis;Overijssel
-ESDM;2026;41,79;41,79;4,883118263309;21,14260334814062;21,0;33,0;10,5;16,597;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
-ESDV;2026;62,44;64,47;15,2652107164064;38,79254792427077;17,0;26,0;2,89;6,184;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
-ESDW;2026;43,57;43,57;33,0184731347;38,52993423120751;1,0;16,0;0,05;4,453;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
-ETN;2026;173,62;181,32;98,5828531846994;105,0640059671498;108,0;153,0;40,823;54,079;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2026,0;;;;Enexis;Noord-Brabant
+EHAVM;2026;345,54;350,09;171,2313610508974;122,194766722793;4,0;9,0;6,215;11,875;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+EHAVO;2026;149,11;149,11;123,008705565;84,7572433005121;1,0;3,0;0,13;0,112;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+EHVN;2026;108,85;111,14;13,8901875294806;107,4916195018911;37,0;178,0;35,691;105,787;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
+EHVO;2026;190,21;210,92;49,2055651696874;148,0934959188799;47,0;160,0;8,008;56,761;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2031,0;;;;Enexis;Noord-Brabant
+EHVW;2026;66,63;76,88;25,0511693579;86,67835149664779;71,0;141,0;47,741;58,961;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;;;;;Enexis;Noord-Brabant
+EHVZ;2026;166,74;178,01;15,5161627313808;129,7236706217122;31,0;80,0;6,154;27,242;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2031,0;;;;Enexis;Noord-Brabant
+EMW;2026;43,44;45,26;34,7777819268434;37,64234480464398;17,0;6,0;27,326;3,318;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe, Groningen
+ERD;2026;145,22;154,5;107,3391664152708;148,0729976050403;107,0;189,0;97,409;84,272;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+ESDH;2026;69,08;69,08;2,6120483451662;48,3986833779874;19,0;47,0;1,772;11,648;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Overijssel
+ESDM;2026;41,79;41,79;4,7193620643154;21,48612248735382;21,0;33,0;10,5;16,597;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ESDV;2026;62,44;64,47;14,8623728532206;39,75126461628081;17,0;26,0;2,89;6,184;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ESDW;2026;43,57;43,57;32,4356643774;40,71282478768616;1,0;16,0;0,05;4,453;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
+ETN;2026;173,62;181,32;99,04255277152662;107,605787664529;108,0;154,0;40,823;54,099;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
 Emmeloord inst. 2+3;2026;44,0;44,0;34,0;38,0;36,0;52,0;9,34;17,91438;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland
-GENN;2026;86,39;86,39;23,9882453539;34,18791598942195;25,0;23,0;10,922;4,568;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Gelderland, Limburg
-GLTK;2026;113,16;116,98;98,9612162;52,76809757162292;23,0;18,0;29,822;2,392;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
-GNBH;2026;106,9;108,12;46,1069200089;75,99829942843638;37,0;85,0;9,874;16,744;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-GNBS;2026;41,02;41,02;10,79011839545;29,92445158998378;5,0;7,0;0,187;0,321;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-GNHK;2026;86,39;86,39;9,7918794662;68,15055891022746;24,0;46,0;6,404;59,729;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Drenthe, Groningen
-GNHU;2026;86,4;86,4;24,3467757708;33,93438784781298;14,0;6,0;2,692;3,898;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-GO;2026;86,39;86,39;56,5275397708002;44,20241828019267;21,0;36,0;48,431000000000004;4,213;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2026,0;;;;Coteq, Enexis;Gelderland, Overijssel
-GT;2026;127,66;134,88;61,6301879723874;79,67061380470157;86,0;127,0;85,544;58,089;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
-HBG;2026;41,02;41,02;30,8961190921;27,17164378146708;16,0;28,0;3,861;8,98;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Gelderland, Overijssel
-HDB;2026;58,11;68,42;39,2173298871199;41,49593960055486;39,0;60,0;27,832;12,666;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Overijssel
-HEER;2026;40,0;44,22;13,13249295008;39,51282371530375;15,0;45,0;3,593;12,704;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
-HELD;2026;158,57;172,77;130,0508994278337;34,56617685295885;44,0;92,0;45,368;40,236;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2026,0;;;;Enexis;Limburg
-HGLB;2026;37,94;38,31;43,2139317385004;35,66168215037527;18,0;54,0;25,495;14,676;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
-HGLW;2026;101,65;101,96;63,1764651738378;91,45010535255994;43,0;63,0;4,911;33,12;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
-HGV;2026;97,53;103,75;114,83646570147;107,1302157883234;29,0;46,0;9,023;41,975;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2027,0;;;;Enexis, Rendo;Drenthe, Overijssel
-HMO;2026;156,67;178,08;45,6766593104751;71,17297715059915;53,0;72,0;24,629;29,618;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
-HMZ;2026;109,43;122,43;70,50016739579601;112,7418597115772;118,0;178,0;35,8;54,573;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Limburg, Noord-Brabant
-HPS;2026;83,69;91,95;81,155996201487;72,75667825282807;76,0;115,0;78,149;52,814;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2034,0;;;;Enexis;Limburg, Noord-Brabant
-HPT;2026;182,47;189,11;150,0801910681445;76,31212138601164;117,0;155,0;43,535;56,814;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2026,0;;;;Enexis;Noord-Brabant
-HRST;2026;93,09;102,4;65,6208632020034;54,49693744720664;99,0;97,0;74,206;65,574;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
-HTN;2026;166,71;193,4;73,9099808362788;172,6533699729598;107,0;299,0;47,495;77,593;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;;;;;Enexis;Noord-Brabant
-HTW;2026;54,42;54,42;45,70777455532257;56,13892542198259;28,0;84,0;14,989;32,301;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
-HUSK;2026;55,1;66,12;7,0507211623636;42,96578700086835;27,0;53,0;6,023;11,338;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+GENN;2026;86,39;86,39;23,5490606786;34,17130664965088;25,0;23,0;10,922;4,568;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Gelderland, Limburg
+GLTK;2026;113,16;116,98;98,2122150071;52,85024336923964;23,0;18,0;29,822;2,392;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
+GNBH;2026;106,9;108,12;45,5629523357;78,80519605043496;37,0;86,0;9,874;16,964;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GNBS;2026;41,02;41,02;10,654678496422;30,98560084492365;5,0;7,0;0,187;0,321;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GNHK;2026;86,39;86,39;9,392503981299999;70,33383124536704;24,0;45,0;6,404;59,705;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Drenthe, Groningen
+GNHU;2026;86,4;86,4;23,8866230078;35,77964679157263;14,0;5,0;2,692;3,528;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+GO;2026;86,39;86,39;52,5283348912493;43,63302196863462;21,0;36,0;48,431000000000004;4,213;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2026,0;;;;Coteq, Enexis;Gelderland, Overijssel
+GT;2026;127,66;134,88;60,4380698954082;79,67054045130844;87,0;128,0;85,574;58,152;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+HBG;2026;41,02;41,02;30,3816068778;28,18161989178819;16,0;28,0;3,861;8,98;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Gelderland, Overijssel
+HDB;2026;58,11;68,42;38,721148719906;41,4991355034557;39,0;61,0;27,832;13,17;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Overijssel
+HEER;2026;40,0;44,22;12,74826050008;39,66307479216884;15,0;45,0;3,593;12,704;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+HELD;2026;158,57;172,77;129,2785026278336;35,01457586924002;44,0;93,0;45,368;40,317;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Limburg
+HGLB;2026;37,94;38,31;42,9847544448782;36,78264505892854;18,0;54,0;25,495;14,676;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
+HGLW;2026;101,65;101,96;61,9066140032568;95,1512919140537;43,0;64,0;4,911;33,173;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2028,0;;;;Enexis;Overijssel
+HGV;2026;97,53;103,75;113,5374416191084;110,0476510735673;29,0;46,0;9,023;41,975;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2027,0;;;;Enexis, Rendo;Drenthe, Overijssel
+HMO;2026;156,67;178,08;48,2833691837275;79,80472264559877;53,0;72,0;24,629;29,591;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+HMZ;2026;109,43;122,43;69,01461246269601;114,2907576773787;118,0;179,0;35,8;54,341;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Limburg, Noord-Brabant
+HPS;2026;83,69;91,95;79,0818807064123;73,50732285233298;76,0;115,0;78,149;52,759;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2034,0;;;;Enexis;Limburg, Noord-Brabant
+HPT;2026;182,47;189,11;147,8202799145164;78,49587431924301;117,0;156,0;43,535;56,285;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+HRST;2026;93,09;102,4;64,3291167522446;54,46439377635988;99,0;97,0;74,206;65,454;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
+HTN;2026;166,71;193,4;72,229168156674;178,4095883397165;107,0;302,0;47,495;77,665;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;;;;;Enexis;Noord-Brabant
+HTW;2026;54,42;54,42;45,52652960452657;57,20787645097749;28,0;84,0;14,989;32,301;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
+HUSK;2026;55,1;66,12;6,7453581955652;43,10678463210277;27,0;53,0;6,023;11,298;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
 Hilversum Noorderbegraafplaats 10 kV 1 + 2;2026;40,0;40,0;0,0;31,0;;5,0;;8,76984;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland, Utrecht
-ISM;2026;43,19;44,58;40,4554450467074;13,61387535810154;26,0;17,0;52,235;21,082;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Flevoland, Overijssel
-KELP;2026;43,19;43,19;22,7469714212736;16,5076016527998;19,0;33,0;3,851;10,123;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Limburg
-KP;2026;63,93;63,93;28,4070815369;37,28685794161273;36,0;36,0;42,984;13,108;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2034,0;2026,0;;;;Enexis;Gelderland, Overijssel
-KWD;2026;123,48;123,48;81,37586804650466;105,7400647523544;48,0;53,0;23,687;34,849;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Groningen
-KZVZ;2026;41,79;41,79;80,70467130000002;31,28564818155952;14,0;5,0;10,609;0,445;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe
-LIMM;2026;222,0;237,0;51,9211599774328;85,24678401950553;32,0;98,0;17,185;75,933;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-LS;2026;41,02;41,02;31,340382210036;18,28448342958234;8,0;13,0;30,668;2,259;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Overijssel
-LUTT;2026;86,39;88,75;32,86837510562319;67,19887728480205;25,0;79,0;4,12;17,752;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Limburg
+ISM;2026;43,19;44,58;40,1593491885584;13,63864841932185;26,0;17,0;52,235;21,082;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Flevoland, Overijssel
+KELP;2026;43,19;43,19;22,280363438217;16,49194232774307;19,0;33,0;3,851;10,123;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+KP;2026;63,93;63,93;28,0229991305;37,98882284276013;36,0;37,0;42,984;13,374;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Gelderland, Overijssel
+KWD;2026;123,48;123,48;79,84945318270466;106,0008604081058;48,0;53,0;23,687;34,849;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Groningen
+KZVZ;2026;41,79;41,79;79,59900100000002;31,25827776296931;14,0;5,0;10,609;0,445;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe
+LIMM;2026;222,0;237,0;107,242476637455;269,0873637313853;32,0;98,0;17,185;75,933;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+LS;2026;41,02;41,02;31,0840677783396;19,18778925241149;8,0;13,0;30,668;2,259;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Overijssel
+LUTT;2026;86,39;88,75;31,4966430213087;67,39557635153521;25,0;79,0;4,12;17,697;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2027,0;;;;Enexis;Limburg
 Lemmer 10kV;2026;36,0;36,0;33,0;39,0;25,0;23,0;9,381;8,86402;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2033,0;2033,0;2026-01-01;2026-12-31;4;Liander;Friesland, Overijssel
-MAK;2026;56,45;56,45;;;29,0;67,0;7,097;19,851;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe
-MDK;2026;349,91;344,8;156,5672118133357;185,6847626631039;77,0;118,0;99,011;91,057;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
-MEE;2026;347,93;345,54;194,9258484316714;164,5197633173834;16,0;19,0;9,121;13,378;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
-MLBK;2026;85,99;86,39;7,77221572;50,57621835915069;24,0;26,0;12,664;11,149;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-MP;2026;76,57;81,99;59,9546141983;72,84656988742016;65,0;85,0;42,208;26,381;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe, Overijssel
-MRUM;2026;129,2;129,58;27,9017121366703;63,26255374647553;11,0;22,0;5,938;31,868;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-MSBT;2026;86,41;92,82;59,4573397768;61,14463370359054;59,0;78,0;61,0;23,495;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Limburg
-MSKZ;2026;129,58;129,58;123,431154;63,8180244688;25,0;3,0;138,322;0,513;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Groningen
-MZ;2026;85,99;86,39;109,0952234478382;45,63589415592953;36,0;99,0;108,985;55,391;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2029,0;;;;Enexis;Limburg, Noord-Brabant
+MAK;2026;56,45;56,45;40,0651173069;48,05774200737694;29,0;67,0;7,097;19,851;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Drenthe
+MDK;2026;349,91;344,8;155,9256284516395;186,335477627778;77,0;119,0;99,011;91,15;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+MEE;2026;347,93;345,54;251,794828398834;162,4632881280247;16,0;19,0;9,121;13,378;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+MLBK;2026;85,99;86,39;7,180175670000001;50,57231060246363;24,0;26,0;12,664;10,877;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+MP;2026;76,57;81,99;67,2472325244467;81,05007728722627;65,0;87,0;42,208;26,381;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe, Overijssel
+MRUM;2026;129,2;129,58;27,1076719240529;58,46877556643557;11,0;22,0;5,938;31,868;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+MSBT;2026;86,41;92,82;78,72747992469999;61,45999944909909;59,0;78,0;61,0;23,495;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Limburg
+MSKZ;2026;129,58;129,58;123,431154;57,3737696558;25,0;3,0;138,322;0,513;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Drenthe, Groningen
+MZ;2026;85,99;86,39;108,011898109627;45,77238644885416;36,0;99,0;108,985;55,359;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Limburg, Noord-Brabant
 Medemblik Transformator 1;2026;40,0;0,0;14,0;1,0;;4,0;;1,203;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
-NEDW;2026;135,42;136,8;51,322975;46,13630595899215;81,0;81,0;38,522;20,015;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
-NVD;2026;86,39;86,39;23,2707821204;37,72995158598825;23,0;39,0;3,003;6,735;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
-ODZ;2026;82,81;85,08;43,2068384546088;58,98765785048361;37,0;59,0;8,338;11,328;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Coteq, Enexis;Overijssel
-OL;2026;43,19;43,19;37,70780180466301;17,6414832836101;8,0;8,0;52,754;3,024;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2035,0;2026,0;;;;Enexis;Gelderland, Overijssel
-OMD;2026;43,89;46,08;37,2636447514966;32,18979847170436;28,0;44,0;6,196;13,83;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Overijssel
-OS;2026;132,41;150,77;112,9398167062;174,6139057970306;58,0;154,0;53,52;46,647;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+NEDW;2026;135,42;136,8;50,1899753;46,50948172182449;81,0;81,0;38,522;20,005;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+NVD;2026;86,39;86,39;24,5129734106;39,14785810845981;22,0;38,0;2,503;6,735;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+ODZ;2026;82,81;85,08;42,5894451507661;60,99783942072592;37,0;59,0;8,338;11,328;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Coteq, Enexis;Overijssel
+OL;2026;43,19;43,19;37,3439685981192;17,88903503432406;8,0;8,0;52,754;3,024;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2035,0;2026,0;;;;Enexis;Gelderland, Overijssel
+OMD;2026;43,89;46,08;35,4608884054378;32,58926121767095;28,0;44,0;6,196;13,83;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Overijssel
+OS;2026;132,41;150,77;111,3108243776;178,4818258618338;58,0;155,0;53,52;46,913;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2033,0;;;;Enexis;Noord-Brabant
 OS 'S-GRAVELAND 10-1i;2026;;;;;;5,0;;4,38548;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;2029,0;2029,0;2026-01-01;2026-12-31;4;Liander;Flevoland, Noord-Holland
 OS AALSMEER BLOEMENVEILING 10-1i;2026;36,0;36,0;20,0;51,0;7,0;37,0;5,756;21,94216;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
 OS AALSMEER BLOEMENVEILING 10-2i;2026;36,0;36,0;14,0;32,0;;12,0;;13,09792;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Noord-Holland
@@ -382,22 +382,22 @@ OS ZUTPHEN 10-1i;2026;57,0;57,0;25,0;30,0;12,0;36,0;4,399;11,22144;;;;https://ww
 OS ZUTPHEN 10-2i;2026;;;;;25,0;28,0;20,412;6,48768;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
 OS ZUTPHEN 20-3i;2026;128,0;88,0;11,0;12,0;17,0;19,0;84,672;71,90556;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Gelderland, Overijssel
 OS Zaandijk 10kV totaal;2026;;;;;;9,0;;7,08726;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2029,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
-OTD;2026;96,44;111,56;51,23523263520789;83,14864322232091;59,0;118,0;27,487;87,679;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
-PCH;2026;40,08;43,19;27,223689618249;27,51459461159325;35,0;60,0;34,475;25,493;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
-RMND;2026;33,26;36,59;5,61655184;24,03732228915609;12,0;23,0;2,444;1,888;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2034,0;;;;Enexis;Limburg
-RS;2026;43,57;43,57;43,1558956511046;39,15506254501771;60,0;74,0;16,134;19,056;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
-RSD;2026;236,97;245,91;111,892665796607;105,8749803937444;84,0;188,0;52,11;98,172;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
-RT;2026;52,99;53,52;52,2528623852316;48,6785842446135;48,0;58,0;8,981;6,603;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Overijssel
-SBRN;2026;76,34;77,12;33,5910387;67,0883982618662;17,0;40,0;11,516;5,637;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
-SKN;2026;113,41;113,41;73,883351216;1,193213924;26,0;21,0;6,153;4,275;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Groningen
-SW;2026;91,36;94,59;31,20832659461;37,30978955658979;25,0;22,0;73,573;8,748999999999999;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis, Rendo;Drenthe, Friesland, Overijssel
+OTD;2026;96,44;111,56;50,2092308547133;83,91119777480768;59,0;118,0;27,487;87,679;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Noord-Brabant
+PCH;2026;40,08;43,19;26,8990317786156;28,18876559946357;35,0;61,0;34,475;25,989;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
+RMND;2026;33,26;36,59;5,3047105;24,09211124162841;13,0;23,0;2,499;1,888;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2034,0;;;;Enexis;Limburg
+RS;2026;43,57;43,57;29,952432514169;40,754309025886;60,0;75,0;16,134;19,056;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Overijssel
+RSD;2026;236,97;245,91;110,5983368352312;109,0661412134398;84,0;188,0;52,11;98,172;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+RT;2026;52,99;53,52;51,144840766127;50,08368647569974;48,0;61,0;8,981;7,784;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2027,0;;;;Enexis;Overijssel
+SBRN;2026;76,34;77,12;32,0811947;50,32909337664844;17,0;40,0;11,516;5,637;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Limburg
+SKN;2026;113,41;113,41;99,010392;23,0373081522;26,0;21,0;6,153;4,275;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Drenthe, Groningen
+SW;2026;91,36;94,59;32,9666382475734;41,58698898021227;25,0;22,0;73,573;8,748999999999999;;;2a, 2b, 3a, 3b worden door bovenliggende netbeheerder bepaald;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis, Rendo;Drenthe, Friesland, Overijssel
 Schiphol Oost;2026;;;;;5,0;45,0;1,596;6,96034;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;2034,0;2026-01-01;2026-12-31;4;Liander;Noord-Holland
-TBC;2026;69,2;69,2;19,6756745305516;57,34716005742213;18,0;61,0;2,219;18,047;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
-TBG;2026;43,51;45,23;27,5003504927994;18,77277299026929;22,0;20,0;2,675;2,368;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Overijssel
-TBN;2026;197,75;203,78;60,77242725284803;139,9765575336411;100,0;177,0;37,77;63,504;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2028,0;;;;Enexis;Noord-Brabant
-TBW;2026;155,1;155,5;28,67275973677284;88,74728343162252;45,0;86,0;37,49;27,468;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
-TBZ;2026;121,99;136,67;107,4565384678;120,6964820405885;96,0;159,0;22,663;46,923;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
-TERW;2026;151,99;161,75;76,0277092024884;105,2154757956174;49,0;126,0;46,393;54,744;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
+TBC;2026;69,2;69,2;19,0224639227228;58,94491320621233;18,0;62,0;2,219;18,002;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Noord-Brabant
+TBG;2026;43,51;45,23;26,9080485518736;19,77392275496795;22,0;20,0;2,675;2,368;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Overijssel
+TBN;2026;197,75;203,78;56,77335143725573;181,2612782747753;100,0;177,0;37,77;62,349;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2028,0;;;;Enexis;Noord-Brabant
+TBW;2026;155,1;155,5;29,20286275707983;90,27605585266858;45,0;86,0;37,49;27,248;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Noord-Brabant
+TBZ;2026;121,99;136,67;105,363465227492;125,1149012162951;96,0;160,0;22,663;47,977;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2028,0;2028,0;;;;Enexis;Noord-Brabant
+TERW;2026;151,99;161,75;74,91090162350619;105,8039379009129;49,0;126,0;46,393;54,744;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2032,0;2032,0;;;;Enexis;Limburg
 TH002_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
 TH002_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
 TH003_13;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
@@ -434,7 +434,7 @@ TH226_10_A;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
 TH226_10_B;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
 TH230_10;2026;;;;;0,0;4,0;0,0;8,385;;;;;;;;;;Stedin;Zeeland
 TH231_20;2026;;;;;0,0;4,0;0,0;86,71;;;;;;;;;;Stedin;
-TRBK;2026;54,86;65,83;33,7407543344719;59,73823674813801;19,0;49,0;45,269;13,665;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Limburg
+TRBK;2026;54,86;65,83;32,8682837262298;59,9168610999826;19,0;49,0;45,269;13,515;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Limburg
 TS004_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Noord-Holland
 TS040_10;2026;;;;;7,0;70,0;1,038;4,806;;;;;;;;;;Stedin;Noord-Holland, Utrecht, Zuid-Holland
 TS041_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;
@@ -583,25 +583,25 @@ TT228_10;2026;;;;;0,0;54,0;0,0;0,667;;;;;;;;;;Stedin;Zeeland
 TZ001_23;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
 TZ018_10;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
 TZ020_25;2026;;;;;0,0;0,0;0,0;0,0;;;;;;;;;;Stedin;Zuid-Holland
-UD;2026;99,03;117,24;95,39946325609999;101,6508392927927;108,0;168,0;46,642;57,33;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Noord-Brabant
-VDM;2026;158,67;160,28;93,6578053131;57,38758097892535;34,0;23,0;62,294;7,212;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Drenthe, Groningen
-VENR;2026;195,81;203,87;119,4095652011706;81,1879952849166;127,0;170,0;344,244;98,948;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Limburg, Noord-Brabant
-VH;2026;68,5;72,31;59,90843240368339;47,78838970484924;44,0;56,0;37,421;20,021;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2028,0;;;;Enexis;Overijssel
-VLH;2026;42,34;42,76;21,08600664482841;20,69354802052123;3,0;11,0;0,144;12,256;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Flevoland, Overijssel
+UD;2026;99,03;117,24;93,20679530310001;105,1947485844957;108,0;170,0;46,642;58,477;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2033,0;;;;Enexis;Noord-Brabant
+VDM;2026;158,67;160,28;102,8003667858;58,25157013629052;34,0;23,0;62,294;7,212;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2026,0;;;;Enexis;Drenthe, Groningen
+VENR;2026;195,81;203,87;117,76898891553;83,5836512054462;127,0;170,0;344,244;98,948;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Limburg, Noord-Brabant
+VH;2026;68,5;72,31;49,6844538161416;49,13932471453752;43,0;55,0;37,366;19,886;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2028,0;;;;Enexis;Overijssel
+VLH;2026;42,34;42,76;20,9221297773195;20,71501167606218;3,0;11,0;0,144;12,256;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Flevoland, Overijssel
 VLH DE VOORST 61 10-1i;2026;;;;;43,0;44,0;13,846;17,33534;;;;https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken;;;2026-01-01;2026-12-31;4;Liander;Flevoland, Friesland, Overijssel
-VO;2026;40,15;40,14;29,81669102364592;20,74512912263399;22,0;37,0;20,59;16,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
-VVL10;2026;174,31;174,31;115,8135884917;145,325211304064;40,0;81,0;19,407;47,765;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2031,0;;;;Enexis;Drenthe, Groningen
-VVL20;2026;86,39;86,39;91,0119219052873;63,59524211778096;;;;;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Drenthe, Friesland, Groningen
-WDT;2026;83,59;91,91;34,1469978397;58,11033892262022;19,0;61,0;6,792;21,88;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Noord-Brabant
-WEW;2026;483,5;483,5;383,3980085498999;216,6090061459665;44,0;23,0;63,121;14,57;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;2026,0;;;;Enexis;Groningen
-WRTH;2026;75,99;88,79;42,82562942;54,4463357998582;22,0;29,0;15,463;10,854;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2026,0;;;;Enexis;Limburg
-WS;2026;52,78;58,03;;;13,0;8,0;1,195;3,843;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Groningen
-WSMR;2026;87,0;89,0;48,4080972652;52,93872681672686;22,0;40,0;3,636;12,181;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2027,0;2026,0;;;;Enexis;Friesland, Groningen
-WVV;2026;33,26;36,59;5,0933116659036;24,29672766701153;22,0;34,0;2,855;9,766;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
-WW;2026;152,49;167,52;77,3674579491;101,0788799145508;123,0;177,0;76,482;67,344;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
+VO;2026;40,15;40,14;32,57648454848083;20,96812145399723;22,0;37,0;20,59;16,115;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Drenthe
+VVL10;2026;174,31;174,31;114,9927980402;145,2982340639463;8,0;48,0;8,841;32,12;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2031,0;;;;Enexis;Drenthe, Groningen
+VVL20;2026;86,39;86,39;79,7827096038444;64,59108233223516;32,0;33,0;10,566;15,645;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Drenthe, Friesland, Groningen
+WDT;2026;83,59;91,91;33,5193905118;60,34971608303505;19,0;62,0;6,792;21,909;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2029,0;;;;Enexis;Noord-Brabant
+WEW;2026;483,5;483,5;382,69490142;216,7898574485367;44,0;23,0;63,121;14,57;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Groningen
+WRTH;2026;75,99;88,79;42,21143178;54,67014438503323;22,0;29,0;15,463;10,854;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2033,0;2026,0;;;;Enexis;Limburg
+WS;2026;52,78;58,03;49,16624506539999;40,80027404706978;13,0;8,0;1,195;3,843;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2031,0;2026,0;;;;Enexis;Groningen
+WSMR;2026;87,0;89,0;47,229020327;53,2010517147613;22,0;40,0;3,636;12,181;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Friesland, Groningen
+WVV;2026;33,26;36,59;4,6374544120971;24,57505769087839;22,0;34,0;2,855;9,605;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;;;;;Enexis;Limburg
+WW;2026;152,49;167,52;80,7415237599;104,1307116461712;123,0;177,0;76,482;67,322;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2030,0;;;;Enexis;Noord-Brabant
 Westerlee;2026;378,0;378,0;378,0;240,0;171,0;0,0;104,0;0,0;;;;;;;;;;Westland;Zuid-Holland
-ZLF;2026;86,39;94,59;35,27540764169139;55,48554517065085;31,0;62,0;11,766;27,168;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
-ZLH;2026;91,36;91,36;69,01757325479979;71,0082696117258;34,0;44,0;131,11;46,021;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Overijssel
-ZLW;2026;84,99;87,97;39,8870770477508;67,34081417706747;50,0;95,0;29,298;30,064;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2032,0;;;;Enexis;Gelderland, Overijssel
-ZS;2026;62,13;65,48;24,2920223161;45,67493398210434;36,0;29,0;20,167;9,264;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
-ZYV;2026;336,91;336,91;170,9076105323093;68,8513142701913;18,0;42,0;16,146;5,228;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Friesland
+ZLF;2026;86,39;94,59;34,6338178190974;56,27563803423627;32,0;63,0;11,866;27,341;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2029,0;2029,0;;;;Enexis;Overijssel
+ZLH;2026;91,36;91,36;68,5077928829998;70,93971117383045;34,0;44,0;131,11;46,021;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;;;;;;Enexis;Overijssel
+ZLW;2026;84,99;87,97;39,446408260532;68,86355971695623;50,0;97,0;29,298;30,387;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2030,0;2032,0;;;;Enexis;Gelderland, Overijssel
+ZS;2026;62,13;65,48;23,7612354364;46,13152494800921;36,0;29,0;20,167;9,264;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Overijssel
+ZYV;2026;336,91;336,91;171,7131373372138;70,39535605767901;18,0;42,0;16,146;5,228;;;;https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken;2026,0;2026,0;;;;Enexis;Drenthe, Friesland
