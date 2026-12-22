@@ -1,5 +1,5 @@
 // Christmas songs in each country's Apple Music top 100 on the night of
-// 17 December, split by the year Apple gives for the release.
+// 21 December, split by the year Apple gives for the release.
 
 const PARTS = [
   { key: "released_before_2000", label: "Before 2000" },
@@ -19,7 +19,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Stacked bars of Christmas songs in each top 100. UK 60, of which 4 released since 2020; Germany 58, of which 15 since 2020; Netherlands 56, 4 since 2020; US 38, 5 since 2020; Belgium 15, 1 since 2020.");
+    .attr("aria-label", "Stacked bars of Christmas songs in each top 100. Germany 73, of which 15 released since 2020; UK 71, 9 since 2020; Netherlands 70, 5 since 2020; US 46, 6 since 2020; Belgium 34, 1 since 2020.");
 
   let lx = narrow ? 0 : m.left;
   PARTS.forEach((p, i) => {

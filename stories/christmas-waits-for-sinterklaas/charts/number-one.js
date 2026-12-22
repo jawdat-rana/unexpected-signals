@@ -54,7 +54,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   });
   return [svg.node(), table(summary, [
     { key: "country", label: "Country" },
-    { key: "number_one", label: "Number one, 1–17 December" },
+    { key: "number_one", label: "Number one, 1–21 December" },
     { key: "snapshots", label: "Snapshots" },
   ])];
 }

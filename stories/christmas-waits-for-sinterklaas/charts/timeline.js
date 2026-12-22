@@ -15,7 +15,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Five line charts of Christmas songs in Apple Music's top 100 from 23 November to 17 December 2026. Germany and the UK start high and pass 60, the US stays below 42, Belgium stays low with spikes on Sundays, and the Netherlands stays below 20 until the Sinterklaas songs spike on 5 December, then jumps above 60 the next day.");
+    .attr("aria-label", "Five line charts of Christmas songs in Apple Music's top 100 from 23 November to 21 December 2026. Germany and the UK start high and pass 70, the US stays below 52, Belgium stays low with spikes on Sundays, and the Netherlands stays below 33 until the Sinterklaas songs spike on 5 December, then jumps above 60 the next day.");
 
   const sundays = d3.timeDay.range(x.domain()[0], x.domain()[1]).filter((d) => d.getDay() === 0);
   const fmt = d3.timeFormat("%a %-d %b, %H:%M");

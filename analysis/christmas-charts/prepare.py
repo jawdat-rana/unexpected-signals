@@ -34,7 +34,7 @@ HERE = Path(__file__).parent
 OUT = HERE.parent.parent / "stories" / "christmas-waits-for-sinterklaas" / "data"
 
 FIRST = "2026-11-23"  # first whole day of both feeds
-LAST = "2026-12-17"  # last whole day used in the story (UTC)
+LAST = "2026-12-21"  # last whole day used in the story (UTC)
 # The snapshot the age and Shazam comparisons use: the last one of LAST.
 COUNTRIES = {
     "nl": "Netherlands",
