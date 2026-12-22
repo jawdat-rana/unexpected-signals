@@ -10,7 +10,7 @@ In the US, Mariah Carey's *All I Want for Christmas Is You* went to number one o
 
 The Netherlands didn't move. Until 5 December the Dutch chart mostly had between 7 and 20 Christmas songs, with one short bump to 32 on the night of Sunday 29 November. The number one all that time was *Flower In A Hurricane*, from the Grand Theft Auto VI soundtrack. Then came *pakjesavond*, the evening of 5 December when Sinterklaas brings the presents. From the early evening, Sinterklaas songs flooded in, mostly children's sing-alongs, until there were 39 of them in the top 100. *Last Christmas* still took the number one spot that same evening, at the 21:00 snapshot.
 
-The next evening, the Sinterklaas songs left as fast as they came, and the Christmas songs took their place. By the early hours of 7 December, 63 of the 100 most-played songs in the Netherlands were Christmas songs. Germany, which has no Sinterklaas evening, hasn't dropped below 44 Christmas songs since 28 November.
+The next evening, the Sinterklaas songs left as fast as they came, and the Christmas songs took their place. By the early hours of 7 December, 63 of the 100 most-played songs in the Netherlands were Christmas songs. Germany celebrates Nikolaus on 6 December too, but never had more than 2 Nikolaus songs in its top 100, and it hasn't dropped below 44 Christmas songs since 28 November.
 
 {{ chart src="charts/timeline.js" data="data/timeline.csv" title="Christmas arrives in the Dutch chart the day after Sinterklaas" subtitle="Christmas songs (red) in Apple Music's top 100, every 3 hours, 23 November to 21 December 2026. Blue: Sinterklaas songs. Shaded: Sundays." source="Apple Music top 100 via Apple's RSS feed, saved by this repo's collector" note="Times are Amsterdam time. Hover or tap for each snapshot." size="wide" }}
 
@@ -32,7 +32,7 @@ Two things surprised me.
 
 {{ chart src="charts/age.js" data="data/age.csv" title="Germany's Christmas chart is the youngest" subtitle="Christmas songs in Apple Music's top 100 just after midnight on 22 December 2026, by year of release in Apple's catalogue." source="Apple Music top 100 via Apple's RSS feed, saved by this repo's collector" note="Apple gives the date of the release in its store. For a reissue or compilation that is later than the song's first release, so 'before 2000' is a minimum." }}
 
-**The song everyone plays is the one nobody looks up.** Shazam counts people who hold up their phone to find out what's playing, in a shop, a café or a video. Mariah Carey is the most-played Christmas song in four of the five countries, but on Shazam she sits much lower, between 11th and 31st. The most-Shazamed Christmas song in the Netherlands, Belgium and Germany is Sia's *Snowman*, from 2017.
+**The song everyone plays is the one nobody looks up.** Shazam counts people who hold up their phone to find out what's playing, in a shop, a café or a video. Mariah Carey is the most-played Christmas song in four of the five countries, but on Shazam she sits much lower, between 11th and 31st. The most-Shazamed Christmas song in the Netherlands, Belgium and Germany is Sia's *Snowman*, from 2017. In all 85 Shazam charts I saved from 5 to 21 December (17 days, five countries), *Snowman* ranked above *All I Want for Christmas Is You*. Shazam's charts cover the past 7 days, so these overlap, but the ranking never flipped.
 
 | Country | Most played on Apple Music (place on Shazam) | Most Shazamed (place on Shazam) |
 | --- | --- | --- |
