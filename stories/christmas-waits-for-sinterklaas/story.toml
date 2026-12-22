@@ -1,0 +1,21 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Christmas waits for Sinterklaas"
+dek = "In Apple Music's charts, the US, Germany and the UK had a Christmas number one by 28 November. The Netherlands held out until the evening of 5 December. Within a day, Christmas songs filled most of the Dutch top 100."
+date = 2026-12-23
+section = "Culture"
+status = "ready"
+open = []
+tags = ["apple-music", "shazam", "christmas", "sinterklaas", "music"]
+image = ""
+analysis = "analysis/christmas-charts"
+
+[[sources]]
+name = "Apple Marketing Tools RSS: Apple Music top 100 songs, NL/BE/DE/GB/US, saved every 3 hours by this repo's collector"
+url = "https://rss.marketingtools.apple.com/"
+licence = "Apple Media Services terms; only ranks and song titles are published"
+
+[[sources]]
+name = "Shazam top 200 charts, NL/BE/DE/GB/US, saved daily by this repo's collector"
+url = "https://www.shazam.com/charts/top-200/netherlands"
+licence = "Shazam terms; only ranks and song titles are published"
