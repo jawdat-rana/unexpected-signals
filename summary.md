@@ -1,4 +1,4 @@
-### Grid capacity map, 2026-12-22
+### Grid capacity map, 2026-12-23
 
 - voedingsgebieden.csv: unchanged (607 lines)
 - voedingsgebieden_year_granularity.csv: unchanged (2,471 lines)
