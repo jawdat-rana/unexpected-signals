@@ -1,0 +1,107 @@
+id,name,operator,group,type,over_500kw,opened,municipality,province,longitude,latitude,it_power_kw,energy_kwh,it_energy_kwh,renewable_kwh,water_m3,heat_reused_kwh,floor_m2,computer_room_m2,published,pue,renewable_pct
+NL-AMSESG1,AMSESG1,Microsoft Datacenter Nederland B.V.,Microsoft,Enterprise (runs its own IT),1,2015,Hollands Kroon,Noord-Holland,4.99274391,52.88571599,188200,1167354853,1018182622,1166306562,31071,0,95833,68111,8,1.15,100
+NL-AMSESG2,AMSESG2,Microsoft Datacenter Nederland B.V.,Microsoft,Enterprise (runs its own IT),1,2024,Hollands Kroon,Noord-Holland,4.99274391,52.88571599,82000,177890508,141548143,177749080,6072,0,47565,26382,8,1.26,100
+NL-AMS10,AMS10,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2019,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,31450,166896011,147854182,166418714,1353,0,48868,14390,8,1.13,100
+NL-IR-AMS-1,AMS-1,Iron Mountain (Nederland) Data Centre BV,Iron Mountain (Nederland) Data Centre BV,Colocation (rents space to many customers),1,2007,Haarlem,Noord-Holland,4.64753006,52.38341678,12924,113652000,82356521,113652000,124000,0,17754,8113,8,1.38,100
+NL-AMS8,AMS08,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2016,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,14800,87914947,76810348,87784630,538,0,38030,8208,8,1.14,100
+NL-AMS15,AMS15,Digital Hoofddorp BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2017,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,14000,83735150,68576187,83598438,52148,0,33452,7232,8,1.22,100
+NL-AMS6,AMS06,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2012,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,10300,69054394,51991592,68917899,2003,0,19297,4436,8,1.33,100
+NL-AMS17,AMS17,Digital Realty Netherlands 11 BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2016,Amsterdam,Noord-Holland,4.91978668,52.36648685,7000,41235621,33410149,41206262,1143,0,14258,7630,8,1.23,100
+NL-C0001,Cyrusone AMS1,Cyrusone AMS 3 BV,CyrusOne,Colocation (rents space to many customers),1,2020,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,27000,36197890,21207825,36034312,1856,0,26850,14675,8,1.71,100
+NL-AMS5,AMS05,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2008,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,6900,32844798,23122897,32735261,1426,0,19537,4322,8,1.42,100
+NL-AMS7,AMS07,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2014,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,15000,32676659,23750761,32446764,2213,0,36142,8229,8,1.38,99
+NL-GTDC,Switch Datacenters AMS4,GTDC B.V.,Switch Datacenters,Colocation (rents space to many customers),1,2024,Diemen,Noord-Holland,4.99049646,52.33733243,14000,28288000,22539883,28288000,387,0,7560,4606,8,1.26,100
+NL-Switch3,AMS3,Switch Datacenters Amsterdam 3 B.V.,Switch Datacenters,Colocation (rents space to many customers),1,2017,Amsterdam,Noord-Holland,4.91978668,52.36648685,2950,25451400,21144070,25451400,27041,0,10900,5000,8,1.2,100
+NL-NL-Rt-Wah,Rotterdam,KPN BV,KPN,Co-hosting (rents servers or cloud),1,2021,Rotterdam,Zuid-Holland,4.27687952,51.93101775,2051,25255080,17911404,26894278,39662,0,39992,11769,8,1.41,106
+NL-NL-Asd-Drs,Amsterdam,KPN BV,KPN,Co-hosting (rents servers or cloud),1,2018,Amsterdam,Noord-Holland,4.91978668,52.36648685,1961,23585821,17215928,23574946,3000,0,36847,14041,8,1.37,100
+NL-AMS18,AMS18,Digital Realty Netherlands 11 BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2009,Amsterdam,Noord-Holland,4.91978668,52.36648685,6000,23076105,14150561,23063539,15935,0,13915,2709,8,1.63,100
+NL-nlrtm1,Smartdc Rotterdam 1,Smartdc B.V.,Smartdc B.V.,Colocation (rents space to many customers),1,2009,Rotterdam,Zuid-Holland,4.27687952,51.93101775,1800,15868205,11075588,15868205,0,3650000,3500,1653,8,1.43,100
+NL-AMS3,AMS03,Interxion Nederland BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,1999,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,2710,14617828,9928586,14604828,506,0,13422,3142,8,1.47,100
+NL-Best,Datacenter Best,Rabobank,Rabobank,Enterprise (runs its own IT),1,2007,Best,Noord-Brabant,5.39652742,51.5141149,1400,14416590,9184743,14416590,2452,0,26060,5830,8,1.57,100
+NL-AMS9,AMS09,Interxion Science Park BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2017,Amsterdam,Noord-Holland,4.91978668,52.36648685,2500,11870576,8488997,11856684,624,0,4902,2632,8,1.4,100
+NL-nLT-AMS2,AMS2/Koolhovenlaan,EI Data Center Netherlands BV,EI Data Center Netherlands BV,Colocation (rents space to many customers),1,2024,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,960,11639275,7759517,5919000,600,0,3600,1444,8,1.5,51
+NL-UTR1,Eurofiber Datacenter Utrecht 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),1,2012,De Bilt,Utrecht,5.17431243,52.1417326,949,10991000,7957060,10991000,452,0,3500,2000,8,1.38,100
+NL-Boxtel,Datacenter Boxtel,Rabobank,Rabobank,Enterprise (runs its own IT),1,2010,Boxtel,Noord-Brabant,5.32404125,51.58115372,800,10886812,5406981,10886812,21009,0,21878,6500,8,2.01,100
+NL-OIB-15-034,OIB.15.034,SSC-ICT,Government ICT shared services,Enterprise (runs its own IT),1,2014,Rijswijk,Zuid-Holland,4.32603246,52.03619628,3000,10678505,7500000,10678505,6500,0,,,6,1.42,100
+NL-GHDC2,Greenhouse Datacenters DC2,Greenhouse Datacenters,Greenhouse Datacenters,Colocation (rents space to many customers),1,2018,Westland,Zuid-Holland,4.21106411,52.00069805,1500,9918505,8700443,5785795,4060,0,2300,895,8,1.14,58
+NL-NL1,Kolodc NL1 Dronten,Serverius B.V.,Serverius B.V.,Colocation (rents space to many customers),1,2010,Dronten,Flevoland,5.69535334,52.51000993,814,9572945,7176121,1111991,59,0,1652,855,8,1.33,12
+NL-AMS16,AMS16,Digital Hoofddorp 2 BV,Digital Realty / Interxion,Colocation (rents space to many customers),1,2017,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,2000,9086800,6112535,9081913,1658,0,35816,6564,8,1.49,100
+NL-NL2,KoloDC NL2 Meppel,Serverius B.V.,Serverius B.V.,Colocation (rents space to many customers),1,2014,Meppel,Drenthe,6.19384026,52.71593088,710,8562568,6296006,866442,941,0,1243,529,8,1.36,10
+NL-BIT-2BCD,BIT-2BCD,BIT BV,BIT BV,Colocation (rents space to many customers),1,2006,Ede,Gelderland,5.72799921,52.0764302,0,8556145,6470288,8531118,0,51812,1300,1200,8,1.32,100
+NL-PDC2,PDC2,Previder BV,Previder BV,Colocation (rents space to many customers),1,2010,Hengelo (O),Overijssel,6.77819416,52.25490615,730,8431180,6720180,660685,0,0,2500,1600,8,1.25,8
+NL-NL-Ah-Pts,Arnhem,KPN BV,KPN,Co-hosting (rents servers or cloud),1,2019,Arnhem,Gelderland,5.89259249,52.00113721,678,8286960,5795076,8690833,24,0,7095,3144,8,1.43,105
+NL-RTD1,Eurofiber Datacenter Rotterdam 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),1,2011,Alblasserdam,Zuid-Holland,4.6657289,51.86465403,748,8203000,5661240,8203000,716,0,4900,1800,8,1.45,100
+NL-NL-6199,Datacenter Maastricht,Datacenter Maastricht,Datacenter Maastricht,Colocation (rents space to many customers),1,2009,Beek,Limburg,5.80913168,50.93086355,650,7709680,5675363,7709680,15175,0,5500,2077,8,1.36,100
+NL-H140-142,Nikhef Housing,Nikhef Housing,Nikhef Housing,Colocation (rents space to many customers),1,1992,Amsterdam,Noord-Holland,4.91978668,52.36648685,730,7664511,5895778,7664511,0,890016,900,800,8,1.3,100
+NL-NAP,NAP,Verizon Nederland B.V.,Verizon Nederland B.V.,Colocation (rents space to many customers),1,2011,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,721,6796451,3241165,6311292,363,0,3237,2640,8,2.1,93
+NL-KBW,KBW,Verizon Nederland B.V.,Verizon Nederland B.V.,Colocation (rents space to many customers),1,2001,Amsterdam,Noord-Holland,4.91978668,52.36648685,768,6424186,3049656,6104354,216,0,4045,2931,8,2.11,95
+NL-RTD2,Eurofiber Datacenter Rotterdam 2,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),1,2009,Rotterdam,Zuid-Holland,4.27687952,51.93101775,537,6284449,1643447,6284449,732,0,3500,1200,8,3.82,100
+NL-PDC1,PDC1,Previder BV,Previder BV,Colocation (rents space to many customers),1,2013,Hengelo (O),Overijssel,6.77819416,52.25490615,530,5703451,4633451,0,0,0,11000,4500,8,1.23,0
+NL-SL-B,SkyLink Data Center BV,SkyLink Data Center BV,SkyLink Data Center BV,Colocation (rents space to many customers),1,2018,Kerkrade,Limburg,6.05097354,50.87182571,500,5431200,1051200,5431200,0,0,500,400,8,5.17,100
+NL-SL-A,SkyLink Data Center BV,SkyLink Data Center BV,SkyLink Data Center BV,Colocation (rents space to many customers),1,2023,Kerkrade,Limburg,6.05097354,50.87182571,400,5400000,4406400,6570000,0,0,500,350,8,1.23,122
+NL-nLT-AMS1,AMS1/Gyroscoopweg,EI Data Center Netherlands BV,EI Data Center Netherlands BV,Colocation (rents space to many customers),1,2008,Amsterdam,Noord-Holland,4.91978668,52.36648685,450,5269360,3704211,5269360,0,0,2100,1100,8,1.42,100
+NL-CBC-5334,Coenraad Bron Center Grouwelerie,Rijksuniversiteit Groningen,Rijksuniversiteit Groningen,Colocation (rents space to many customers),1,2021,Groningen,Groningen,6.62063474,53.21859225,515,4485822,3115154,107083,91,0,609,487,8,1.44,2
+NL-GHDC1,Greenhouse Datacenters DC1,Greenhouse Datacenters,Greenhouse Datacenters,Colocation (rents space to many customers),1,2013,Westland,Zuid-Holland,4.21106411,52.00069805,700,4362690,3322688,2544903,125,0,1119,750,8,1.31,58
+NL-Switch2,AMS2,Switch datacenters Amsterdam 2 B.V.,Switch Datacenters,Colocation (rents space to many customers),1,2014,Woerden,Utrecht,4.89889927,52.10693981,800,3433136,2219670,3433136,2461,0,5723,1462,8,1.55,100
+NL-NL3-Sev,KoloDC NL3 Apeldoorn,Serverius B.V.,Serverius B.V.,Colocation (rents space to many customers),1,2019,Apeldoorn,Gelderland,5.92190912,52.18985812,504,2626739,1931426,342622,83,0,975,208,8,1.36,13
+NL-1119NM71,Orange Business Netherlands,Orange Business Netherlands,Orange Business Netherlands,Colocation (rents space to many customers),1,1995,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,400,1244155,0,0,0,0,2428,1533,8,,0
+NL-GHDC3,Greenhouse Datacenters DC3,Greenhouse Datacenters,Greenhouse Datacenters,Colocation (rents space to many customers),1,2025,Westland,Zuid-Holland,4.21106411,52.00069805,1500,330567,166365,231397,0,0,875,585,8,1.99,70
+NL-Hurk-NZ,Atos Datacenter 'de Hurk',Atos,Atos,Co-hosting (rents servers or cloud),0,2008,Eindhoven,Noord-Brabant,5.45853529,51.45016177,,,,,,,,,0,,
+NL-SSC-ICT-Q,Quintax,Belastingdienst,Belastingdienst,Enterprise (runs its own IT),1,2000,Apeldoorn,Gelderland,5.92190912,52.18985812,,,,,0,,,,1,,
+NL-GM1674,Colt Data Centre Services,Colt Data Centre Services,Colt Data Centre Services,Colocation (rents space to many customers),1,2013,Roosendaal,Noord-Brabant,4.42451062,51.51319146,,,,,,,,,0,,
+NL-THG1-DFDC,Data Facilities The Hague,Data Facilities The Hague B.V.,Data Facilities The Hague B.V.,Colocation (rents space to many customers),1,2014,'s-Gravenhage,Zuid-Holland,4.29300083,52.07207292,,,,,,0,,,1,,
+NL-01,AMS01,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2016,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-02,AMS02,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2016,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,4622,1,,
+NL-03,AMS03,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2018,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-04,AMS04,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2019,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-05,AMS05,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2022,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-06,AMS06,EdgeConneX,EdgeConneX,Colocation (rents space to many customers),1,2023,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-AM1,AM1,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2008,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,8980,4750,2,,
+NL-AM9,AM11,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),0,2011,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,,,0,,
+NL-AM2,AM2,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2011,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,8982,4150,2,,
+NL-AM3,AM3,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2012,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,25708,12600,2,,
+NL-AM4,AM4,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2017,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,25708,12600,2,,
+NL-AM5,AM5,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2012,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,13750,7320,2,,
+NL-AM6,AM6,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2015,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,19000,6990,2,,
+NL-AM7,AM7,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,1999,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,20864,16938,2,,
+NL-AM8,AM8,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2001,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,6614,3400,2,,
+NL-EN01,EN1,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2008,Enschede,Overijssel,6.8777881,52.22080698,,,,,,,,,0,,
+NL-ZW1,ZW1,Equinix Netherlands BV,Equinix,Colocation (rents space to many customers),1,2008,Zwolle,Overijssel,6.11836361,52.51868565,,,,,,,1600,900,2,,
+NL-AMS1,Eurofiber Datacenter Amsterdam 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),0,2020,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-ARN1,Eurofiber Datacenter Arnhem 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),0,2010,Arnhem,Gelderland,5.89259249,52.00113721,,,,,,,,,0,,
+NL-GRN1,Eurofiber Datacenter Groningen 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),0,2018,Groningen,Groningen,6.62063474,53.21859225,,,,,,,,,0,,
+NL-BRB1,Eurofiber Datacenter NL Zuid-West 1,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),0,2012,Waalwijk,Noord-Brabant,5.01182154,51.69232009,,,,,,,,,0,,
+NL-BRB2,Eurofiber Datacenter NL Zuid-West 2,Eurofiber Cloud Infra B.V.,Eurofiber,Colocation (rents space to many customers),0,2006,Steenbergen,Noord-Brabant,4.32362694,51.59988855,,,,,,,,,0,,
+NL-MC-AMS01,AMS01 maincubes B.V.,Franklin Hendriks,Franklin Hendriks,Colocation (rents space to many customers),1,2018,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,,,,0,,
+NL-AMS,Global Switch Amsterdam,Global Switch,Global Switch,Colocation (rents space to many customers),1,1998,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,0,,0,,,2,,
+NL-TUD-DC1,DC IO,ICT-SSC Infra,Government ICT shared services,Co-hosting (rents servers or cloud),1,2006,Delft,Zuid-Holland,4.36310563,51.99845672,,,,,,,,,0,,
+NL-TUD-DC2,DC RID,ICT-SSC Infra,Government ICT shared services,Co-hosting (rents servers or cloud),1,2008,Delft,Zuid-Holland,4.36310563,51.99845672,,,,,,,,,0,,
+NL-2601,Snellius,ICT Shared Service Centre,Government ICT shared services,Enterprise (runs its own IT),1,2024,Leiden,Zuid-Holland,4.48511551,52.15498245,,,,,,,,,0,,
+NL-DC1A,Green Box Computing BV Site,Green Box Computing BV,Green Box Computing BV,Enterprise (runs its own IT),1,2016,Het Hogeland,Groningen,6.53801174,53.42818599,,,,,2001013,0,173001,102736,4,,
+NL-DC1B,Green Box Computing BV Site 2,Green Box Computing BV,Green Box Computing BV,Enterprise (runs its own IT),1,2025,Oldambt,Groningen,7.07466754,53.212347,,,,,0,0,15622,13042,4,,
+NL-WP,ING Wilgenplas,ING,ING,Enterprise (runs its own IT),1,1991,Rotterdam,Zuid-Holland,4.27687952,51.93101775,,,,,,,,,0,,
+NL-DC2-EHV,DC2,Interconnect,Interconnect,Co-hosting (rents servers or cloud),1,2011,Eindhoven,Noord-Brabant,5.45853529,51.45016177,,,,,,,,,0,,
+NL-DC3-DB,DC3,Interconnect,Interconnect,Co-hosting (rents servers or cloud),1,2023,'s-Hertogenbosch,Noord-Brabant,5.35192613,51.71680934,,,,,,,,,0,,
+NL-NL-Ap-Fs,Apeldoorn,KPN BV,KPN,Co-hosting (rents servers or cloud),0,1990,Apeldoorn,Gelderland,5.92190912,52.18985812,,,,,,,,,0,,
+NL-Nl-Hlm-Wdp,Haarlem,KPN BV,KPN,Co-hosting (rents servers or cloud),0,1990,Haarlem,Noord-Holland,4.64753006,52.38341678,,,,,,,,,0,,
+NL-NTT-AMS1,AMS1,NTT Global Data Centers Netherlands B.V.,NTT Global Data Centers Netherlands B.V.,Colocation (rents space to many customers),1,2019,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,20700,,111132566,0,6265,0,29219,7702,7,,
+NL-AMS-02,NorthC Amsterdam 2,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2000,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,0,9625,5900,3,,
+NL-AER-01,NorthC Datacenters Almere,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2008,Almere,Flevoland,5.20565106,52.40247126,,,,,,0,26000,6870,3,,
+NL-AMS-01,NorthC Datacenters Amsterdam,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,1999,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,0,5000,2500,3,,
+NL-DFT-01,NorthC Datacenters Delft,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2012,Delft,Zuid-Holland,4.36310563,51.99845672,,,,,,0,5000,1800,3,,
+NL-EIN-01,NorthC Eindhoven,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2015,Eindhoven,Noord-Brabant,5.45853529,51.45016177,,,,,,,2500,1250,2,,
+NL-EIN-02,NorthC Eindhoven 2,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2024,Eindhoven,Noord-Brabant,5.45853529,51.45016177,,,,,,0,4000,2500,3,,
+NL-GRQ-01-02,NorthC Groningen 1 en 2,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2013,Groningen,Groningen,6.62063474,53.21859225,,,,,,0,5533,3518,3,,
+NL-NWG-01,NorthC Nieuwegein,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2002,Nieuwegein,Utrecht,5.09467157,52.03081752,,,,,,0,8005,4075,3,,
+NL-OUM-01,NorthC Oude Meer,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,1990,Haarlemmermeer,Noord-Holland,4.68645603,52.30807947,,,,,,0,18000,6200,3,,
+NL-RTM-02-03,NorthC Rotterdam Zestienhoven,NorthC Datacenters B.V.,NorthC,Colocation (rents space to many customers),1,2014,Rotterdam,Zuid-Holland,4.27687952,51.93101775,,,,,,0,7461,4214,3,,
+NL-Odi,POP AMS2,Odido Netherlands B.V.,Odido Netherlands B.V.,Enterprise (runs its own IT),1,1999,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,,,0,,
+NL-002,QTS Eemshaven DC1,QTS Eemshaven | DC1 B.V.,QTS,Colocation (rents space to many customers),0,2007,Het Hogeland,Groningen,6.53801174,53.42818599,,,,,,,,,0,,
+NL-003,QTS Eemshaven DC2,QTS Eemshaven DC2,QTS,Colocation (rents space to many customers),0,2026,Het Hogeland,Groningen,6.53801174,53.42818599,,,,,,,,,0,,
+NL-001,QTS Groningen DC1,QTS Groningen | DC1 B.V.,QTS,Colocation (rents space to many customers),1,2001,Groningen,Groningen,6.62063474,53.21859225,,,,,,,,,0,,
+NL-BLD-WBC,Belastingdienst WBC,Rijksvastgoedbedrijf,Rijksvastgoedbedrijf,Enterprise (runs its own IT),1,2014,Apeldoorn,Gelderland,5.92190912,52.18985812,,,,,,,,,0,,
+NL-SFRDC-AMS1,AMS1,Serverfarm Global NL B.V.,Serverfarm Global NL B.V.,Colocation (rents space to many customers),1,2016,Amsterdam,Noord-Holland,4.91978668,52.36648685,,,,,,,,,0,,
+NL-RU-EOS,EOS,Stichting Radboud Universiteit,Stichting Radboud Universiteit,Enterprise (runs its own IT),1,2010,Nijmegen,Gelderland,5.83679287,51.83850928,,,,,,,,,0,,
+NL-RU-Forum,Forum,Stichting Radboud Universiteit,Stichting Radboud Universiteit,Enterprise (runs its own IT),1,1990,Nijmegen,Gelderland,5.83679287,51.83850928,,,,,,,,,0,,
+NL-SWT,Swift,Swift,Swift,Enterprise (runs its own IT),1,1990,Zoeterwoude,Zuid-Holland,4.51383216,52.11480172,,,,,,,,,0,,
+NL-NDHR-1,NDHR-1,Yondr Netherlands B.V.,Yondr Netherlands B.V.,Colocation (rents space to many customers),1,2020,Hollands Kroon,Noord-Holland,4.99274391,52.88571599,,,,,,0,30185,,2,,

@@ -1,0 +1,24 @@
+name: grid-snapshot
+
+# The national grid capacity map (capaciteitskaart.netbeheernederland.nl) only
+# shows "now". Once a week this starts the `grid-capacity` fetch, which keeps a
+# dated copy of every file that changed on the raw-grid-capacity branch. Grid
+# operators refresh the map monthly to quarterly, so most weeks store nothing.
+
+on:
+  schedule:
+    - cron: "41 5 * * 3" # Wednesdays, about 06:41 in Amsterdam
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the grid-capacity fetch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run fetch --repo "$GITHUB_REPOSITORY" --ref main -f name=grid-capacity
