@@ -1,0 +1,3 @@
+# Change this file (any edit) to make the fetch workflow run again,
+# for example on the morning of 1 January to add the night that just passed.
+# Last bumped: 2026-12-18, first fetch of 2025/26.
