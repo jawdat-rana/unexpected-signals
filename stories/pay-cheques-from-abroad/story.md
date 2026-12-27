@@ -1,4 +1,4 @@
-There's an old line in Pakistan that the country's biggest export is its people. It's meant as a joke about the millions who work in Riyadh, Dubai and Birmingham and send money home. In 2025 the joke became almost literally true. Pakistanis abroad sent home $40.5 billion. Everything Pakistan sold to the rest of the world, goods and services together, came to $40.6 billion.
+There's an old line in Pakistan that the country's biggest export is its people. It's meant as a joke about the millions who work in Riyadh, Dubai and Birmingham and send money home. In 2025 the joke became almost literally true. Pakistanis abroad sent home $40.5 billion. Everything Pakistan sold to the rest of the world, goods and services together, came to $40.6 billion. That's $160 million short of a tie, and the closest the two have been in the World Bank's figures, which go back to 1990.
 
 Pakistan isn't the extreme case. I went through the World Bank's figures for every low- and middle-income country to find the ones that live most on pay cheques earned somewhere else.
 
