@@ -1,0 +1,42 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Where the foreigners are the majority"
+dek = "In Qatar, the UAE and Kuwait, most people living there are not citizens. In the Netherlands, Denmark and the USA, about one in seven was born abroad. The Gulf looks diverse, but one country supplies a third to two fifths of the foreign-born."
+date = 2027-01-13
+section = "Migration"
+series = ""
+status = "draft"
+open = [
+  "Placeholder date: pick a slot (9 Jan is held for the Dubai crash story).",
+  "Confirm the UAE and Qatar citizen shares from an official source; neither publishes a recent split.",
+  "Add US (ACS non-citizen share) and Denmark (citizens vs descendants) citizen figures; the container could not reach them.",
+  "Kids born to foreign parents: only the Netherlands is quantified so far.",
+]
+tags = ["migration", "gulf", "uae", "qatar", "netherlands", "denmark", "usa", "un-desa"]
+image = ""
+analysis = "analysis/foreign-born"
+
+[[sources]]
+name = "UN DESA Population Division: International Migrant Stock 2024, by destination and origin"
+url = "https://www.un.org/development/desa/pd/content/international-migrant-stock"
+licence = "Free to reuse with attribution"
+
+[[sources]]
+name = "UN DESA Population Division: World Population Prospects 2024"
+url = "https://population.un.org/wpp/"
+licence = "CC BY 3.0 IGO"
+
+[[sources]]
+name = "Gulf Labour Markets and Migration programme: Kuwait population by nationality 1990-2023 (Kuwait PACI), via Wikipedia"
+url = "https://gulfmigration.grc.net/kuwait-population-by-nationality-kuwaiti-non-kuwaiti-and-sex-1990-2023/"
+licence = "Check before reuse"
+
+[[sources]]
+name = "Bahrain Census 2020; Oman NCSI 2024; Saudi GASTAT Census 2022 (as compiled on Wikipedia, to be re-checked at source)"
+url = "https://en.wikipedia.org/wiki/Demographics_of_Bahrain"
+licence = "Secondary compilation"
+
+[[sources]]
+name = "Statistics Netherlands (CBS) table 85384NED: population by origin and parents' country of birth, 1 January 2026"
+url = "https://opendata.cbs.nl/#/CBS/nl/dataset/85384NED/table"
+licence = "CC BY 4.0"
