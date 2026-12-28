@@ -5,7 +5,7 @@
 import outline from "./netherlands.js";
 
 const MODES = {
-  dry_holiday: { label: "Christmas holidays", span: "19 December to 1 January" },
+  dry_holiday: { label: "Christmas holidays", span: "from 19 December" },
   dry_normal_weekday: { label: "Normal weekdays", span: "weekdays 24 November to 18 December" },
 };
 const BINS = [0.001, 0.05, 0.15];

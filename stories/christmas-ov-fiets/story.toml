@@ -1,14 +1,13 @@
 # Story metadata. The build reads this file; it is not published.
 
-title = "Where the OV-fiets ran out at Christmas"
-dek = "On a normal Tuesday more than half of NS's rental bikes are out of their racks by noon. Ten-minute snapshots of 300 pick-up points show what the Christmas holidays did to that, and where the racks still ran empty."
+title = "At Christmas the OV-fiets racks stayed full"
+dek = "On a normal Tuesday more than half of NS's rental bikes are out of their racks by noon, and dozens of pick-up points run dry. Over Christmas almost none did. Snapshots every 10 minutes show what the holidays did to NS's rental bikes, and the two places that still ran out."
 date = 2027-01-02
 section = "Trains"
 series = ""
 status = "draft"
 open = [
-  "Refresh data through 1 January and fill the holiday numbers (⟨…⟩ in story.md)",
-  "Final headline and dek once the holiday numbers are in",
+  "Refresh data through 1 January and update the holiday numbers (they run to 27 December)",
   "Jawdat's sign-off",
 ]
 tags = ["ns", "ov-fiets", "bikes", "christmas", "trains", "snapshots"]

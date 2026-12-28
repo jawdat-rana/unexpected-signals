@@ -24,7 +24,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Line chart of bikes in OV-fiets racks through the day. On a normal weekday the number falls from about 13,600 at 7:00 to about 4,700 at noon and climbs back after 16:00. On a Saturday it stays above 10,000.");
+    .attr("aria-label", "Line chart of bikes in OV-fiets racks through the day. On a normal weekday the number falls from about 13,500 at 7:00 to about 5,000 at noon and climbs back after 16:00. On a Saturday it stays above 8,000, and on Christmas Day above 12,000.");
 
   svg.append("g").attr("class", "grid").selectAll("line").data([4000, 8000, 12000, 16000]).join("line")
     .attr("x1", m.left).attr("x2", width - m.right).attr("y1", y).attr("y2", y).attr("stroke", theme.grid);

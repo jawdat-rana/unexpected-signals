@@ -19,3 +19,13 @@ date,weekday,kind,label,racks_0400,racks_low,dry_points
 2026-12-11,Friday,weekday,,13595,8012,6
 2026-12-12,Saturday,weekend,,11819,7347,8
 2026-12-13,Sunday,weekend,,10798,10417,0
+2026-12-18,Friday,weekday,,13176,7835,7
+2026-12-19,Saturday,holiday,,11480,7623,7
+2026-12-20,Sunday,holiday,,10916,10641,2
+2026-12-21,Monday,holiday,,13649,8115,4
+2026-12-22,Tuesday,holiday,,14048,7934,3
+2026-12-23,Wednesday,holiday,,14075,10302,1
+2026-12-24,Thursday,holiday,Christmas Eve,14614,12834,2
+2026-12-25,Friday,holiday,Christmas Day,14203,12646,0
+2026-12-26,Saturday,holiday,Boxing Day,14433,12491,0
+2026-12-27,Sunday,holiday,,13833,12321,0
