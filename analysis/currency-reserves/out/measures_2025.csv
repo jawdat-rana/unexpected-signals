@@ -1,0 +1,61 @@
+iso3,country,year,regime,no_own_currency,reserves_bn,months_imports,ara_pct,pct_st_debt,pct_broad_money,rank_months,rank_ara,rank_gap
+RUS,Russia,2025,float,False,754.85,22.57,381.17,1050.76,41.24,1.0,1.0,0.0
+ISR,Israel,2025,float,False,229.51,17.45,221.62,382.76,35.07,2.0,5.0,-3.0
+PER,Peru,2025,float,False,90.26,14.55,249.7,567.85,55.78,3.0,3.0,0.0
+CHN,China,2025,other,False,3744.31,13.56,60.87,242.26,7.73,4.0,46.0,-42.0
+URY,Uruguay,2025,float,False,18.81,11.57,177.47,277.27,40.59,5.0,10.0,-5.0
+BRA,Brazil,2025,float,False,358.23,10.86,119.81,185.87,14.54,6.0,24.0,-18.0
+MUS,Mauritius,2025,float,False,10.29,10.29,31.54,82.27,45.45,7.0,53.0,-46.0
+GTM,Guatemala,2025,other,False,32.73,10.29,214.95,492.84,46.22,8.0,7.0,1.0
+KAZ,Kazakhstan,2025,float,False,65.41,9.78,219.85,226.01,62.32,9.0,6.0,3.0
+JOR,Jordan,2025,other,False,26.47,9.73,129.66,270.76,39.33,10.0,20.0,-10.0
+COL,Colombia,2025,float,False,66.38,9.21,120.57,132.33,31.19,11.0,22.0,-11.0
+CZE,Czech Republic,2025,float,False,181.97,9.14,283.68,,52.09,12.0,2.0,10.0
+THA,Thailand,2025,float,False,281.87,8.72,230.86,251.43,32.36,13.0,4.0,9.0
+IND,India,2025,other,False,691.11,8.39,107.13,225.21,19.89,14.0,30.0,-16.0
+BGR,Bulgaria,2025,other,False,46.95,8.26,152.1,165.23,43.72,15.0,13.0,2.0
+AGO,Angola,2025,other,False,15.9,7.96,92.02,258.54,82.33,16.0,39.0,-23.0
+PHL,Philippines,2025,float,False,110.83,7.9,195.36,421.22,27.63,17.0,9.0,8.0
+ALB,Albania,2025,other,False,8.56,7.89,150.55,446.69,36.84,18.0,14.0,4.0
+JAM,Jamaica,2025,other,False,6.3,7.7,101.08,203.5,42.87,19.0,32.0,-13.0
+BIH,Bosnia and Herzegovina,2025,other,False,10.91,7.41,153.04,195.13,42.45,20.0,12.0,8.0
+ZAF,South Africa,2025,float,False,75.88,7.23,84.91,114.37,21.5,21.0,41.0,-20.0
+VEN,Venezuela,2025,other,False,13.31,6.79,56.95,,460.82,22.0,48.0,-26.0
+SRB,Serbia,2025,other,False,32.7,6.71,148.11,363.0,60.15,23.0,15.0,8.0
+TTO,Trinidad and Tobago,2025,other,False,5.37,6.71,100.21,441.24,27.87,24.0,34.0,-10.0
+POL,Poland,2025,float,False,271.12,6.61,163.05,130.59,35.66,25.0,11.0,14.0
+HND,Honduras,2025,other,False,10.39,6.4,135.84,,35.37,26.0,18.0,8.0
+IDN,Indonesia,2025,float,False,156.47,6.4,119.7,200.03,25.75,27.0,25.0,2.0
+PRY,Paraguay,2025,float,False,10.66,6.32,140.73,155.44,37.8,28.0,16.0,12.0
+MAR,Morocco,2025,other,False,48.56,6.23,101.52,386.13,21.43,29.0,31.0,-2.0
+CRI,Costa Rica,2025,other,False,17.09,6.2,99.92,244.93,32.73,30.0,35.0,-5.0
+ROM,Romania,2025,other,False,90.18,6.19,108.08,118.73,49.37,31.0,29.0,2.0
+UKR,Ukraine,2025,float,False,57.3,6.07,119.82,116.32,60.4,32.0,23.0,9.0
+MDA,Moldova,2025,float,False,6.01,5.87,206.28,161.78,52.95,33.0,8.0,25.0
+ISL,Iceland,2025,float,False,7.64,5.6,136.27,,29.79,34.0,17.0,17.0
+TUR,Turkey,2025,other,False,184.02,5.5,78.74,79.85,29.57,35.0,42.0,-7.0
+CHL,Chile,2025,float,False,49.45,5.47,78.66,92.98,22.73,36.0,43.0,-7.0
+MNG,Mongolia,2025,other,False,7.01,5.21,93.32,,53.27,37.0,37.0,0.0
+EGY,Egypt,2025,float,False,46.43,5.15,89.89,129.67,17.61,38.0,40.0,-2.0
+DOM,Dominican Republic,2025,float,False,14.69,4.97,115.43,235.12,38.75,39.0,27.0,12.0
+MKD,Macedonia,2025,other,False,5.77,4.92,118.9,114.55,49.56,40.0,26.0,14.0
+MYS,Malaysia,2025,float,False,125.53,4.77,100.92,64.13,20.87,41.0,33.0,8.0
+TUN,Tunisia,2025,other,False,8.7,4.23,47.05,45.17,17.17,42.0,50.0,-8.0
+HUN,Hungary,2025,float,False,58.83,4.19,112.67,128.6,40.58,43.0,28.0,15.0
+MEX,Mexico,2025,float,False,256.2,4.13,129.12,297.77,27.2,44.0,21.0,23.0
+SYC,Seychelles,2025,float,False,0.88,4.07,94.76,91.05,44.0,45.0,36.0,9.0
+KNA,St. Kitts-Nevis,2025,other,False,0.22,3.91,65.48,520.65,18.3,46.0,45.0,1.0
+BOL,Bolivia,2025,other,False,3.71,3.89,37.51,72.11,7.57,47.0,51.0,-4.0
+PAK,Pakistan,2025,other,False,22.68,3.86,48.53,168.67,15.78,48.0,49.0,-1.0
+ARM,Armenia,2025,other,False,5.09,3.69,69.94,85.0,27.97,49.0,44.0,5.0
+GEO,Georgia,2025,float,False,6.2,3.66,93.24,95.14,29.02,50.0,38.0,12.0
+ARG,Argentina,2025,other,False,27.55,3.25,33.72,40.65,25.07,51.0,52.0,-1.0
+BLR,Belarus,2025,float,False,14.48,3.25,132.64,170.38,43.87,52.0,19.0,33.0
+ECU,Ecuador,2025,other,True,9.8,3.15,33.38,54.59,11.06,,,
+ATG,Antigua and Barbuda,2025,other,False,0.35,3.03,57.27,315.71,19.77,53.0,47.0,6.0
+SLV,El Salvador,2025,other,True,4.81,2.8,52.82,82.05,20.42,,,
+SVK,Slovak Republic,2025,float,True,18.04,1.65,54.18,,16.04,,,
+PAN,Panama,2025,other,True,4.08,1.43,9.87,6.48,7.29,,,
+LTU,Lithuania,2025,float,True,7.07,1.29,24.87,12.15,9.82,,,
+HRV,Croatia,2025,float,True,4.21,0.9,13.58,6.28,4.78,,,
+SVN,Slovenia,2025,float,True,3.53,0.72,21.11,,6.0,,,

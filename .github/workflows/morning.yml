@@ -1,0 +1,47 @@
+name: morning
+
+# Daily check at about 07:00 in Amsterdam: is today's ready story or replay live
+# (if not, re-dispatch pages.yml and wait), and are the snapshot feeds fresh
+# (source timestamp stale, empty, or frozen)? Opens or updates a `morning-check`
+# issue only when something fails. Also runs on demand.
+
+on:
+  schedule:
+    - cron: "5 6 * * *" # 07:05 Amsterdam in winter (08:05 in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the data branch
+        run: git fetch --depth 20 origin data:refs/remotes/origin/data
+      - name: Check
+        id: check
+        run: python newsroom/morning_check.py | tee -a "$GITHUB_STEP_SUMMARY"
+        continue-on-error: true
+      - name: Open or update the issue
+        if: steps.check.outcome == 'failure'
+        run: |
+          number=$(gh issue list --label morning-check --state open --json number --jq '.[0].number')
+          body="$(date -u +%F): $(cat report.md)"
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "Morning check: something needs a look" --label morning-check --body "$body"
+          fi
+      - name: Fail the run when something needs a look
+        if: steps.check.outcome == 'failure'
+        run: exit 1

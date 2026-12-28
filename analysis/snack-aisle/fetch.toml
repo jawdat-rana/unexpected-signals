@@ -1,0 +1,11 @@
+# Raw-data fetches for this dataset, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand:
+# gh workflow run fetch -f name=snack-aisle
+
+[[fetch]]
+name = "snack-aisle"
+run = "python -u analysis/snack-aisle/fetch_raw.py raw"
+watch = ["analysis/snack-aisle/fetch_raw.py"]
+timeout = 60
+summary = "coverage.md"
+pip = ["duckdb"]

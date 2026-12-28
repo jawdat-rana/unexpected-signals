@@ -3,6 +3,8 @@
 title = "Where the shopping rush parks"
 dek = "Every 10 minutes, 120 city-centre garages across the Netherlands, from Black Friday week to the December rush: watch them fill, glow orange when full, and empty again at closing time."
 date = 2026-12-16
+updated = 2026-12-22
+update_note = "Wording softened: the Saturday after Black Friday is now described as the busiest day in the data rather than as a Black Friday effect, and the text says plainly that the data starts on 23 November, so it has no ordinary Saturday from before the season to compare with. No numbers changed."
 section = "Cities"
 status = "ready"
 tags = ["rdw", "parking", "shopping", "black-friday", "replay", "maps"]

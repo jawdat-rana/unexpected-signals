@@ -610,25 +610,41 @@ def build_previews(
     stories_dir: Path | None = None,
     today: dt.date | None = None,
     only: set[str] | None = None,
+    replays_dir: Path | None = None,
 ) -> list:
     """Build every story that isn't live into ``out/<slug>/``, for reading before
     it goes out. The pages carry noindex and aren't linked from the site, but
     anyone with the link can open them. ``stories_dir`` builds another checkout's
     stories, such as an open pull request's, with this checkout's theme; ``only``
-    limits it to those slugs, such as the stories that pull request changed."""
-    global STORIES
+    limits it to those slugs, such as the stories that pull request changed.
+    ``replays_dir`` does the same for another checkout's replays, which are built
+    with the replay page look."""
+    global STORIES, REPLAYS
     config = tomllib.loads((NEWSROOM / "site.toml").read_text(encoding="utf-8"))
-    saved = STORIES
+    saved = STORIES, REPLAYS
     if stories_dir is not None:
         STORIES = stories_dir
+    if replays_dir is not None:
+        REPLAYS = replays_dir
     try:
-        stories = [
+        wanted = [
             s
             for s in load_stories(today)
             if s.status != "published" and (only is None or s.slug in only)
         ]
+        # With only a replays folder given, build just its replays.
+        if stories_dir is None and replays_dir is not None:
+            wanted = []
+        replays = [
+            r
+            for r in load_replays(today)
+            if r.status != "published" and (only is None or r.slug in only)
+        ]
+        if replays_dir is None and stories_dir is not None:
+            replays = []
     finally:
-        STORIES = saved
+        STORIES, REPLAYS = saved
+    stories = wanted + replays
     for story in stories:
         target = out / story.slug
         if target.exists():
@@ -642,6 +658,7 @@ def build_previews(
             description=story.dek,
             body=story_html(config, story, root="../../"),
             path=f"preview/{story.slug}/",
+            body_class="replay-page" if story in replays else "",
         )
         html_text = html_text.replace(
             "<head>", '<head>\n<meta name="robots" content="noindex, nofollow">', 1
@@ -728,6 +745,7 @@ def main(argv: list[str] | None = None) -> int:
     pv = commands.add_parser("previews", help="build unlisted previews of unpublished stories")
     pv.add_argument("--out", type=Path, required=True)
     pv.add_argument("--stories", type=Path, help="stories folder of another checkout")
+    pv.add_argument("--replays", type=Path, help="replays folder of another checkout")
     pv.add_argument("--only", help="comma-separated slugs to build, default all")
     sc = commands.add_parser("schedule", help="list stories, publish dates and blockers")
     sc.add_argument("--today", type=dt.date.fromisoformat, help="pretend it's this date")
@@ -747,7 +765,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Built {len(shown)} stories into {OUT.relative_to(ROOT)}/")
     elif args.command == "previews":
         only = {slug for slug in args.only.split(",") if slug} if args.only is not None else None
-        built = build_previews(args.out, args.stories, only=only)
+        built = build_previews(args.out, args.stories, only=only, replays_dir=args.replays)
         print(f"Built {len(built)} previews into {args.out}/: {', '.join(s.slug for s in built)}")
     elif args.command == "schedule":
         print(schedule(args.today), end="")

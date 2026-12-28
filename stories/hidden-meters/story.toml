@@ -1,0 +1,58 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Most Dutch data centres don't publish their energy use"
+dek = "RVO publishes energy reports for 106 Dutch data centres. Only 47 include an energy figure, and two companies account for 81% of what they report. A look at who publishes, who doesn't, and the Google data centre in Eemshaven."
+date = 2026-12-22
+section = "Energy"
+series = "Data centres"
+status = "ready"
+open = []
+after = ""
+tags = ["rvo", "cbs", "data-centres", "electricity", "transparency", "maps"]
+image = ""
+analysis = "analysis/data-centres"
+
+[[sources]]
+name = "RVO: Rapportages energie-efficiëntie datacentra 2026 (data for 2025)"
+url = "https://www.rvo.nl/onderwerpen/energiebesparingsplicht/eed-auditplicht/rapportageplicht-datacentra"
+licence = "Public government information (Wet open overheid); no licence stated"
+
+[[sources]]
+name = "CBS: Data centres consume 5 percent of the Netherlands' electricity (18 November 2026)"
+url = "https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "PDOK Locatieserver: municipality centres"
+url = "https://api.pdok.nl/bzk/locatieserver/search/v3_1/ui/"
+licence = "CC0"
+
+[[sources]]
+name = "Investigate Europe and Data for Good: data centre map and methodology"
+url = "https://datacenterbombs.org/methodology/"
+licence = "CC BY-NC 4.0"
+
+[[sources]]
+name = "Natural Earth: country and lake outlines"
+url = "https://www.naturalearthdata.com/"
+licence = "Public domain"
+
+[[sources]]
+name = "Google Cloud: subprocessors (Google Group Subprocessors, Green Box Computing B.V., Eemshaven)"
+url = "https://cloud.google.com/terms/subprocessors"
+licence = "No licence stated; quoted facts only"
+
+[[sources]]
+name = "Rechtbank Amsterdam, 11 November 2026, ECLI:NL:RBAMS:2026:11266 (paragraphs 2.6 and 4.13)"
+url = "https://www.uitspraken.nl/uitspraak/rechtbank-amsterdam/civiel-recht/internationaal-privaatrecht/eerste-aanleg-enkelvoudig/ecli-nl-rbams-2026-11266"
+licence = "Public court judgment"
+
+[[sources]]
+name = "KVK Handelsregister: Green Box Computing B.V. (58465197), extract of 21 December 2026"
+url = "https://www.kvk.nl/"
+licence = "Public register; facts quoted"
+
+[[sources]]
+name = "EU Delegated Regulation 2024/1364 (data-centre reporting, definition of total energy consumption)"
+url = "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj"
+licence = "CC BY 4.0"

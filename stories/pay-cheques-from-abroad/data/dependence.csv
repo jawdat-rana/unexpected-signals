@@ -1,0 +1,21 @@
+iso3,country,year,region,remittances,gdp,exports,goods_exports,pct_gdp,pct_exports,top_destination,top_destination_pct
+TJK,Tajikistan,2025,Europe & Central Asia,1.018e+10,1.766e+10,2.126e+09,1.952e+09,57.66,479.1,Russia,80.8
+TON,Tonga,2025,East Asia & Pacific,2.671e+08,6.84e+08,1.178e+08,1.122e+07,39.05,226.7,New Zealand,56.32
+NPL,Nepal,2025,South Asia,1.47e+10,4.549e+10,4.393e+09,2.578e+09,32.31,334.6,India,25.16
+HND,Honduras,2025,Latin America & Caribbean ,1.193e+10,3.96e+10,1.076e+10,6.88e+09,30.12,110.8,United States,66.88
+SLV,El Salvador,2025,Latin America & Caribbean ,1.01e+10,3.671e+10,1.176e+10,5.55e+09,27.51,85.85,United States,85.57
+NIC,Nicaragua,2024,Latin America & Caribbean ,5.246e+09,1.97e+10,8.135e+09,6.837e+09,26.63,64.48,Costa Rica,46.77
+MHL,Marshall Islands,2025,East Asia & Pacific,7.112e+07,3.032e+08,1.269e+08,1.045e+08,23.46,56.05,Guam,64.25
+WSM,Samoa,2025,East Asia & Pacific,2.881e+08,1.288e+09,3.522e+08,2.424e+07,22.37,81.81,New Zealand,52.87
+GMB,Gambia,2025,Sub-Saharan Africa ,6.17e+08,2.802e+09,8.681e+08,4.071e+08,22.02,71.08,Spain,40.93
+LSO,Lesotho,2025,Sub-Saharan Africa ,5.35e+08,2.519e+09,9.534e+08,9.327e+08,21.24,56.12,South Africa,96.27
+COM,Comoros,2023,Sub-Saharan Africa ,3.056e+08,1.449e+09,1.485e+08,3.207e+07,21.09,205.8,France,63.06
+GTM,Guatemala,2025,Latin America & Caribbean ,2.568e+10,1.233e+11,1.92e+10,1.431e+10,20.82,133.8,United States,88.95
+LBR,Liberia,2025,Sub-Saharan Africa ,9.795e+08,5.216e+09,2.107e+09,2.068e+09,18.78,46.48,Ghana,26.75
+LBN,Lebanon,2025,"Middle East, North Africa, Afghanistan & Pakistan",6.446e+09,3.688e+10,1.192e+10,4.13e+09,17.48,54.06,United States,22.06
+XKX,Kosovo,2025,Europe & Central Asia,2.156e+09,1.248e+10,5.991e+09,1.083e+09,17.28,35.99,,
+HTI,Haiti,2024,Latin America & Caribbean ,4.111e+09,2.426e+10,8.635e+08,7.669e+08,16.95,476.1,United States,39.56
+KGZ,Kyrgyzstan,2025,Europe & Central Asia,3.766e+09,2.262e+10,6.388e+09,2.841e+09,16.64,58.95,Russia,61.72
+JAM,Jamaica,2025,Latin America & Caribbean ,3.699e+09,2.27e+10,6.71e+09,1.652e+09,16.29,55.13,United States,72.95
+UZB,Uzbekistan,2025,Europe & Central Asia,2.194e+10,1.691e+11,3.23e+10,2.302e+10,12.98,67.94,Russia,36.8
+CPV,Cabo Verde,2025,Sub-Saharan Africa ,3.568e+08,3.057e+09,1.274e+09,3.442e+08,11.67,28.01,Portugal,52.48

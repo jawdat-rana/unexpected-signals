@@ -1,0 +1,10 @@
+# Raw-data fetches for this dataset, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand: gh workflow run fetch -f name=reserves
+
+[[fetch]]
+name = "reserves"
+run = "python -u analysis/currency-reserves/fetch_raw.py raw"
+watch = ["analysis/currency-reserves/fetch_raw.py"]
+keep = true
+timeout = 30
+summary = "manifest.csv"
