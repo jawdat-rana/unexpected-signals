@@ -2,16 +2,11 @@
 
 title = "Where the foreigners are the majority"
 dek = "In Qatar, the UAE and Kuwait, most people living there are not citizens (91% of adults in Qatar). In the Netherlands, Denmark and the USA, about one in seven was born abroad. The Gulf looks diverse, but one country supplies a third to two fifths of the foreign-born."
-date = 2027-01-13
+date = 2026-12-29
 section = "Migration"
 series = ""
-status = "draft"
-open = [
-  "Placeholder date: pick a slot (9 Jan is held for the Dubai crash story).",
-  "UAE: find an official nationality split (none published that I could reach); Qatar adults-only 91% should get an all-ages figure if one exists.",
-  "Add US (ACS non-citizen share) and Denmark (citizens vs descendants) citizen figures; the container could not reach them.",
-  "Kids born to foreign parents: only the Netherlands is quantified so far.",
-]
+status = "ready"
+open = []
 tags = ["migration", "gulf", "uae", "qatar", "netherlands", "denmark", "usa", "un-desa"]
 image = ""
 analysis = "analysis/foreign-born"

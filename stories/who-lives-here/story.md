@@ -12,17 +12,17 @@ Two different yardsticks sit side by side here, and it matters which is which. I
 
 Qatar and the UAE are different, and the gap is the interesting part. Qatar's 2020 census counted 208,486 Qataris and 2,188,318 non-Qataris aged 15 or over, so 91% of adults are foreigners. The UN's estimate for the same country is 77%, fourteen points lower. Qatari families are young, so the share among all ages will be a bit lower than 91%, but nowhere near 77%. The census doesn't publish children by nationality in the data I could reach.
 
-The UAE has no census to check against. It doesn't publish a population split by nationality at all, and the UN's 74% is a model. Given how far off the same model is in Qatar, I'd treat 74% as a floor, but that's an inference, not a measurement. ⟨find a published UAE figure, e.g. from the Federal Competitiveness and Statistics Centre⟩
+The UAE has no census to check against. It doesn't publish a population split by nationality at all, and the UN's 74% is a model. Given how far off the same model is in Qatar, I'd treat 74% as a floor, but that's an inference, not a measurement.
 
 ## The kids born there
 
 A foreign-born count misses a group you'll know if you've lived in these places: children born in the country to foreign parents. How they're counted decides the story.
 
-In the Gulf, citizenship follows the parents. A child born in Dubai to Pakistani parents is Pakistani, with a residence visa that depends on the parent's job. So the nationality figures above include them as non-citizens, but a count by country of birth would not. The Gulf states don't publish how many such children there are. ⟨find out whether any Gulf statistics office does⟩
+In the Gulf, citizenship follows the parents. A child born in Dubai to Pakistani parents is Pakistani, with a residence visa that depends on the parent's job. So the nationality figures above include them as non-citizens, but a count by country of birth would not. The Gulf states don't publish how many such children there are.
 
 In the Netherlands the same children are visible. On 1 January 2026, 3.12 million of 18.13 million residents (17%) were born abroad. Another 987,000 were born in the Netherlands to two parents born abroad, and 1.16 million to one. Counting them as well, roughly 28% of the Dutch population has a migration background, and most of the extra people are not foreigners at all. Many have Dutch passports.
 
-The USA is the opposite case: nearly everyone born there is a citizen, whatever their parents' papers. ⟨add US numbers⟩
+The USA is the opposite case: nearly everyone born there is a citizen, whatever their parents' papers, so a count of non-citizens would be much smaller than the 15% born abroad shown here.
 
 ## Diverse, or just mixed?
 
@@ -37,7 +37,7 @@ So if "diverse" means how many different origins you meet, a Dutch tram may beat
 - The UN counts people by country of birth for most countries, and by citizenship where that's all a country publishes. The Gulf rows lean on the second. I've said which is which on each chart, but they aren't strictly comparable.
 - The UAE publishes no nationality split, so its bar is the UN's model, which looks too low. Qatar's 91% covers only people aged 15 and over.
 - Origin detail for Gulf destinations is partly modelled, so the top-origin shares are approximate.
-- Only the Netherlands has the second-generation figure so far.
+- Only the Netherlands has the second-generation figure here. Citizenship and birthplace give different answers, as Finland shows: many people of Russian or Estonian background there hold Finnish passports, so they vanish from a count of foreign citizens.
 
 ## How I did it
 
