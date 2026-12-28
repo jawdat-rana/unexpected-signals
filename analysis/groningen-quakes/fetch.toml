@@ -1,0 +1,10 @@
+# Raw-data fetches for the Groningen quakes replay, run by the `fetch` workflow
+# (see .github/scripts/fetch_plan.py). Re-run by hand:
+# gh workflow run fetch -f name=groningen
+
+[[fetch]]
+name = "groningen"
+run = "python -u analysis/groningen-quakes/fetch_raw.py raw"
+watch = ["analysis/groningen-quakes/fetch_raw.py"]
+timeout = 30
+summary = "log.md"
