@@ -8,6 +8,7 @@ from the raw-migration branch (see analysis/youth-migration/fetch_raw.py):
 
 citizens.csv holds the official citizen counts used where a country publishes them.
 """
+
 import sys
 from pathlib import Path
 
