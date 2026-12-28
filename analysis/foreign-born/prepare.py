@@ -47,9 +47,11 @@ for dest, (label, wpp) in NAMES.items():
     nc = official.get("United Arab Emirates" if label == "UAE" else label)
     nc = float(nc) if nc == nc and nc is not None else None
     pct = 100 * fb / p[wpp]
-    if nc is not None:
+    if label == "Qatar":
+        basis = "non-citizens, adults 15+ (census 2020)"
+    elif nc is not None:
         basis = "official non-citizen share"
-    elif label in ("UAE", "Qatar"):
+    elif label == "UAE":
         basis = "UN estimate (no official split)"
     else:
         basis = "born abroad"

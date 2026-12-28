@@ -2,15 +2,17 @@ In Dubai or Doha, the person next to you in the lift is probably not a citizen. 
 
 The first half is true, and larger than most people picture. The second needs an asterisk.
 
-{{ signal value="3 in 4" label="In Qatar and the UAE, about three of every four residents were born abroad, according to the UN. Official estimates for both put the foreign share higher still." }}
+{{ signal value="9 in 10" label="In Qatar's 2020 census, 91% of residents aged 15 and over were not Qatari. The UN's model puts Qatar's foreign-born share at only 77%." }}
 
 ## Out of 100 residents
 
-{{ chart src="charts/grid.js" data="data/foreign_born.csv" title="In six Gulf states and Australia the foreign share is far above Europe's and America's" subtitle="Share of residents who are non-citizens (Kuwait, Bahrain, Oman, Saudi Arabia) or were born abroad (all others), 2020–2024" source="UN DESA International Migrant Stock 2024 and World Population Prospects 2024; national statistics for Gulf citizen counts; own analysis" note="Citizens are counted where a country publishes the number. Qatar and the UAE don't, so the UN estimate is shown. Hover or tap a grid for the basis." }}
+{{ chart src="charts/grid.js" data="data/foreign_born.csv" title="In six Gulf states and Australia the foreign share is far above Europe's and America's" subtitle="Share of residents who are non-citizens (Kuwait, Bahrain, Oman, Saudi Arabia) or were born abroad (all others), 2020–2024" source="UN DESA International Migrant Stock 2024 and World Population Prospects 2024; national statistics for Gulf citizen counts; own analysis" note="Citizens are counted where a country publishes the number. Qatar's figure is from its 2020 census and covers adults only. The UAE publishes no split, so the UN estimate is shown. Hover or tap a grid for the basis." }}
 
 Two different yardsticks sit side by side here, and it matters which is which. In Kuwait, Bahrain, Oman and Saudi Arabia, the share of non-citizens counted by the statistics office and the UN's foreign-born estimate land within about one point of each other (Kuwait 68.5% against 67.3%, Bahrain 52.6% against 52.3%, Oman 43.3% against 43.2%). That suggests the UN is effectively using nationality for the Gulf.
 
-For the UAE and Qatar the picture is murkier. The UAE does not publish a split by nationality at all. The figure usually quoted, about 88% foreign, comes from a mix of government remarks and estimates, not a census. The UN's 74% is lower, and I haven't yet found an official source that settles the difference. ⟨confirm UAE and Qatar from an official source⟩
+Qatar and the UAE are different, and the gap is the interesting part. Qatar's 2020 census counted 208,486 Qataris and 2,188,318 non-Qataris aged 15 or over, so 91% of adults are foreigners. The UN's estimate for the same country is 77%, fourteen points lower. Qatari families are young, so the share among all ages will be a bit lower than 91%, but nowhere near 77%. The census doesn't publish children by nationality in the data I could reach.
+
+The UAE has no census to check against. It doesn't publish a population split by nationality at all, and the UN's 74% is a model. Given how far off the same model is in Qatar, I'd treat 74% as a floor, but that's an inference, not a measurement. ⟨find a published UAE figure, e.g. from the Federal Competitiveness and Statistics Centre⟩
 
 ## The kids born there
 
@@ -33,7 +35,7 @@ So if "diverse" means how many different origins you meet, a Dutch tram may beat
 ## What the data can't tell you
 
 - The UN counts people by country of birth for most countries, and by citizenship where that's all a country publishes. The Gulf rows lean on the second. I've said which is which on each chart, but they aren't strictly comparable.
-- The UAE and Qatar don't publish recent nationality splits, so the headline for the two biggest cases rests on estimates.
+- The UAE publishes no nationality split, so its bar is the UN's model, which looks too low. Qatar's 91% covers only people aged 15 and over.
 - Origin detail for Gulf destinations is partly modelled, so the top-origin shares are approximate.
 - Only the Netherlands has the second-generation figure so far.
 

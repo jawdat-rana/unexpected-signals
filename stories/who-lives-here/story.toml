@@ -1,14 +1,14 @@
 # Story metadata. The build reads this file; it is not published.
 
 title = "Where the foreigners are the majority"
-dek = "In Qatar, the UAE and Kuwait, most people living there are not citizens. In the Netherlands, Denmark and the USA, about one in seven was born abroad. The Gulf looks diverse, but one country supplies a third to two fifths of the foreign-born."
+dek = "In Qatar, the UAE and Kuwait, most people living there are not citizens (91% of adults in Qatar). In the Netherlands, Denmark and the USA, about one in seven was born abroad. The Gulf looks diverse, but one country supplies a third to two fifths of the foreign-born."
 date = 2027-01-13
 section = "Migration"
 series = ""
 status = "draft"
 open = [
   "Placeholder date: pick a slot (9 Jan is held for the Dubai crash story).",
-  "Confirm the UAE and Qatar citizen shares from an official source; neither publishes a recent split.",
+  "UAE: find an official nationality split (none published that I could reach); Qatar adults-only 91% should get an all-ages figure if one exists.",
   "Add US (ACS non-citizen share) and Denmark (citizens vs descendants) citizen figures; the container could not reach them.",
   "Kids born to foreign parents: only the Netherlands is quantified so far.",
 ]
@@ -29,6 +29,11 @@ licence = "CC BY 3.0 IGO"
 [[sources]]
 name = "Gulf Labour Markets and Migration programme: Kuwait population by nationality 1990-2023 (Kuwait PACI), via Wikipedia"
 url = "https://gulfmigration.grc.net/kuwait-population-by-nationality-kuwaiti-non-kuwaiti-and-sex-1990-2023/"
+licence = "Check before reuse"
+
+[[sources]]
+name = "Qatar Planning and Statistics Authority: Census 2020, population aged 15+ by nationality (data.gov.qa)"
+url = "https://www.data.gov.qa/explore/dataset/population-15-years-and-above-by-marital-status-nationality-and-age-groups-in-census-2020/"
 licence = "Check before reuse"
 
 [[sources]]

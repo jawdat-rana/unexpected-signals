@@ -1,5 +1,5 @@
 country,foreign_born,population,foreign_born_pct,non_citizen_pct,basis,shown_pct,top_origin,top_origin_pct
-Qatar,2337000.0,3048423,76.7,,UN estimate (no official split),76.7,India,31.5
+Qatar,2337000.0,3048423,76.7,91.3,"non-citizens, adults 15+ (census 2020)",91.3,India,31.5
 UAE,8157000.0,11027129,74.0,,UN estimate (no official split),74.0,India,39.8
 Kuwait,3323191.0,4934508,67.3,68.5,official non-citizen share,68.5,India,37.0
 Bahrain,840202.0,1607049,52.3,52.6,official non-citizen share,52.6,India,39.0
