@@ -1,0 +1,28 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "The empty seats"
+dek = "On a typical UN vote, about 19 of the 193 seats are empty. Only two belong to countries that lost their vote for unpaid dues. São Tomé and Príncipe is allowed to vote, and missed nine in ten votes anyway."
+date = 2026-12-31
+section = "UN votes"
+series = "UN votes, part 3"
+status = "draft"
+open = []
+after = "alone-against-the-world"
+tags = ["united-nations", "general-assembly", "voting", "venezuela", "sao-tome-and-principe", "article-19"]
+image = ""
+analysis = "analysis/un-votes"
+
+[[sources]]
+name = "UN Dag Hammarskjöld Library: United Nations General Assembly Voting Data, version 6 (15 Oct 2026)"
+url = "https://digitallibrary.un.org/record/4060887"
+licence = "Copyright United Nations; non-commercial use with attribution"
+
+[[sources]]
+name = "UN Secretary-General: Member States in arrears under Article 19, letters of 13 January 2025 (A/79/720) and 3 September 2025 (A/80/362)"
+url = "https://digitallibrary.un.org/record/4087751"
+licence = "Copyright United Nations"
+
+[[sources]]
+name = "UN General Assembly resolutions on requests for exemption under Article 19 (69/4, 71/2, 79/3, 80/2)"
+url = "https://digitallibrary.un.org/record/4091275"
+licence = "Copyright United Nations"
