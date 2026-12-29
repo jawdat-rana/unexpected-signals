@@ -1,0 +1,7 @@
+iso3,country,year,citizens,population,source,quality,non_citizen_pct
+KWT,Kuwait,2023,1545781,4913271,Kuwait PACI via Gulf Labour Markets and Migration (GLMM) programme,official count,68.5
+BHR,Bahrain,2020,712362,1501635,Bahrain Census 2020 (Information & eGovernment Authority),census,52.6
+OMN,Oman,2024,2988648,5268072,Oman National Centre for Statistics and Information,official count,43.3
+SAU,Saudi Arabia,2022,,,GASTAT Census 2022: 41.6% of residents foreign (citizen share 58.4%),census,41.6
+ARE,United Arab Emirates,2025,1310000,11350000,No official nationality split is published; figures are secondary estimates (to confirm),estimate,
+QAT,Qatar,2020,208486,2396804,"Qatar Planning and Statistics Authority, Census 2020, residents aged 15+ (data.gov.qa)",census (adults 15+ only),91.3

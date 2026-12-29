@@ -1,0 +1,11 @@
+country,migrants,population,un_pct,national_check_pct,basis,top_origin,top_origin_pct
+Qatar,2337000.0,3048423,76.7,91.3,foreign citizens (UN),India,31.5
+UAE,8157000.0,11027129,74.0,,foreign citizens (UN),India,39.8
+Kuwait,3323191.0,4934508,67.3,68.5,foreign citizens (UN),India,37.0
+Bahrain,840202.0,1607049,52.3,52.6,foreign citizens (UN),India,39.0
+Oman,2283366.0,5281538,43.2,43.3,foreign citizens (UN),India,35.2
+Saudi Arabia,13683841.0,33962757,40.3,41.6,foreign citizens (UN),Bangladesh,17.3
+Australia,8111404.0,26713205,30.4,,born abroad (UN),United Kingdom,13.6
+Netherlands,2956518.0,18228742,16.2,,born abroad (UN),Türkiye,7.4
+USA,52375047.0,345426571,15.2,,born abroad (UN),Mexico,21.5
+Denmark,847475.0,5977412,14.2,,born abroad (UN),Poland,5.9

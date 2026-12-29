@@ -1,0 +1,47 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Where the foreigners are the majority"
+dek = "In Qatar, the UAE and Kuwait, most people living there are not citizens. In the Netherlands, Denmark and the USA, about one in seven was born abroad. The Gulf looks diverse, but one country supplies a third to two fifths of the foreign residents."
+date = 2026-12-29
+section = "Migration"
+series = ""
+status = "ready"
+open = []
+tags = ["migration", "gulf", "uae", "qatar", "netherlands", "denmark", "usa", "un-desa"]
+image = ""
+analysis = "analysis/foreign-born"
+
+[[sources]]
+name = "UN DESA Population Division: International Migrant Stock 2024, by destination and origin"
+url = "https://www.un.org/development/desa/pd/content/international-migrant-stock"
+licence = "Free to reuse with attribution"
+
+[[sources]]
+name = "UN DESA Population Division: World Population Prospects 2024"
+url = "https://population.un.org/wpp/"
+licence = "CC BY 3.0 IGO"
+
+[[sources]]
+name = "Gulf Labour Markets and Migration programme: Kuwait population by nationality 1990-2023 (Kuwait PACI), via Wikipedia"
+url = "https://gulfmigration.grc.net/kuwait-population-by-nationality-kuwaiti-non-kuwaiti-and-sex-1990-2023/"
+licence = "Check before reuse"
+
+[[sources]]
+name = "Qatar Planning and Statistics Authority: Census 2020, population aged 15+ by nationality (data.gov.qa)"
+url = "https://www.data.gov.qa/explore/dataset/population-15-years-and-above-by-marital-status-nationality-and-age-groups-in-census-2020/"
+licence = "Check before reuse"
+
+[[sources]]
+name = "Bahrain Census 2020; Oman NCSI 2024; Saudi GASTAT Census 2022 (as compiled on Wikipedia, to be re-checked at source)"
+url = "https://en.wikipedia.org/wiki/Demographics_of_Bahrain"
+licence = "Secondary compilation"
+
+[[sources]]
+name = "Statistics Netherlands (CBS) table 85524ENG: population and nationality, 1 January 2026"
+url = "https://opendata.cbs.nl/#/CBS/en/dataset/85524ENG/table"
+licence = "CC BY 4.0"
+
+[[sources]]
+name = "Statistics Netherlands (CBS) table 85384NED: population by origin and parents' country of birth, 1 January 2026"
+url = "https://opendata.cbs.nl/#/CBS/nl/dataset/85384NED/table"
+licence = "CC BY 4.0"
