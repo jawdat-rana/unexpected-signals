@@ -14,7 +14,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   svg.append("g").attr("transform", `translate(0,${height - m.bottom + 4})`)
     .call(d3.axisBottom(x).tickValues([0, 25, 50]).tickFormat((v) => v + "%").tickSize(0))
     .call((g) => g.select(".domain").remove()).attr("color", theme.muted);
-  svg.append("text").attr("x", x(0)).attr("y", 12).attr("fill", theme.muted).text("Share of foreign-born from the largest origin");
+  svg.append("text").attr("x", x(0)).attr("y", 12).attr("fill", theme.muted).text("Share of foreign residents from the largest origin");
   svg.append("g").selectAll("rect").data(rows).join("rect").attr("x", x(0)).attr("y", (d) => y(d.country))
     .attr("height", y.bandwidth()).attr("width", (d) => x(d.top_origin_pct) - x(0)).attr("rx", 2)
     .attr("fill", (d) => (gulf.has(d.country) ? theme.signal : theme.context));
@@ -25,8 +25,8 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     .text((d) => `${Math.round(d.top_origin_pct)}% ${d.top_origin}`);
   svg.append("g").selectAll("rect").data(rows).join("rect").attr("x", 0).attr("width", width)
     .attr("y", (d) => y(d.country) - (y.step() - y.bandwidth()) / 2).attr("height", y.step()).attr("fill", "transparent")
-    .on("pointermove", (e, d) => tooltip.show(e, `<strong>${tooltip.esc(d.country)}</strong>${d.top_origin_pct}% of the foreign-born come from ${tooltip.esc(d.top_origin)}`))
+    .on("pointermove", (e, d) => tooltip.show(e, `<strong>${tooltip.esc(d.country)}</strong>${d.top_origin_pct}% of foreign residents come from ${tooltip.esc(d.top_origin)}`))
     .on("pointerleave", () => tooltip.hide());
   return [svg.node(), table(rows, [{ key: "country", label: "Country" }, { key: "top_origin", label: "Largest origin" },
-    { key: "top_origin_pct", label: "% of foreign-born", format: (v) => v.toFixed(1) }])];
+    { key: "top_origin_pct", label: "% of foreign residents", format: (v) => v.toFixed(1) }])];
 }

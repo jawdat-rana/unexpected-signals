@@ -30,6 +30,7 @@ NAMES = {  # DESA destination name -> (label, WPP name)
 d = pd.read_excel(f"{raw}/undesa_ims_2024_origin_destination.xlsx", "Table 1", header=10)
 d.columns = [str(c) for c in d.columns]
 dc, oc, code = d.columns[1], d.columns[5], "Location code of origin"
+dtype = d.columns[3]
 p = pd.read_csv(
     f"{raw}/wpp2024_demographic_indicators.csv.gz",
     usecols=["Location", "Time", "TPopulation1July", "Variant"],
@@ -44,29 +45,23 @@ for dest, (label, wpp) in NAMES.items():
     s = d[d[dc] == dest]
     fb = float(s[s[oc] == "World"]["2024"].iloc[0])
     top = s[s[code] < 900].sort_values("2024", ascending=False).iloc[0]
+    # UN "type of data": B = foreign-born, C = foreign citizens (all six Gulf states)
+    dtypes = str(s[s[oc] == "World"][dtype].iloc[0]).split()
+    basis = "foreign citizens (UN)" if "C" in dtypes and "B" not in dtypes else "born abroad (UN)"
     nc = official.get("United Arab Emirates" if label == "UAE" else label)
     nc = float(nc) if nc == nc and nc is not None else None
     pct = 100 * fb / p[wpp]
-    if label == "Qatar":
-        basis = "non-citizens, adults 15+ (census 2020)"
-    elif nc is not None:
-        basis = "official non-citizen share"
-    elif label == "UAE":
-        basis = "UN estimate (no official split)"
-    else:
-        basis = "born abroad"
     rows.append(
         dict(
             country=label,
-            foreign_born=fb,
+            migrants=fb,
             population=round(p[wpp]),
-            foreign_born_pct=pct,
-            non_citizen_pct=nc,
+            un_pct=pct,
+            national_check_pct=nc,
             basis=basis,
-            shown_pct=nc if nc is not None else pct,
             top_origin=str(top[oc]).rstrip("*"),
             top_origin_pct=100 * top["2024"] / fb,
         )
     )
-res = pd.DataFrame(rows).sort_values("foreign_born_pct", ascending=False).round(1)
+res = pd.DataFrame(rows).sort_values("un_pct", ascending=False).round(1)
 res.to_csv(f"{out}/foreign_born.csv", index=False)
