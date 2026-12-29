@@ -1,0 +1,48 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "Dubai fines speed, but crashes come from tailgating"
+dek = "Half of Dubai's traffic fines are for speeding on radar. Speed is the recorded cause of under 1% of injury crashes. Sudden turns, tailgating and inattention are now 60%, and deaths per resident have fallen by almost two-thirds."
+date = 2027-01-09
+section = "Roads"
+series = ""
+status = "draft"
+open = ["Jawdat to read and approve; confirm the publish date", "Check Dubai's 2025 population base (4.58 million) against the Dubai Statistics Center page"]
+after = ""
+tags = ["dubai", "road-safety", "traffic-fines", "dubai-police", "open-data"]
+image = ""
+analysis = "analysis/dubai-crashes"
+
+[[sources]]
+name = "Dubai Police via Dubai Data: Traffic Accidents and Injuries by Reason of Accident, by Type of Accident, by Months; Traffic Violations Registered by Type (downloaded 28 December 2026)"
+url = "https://data.dubai"
+licence = "Dubai Data open data; check terms before reuse"
+
+[[sources]]
+name = "Dubai Statistics Center via GLMM Programme: Dubai population estimates 2006-2016"
+url = "https://gulfmigration.grc.net/uae-dubai-estimates-of-total-population-by-sex-1953-1968-census-dates-2006-2016/"
+licence = "Cited, not redistributed"
+
+[[sources]]
+name = "Gulf News: Dubai's population added 332,000 residents in 2025, reaching 4.58 million"
+url = "https://gulfnews.com/uae/biggest-jump-how-dubais-population-crosses-458m-1.500625403"
+licence = "Quoted facts only"
+
+[[sources]]
+name = "Khaleej Times: UAE traffic deaths near 'all-time low', down 74% since 2011 (Dubai rate 1.8 per 100,000)"
+url = "https://www.khaleejtimes.com/uae/uae-road-safety-traffic-accident-deaths-down-74-since-2011"
+licence = "Quoted facts only"
+
+[[sources]]
+name = "Destatis, from WHO Global Health Observatory: road traffic deaths per 100,000 inhabitants, 2021"
+url = "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Data-Topic/Tables/BasicData_RoadTrafficDeaths.html"
+licence = "Cited"
+
+[[sources]]
+name = "Destatis: road safety, 2,770 road deaths in Germany in 2024"
+url = "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Data-Topic/Transport/Road_safety.html"
+licence = "Cited"
+
+[[sources]]
+name = "CBS: 759 road traffic deaths in the Netherlands in 2025"
+url = "https://www.cbs.nl/en-gb/news/2026/15/more-road-traffic-deaths-in-2025/road-traffic-deaths"
+licence = "CC BY 4.0"
