@@ -1,14 +1,7 @@
 location,station,name,city,latitude,longitude
-,APDO,OV-fiets Apeldoorn Osseveld,Apeldoorn Osseveld,52.215662,6.006484
-488,RTN,Rotterdam Noord Pop up,Rotterdam,51.94156,4.481287
-60,RTN,Rotterdam Noord Pop up,Rotterdam,51.94156,4.481287
 AHPR001,AHPR,OV-fiets Anrhem Presikhaaf,Arnhem,51.987597,5.942685
-AHPR002,AHPR,OV-fiets Anrhem Presikhaaf,Arnhem,51.987676,5.942606
-Ahpr001,AHPR,OV-fiets Anrhem Presikhaaf,Arnhem,51.987676,5.942606
-Ahpr002,AHPR,Anrhem Presikhaaf,,,
 Almm003,ALMM,Almere Muziekwijk,Almere Muziekwijk,52.3677,5.19019
 Almo003,ALMO,Almere Oostvaarders,Almere Oostvaarders,52.40289,5.300392
-Almp002,ALMP,Almere Parkwijk,Almere Parkwijk,52.376629,5.245107
 Ampo002,AMPO,Almere Poort,Almere Poort,52.343228,5.151887
 Apdm002,APDM,OV-fiets Apeldoorn De Maten,Apeldoorn De Maten,52.205233,6.000725
 Apdo003,APDO,OV-fiets Apeldoorn Osseveld,Apeldoorn Osseveld,52.215662,6.006484
@@ -16,15 +9,12 @@ Apg001,APG,Appingedam,Appingedam,53.325703,6.86249
 Arn002,ARN,Arnemuiden,Arnemuiden,51.501444,3.669552
 Bd003,BD,Breda Centrum,Breda,51.59502,4.779437
 Bmr001,BMR,Boxmeer,Boxmeer,51.645239,5.938698
-Btl003,BSLC,Veghel,Veghel,51.614573,5.545731
 Co002,CO,Coevorden,Coevorden,52.663203,6.736003
 Cps003,CPS,Capelle Schollevaar,Capelle aan den IJssel,51.954338,4.584497
 DRON001,DRON,Dronten,Dronten,52.534775,5.721272
 Dz001,DZ,Delfzijl,Delfzijl,53.333643,6.923376
-GR002 ,BSLC,Sleeuwijk Tol West,,51.80099,4.930693
 Gnn001,GNN,Groningen Noord,Groningen,53.230122,6.556761
 Gp001,GP,Geldrop,Geldrop,51.420056,5.550968
-HRN002,HRN,Haren,Haren,53.175165,6.617819
 Hde001,HDE,'t Harde,'t Harde,52.408791,5.89185
 Hgz001,HGZ,Hoogezand Sappemeer,Hoogezand,53.159868,6.770894
 Hno002,HNO,Heino,Heino,52.426648,6.222831
@@ -38,7 +28,6 @@ Ow002,BSLC,Uden,Uden,51.660336,5.617622
 Rtd003,BSLC,Rotterdam Wilhelminakade Prinsendam,Rotterdam,51.907233,4.490302
 Rtd004,BSLC,Rotterdam Marconiplein,Rotterdam,51.913304,4.432742
 Rtn002,RTN,Rotterdam Noord,Rotterdam Noord,51.942494,4.481715
-Rtn003,RTN,Rotterdam Noord Pop up,Rotterdam,51.94156,4.481287
 Rvs001,RVS,Ravenstein,Ravenstein,51.79464,5.637462
 UTVR001,UTVR,Utrecht Vaartsche Rijn Oosterkade,Utrecht,52.078023,5.122392
 Vdm001,VDM,Veendam,Veendam,53.104346,6.885426
@@ -98,13 +87,11 @@ bsd001,BSD,Beesd,Beesd,51.899378,5.195893
 bsk001,BSK,Boskoop,Boskoop,52.076348,4.646671
 bsmz001,BSMZ,Bussum Zuid,Bussum,52.265823,5.163116
 btl001,BTL,Boxtel,Boxtel,51.58515,5.318988
-btl004,BTL,Boxtel - Kluis,Boxtel,51.584637,5.319527
 bv002,BV,Beverwijk,Beverwijk,52.47875,4.65448
 cas002,CAS,Castricum,Castricum,52.54554,4.65954
 ck001,CK,Cuijk,Cuijk,51.72659,5.87423
 cl003,CL,Culemborg,Culemborg,51.94704,5.22713
 db001,DB,Driebergen-Zeist,Driebergen-Zeist,52.065057,5.259785
-db002,BSLC,Zeist,Zeist,52.08909,5.24928
 db003,DB,OV-ebike Driebergen-Zeist,Driebergen-Zeist,52.065057,5.2599
 ddn001,DDN,Delden,Delden,52.26013,6.714307
 ddr001,DDR,Dordrecht,Dordrecht,51.80781,4.66785
@@ -119,11 +106,9 @@ drh001,DRH,Driehuis,Driehuis ,52.44301,4.63908
 dt002,DT,"Delft, Fietsenstalling",Delft,52.006473,4.35744
 dtc001,DTC,Doetinchem,Doetinchem,51.958253,6.296645
 dtch001,DTCH,Doetinchem de Huet,Doetinchem,51.95929,6.25961
-dtz001,DTZ,Delft Zuid,Delft,51.99038,4.36439
 dv001,DV,Deventer,Deventer,52.25645,6.160837
 dv003,BSLC,Deventer Boerhavelaan,Deventer,52.2685,6.175444
 dvc001,DVC,Deventer Colmschate,Deventer,52.25051,6.21552
-dvd001,DVD,Duivendrecht,Duivendrecht,52.32369,4.93629
 dvd002,DVD,Duivendrecht,Duivendrecht,52.323255,4.936542
 dvn001,DVN,Duiven ,Duiven,51.94356,6.01459
 dvnk001,DVNK,Leiden de Vink,Leiden,52.14708,4.45593
@@ -132,8 +117,6 @@ ed004,ED,Ede-Wageningen Zuidzijde,Eindhoven,52.026909,5.671663
 ed901,BSLC,Otterlo,Otterlo,52.103597,5.770395
 ehs001,EHS,Eindhoven Strijp-S,Eindhoven,51.450113,5.456891
 ehv002,EHV,Eindhoven Centraal centrumzijde ,Eindhoven,51.442199,5.480273
-ehv003,EHV,Eindhoven Centraal noordzijde,Eindhoven,51.443676,5.480101
-ehv004,EHV,Eindhoven Centraal Stationshal,Eindhoven,51.443672,5.480109
 ekz001,EKZ,Enkhuizen,Enkhuizen,52.69996,5.28904
 eml001,EML,Ermelo,Ermelo,52.300583,5.614362
 emn001,EMN,Emmen,Emmen,52.78953,6.89916
@@ -151,7 +134,6 @@ gr001,GR,Gorinchem,Gorinchem,51.833437,4.966969
 gs003,GS,Goes,Goes,51.49874,3.88823
 gv001,GV,Den Haag HS,'s-Gravenhage ,52.069582,4.320696
 gvc021,GVC,Den Haag Centraal Koningin Julianaplein,Den Haag,52.08129,4.323001
-gvc901,BSLC,Nootdorp,Nootdorp,52.04758,4.415059
 gvm001,GVM,Den Haag Mariahoeve,'s-Gravenhage ,52.090284,4.3694
 gz001,GZ,Gilze Rijen,Rijen,51.584055,4.924392
 had003,HAD,Heemstede-Aerdenhout,Heemstede,52.35899,4.60547
@@ -181,7 +163,6 @@ hr002,HR,Heerenveen,Heerenveen,52.96098,5.91617
 hrl002,HRL,Heerlen,Heerlen,50.890641,5.973457
 hrt001,HRT,Horst Sevenum,Sevenum,51.4276,6.0408
 ht001,HT,s-Hertogenbosch,'s-Hertogenbosch,51.690526,5.295283
-ht002,BSLC,Waalwijk,Waalwijk,51.686951,5.071715
 htn001,HTN,Houten,Houten,52.03487,5.16663
 htnc001,HTNC,Houten Castellum,Houten,52.01759,5.18015
 hvs001,HVS,Hilversum,Hilversum,52.22626,5.18076
@@ -216,7 +197,6 @@ nkk001,NKK,Nijkerk,Nijkerk,52.22233,5.4934
 nm001,NM,Nijmegen,Nijmegen,51.842825,5.853375
 nmgo001,NMGO,Nijmegen Goffert,Nijmegen,51.827584,5.822425
 nmh001,NMH,Nijmegen Heyendaal,Nijmegen,51.826458,5.868115
-nvd001,NVD,Hellendoorn/Nijverdal OV-fiets Carrousel,Hellendoorn,52.36599,6.469563
 o002,O,Oss,Oss,51.76537,5.53079
 obd001,OBD,Obdam,Obdam,52.677967,4.909418
 odb001,ODB,Oudenbosch,Oudenbosch,51.588055,4.533494
@@ -241,8 +221,6 @@ rsw002,RSW,Rijswijk,Rijswijk,52.03988,4.31965
 rta001,RTA,Rotterdam Alexander,Rotterdam,51.951985,4.552063
 rtb001,RTB,Rotterdam Blaak,Rotterdam,51.920017,4.488638
 rtd001,RTD,Rotterdam Centraal,Rotterdam,51.923421,4.469738
-rtd906,BSLC,Pijnacker,Pijnacker,52.019488,4.437386
-rtd907,BSLC,Pijnacker Zuid,Pijnacker,52.00517,4.446053
 rv001,RV,Reuver,Reuver,51.283199,6.079383
 sd001,SD,Soestdijk,Soest,52.183744,5.299849
 sdm002,SDM,Schiedam,Schiedam,51.921491,4.40774
@@ -265,7 +243,6 @@ ut007,BSLC,Utrecht P+R Westraven,Utrecht,52.05745,5.10406
 ut016,UT,Utrecht Centraal Jaarbeursplein,Utrecht,52.08895,5.10756
 ut020,UT,Utrecht Centraal Stationsplein,Utrecht,52.090746,5.110702
 ut021,UT,Utrecht Centraal Knoop,Utrecht,52.087374,5.109469
-ut901,BSLC,IJsselstijn UT,IJsselstein,52.01661,5.03918
 ut903,BSLC,Utrecht Rijnsweerd,Utrecht,52.092506,5.152792
 ut904,BSLC,Utrecht P+R Papendorp,Utrecht,52.07164,5.07869
 ut905,BSLC,Vianen  ,Vianen,51.9891,5.08497
@@ -295,7 +272,6 @@ wc001,WC,Wijchen,Wijchen,51.811556,5.729842
 wd001,WD,Woerden,Woerden,52.08536,4.89283
 wf001,WF,Wolfheze,Wolfheze,52.005491,5.792359
 wh001,WH,Wijhe,Wijhe,52.391352,6.141081
-wm002,WM,Wormerveer,Wormerveer,52.489166,4.792222
 wp001,WP,Weesp,Weesp,52.31266,5.04215
 wp901,WP,Muiden P&R,Muiden,52.32876,5.05091
 ws001,WS,Winschoten,Winschoten,53.139314,7.035409
