@@ -1,0 +1,31 @@
+colonizer,colonizer_name,colony,colony_name,independence,years_since,export_intensity,import_intensity
+NLD,Netherlands,IDN,Indonesia,1949,70,0.186,0.544
+NLD,Netherlands,SUR,Suriname,1975,44,5.991,0.397
+PRT,Portugal,BRA,Brazil,1822,197,1.39,1.314
+PRT,Portugal,AGO,Angola,1975,44,38.668,5.672
+PRT,Portugal,MOZ,Mozambique,1975,44,5.59,1.36
+PRT,Portugal,GNB,Guinea-Bissau,1974,45,113.893,1.378
+PRT,Portugal,CPV,Cabo Verde,1975,44,162.762,31.451
+PRT,Portugal,STP,São Tomé and Príncipe,1975,44,274.542,14.437
+GBR,United Kingdom,IND,India,1947,72,0.541,0.764
+GBR,United Kingdom,PAK,Pakistan,1947,72,0.63,1.834
+GBR,United Kingdom,NGA,Nigeria,1960,59,1.358,0.985
+GBR,United Kingdom,GHA,Ghana,1957,62,1.375,0.503
+GBR,United Kingdom,KEN,Kenya,1963,56,0.876,1.677
+GBR,United Kingdom,MYS,Malaysia,1957,62,0.339,0.219
+GBR,United Kingdom,SGP,Singapore,1965,54,0.829,0.246
+GBR,United Kingdom,JAM,Jamaica,1962,57,0.58,0.861
+FRA,France,DZA,Algeria,1962,57,5.125,4.082
+FRA,France,MAR,Morocco,1956,63,3.697,6.65
+FRA,France,TUN,Tunisia,1956,63,6.409,10.801
+FRA,France,SEN,Senegal,1960,59,3.411,0.64
+FRA,France,CIV,Côte d'Ivoire,1960,59,4.027,1.985
+FRA,France,CMR,Cameroon,1960,59,3.052,1.863
+FRA,France,VNM,Vietnam,1954,65,0.185,0.434
+FRA,France,MDG,Madagascar,1960,59,3.767,6.406
+ESP,Spain,MEX,Mexico,1821,198,0.609,0.485
+ESP,Spain,ARG,Argentina,1816,203,1.158,1.133
+ESP,Spain,COL,Colombia,1819,200,1.192,0.981
+ESP,Spain,CHL,Chile,1818,201,1.489,0.925
+ESP,Spain,PER,Peru,1821,198,1.188,1.506
+ESP,Spain,PHL,Philippines,1898,121,0.266,0.162
