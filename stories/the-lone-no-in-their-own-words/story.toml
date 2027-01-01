@@ -1,0 +1,28 @@
+# Story metadata. The build reads this file; it is not published.
+
+title = "The lone no, in their own words"
+dek = "When one country votes against 190 others at the UN, a delegate usually explains why, on the record. We found three of those explanations: Türkiye on the sea, India on arms control, Israel on a nuclear-free Middle East."
+date = 2027-01-07
+section = "UN votes"
+series = "UN votes, part 4"
+status = "draft"
+open = ["Date is a placeholder; the schedule thread confirms it.", "Add more cases if wanted: North Korea, Iran, Pakistan, Russia, and the US 2025 votes (their 2025 records are not yet in the UN Digital Library)."]
+after = "alone-against-the-world"
+tags = ["united-nations", "general-assembly", "voting", "turkiye", "india", "israel", "explanation-of-vote"]
+image = ""
+analysis = "analysis/un-votes"
+
+[[sources]]
+name = "UN General Assembly verbatim records A/74/PV.43 (10 Dec 2019), via the UN Digital Library"
+url = "https://digitallibrary.un.org/record/3852210"
+licence = "Copyright United Nations; non-commercial use with attribution"
+
+[[sources]]
+name = "UN First Committee verbatim records A/C.1/78/PV.26 (30 Oct 2023) and A/C.1/78/PV.29 (2 Nov 2023), via the UN Digital Library"
+url = "https://digitallibrary.un.org/record/4069863"
+licence = "Copyright United Nations; non-commercial use with attribution"
+
+[[sources]]
+name = "UN Dag Hammarskjöld Library: United Nations General Assembly Voting Data, version 6 (15 Oct 2026)"
+url = "https://digitallibrary.un.org/record/4060887"
+licence = "Copyright United Nations; non-commercial use with attribution"

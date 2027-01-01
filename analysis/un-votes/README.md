@@ -11,7 +11,8 @@ Data for the "UN votes" series:
    few times a year; re-run the workflow to pick up a new release.
 2. `fetch_vetoes.py` keeps the Library's Security Council veto list (`raw-un-vetoes`).
    The bulk files leave out drafts that failed, so vetoed drafts are only here.
-3. `prepare.py RAW_DIR` reads a checkout of `raw-un-votes` and writes the story CSVs.
+3. `fetch_records.py` downloads verbatim meeting records from the Digital Library (used by part 4).
+4. `prepare.py RAW_DIR` reads a checkout of `raw-un-votes` and writes the story CSVs.
 
 ```bash
 git clone -b raw-un-votes --depth 1 https://github.com/jawdat-rana/unexpected-signals.git /tmp/raw-un-votes
