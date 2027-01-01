@@ -54,6 +54,7 @@ apd001,APD,Apeldoorn,Apeldoorn,52.209578,5.9692
 apn001,APN,Alphen aan den Rijn,Alphen aan Den Rijn,52.12492,4.65789
 asa001,ASA,Amsterdam Amstel,Amsterdam,52.34701,4.91875
 asb002,ASB,Amsterdam Bijlmer ArenA,Amsterdam,52.311914,4.948114
+asd002,ASD,Amsterdam Centraal Oost,Amsterdam,52.37785,4.902062
 asd008,ASD,Amsterdam Centraal IJzijde West,Amsterdam,52.380095,4.898784
 asd009,BSLC,Amsterdam Noord,Amsterdam,52.402374,4.931019
 asd010,ASD,Amsterdam Centraal Stationsplein ,,52.378482,4.897678
@@ -277,6 +278,7 @@ ws001,WS,Winschoten,Winschoten,53.139314,7.035409
 wt003,WT,Weert,Weert,51.2493,5.70558
 wtv001,WTV,Westervoort,Westervoort,51.962695,5.969124
 ww001,WW,Winterswijk,Winterswijk,51.968415,6.714602
+ypb001,YPB,Den Haag Ypenburg,Den Haag Ypenburg,52.055471,4.389355
 zbm002,ZBM,Zaltbommel,Zaltbommel,51.80812,5.26288
 zl003,ZL,Zwolle Hanzeland,Zwolle,52.503322,6.089361
 zl004,ZL,Zwolle,Zwolle,52.505809,6.090895
