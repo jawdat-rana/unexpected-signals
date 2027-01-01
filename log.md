@@ -1,3 +1,11 @@
+Run at 2027-01-01 12:32 UTC, seasons [2026]
+
+| source | season | rows | coverage |
+| --- | --- | --- | --- |
+| Luchtmeetnet | 2026 | 3,825 | 138 series from 83 stations |
+| Umweltbundesamt | 2026 | 0 | 0 series from 78 stations |
+| KNMI | 2026 | 0 | 0 stations |
+
 Run at 2026-12-18 06:33 UTC, seasons [2025]
 
 | source | season | rows | coverage |
