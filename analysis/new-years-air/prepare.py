@@ -25,7 +25,6 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import json
-import math
 import statistics
 import sys
 from collections import defaultdict
@@ -151,6 +150,8 @@ def main(raw: Path) -> None:
             ]
             for season in seasons:
                 series = [values[(season, formula, country, s["id"])] for s in common]
+                if not series:  # e.g. Germany hasn't published the newest night yet
+                    continue
                 line = []
                 for i in range(HOURS):
                     hour = [v[i] for v in series if v[i] is not None]
@@ -165,7 +166,7 @@ def main(raw: Path) -> None:
                         for i in range(HOURS)
                         if v[i] is not None
                     ),
-                    default=(math.nan, "", 0),
+                    default=(0, "", 0),
                 )
                 summary.append(
                     {
@@ -220,6 +221,9 @@ def main(raw: Path) -> None:
         )
     for x in seasons:
         w = meta["wind"][str(x)]
+        if not any(v is not None for v in w):
+            print(f"wind {x}: no data yet")
+            continue
         night = [w[(h - 11) % 24] for h in NIGHT if w[(h - 11) % 24] is not None]
         print(
             f"wind {x}: night mean {statistics.fmean(night):.1f} m/s" if night else f"wind {x}: -"
