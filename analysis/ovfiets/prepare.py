@@ -31,6 +31,8 @@ Rules, so every number can be traced:
 - "Bigger pick-up points" normally hold 20 or more bikes: the 95th percentile of
   their count before the holidays is at least 20. "Ran dry" means 0 bikes for
   at least 30 minutes of daytime.
+- Nationwide totals use a median over three 10-minute steps to drop one-off spikes.
+- "Holiday" dry shares cover 19-30 December; New Year's Eve is its own column.
 - "Bikes in racks" is the sum over all pick-up points, counted only when at
   least 90% of the bigger points report. Bikes NS staff move between points
   stay in the total; bikes in repair or taken home overnight are not in it.
@@ -116,7 +118,9 @@ def main(data_dir: Path, last_day: str | None) -> None:
     complete = wide[big].notna().mean(axis=1) >= 0.9
     total[~complete] = float("nan")
 
-    total = total.round()
+    # One reading in a row is sometimes off (a snapshot where a few big points drop out
+    # or repeat): a median over 3 steps (30 minutes) removes those single spikes.
+    total = total.rolling(3, center=True, min_periods=2).median().round()
     hourly = total[total.index.minute == 0]
     daytime = (wide.index.hour >= DAY_HOURS[0]) & (wide.index.hour < DAY_HOURS[1])
     rows, profiles = [], []
@@ -174,7 +178,11 @@ def main(data_dir: Path, last_day: str | None) -> None:
         curves.append(c)
     profile = pd.concat(curves)[["series", "days", "minute", "racks"]]
 
-    hol = wide[days.map(lambda d: HOLIDAY[0] <= d <= HOLIDAY[1]).values]
+    nye = pd.Timestamp("2026-12-31").date()
+    # New Year's Eve is shown on its own; New Year's Day is still unfolding when the
+    # refresh runs, so the holiday share covers 19-30 December.
+    hol = wide[days.map(lambda d: HOLIDAY[0] <= d < nye).values]
+    eve = wide[days.map(lambda d: d == nye).values]
     wd = before[(before.index.dayofweek < 5)]
 
     def dry_share(frame):
@@ -187,6 +195,7 @@ def main(data_dir: Path, last_day: str | None) -> None:
             "size": size.round(),
             "dry_normal_weekday": dry_share(wd).round(3),
             "dry_holiday": dry_share(hol).round(3) if len(hol) else float("nan"),
+            "dry_nye": dry_share(eve).round(3) if len(eve) else float("nan"),
         }
     ).join(cat[["name", "city", "latitude", "longitude"]])
     places = places[places["size"] >= BIG].dropna(subset=["latitude"])

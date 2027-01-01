@@ -16,7 +16,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Line chart of OV-fiets bikes in racks nationwide, every hour. On weekdays the number falls from about 14,000 at night to between 2,500 and 8,000 in the day; at weekends it hardly moves. The Christmas holidays are shaded.");
+    .attr("aria-label", "Line chart of OV-fiets bikes in racks nationwide, every hour. On weekdays the number falls from about 14,000 at night to between 2,500 and 8,000 in the day; at weekends it hardly moves. The Christmas holidays are shaded. On 31 December the racks empty in the evening and refill on New Year's Day.");
 
   const end = x.domain()[1];
   if (end > HOLIDAY_START) {

@@ -1,67 +1,67 @@
 series,days,minute,racks
-Normal weekday,15,0,13684.0
+Normal weekday,15,0,13691.0
 Normal weekday,15,10,13704.0
 Normal weekday,15,20,13712.0
-Normal weekday,15,30,13717.0
-Normal weekday,15,40,13717.0
-Normal weekday,15,50,13714.0
+Normal weekday,15,30,13716.0
+Normal weekday,15,40,13716.0
+Normal weekday,15,50,13715.0
 Normal weekday,15,60,13710.0
-Normal weekday,15,70,13708.0
+Normal weekday,15,70,13707.0
 Normal weekday,15,80,13703.0
-Normal weekday,15,90,13701.0
+Normal weekday,15,90,13702.0
 Normal weekday,15,100,13701.0
 Normal weekday,15,110,13699.0
 Normal weekday,15,120,13699.0
-Normal weekday,15,130,13700.0
-Normal weekday,15,140,13680.0
+Normal weekday,15,130,13699.0
+Normal weekday,15,140,13700.0
 Normal weekday,15,150,13700.0
-Normal weekday,15,160,13702.0
+Normal weekday,15,160,13701.0
 Normal weekday,15,170,13702.0
 Normal weekday,15,180,13703.0
 Normal weekday,15,190,13703.0
 Normal weekday,15,200,13703.0
 Normal weekday,15,210,13703.0
 Normal weekday,15,220,13704.0
-Normal weekday,15,230,13703.0
+Normal weekday,15,230,13704.0
 Normal weekday,15,240,13704.0
-Normal weekday,15,250,13704.0
+Normal weekday,15,250,13705.0
 Normal weekday,15,260,13705.0
 Normal weekday,15,270,13705.0
 Normal weekday,15,280,13705.0
 Normal weekday,15,290,13706.0
 Normal weekday,15,300,13709.0
-Normal weekday,15,310,13704.0
-Normal weekday,15,320,13726.0
-Normal weekday,15,330,13712.0
+Normal weekday,15,310,13709.0
+Normal weekday,15,320,13708.0
+Normal weekday,15,330,13713.0
 Normal weekday,15,340,13715.0
-Normal weekday,15,350,13717.0
-Normal weekday,15,360,13710.0
-Normal weekday,15,370,13714.0
-Normal weekday,15,380,13711.0
+Normal weekday,15,350,13715.0
+Normal weekday,15,360,13712.0
+Normal weekday,15,370,13713.0
+Normal weekday,15,380,13710.0
 Normal weekday,15,390,13692.0
 Normal weekday,15,400,13658.0
 Normal weekday,15,410,13610.0
 Normal weekday,15,420,13537.0
-Normal weekday,15,430,13423.0
-Normal weekday,15,440,13271.0
+Normal weekday,15,430,13424.0
+Normal weekday,15,440,13259.0
 Normal weekday,15,450,13017.0
-Normal weekday,15,460,12657.0
-Normal weekday,15,470,12242.0
+Normal weekday,15,460,12665.0
+Normal weekday,15,470,12212.0
 Normal weekday,15,480,11677.0
 Normal weekday,15,490,11052.0
 Normal weekday,15,500,10222.0
 Normal weekday,15,510,9408.0
-Normal weekday,15,520,8582.0
-Normal weekday,15,530,7909.0
+Normal weekday,15,520,8611.0
+Normal weekday,15,530,7755.0
 Normal weekday,15,540,7190.0
 Normal weekday,15,550,6762.0
 Normal weekday,15,560,6416.0
 Normal weekday,15,570,6152.0
-Normal weekday,15,580,5920.0
-Normal weekday,15,590,5977.0
+Normal weekday,15,580,5933.0
+Normal weekday,15,590,5735.0
 Normal weekday,15,600,5597.0
-Normal weekday,15,610,5500.0
-Normal weekday,15,620,5674.0
+Normal weekday,15,610,5504.0
+Normal weekday,15,620,5417.0
 Normal weekday,15,630,5333.0
 Normal weekday,15,640,5261.0
 Normal weekday,15,650,5191.0
@@ -69,24 +69,24 @@ Normal weekday,15,660,5142.0
 Normal weekday,15,670,5114.0
 Normal weekday,15,680,5073.0
 Normal weekday,15,690,5043.0
-Normal weekday,15,700,5016.0
-Normal weekday,15,710,5262.0
-Normal weekday,15,720,4962.0
-Normal weekday,15,730,4957.0
+Normal weekday,15,700,5017.0
+Normal weekday,15,710,4981.0
+Normal weekday,15,720,4963.0
+Normal weekday,15,730,4958.0
 Normal weekday,15,740,4954.0
-Normal weekday,15,750,4952.0
+Normal weekday,15,750,4949.0
 Normal weekday,15,760,4935.0
-Normal weekday,15,770,5199.0
+Normal weekday,15,770,4921.0
 Normal weekday,15,780,4920.0
-Normal weekday,15,790,4927.0
-Normal weekday,15,800,4926.0
-Normal weekday,15,810,4932.0
-Normal weekday,15,820,4928.0
-Normal weekday,15,830,5217.0
-Normal weekday,15,840,4947.0
+Normal weekday,15,790,4925.0
+Normal weekday,15,800,4929.0
+Normal weekday,15,810,4930.0
+Normal weekday,15,820,4931.0
+Normal weekday,15,830,4934.0
+Normal weekday,15,840,4948.0
 Normal weekday,15,850,4988.0
-Normal weekday,15,860,5027.0
-Normal weekday,15,870,5065.0
+Normal weekday,15,860,5025.0
+Normal weekday,15,870,5066.0
 Normal weekday,15,880,5107.0
 Normal weekday,15,890,5158.0
 Normal weekday,15,900,5232.0
@@ -94,38 +94,38 @@ Normal weekday,15,910,5346.0
 Normal weekday,15,920,5486.0
 Normal weekday,15,930,5626.0
 Normal weekday,15,940,5816.0
-Normal weekday,15,950,6277.0
-Normal weekday,15,960,6262.0
+Normal weekday,15,950,6023.0
+Normal weekday,15,960,6266.0
 Normal weekday,15,970,6570.0
-Normal weekday,15,980,7215.0
-Normal weekday,15,990,7343.0
+Normal weekday,15,980,6976.0
+Normal weekday,15,990,7349.0
 Normal weekday,15,1000,7819.0
 Normal weekday,15,1010,8317.0
 Normal weekday,15,1020,8815.0
 Normal weekday,15,1030,9411.0
 Normal weekday,15,1040,10016.0
-Normal weekday,15,1050,10446.0
-Normal weekday,15,1060,10737.0
+Normal weekday,15,1050,10442.0
+Normal weekday,15,1060,10732.0
 Normal weekday,15,1070,10913.0
 Normal weekday,15,1080,10993.0
 Normal weekday,15,1090,11048.0
 Normal weekday,15,1100,11062.0
-Normal weekday,15,1110,11070.0
-Normal weekday,15,1120,11061.0
-Normal weekday,15,1130,11031.0
-Normal weekday,15,1140,11007.0
-Normal weekday,15,1150,10990.0
-Normal weekday,15,1160,11282.0
-Normal weekday,15,1170,10960.0
+Normal weekday,15,1110,11069.0
+Normal weekday,15,1120,11060.0
+Normal weekday,15,1130,11030.0
+Normal weekday,15,1140,11008.0
+Normal weekday,15,1150,10997.0
+Normal weekday,15,1160,10983.0
+Normal weekday,15,1170,10961.0
 Normal weekday,15,1180,10957.0
 Normal weekday,15,1190,10959.0
 Normal weekday,15,1200,10969.0
 Normal weekday,15,1210,11001.0
-Normal weekday,15,1220,11033.0
+Normal weekday,15,1220,11034.0
 Normal weekday,15,1230,11082.0
-Normal weekday,15,1240,11144.0
-Normal weekday,15,1250,11203.0
-Normal weekday,15,1260,11277.0
+Normal weekday,15,1240,11143.0
+Normal weekday,15,1250,11204.0
+Normal weekday,15,1260,11281.0
 Normal weekday,15,1270,11359.0
 Normal weekday,15,1280,11438.0
 Normal weekday,15,1290,11533.0
@@ -133,16 +133,16 @@ Normal weekday,15,1300,11623.0
 Normal weekday,15,1310,11720.0
 Normal weekday,15,1320,11823.0
 Normal weekday,15,1330,11934.0
-Normal weekday,15,1340,12328.0
-Normal weekday,15,1350,12159.0
+Normal weekday,15,1340,12058.0
+Normal weekday,15,1350,12171.0
 Normal weekday,15,1360,12269.0
-Normal weekday,15,1370,12606.0
-Normal weekday,15,1380,12463.0
+Normal weekday,15,1370,12369.0
+Normal weekday,15,1380,12477.0
 Normal weekday,15,1390,12566.0
 Normal weekday,15,1400,12653.0
 Normal weekday,15,1410,12736.0
 Normal weekday,15,1420,12822.0
-Normal weekday,15,1430,12886.0
+Normal weekday,15,1430,12885.0
 Normal Saturday,3,0,10838.0
 Normal Saturday,3,10,10957.0
 Normal Saturday,3,20,11104.0
@@ -150,11 +150,11 @@ Normal Saturday,3,30,11185.0
 Normal Saturday,3,40,11264.0
 Normal Saturday,3,50,11319.0
 Normal Saturday,3,60,11373.0
-Normal Saturday,3,70,11425.0
-Normal Saturday,3,80,11442.0
+Normal Saturday,3,70,11424.0
+Normal Saturday,3,80,11443.0
 Normal Saturday,3,90,11454.0
-Normal Saturday,3,100,11470.0
-Normal Saturday,3,110,11480.0
+Normal Saturday,3,100,11468.0
+Normal Saturday,3,110,11482.0
 Normal Saturday,3,120,11503.0
 Normal Saturday,3,130,11541.0
 Normal Saturday,3,140,11556.0
@@ -163,8 +163,8 @@ Normal Saturday,3,160,11574.0
 Normal Saturday,3,170,11583.0
 Normal Saturday,3,180,11590.0
 Normal Saturday,3,190,11611.0
-Normal Saturday,3,200,11617.0
-Normal Saturday,3,210,11624.0
+Normal Saturday,3,200,11615.0
+Normal Saturday,3,210,11626.0
 Normal Saturday,3,220,11630.0
 Normal Saturday,3,230,11639.0
 Normal Saturday,3,240,11644.0
@@ -172,27 +172,27 @@ Normal Saturday,3,250,11658.0
 Normal Saturday,3,260,11662.0
 Normal Saturday,3,270,11669.0
 Normal Saturday,3,280,11671.0
-Normal Saturday,3,290,11964.0
-Normal Saturday,3,300,11691.0
+Normal Saturday,3,290,11683.0
+Normal Saturday,3,300,11693.0
 Normal Saturday,3,310,11698.0
 Normal Saturday,3,320,11702.0
 Normal Saturday,3,330,11707.0
-Normal Saturday,3,340,11718.0
-Normal Saturday,3,350,11720.0
+Normal Saturday,3,340,11717.0
+Normal Saturday,3,350,11721.0
 Normal Saturday,3,360,11726.0
 Normal Saturday,3,370,11734.0
-Normal Saturday,3,380,11738.0
+Normal Saturday,3,380,11737.0
 Normal Saturday,3,390,11743.0
 Normal Saturday,3,400,11744.0
-Normal Saturday,3,410,11741.0
-Normal Saturday,3,420,11729.0
+Normal Saturday,3,410,11740.0
+Normal Saturday,3,420,11731.0
 Normal Saturday,3,430,11726.0
-Normal Saturday,3,440,11723.0
-Normal Saturday,3,450,11720.0
-Normal Saturday,3,460,11721.0
-Normal Saturday,3,470,11713.0
-Normal Saturday,3,480,11713.0
-Normal Saturday,3,490,11712.0
+Normal Saturday,3,440,11722.0
+Normal Saturday,3,450,11721.0
+Normal Saturday,3,460,11720.0
+Normal Saturday,3,470,11714.0
+Normal Saturday,3,480,11714.0
+Normal Saturday,3,490,11710.0
 Normal Saturday,3,500,11696.0
 Normal Saturday,3,510,11677.0
 Normal Saturday,3,520,11653.0
@@ -218,8 +218,8 @@ Normal Saturday,3,710,10677.0
 Normal Saturday,3,720,10614.0
 Normal Saturday,3,730,10556.0
 Normal Saturday,3,740,10471.0
-Normal Saturday,3,750,10409.0
-Normal Saturday,3,760,10375.0
+Normal Saturday,3,750,10421.0
+Normal Saturday,3,760,10368.0
 Normal Saturday,3,770,10293.0
 Normal Saturday,3,780,10205.0
 Normal Saturday,3,790,10145.0
@@ -240,10 +240,10 @@ Normal Saturday,3,930,9132.0
 Normal Saturday,3,940,9103.0
 Normal Saturday,3,950,9022.0
 Normal Saturday,3,960,8961.0
-Normal Saturday,3,970,8918.0
+Normal Saturday,3,970,8919.0
 Normal Saturday,3,980,8886.0
 Normal Saturday,3,990,8881.0
-Normal Saturday,3,1000,8851.0
+Normal Saturday,3,1000,8849.0
 Normal Saturday,3,1010,8813.0
 Normal Saturday,3,1020,8795.0
 Normal Saturday,3,1030,8760.0
@@ -256,17 +256,17 @@ Normal Saturday,3,1090,8396.0
 Normal Saturday,3,1100,8305.0
 Normal Saturday,3,1110,8233.0
 Normal Saturday,3,1120,8198.0
-Normal Saturday,3,1130,8140.0
+Normal Saturday,3,1130,8141.0
 Normal Saturday,3,1140,8124.0
 Normal Saturday,3,1150,8107.0
 Normal Saturday,3,1160,8074.0
-Normal Saturday,3,1170,8059.0
+Normal Saturday,3,1170,8060.0
 Normal Saturday,3,1180,8053.0
 Normal Saturday,3,1190,8049.0
 Normal Saturday,3,1200,8044.0
 Normal Saturday,3,1210,8033.0
-Normal Saturday,3,1220,8018.0
-Normal Saturday,3,1230,8028.0
+Normal Saturday,3,1220,8023.0
+Normal Saturday,3,1230,8032.0
 Normal Saturday,3,1240,8059.0
 Normal Saturday,3,1250,8081.0
 Normal Saturday,3,1260,8116.0
@@ -287,188 +287,188 @@ Normal Saturday,3,1400,9594.0
 Normal Saturday,3,1410,9745.0
 Normal Saturday,3,1420,9934.0
 Normal Saturday,3,1430,10082.0
-Holiday weekday,3,0,14006.0
-Holiday weekday,3,10,13747.0
-Holiday weekday,3,20,13844.0
-Holiday weekday,3,30,14039.0
-Holiday weekday,3,40,13767.0
-Holiday weekday,3,50,14031.0
-Holiday weekday,3,60,14031.0
-Holiday weekday,3,70,14024.0
-Holiday weekday,3,80,14018.0
-Holiday weekday,3,90,14015.0
-Holiday weekday,3,100,13907.0
-Holiday weekday,3,110,13997.0
-Holiday weekday,3,120,13997.0
-Holiday weekday,3,130,13999.0
-Holiday weekday,3,140,13998.0
-Holiday weekday,3,150,13999.0
-Holiday weekday,3,160,13772.0
-Holiday weekday,3,170,14000.0
-Holiday weekday,3,180,14000.0
-Holiday weekday,3,190,14002.0
-Holiday weekday,3,200,13817.0
-Holiday weekday,3,210,14003.0
-Holiday weekday,3,220,13785.0
-Holiday weekday,3,230,14005.0
-Holiday weekday,3,240,14005.0
-Holiday weekday,3,250,14005.0
-Holiday weekday,3,260,13816.0
-Holiday weekday,3,270,14009.0
-Holiday weekday,3,280,13894.0
-Holiday weekday,3,290,13818.0
-Holiday weekday,3,300,14015.0
-Holiday weekday,3,310,13680.0
-Holiday weekday,3,320,13890.0
-Holiday weekday,3,330,14030.0
-Holiday weekday,3,340,13805.0
-Holiday weekday,3,350,14051.0
-Holiday weekday,3,360,14039.0
-Holiday weekday,3,370,14043.0
-Holiday weekday,3,380,14043.0
-Holiday weekday,3,390,14035.0
-Holiday weekday,3,400,13782.0
-Holiday weekday,3,410,13978.0
-Holiday weekday,3,420,13939.0
-Holiday weekday,3,430,13891.0
-Holiday weekday,3,440,13794.0
-Holiday weekday,3,450,13674.0
-Holiday weekday,3,460,13342.0
-Holiday weekday,3,470,13263.0
-Holiday weekday,3,480,12986.0
-Holiday weekday,3,490,12718.0
-Holiday weekday,3,500,12779.0
-Holiday weekday,3,510,11890.0
-Holiday weekday,3,520,11481.0
-Holiday weekday,3,530,10947.0
-Holiday weekday,3,540,10606.0
-Holiday weekday,3,550,11441.0
-Holiday weekday,3,560,10157.0
-Holiday weekday,3,570,9998.0
-Holiday weekday,3,580,9860.0
-Holiday weekday,3,590,9737.0
-Holiday weekday,3,600,9629.0
-Holiday weekday,3,610,9557.0
-Holiday weekday,3,620,9496.0
-Holiday weekday,3,630,9427.0
-Holiday weekday,3,640,9335.0
-Holiday weekday,3,650,9281.0
-Holiday weekday,3,660,9217.0
-Holiday weekday,3,670,10653.0
-Holiday weekday,3,680,9127.0
-Holiday weekday,3,690,9085.0
-Holiday weekday,3,700,9864.0
-Holiday weekday,3,710,9001.0
-Holiday weekday,3,720,8963.0
-Holiday weekday,3,730,10513.0
-Holiday weekday,3,740,8913.0
-Holiday weekday,3,750,8899.0
-Holiday weekday,3,760,12003.0
-Holiday weekday,3,770,8845.0
-Holiday weekday,3,780,8815.0
-Holiday weekday,3,790,10374.0
-Holiday weekday,3,800,8805.0
-Holiday weekday,3,810,8795.0
-Holiday weekday,3,820,9675.0
-Holiday weekday,3,830,8788.0
-Holiday weekday,3,840,8801.0
-Holiday weekday,3,850,11279.0
-Holiday weekday,3,860,8819.0
-Holiday weekday,3,870,8827.0
-Holiday weekday,3,880,8851.0
-Holiday weekday,3,890,8883.0
-Holiday weekday,3,900,8928.0
-Holiday weekday,3,910,10522.0
-Holiday weekday,3,920,9057.0
-Holiday weekday,3,930,9170.0
-Holiday weekday,3,940,12156.0
-Holiday weekday,3,950,9394.0
-Holiday weekday,3,960,9536.0
-Holiday weekday,3,970,11609.0
-Holiday weekday,3,980,9906.0
-Holiday weekday,3,990,10153.0
-Holiday weekday,3,1000,10359.0
-Holiday weekday,3,1010,10711.0
-Holiday weekday,3,1020,11042.0
-Holiday weekday,3,1030,11342.0
-Holiday weekday,3,1040,11784.0
-Holiday weekday,3,1050,12094.0
-Holiday weekday,3,1060,12948.0
-Holiday weekday,3,1070,12403.0
-Holiday weekday,3,1080,12474.0
-Holiday weekday,3,1090,12527.0
-Holiday weekday,3,1100,12572.0
-Holiday weekday,3,1110,12605.0
-Holiday weekday,3,1120,12962.0
-Holiday weekday,3,1130,12614.0
-Holiday weekday,3,1140,12644.0
-Holiday weekday,3,1150,12752.0
-Holiday weekday,3,1160,12692.0
-Holiday weekday,3,1170,12717.0
-Holiday weekday,3,1180,12942.0
-Holiday weekday,3,1190,12755.0
-Holiday weekday,3,1200,12769.0
-Holiday weekday,3,1210,12805.0
-Holiday weekday,3,1220,12842.0
-Holiday weekday,3,1230,12867.0
-Holiday weekday,3,1240,13091.0
-Holiday weekday,3,1250,12965.0
-Holiday weekday,3,1260,13010.0
-Holiday weekday,3,1270,13103.0
-Holiday weekday,3,1280,13131.0
-Holiday weekday,3,1290,13196.0
-Holiday weekday,3,1300,13237.0
-Holiday weekday,3,1310,13327.0
-Holiday weekday,3,1320,13394.0
-Holiday weekday,3,1330,13375.0
-Holiday weekday,3,1340,13533.0
-Holiday weekday,3,1350,13608.0
-Holiday weekday,3,1360,13529.0
-Holiday weekday,3,1370,13757.0
-Holiday weekday,3,1380,13840.0
-Holiday weekday,3,1390,13908.0
-Holiday weekday,3,1400,13986.0
-Holiday weekday,3,1410,14047.0
-Holiday weekday,3,1420,13622.0
-Holiday weekday,3,1430,14124.0
+Holiday weekday,6,0,13908.0
+Holiday weekday,6,10,13938.0
+Holiday weekday,6,20,13969.0
+Holiday weekday,6,30,13984.0
+Holiday weekday,6,40,13988.0
+Holiday weekday,6,50,13958.0
+Holiday weekday,6,60,13957.0
+Holiday weekday,6,70,13916.0
+Holiday weekday,6,80,13913.0
+Holiday weekday,6,90,13912.0
+Holiday weekday,6,100,13897.0
+Holiday weekday,6,110,13881.0
+Holiday weekday,6,120,13881.0
+Holiday weekday,6,130,13883.0
+Holiday weekday,6,140,13952.0
+Holiday weekday,6,150,13954.0
+Holiday weekday,6,160,13955.0
+Holiday weekday,6,170,13956.0
+Holiday weekday,6,180,13957.0
+Holiday weekday,6,190,13957.0
+Holiday weekday,6,200,13961.0
+Holiday weekday,6,210,13962.0
+Holiday weekday,6,220,13964.0
+Holiday weekday,6,230,13965.0
+Holiday weekday,6,240,13966.0
+Holiday weekday,6,250,13968.0
+Holiday weekday,6,260,13970.0
+Holiday weekday,6,270,13971.0
+Holiday weekday,6,280,13933.0
+Holiday weekday,6,290,13940.0
+Holiday weekday,6,300,13957.0
+Holiday weekday,6,310,13958.0
+Holiday weekday,6,320,13977.0
+Holiday weekday,6,330,14004.0
+Holiday weekday,6,340,14013.0
+Holiday weekday,6,350,14028.0
+Holiday weekday,6,360,14029.0
+Holiday weekday,6,370,14026.0
+Holiday weekday,6,380,14023.0
+Holiday weekday,6,390,14018.0
+Holiday weekday,6,400,13998.0
+Holiday weekday,6,410,13976.0
+Holiday weekday,6,420,13950.0
+Holiday weekday,6,430,13898.0
+Holiday weekday,6,440,13800.0
+Holiday weekday,6,450,13711.0
+Holiday weekday,6,460,13582.0
+Holiday weekday,6,470,13388.0
+Holiday weekday,6,480,13211.0
+Holiday weekday,6,490,13061.0
+Holiday weekday,6,500,12811.0
+Holiday weekday,6,510,12456.0
+Holiday weekday,6,520,12182.0
+Holiday weekday,6,530,11812.0
+Holiday weekday,6,540,11666.0
+Holiday weekday,6,550,11492.0
+Holiday weekday,6,560,11318.0
+Holiday weekday,6,570,11190.0
+Holiday weekday,6,580,11096.0
+Holiday weekday,6,590,11011.0
+Holiday weekday,6,600,10928.0
+Holiday weekday,6,610,10874.0
+Holiday weekday,6,620,10827.0
+Holiday weekday,6,630,10766.0
+Holiday weekday,6,640,10690.0
+Holiday weekday,6,650,10634.0
+Holiday weekday,6,660,10600.0
+Holiday weekday,6,670,10563.0
+Holiday weekday,6,680,10513.0
+Holiday weekday,6,690,10479.0
+Holiday weekday,6,700,10439.0
+Holiday weekday,6,710,10390.0
+Holiday weekday,6,720,10362.0
+Holiday weekday,6,730,10339.0
+Holiday weekday,6,740,10297.0
+Holiday weekday,6,750,10260.0
+Holiday weekday,6,760,10248.0
+Holiday weekday,6,770,10196.0
+Holiday weekday,6,780,10172.0
+Holiday weekday,6,790,10140.0
+Holiday weekday,6,800,10121.0
+Holiday weekday,6,810,10110.0
+Holiday weekday,6,820,10088.0
+Holiday weekday,6,830,10076.0
+Holiday weekday,6,840,10072.0
+Holiday weekday,6,850,10073.0
+Holiday weekday,6,860,10066.0
+Holiday weekday,6,870,10068.0
+Holiday weekday,6,880,10077.0
+Holiday weekday,6,890,10086.0
+Holiday weekday,6,900,10108.0
+Holiday weekday,6,910,10154.0
+Holiday weekday,6,920,10212.0
+Holiday weekday,6,930,10255.0
+Holiday weekday,6,940,10388.0
+Holiday weekday,6,950,10463.0
+Holiday weekday,6,960,10500.0
+Holiday weekday,6,970,10678.0
+Holiday weekday,6,980,10850.0
+Holiday weekday,6,990,10925.0
+Holiday weekday,6,1000,11079.0
+Holiday weekday,6,1010,11309.0
+Holiday weekday,6,1020,11529.0
+Holiday weekday,6,1030,11778.0
+Holiday weekday,6,1040,12060.0
+Holiday weekday,6,1050,12240.0
+Holiday weekday,6,1060,12405.0
+Holiday weekday,6,1070,12452.0
+Holiday weekday,6,1080,12452.0
+Holiday weekday,6,1090,12478.0
+Holiday weekday,6,1100,12499.0
+Holiday weekday,6,1110,12517.0
+Holiday weekday,6,1120,12520.0
+Holiday weekday,6,1130,12521.0
+Holiday weekday,6,1140,12523.0
+Holiday weekday,6,1150,12540.0
+Holiday weekday,6,1160,12550.0
+Holiday weekday,6,1170,12558.0
+Holiday weekday,6,1180,12580.0
+Holiday weekday,6,1190,12586.0
+Holiday weekday,6,1200,12596.0
+Holiday weekday,6,1210,12629.0
+Holiday weekday,6,1220,12662.0
+Holiday weekday,6,1230,12684.0
+Holiday weekday,6,1240,12738.0
+Holiday weekday,6,1250,12774.0
+Holiday weekday,6,1260,12797.0
+Holiday weekday,6,1270,12861.0
+Holiday weekday,6,1280,12918.0
+Holiday weekday,6,1290,12957.0
+Holiday weekday,6,1300,13008.0
+Holiday weekday,6,1310,13082.0
+Holiday weekday,6,1320,13134.0
+Holiday weekday,6,1330,13203.0
+Holiday weekday,6,1340,13294.0
+Holiday weekday,6,1350,13347.0
+Holiday weekday,6,1360,13396.0
+Holiday weekday,6,1370,13492.0
+Holiday weekday,6,1380,13568.0
+Holiday weekday,6,1390,13634.0
+Holiday weekday,6,1400,13726.0
+Holiday weekday,6,1410,13766.0
+Holiday weekday,6,1420,13823.0
+Holiday weekday,6,1430,13890.0
 Christmas Eve,1,0,14301.0
 Christmas Eve,1,10,14357.0
 Christmas Eve,1,20,14384.0
-Christmas Eve,1,30,14411.0
-Christmas Eve,1,40,13409.0
-Christmas Eve,1,50,14377.0
+Christmas Eve,1,30,14384.0
+Christmas Eve,1,40,14377.0
+Christmas Eve,1,50,14373.0
 Christmas Eve,1,60,14373.0
 Christmas Eve,1,70,14367.0
 Christmas Eve,1,80,14356.0
 Christmas Eve,1,90,14356.0
-Christmas Eve,1,100,14354.0
+Christmas Eve,1,100,14356.0
 Christmas Eve,1,110,14357.0
-Christmas Eve,1,120,14359.0
-Christmas Eve,1,130,13984.0
-Christmas Eve,1,140,14744.0
+Christmas Eve,1,120,14357.0
+Christmas Eve,1,130,14359.0
+Christmas Eve,1,140,14740.0
 Christmas Eve,1,150,14740.0
-Christmas Eve,1,160,13984.0
+Christmas Eve,1,160,14740.0
 Christmas Eve,1,170,14744.0
-Christmas Eve,1,180,14745.0
-Christmas Eve,1,190,14744.0
+Christmas Eve,1,180,14744.0
+Christmas Eve,1,190,14745.0
 Christmas Eve,1,200,14749.0
 Christmas Eve,1,210,14749.0
-Christmas Eve,1,220,13988.0
+Christmas Eve,1,220,14748.0
 Christmas Eve,1,230,14748.0
-Christmas Eve,1,240,14749.0
+Christmas Eve,1,240,14748.0
 Christmas Eve,1,250,14747.0
-Christmas Eve,1,260,14746.0
-Christmas Eve,1,270,14752.0
-Christmas Eve,1,280,14338.0
+Christmas Eve,1,260,14747.0
+Christmas Eve,1,270,14746.0
+Christmas Eve,1,280,14357.0
 Christmas Eve,1,290,14357.0
-Christmas Eve,1,300,14362.0
-Christmas Eve,1,310,13214.0
+Christmas Eve,1,300,14357.0
+Christmas Eve,1,310,14362.0
 Christmas Eve,1,320,14422.0
 Christmas Eve,1,330,14423.0
 Christmas Eve,1,340,14425.0
 Christmas Eve,1,350,14425.0
-Christmas Eve,1,360,14413.0
-Christmas Eve,1,370,14425.0
+Christmas Eve,1,360,14425.0
+Christmas Eve,1,370,14415.0
 Christmas Eve,1,380,14415.0
 Christmas Eve,1,390,14413.0
 Christmas Eve,1,400,14403.0
@@ -480,11 +480,11 @@ Christmas Eve,1,450,14253.0
 Christmas Eve,1,460,14191.0
 Christmas Eve,1,470,14100.0
 Christmas Eve,1,480,14010.0
-Christmas Eve,1,490,13327.0
-Christmas Eve,1,500,13794.0
+Christmas Eve,1,490,13794.0
+Christmas Eve,1,500,13684.0
 Christmas Eve,1,510,13684.0
-Christmas Eve,1,520,13300.0
-Christmas Eve,1,530,13457.0
+Christmas Eve,1,520,13457.0
+Christmas Eve,1,530,13343.0
 Christmas Eve,1,540,13343.0
 Christmas Eve,1,550,13284.0
 Christmas Eve,1,560,13233.0
@@ -497,19 +497,19 @@ Christmas Eve,1,620,13025.0
 Christmas Eve,1,630,13020.0
 Christmas Eve,1,640,12992.0
 Christmas Eve,1,650,12936.0
-Christmas Eve,1,660,12912.0
-Christmas Eve,1,670,13258.0
+Christmas Eve,1,660,12936.0
+Christmas Eve,1,670,12912.0
 Christmas Eve,1,680,12900.0
 Christmas Eve,1,690,12892.0
 Christmas Eve,1,700,12858.0
 Christmas Eve,1,710,12834.0
 Christmas Eve,1,720,12834.0
-Christmas Eve,1,730,13249.0
+Christmas Eve,1,730,12847.0
 Christmas Eve,1,740,12847.0
 Christmas Eve,1,750,12840.0
-Christmas Eve,1,760,12838.0
-Christmas Eve,1,770,12850.0
-Christmas Eve,1,780,12844.0
+Christmas Eve,1,760,12840.0
+Christmas Eve,1,770,12844.0
+Christmas Eve,1,780,12850.0
 Christmas Eve,1,790,12864.0
 Christmas Eve,1,800,12877.0
 Christmas Eve,1,810,12884.0
@@ -532,10 +532,10 @@ Christmas Eve,1,970,13327.0
 Christmas Eve,1,980,13389.0
 Christmas Eve,1,990,13450.0
 Christmas Eve,1,1000,13466.0
-Christmas Eve,1,1010,13486.0
+Christmas Eve,1,1010,13468.0
 Christmas Eve,1,1020,13468.0
-Christmas Eve,1,1030,13285.0
-Christmas Eve,1,1040,13405.0
+Christmas Eve,1,1030,13405.0
+Christmas Eve,1,1040,13324.0
 Christmas Eve,1,1050,13324.0
 Christmas Eve,1,1060,13324.0
 Christmas Eve,1,1070,13253.0
@@ -545,8 +545,8 @@ Christmas Eve,1,1100,13152.0
 Christmas Eve,1,1110,13077.0
 Christmas Eve,1,1120,13050.0
 Christmas Eve,1,1130,13005.0
-Christmas Eve,1,1140,12980.0
-Christmas Eve,1,1150,13251.0
+Christmas Eve,1,1140,13005.0
+Christmas Eve,1,1150,12980.0
 Christmas Eve,1,1160,12939.0
 Christmas Eve,1,1170,12927.0
 Christmas Eve,1,1180,12925.0
@@ -555,8 +555,8 @@ Christmas Eve,1,1200,12911.0
 Christmas Eve,1,1210,12911.0
 Christmas Eve,1,1220,12921.0
 Christmas Eve,1,1230,12927.0
-Christmas Eve,1,1240,13274.0
-Christmas Eve,1,1250,12940.0
+Christmas Eve,1,1240,12940.0
+Christmas Eve,1,1250,12970.0
 Christmas Eve,1,1260,12970.0
 Christmas Eve,1,1270,12984.0
 Christmas Eve,1,1280,13009.0
@@ -572,8 +572,8 @@ Christmas Eve,1,1370,13348.0
 Christmas Eve,1,1380,13425.0
 Christmas Eve,1,1390,13487.0
 Christmas Eve,1,1400,13559.0
-Christmas Eve,1,1410,13647.0
-Christmas Eve,1,1420,13420.0
+Christmas Eve,1,1410,13559.0
+Christmas Eve,1,1420,13647.0
 Christmas Eve,1,1430,13799.0
 Christmas Day,1,0,13841.0
 Christmas Day,1,10,13895.0
@@ -581,76 +581,76 @@ Christmas Day,1,20,13938.0
 Christmas Day,1,30,13963.0
 Christmas Day,1,40,13986.0
 Christmas Day,1,50,13996.0
-Christmas Day,1,60,13998.0
-Christmas Day,1,70,13139.0
-Christmas Day,1,80,13908.0
-Christmas Day,1,90,13907.0
+Christmas Day,1,60,13996.0
+Christmas Day,1,70,13908.0
+Christmas Day,1,80,13907.0
+Christmas Day,1,90,13908.0
 Christmas Day,1,100,13909.0
 Christmas Day,1,110,13909.0
-Christmas Day,1,120,13914.0
-Christmas Day,1,130,13665.0
+Christmas Day,1,120,13909.0
+Christmas Day,1,130,13914.0
 Christmas Day,1,140,14328.0
 Christmas Day,1,150,14328.0
 Christmas Day,1,160,14329.0
 Christmas Day,1,170,14329.0
 Christmas Day,1,180,14329.0
-Christmas Day,1,190,14330.0
+Christmas Day,1,190,14329.0
 Christmas Day,1,200,14328.0
 Christmas Day,1,210,14328.0
 Christmas Day,1,220,14329.0
 Christmas Day,1,230,14329.0
-Christmas Day,1,240,14331.0
+Christmas Day,1,240,14330.0
 Christmas Day,1,250,14330.0
-Christmas Day,1,260,14329.0
-Christmas Day,1,270,14330.0
-Christmas Day,1,280,13591.0
+Christmas Day,1,260,14330.0
+Christmas Day,1,270,14329.0
+Christmas Day,1,280,14310.0
 Christmas Day,1,290,14310.0
 Christmas Day,1,300,14314.0
-Christmas Day,1,310,14316.0
-Christmas Day,1,320,13950.0
+Christmas Day,1,310,14314.0
+Christmas Day,1,320,13952.0
 Christmas Day,1,330,13952.0
 Christmas Day,1,340,13973.0
-Christmas Day,1,350,14022.0
+Christmas Day,1,350,14006.0
 Christmas Day,1,360,14006.0
-Christmas Day,1,370,13326.0
-Christmas Day,1,380,14011.0
+Christmas Day,1,370,14006.0
+Christmas Day,1,380,14009.0
 Christmas Day,1,390,14009.0
 Christmas Day,1,400,14008.0
 Christmas Day,1,410,14005.0
 Christmas Day,1,420,14001.0
-Christmas Day,1,430,13386.0
-Christmas Day,1,440,14005.0
+Christmas Day,1,430,14001.0
+Christmas Day,1,440,14002.0
 Christmas Day,1,450,14002.0
-Christmas Day,1,460,13386.0
-Christmas Day,1,470,13999.0
+Christmas Day,1,460,13999.0
+Christmas Day,1,470,13998.0
 Christmas Day,1,480,13998.0
 Christmas Day,1,490,13997.0
-Christmas Day,1,500,13995.0
+Christmas Day,1,500,13997.0
 Christmas Day,1,510,14003.0
 Christmas Day,1,520,14010.0
 Christmas Day,1,530,14010.0
 Christmas Day,1,540,14030.0
-Christmas Day,1,550,14031.0
-Christmas Day,1,560,14025.0
-Christmas Day,1,570,14036.0
-Christmas Day,1,580,13381.0
-Christmas Day,1,590,14009.0
+Christmas Day,1,550,14030.0
+Christmas Day,1,560,14031.0
+Christmas Day,1,570,14025.0
+Christmas Day,1,580,14009.0
+Christmas Day,1,590,14004.0
 Christmas Day,1,600,14004.0
-Christmas Day,1,610,13377.0
-Christmas Day,1,620,13985.0
+Christmas Day,1,610,13985.0
+Christmas Day,1,620,13976.0
 Christmas Day,1,630,13976.0
-Christmas Day,1,640,13379.0
-Christmas Day,1,650,13970.0
+Christmas Day,1,640,13970.0
+Christmas Day,1,650,13951.0
 Christmas Day,1,660,13951.0
-Christmas Day,1,670,13917.0
-Christmas Day,1,680,13922.0
+Christmas Day,1,670,13922.0
+Christmas Day,1,680,13919.0
 Christmas Day,1,690,13919.0
-Christmas Day,1,700,13382.0
-Christmas Day,1,710,13899.0
+Christmas Day,1,700,13899.0
+Christmas Day,1,710,13848.0
 Christmas Day,1,720,13848.0
-Christmas Day,1,730,13377.0
+Christmas Day,1,730,13823.0
 Christmas Day,1,740,13823.0
-Christmas Day,1,750,13839.0
+Christmas Day,1,750,13823.0
 Christmas Day,1,760,13799.0
 Christmas Day,1,770,13775.0
 Christmas Day,1,780,13757.0
@@ -674,15 +674,15 @@ Christmas Day,1,950,12975.0
 Christmas Day,1,960,12922.0
 Christmas Day,1,970,12856.0
 Christmas Day,1,980,12821.0
-Christmas Day,1,990,12785.0
-Christmas Day,1,1000,13322.0
+Christmas Day,1,990,12821.0
+Christmas Day,1,1000,12785.0
 Christmas Day,1,1010,12726.0
 Christmas Day,1,1020,12703.0
 Christmas Day,1,1030,12698.0
 Christmas Day,1,1040,12681.0
 Christmas Day,1,1050,12671.0
 Christmas Day,1,1060,12651.0
-Christmas Day,1,1070,12646.0
+Christmas Day,1,1070,12651.0
 Christmas Day,1,1080,12656.0
 Christmas Day,1,1090,12663.0
 Christmas Day,1,1100,12674.0
@@ -690,14 +690,14 @@ Christmas Day,1,1110,12680.0
 Christmas Day,1,1120,12692.0
 Christmas Day,1,1130,12703.0
 Christmas Day,1,1140,12725.0
-Christmas Day,1,1150,13295.0
-Christmas Day,1,1160,12766.0
+Christmas Day,1,1150,12766.0
+Christmas Day,1,1160,12796.0
 Christmas Day,1,1170,12796.0
 Christmas Day,1,1180,12822.0
 Christmas Day,1,1190,12853.0
 Christmas Day,1,1200,12889.0
-Christmas Day,1,1210,13311.0
-Christmas Day,1,1220,12946.0
+Christmas Day,1,1210,12946.0
+Christmas Day,1,1220,12978.0
 Christmas Day,1,1230,12978.0
 Christmas Day,1,1240,13039.0
 Christmas Day,1,1250,13082.0
@@ -705,8 +705,8 @@ Christmas Day,1,1260,13154.0
 Christmas Day,1,1270,13232.0
 Christmas Day,1,1280,13346.0
 Christmas Day,1,1290,13412.0
-Christmas Day,1,1300,13474.0
-Christmas Day,1,1310,13386.0
+Christmas Day,1,1300,13412.0
+Christmas Day,1,1310,13474.0
 Christmas Day,1,1320,13592.0
 Christmas Day,1,1330,13654.0
 Christmas Day,1,1340,13714.0
@@ -717,42 +717,42 @@ Christmas Day,1,1380,13981.0
 Christmas Day,1,1390,14035.0
 Christmas Day,1,1400,14074.0
 Christmas Day,1,1410,14107.0
-Christmas Day,1,1420,14148.0
-Christmas Day,1,1430,13443.0
+Christmas Day,1,1420,14107.0
+Christmas Day,1,1430,14148.0
 Boxing Day,1,0,14290.0
 Boxing Day,1,10,14311.0
 Boxing Day,1,20,14325.0
-Boxing Day,1,30,14339.0
+Boxing Day,1,30,14338.0
 Boxing Day,1,40,14338.0
-Boxing Day,1,50,14324.0
-Boxing Day,1,60,14328.0
+Boxing Day,1,50,14328.0
+Boxing Day,1,60,14327.0
 Boxing Day,1,70,14327.0
-Boxing Day,1,80,14323.0
+Boxing Day,1,80,14324.0
 Boxing Day,1,90,14324.0
 Boxing Day,1,100,14324.0
-Boxing Day,1,110,14323.0
-Boxing Day,1,120,14328.0
+Boxing Day,1,110,14324.0
+Boxing Day,1,120,14327.0
 Boxing Day,1,130,14327.0
-Boxing Day,1,140,14325.0
+Boxing Day,1,140,14327.0
 Boxing Day,1,150,14327.0
 Boxing Day,1,160,14327.0
-Boxing Day,1,170,13971.0
+Boxing Day,1,170,14327.0
 Boxing Day,1,180,14431.0
-Boxing Day,1,190,14432.0
-Boxing Day,1,200,13599.0
+Boxing Day,1,190,14431.0
+Boxing Day,1,200,14430.0
 Boxing Day,1,210,14430.0
 Boxing Day,1,220,14430.0
 Boxing Day,1,230,14430.0
 Boxing Day,1,240,14432.0
 Boxing Day,1,250,14433.0
-Boxing Day,1,260,14434.0
-Boxing Day,1,270,14433.0
-Boxing Day,1,280,14434.0
-Boxing Day,1,290,14432.0
+Boxing Day,1,260,14433.0
+Boxing Day,1,270,14434.0
+Boxing Day,1,280,14433.0
+Boxing Day,1,290,14434.0
 Boxing Day,1,300,14436.0
-Boxing Day,1,310,14438.0
-Boxing Day,1,320,14036.0
-Boxing Day,1,330,14437.0
+Boxing Day,1,310,14436.0
+Boxing Day,1,320,14437.0
+Boxing Day,1,330,14323.0
 Boxing Day,1,340,14323.0
 Boxing Day,1,350,14323.0
 Boxing Day,1,360,14342.0
@@ -760,38 +760,38 @@ Boxing Day,1,370,14342.0
 Boxing Day,1,380,14342.0
 Boxing Day,1,390,14343.0
 Boxing Day,1,400,14343.0
-Boxing Day,1,410,14345.0
+Boxing Day,1,410,14343.0
 Boxing Day,1,420,14274.0
 Boxing Day,1,430,14273.0
-Boxing Day,1,440,14269.0
-Boxing Day,1,450,14272.0
-Boxing Day,1,460,14270.0
-Boxing Day,1,470,14271.0
+Boxing Day,1,440,14272.0
+Boxing Day,1,450,14270.0
+Boxing Day,1,460,14271.0
+Boxing Day,1,470,14270.0
 Boxing Day,1,480,14270.0
 Boxing Day,1,490,14270.0
-Boxing Day,1,500,14263.0
-Boxing Day,1,510,14266.0
-Boxing Day,1,520,14264.0
-Boxing Day,1,530,14270.0
-Boxing Day,1,540,14257.0
+Boxing Day,1,500,14266.0
+Boxing Day,1,510,14264.0
+Boxing Day,1,520,14266.0
+Boxing Day,1,530,14264.0
+Boxing Day,1,540,14263.0
 Boxing Day,1,550,14263.0
 Boxing Day,1,560,14275.0
 Boxing Day,1,570,14277.0
 Boxing Day,1,580,14278.0
 Boxing Day,1,590,14281.0
 Boxing Day,1,600,14282.0
-Boxing Day,1,610,14291.0
+Boxing Day,1,610,14282.0
 Boxing Day,1,620,14280.0
 Boxing Day,1,630,14260.0
 Boxing Day,1,640,14239.0
 Boxing Day,1,650,14217.0
-Boxing Day,1,660,14189.0
-Boxing Day,1,670,14193.0
-Boxing Day,1,680,13424.0
-Boxing Day,1,690,14141.0
+Boxing Day,1,660,14193.0
+Boxing Day,1,670,14189.0
+Boxing Day,1,680,14141.0
+Boxing Day,1,690,14090.0
 Boxing Day,1,700,14090.0
-Boxing Day,1,710,13419.0
-Boxing Day,1,720,13988.0
+Boxing Day,1,710,13988.0
+Boxing Day,1,720,13953.0
 Boxing Day,1,730,13953.0
 Boxing Day,1,740,13891.0
 Boxing Day,1,750,13876.0
@@ -807,8 +807,8 @@ Boxing Day,1,840,13521.0
 Boxing Day,1,850,13453.0
 Boxing Day,1,860,13359.0
 Boxing Day,1,870,13345.0
-Boxing Day,1,880,13267.0
-Boxing Day,1,890,13337.0
+Boxing Day,1,880,13337.0
+Boxing Day,1,890,13267.0
 Boxing Day,1,900,13093.0
 Boxing Day,1,910,13011.0
 Boxing Day,1,920,12957.0
@@ -820,26 +820,26 @@ Boxing Day,1,970,12681.0
 Boxing Day,1,980,12661.0
 Boxing Day,1,990,12592.0
 Boxing Day,1,1000,12571.0
-Boxing Day,1,1010,12546.0
+Boxing Day,1,1010,12549.0
 Boxing Day,1,1020,12549.0
-Boxing Day,1,1030,12553.0
+Boxing Day,1,1030,12549.0
 Boxing Day,1,1040,12530.0
 Boxing Day,1,1050,12527.0
 Boxing Day,1,1060,12511.0
 Boxing Day,1,1070,12508.0
 Boxing Day,1,1080,12494.0
-Boxing Day,1,1090,12491.0
+Boxing Day,1,1090,12493.0
 Boxing Day,1,1100,12493.0
-Boxing Day,1,1110,12512.0
-Boxing Day,1,1120,12510.0
-Boxing Day,1,1130,12513.0
-Boxing Day,1,1140,12511.0
+Boxing Day,1,1110,12510.0
+Boxing Day,1,1120,12512.0
+Boxing Day,1,1130,12511.0
+Boxing Day,1,1140,12513.0
 Boxing Day,1,1150,12526.0
 Boxing Day,1,1160,12534.0
 Boxing Day,1,1170,12569.0
 Boxing Day,1,1180,12600.0
-Boxing Day,1,1190,13282.0
-Boxing Day,1,1200,12652.0
+Boxing Day,1,1190,12652.0
+Boxing Day,1,1200,12706.0
 Boxing Day,1,1210,12706.0
 Boxing Day,1,1220,12764.0
 Boxing Day,1,1230,12764.0
@@ -857,9 +857,153 @@ Boxing Day,1,1340,13419.0
 Boxing Day,1,1350,13472.0
 Boxing Day,1,1360,13513.0
 Boxing Day,1,1370,13567.0
-Boxing Day,1,1380,13610.0
-Boxing Day,1,1390,13341.0
+Boxing Day,1,1380,13567.0
+Boxing Day,1,1390,13610.0
 Boxing Day,1,1400,13703.0
 Boxing Day,1,1410,13773.0
 Boxing Day,1,1420,13815.0
 Boxing Day,1,1430,13849.0
+New Year's Eve,1,0,13623.0
+New Year's Eve,1,10,13623.0
+New Year's Eve,1,20,13645.0
+New Year's Eve,1,30,13688.0
+New Year's Eve,1,40,13698.0
+New Year's Eve,1,50,13699.0
+New Year's Eve,1,60,13702.0
+New Year's Eve,1,70,13702.0
+New Year's Eve,1,80,13712.0
+New Year's Eve,1,90,13717.0
+New Year's Eve,1,100,13721.0
+New Year's Eve,1,110,13722.0
+New Year's Eve,1,120,13730.0
+New Year's Eve,1,130,13737.0
+New Year's Eve,1,140,13738.0
+New Year's Eve,1,150,13738.0
+New Year's Eve,1,160,13741.0
+New Year's Eve,1,170,13742.0
+New Year's Eve,1,180,13742.0
+New Year's Eve,1,190,13742.0
+New Year's Eve,1,200,13741.0
+New Year's Eve,1,210,13741.0
+New Year's Eve,1,220,13741.0
+New Year's Eve,1,230,13741.0
+New Year's Eve,1,240,13741.0
+New Year's Eve,1,250,13741.0
+New Year's Eve,1,260,13741.0
+New Year's Eve,1,270,13741.0
+New Year's Eve,1,280,13743.0
+New Year's Eve,1,290,13744.0
+New Year's Eve,1,300,13748.0
+New Year's Eve,1,310,13753.0
+New Year's Eve,1,320,13764.0
+New Year's Eve,1,330,13771.0
+New Year's Eve,1,340,13781.0
+New Year's Eve,1,350,13782.0
+New Year's Eve,1,360,13811.0
+New Year's Eve,1,370,13811.0
+New Year's Eve,1,380,13809.0
+New Year's Eve,1,390,13756.0
+New Year's Eve,1,400,13744.0
+New Year's Eve,1,410,13737.0
+New Year's Eve,1,420,13727.0
+New Year's Eve,1,430,13698.0
+New Year's Eve,1,440,13637.0
+New Year's Eve,1,450,13568.0
+New Year's Eve,1,460,13568.0
+New Year's Eve,1,470,13463.0
+New Year's Eve,1,480,13407.0
+New Year's Eve,1,490,13407.0
+New Year's Eve,1,500,13288.0
+New Year's Eve,1,510,13239.0
+New Year's Eve,1,520,13239.0
+New Year's Eve,1,530,13167.0
+New Year's Eve,1,540,13090.0
+New Year's Eve,1,550,13090.0
+New Year's Eve,1,560,13066.0
+New Year's Eve,1,570,12997.0
+New Year's Eve,1,580,12967.0
+New Year's Eve,1,590,12924.0
+New Year's Eve,1,600,12901.0
+New Year's Eve,1,610,12866.0
+New Year's Eve,1,620,12835.0
+New Year's Eve,1,630,12788.0
+New Year's Eve,1,640,12757.0
+New Year's Eve,1,650,12699.0
+New Year's Eve,1,660,12654.0
+New Year's Eve,1,670,12654.0
+New Year's Eve,1,680,12605.0
+New Year's Eve,1,690,12514.0
+New Year's Eve,1,700,12451.0
+New Year's Eve,1,710,12364.0
+New Year's Eve,1,720,12274.0
+New Year's Eve,1,730,12226.0
+New Year's Eve,1,740,12139.0
+New Year's Eve,1,750,12095.0
+New Year's Eve,1,760,12049.0
+New Year's Eve,1,770,11962.0
+New Year's Eve,1,780,11879.0
+New Year's Eve,1,790,11879.0
+New Year's Eve,1,800,11808.0
+New Year's Eve,1,810,11577.0
+New Year's Eve,1,820,11478.0
+New Year's Eve,1,830,11312.0
+New Year's Eve,1,840,11165.0
+New Year's Eve,1,850,11011.0
+New Year's Eve,1,860,10858.0
+New Year's Eve,1,870,10732.0
+New Year's Eve,1,880,10585.0
+New Year's Eve,1,890,10380.0
+New Year's Eve,1,900,10223.0
+New Year's Eve,1,910,10049.0
+New Year's Eve,1,920,9851.0
+New Year's Eve,1,930,9723.0
+New Year's Eve,1,940,9557.0
+New Year's Eve,1,950,9322.0
+New Year's Eve,1,960,9104.0
+New Year's Eve,1,970,8939.0
+New Year's Eve,1,980,8713.0
+New Year's Eve,1,990,8441.0
+New Year's Eve,1,1000,8201.0
+New Year's Eve,1,1010,7927.0
+New Year's Eve,1,1020,7626.0
+New Year's Eve,1,1030,7368.0
+New Year's Eve,1,1040,7216.0
+New Year's Eve,1,1050,7009.0
+New Year's Eve,1,1060,6803.0
+New Year's Eve,1,1070,6602.0
+New Year's Eve,1,1080,6449.0
+New Year's Eve,1,1090,6259.0
+New Year's Eve,1,1100,6136.0
+New Year's Eve,1,1110,6013.0
+New Year's Eve,1,1120,5893.0
+New Year's Eve,1,1130,5797.0
+New Year's Eve,1,1140,5702.0
+New Year's Eve,1,1150,5702.0
+New Year's Eve,1,1160,5607.0
+New Year's Eve,1,1170,5478.0
+New Year's Eve,1,1180,5383.0
+New Year's Eve,1,1190,5262.0
+New Year's Eve,1,1200,5190.0
+New Year's Eve,1,1210,5074.0
+New Year's Eve,1,1220,4985.0
+New Year's Eve,1,1230,4938.0
+New Year's Eve,1,1240,4865.0
+New Year's Eve,1,1250,4825.0
+New Year's Eve,1,1260,4812.0
+New Year's Eve,1,1270,4804.0
+New Year's Eve,1,1280,4792.0
+New Year's Eve,1,1290,4787.0
+New Year's Eve,1,1300,4782.0
+New Year's Eve,1,1310,4778.0
+New Year's Eve,1,1320,4776.0
+New Year's Eve,1,1330,4773.0
+New Year's Eve,1,1340,4773.0
+New Year's Eve,1,1350,4772.0
+New Year's Eve,1,1360,4768.0
+New Year's Eve,1,1370,4762.0
+New Year's Eve,1,1380,4762.0
+New Year's Eve,1,1390,4765.0
+New Year's Eve,1,1400,4765.0
+New Year's Eve,1,1410,4764.0
+New Year's Eve,1,1420,4763.0
+New Year's Eve,1,1430,4762.0

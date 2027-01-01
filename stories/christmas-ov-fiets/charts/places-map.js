@@ -1,11 +1,12 @@
 // The bigger OV-fiets pick-up points (normally 20+ bikes), sized by how many
 // bikes they hold and coloured by how much of the daytime they stood empty.
-// A toggle switches between normal weekdays and the Christmas holidays.
+// A toggle switches between normal weekdays, the Christmas holidays and New Year's Eve.
 
 import outline from "./netherlands.js";
 
 const MODES = {
-  dry_holiday: { label: "Christmas holidays", span: "from 19 December" },
+  dry_holiday: { label: "Christmas holidays", span: "19 to 30 December" },
+  dry_nye: { label: "New Year's Eve", span: "31 December" },
   dry_normal_weekday: { label: "Normal weekdays", span: "weekdays 24 November to 18 December" },
 };
 const BINS = [0.001, 0.05, 0.15];
@@ -13,8 +14,7 @@ const NAMES = ["Never", "Under 5%", "5–15%", "15% or more"];
 let mode = null;
 
 export default function draw({ data, width, d3, theme, tooltip, table }) {
-  const hasHoliday = data.some((d) => d.dry_holiday != null);
-  const modes = Object.fromEntries(Object.entries(MODES).filter(([k]) => hasHoliday || k !== "dry_holiday"));
+  const modes = Object.fromEntries(Object.entries(MODES).filter(([k]) => data.some((d) => d[k] != null)));
   if (!mode || !modes[mode]) mode = Object.keys(modes)[0];
   const def = modes[mode];
   const narrow = width < 560;
@@ -81,7 +81,8 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
       `<strong>${tooltip.esc(d.name)}</strong>`
       + `Normally holds about ${d.size} bikes<br>`
       + `Empty ${pct(d.dry_normal_weekday)} of weekday daytime before Christmas`
-      + (d.dry_holiday != null ? `<br>Empty ${pct(d.dry_holiday)} of daytime in the holidays` : "")))
+      + (d.dry_holiday != null ? `<br>Empty ${pct(d.dry_holiday)} of daytime, 19 to 30 December` : "")
+      + (d.dry_nye != null ? `<br>Empty ${pct(d.dry_nye)} of daytime on New Year's Eve` : "")))
     .on("pointerleave", () => tooltip.hide());
 
   const cols = [
@@ -89,6 +90,8 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     { key: "size", label: "Normally holds" },
     { key: "dry_normal_weekday", label: "Empty, normal weekdays", format: pct },
   ];
-  if (hasHoliday) cols.push({ key: "dry_holiday", label: "Empty, holidays", format: (v) => (v == null ? "–" : pct(v)) });
+  const dash = (v) => (v == null ? "–" : pct(v));
+  if (modes.dry_holiday) cols.push({ key: "dry_holiday", label: "Empty, 19–30 Dec", format: dash });
+  if (modes.dry_nye) cols.push({ key: "dry_nye", label: "Empty, New Year's Eve", format: dash });
   return [head, svg.node(), table([...data].sort((a, b) => b[mode] - a[mode]), cols)];
 }

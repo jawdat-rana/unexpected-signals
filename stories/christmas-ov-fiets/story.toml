@@ -1,13 +1,12 @@
 # Story metadata. The build reads this file; it is not published.
 
-title = "At Christmas the OV-fiets racks stayed full"
-dek = "On a normal Tuesday more than half of NS's rental bikes are out of their racks by noon, and dozens of pick-up points run dry. Over Christmas almost none did. Snapshots every 10 minutes show what the holidays did to NS's rental bikes, and the two places that still ran out."
+title = "The OV-fiets racks stayed full at Christmas, then emptied on New Year's Eve"
+dek = "On a normal Tuesday more than half of NS's rental bikes are out of their racks by noon. Over Christmas almost none were. Then on New Year's Eve the bikes left late in the day and stayed out all night. Snapshots of 300 pick-up points every 10 minutes."
 date = 2027-01-02
 section = "Trains"
 series = ""
 status = "draft"
 open = [
-  "Refresh data through 1 January and update the holiday numbers (they run to 27 December)",
   "Jawdat's sign-off",
 ]
 tags = ["ns", "ov-fiets", "bikes", "christmas", "trains", "snapshots"]
