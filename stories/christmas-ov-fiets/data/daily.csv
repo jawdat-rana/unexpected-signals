@@ -1,0 +1,35 @@
+date,weekday,kind,label,racks_0400,racks_low,dry_points
+2026-11-24,Tuesday,weekday,,13256,2163,50
+2026-11-25,Wednesday,weekday,,13076,4663,9
+2026-11-26,Thursday,weekday,,13505,2757,26
+2026-11-27,Friday,weekday,,13333,7826,5
+2026-11-28,Saturday,weekend,,11091,6919,8
+2026-11-29,Sunday,weekend,,10167,10294,0
+2026-11-30,Monday,weekday,,13750,3864,24
+2026-12-01,Tuesday,weekday,,13973,2611,32
+2026-12-02,Wednesday,weekday,,13891,5238,11
+2026-12-03,Thursday,weekday,,13895,3110,23
+2026-12-04,Friday,weekday,,13690,8267,5
+2026-12-05,Saturday,weekend,,12082,9869,2
+2026-12-06,Sunday,weekend,,12015,11300,1
+2026-12-07,Monday,weekday,,14132,3668,26
+2026-12-08,Tuesday,weekday,,14142,2653,32
+2026-12-09,Wednesday,weekday,,14108,6210,10
+2026-12-10,Thursday,weekday,,14045,3978,14
+2026-12-11,Friday,weekday,,13596,8028,6
+2026-12-12,Saturday,weekend,,11819,7347,8
+2026-12-13,Sunday,weekend,,10798,10437,0
+2026-12-18,Friday,weekday,,13176,7835,7
+2026-12-19,Saturday,holiday,,11481,7623,7
+2026-12-20,Sunday,holiday,,10916,10641,2
+2026-12-21,Monday,holiday,,13838,8136,4
+2026-12-22,Tuesday,holiday,,14048,7945,3
+2026-12-23,Wednesday,holiday,,14133,10304,1
+2026-12-24,Thursday,holiday,Christmas Eve,14617,12834,2
+2026-12-25,Friday,holiday,Christmas Day,14323,12651,0
+2026-12-26,Saturday,holiday,Boxing Day,14433,12493,0
+2026-12-27,Sunday,holiday,,13960,12362,0
+2026-12-28,Monday,holiday,,14052,11133,2
+2026-12-29,Tuesday,holiday,,14062,10236,3
+2026-12-30,Wednesday,holiday,,13613,12485,1
+2026-12-31,Thursday,holiday,New Year's Eve,13741,5262,16
