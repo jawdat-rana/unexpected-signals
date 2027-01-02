@@ -524,4 +524,6 @@ id,code,name,city,type,setting,lon,lat
 10470,DEBW249,Stuttgart Hauptstätter Straße,Stuttgart,traffic,urban area,9.1709,48.7662
 10471,DENW437,Kreuzau Leversbach,Kreuzau,industry,rural area,6.4649,50.7171
 10472,DEHE175,Rimberg,Breitenbach am Herzberg,background,rural area,9.4612,50.7972
+10558,DEBW251,Karlsruhe-Süd,Karlsruhe,background,urban area,8.3713,48.9826
 10559,DENW447,Mönchengladbach Korschenbroicher Straße,Mönchengladbach,traffic,urban area,6.4451,51.1919
+10563,DENW448,Recklinghausen Königswall,Recklinghausen,traffic,urban area,7.1953,51.6124

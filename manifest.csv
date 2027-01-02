@@ -13,6 +13,7 @@ knmi,2022,8832,
 knmi,2023,8832,
 knmi,2024,8832,
 knmi,2025,8832,
+knmi,2026,3312,
 luchtmeetnet,2012,12896,81 series; validated
 luchtmeetnet,2013,15995,126 series; validated
 luchtmeetnet,2014,21534,136 series; validated
@@ -26,7 +27,8 @@ luchtmeetnet,2021,22822,138 series; validated
 luchtmeetnet,2022,22478,142 series; validated
 luchtmeetnet,2023,23317,148 series; validated
 luchtmeetnet,2024,23809,150 series; validated
-luchtmeetnet,2025,17772,"139 series; current,validated"
+luchtmeetnet,2025,23218,"152 series; api,current,validated"
+luchtmeetnet,2026,17740,138 series; api
 umweltbundesamt,2012,0,
 umweltbundesamt,2013,0,
 umweltbundesamt,2014,0,
@@ -41,3 +43,4 @@ umweltbundesamt,2022,107031,
 umweltbundesamt,2023,110120,
 umweltbundesamt,2024,115910,
 umweltbundesamt,2025,115658,
+umweltbundesamt,2026,46823,
