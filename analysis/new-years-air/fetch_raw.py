@@ -64,6 +64,12 @@ def window(season: int) -> tuple[dt.datetime, dt.datetime]:
     return dt.datetime(season, 12, 31, 8), dt.datetime(season + 1, 1, 1, 13)
 
 
+def last_day(end: dt.datetime) -> dt.date:
+    """The last day to ask for: the end of the window, but never today or later,
+    because the agencies publish a day's hours after it is over."""
+    return min(end.date() + dt.timedelta(days=1), (NOW - dt.timedelta(days=1)).date())
+
+
 def get(url: str, data: bytes | None = None, retries: int = 6) -> bytes | None:
     for attempt in range(retries):
         try:
@@ -147,13 +153,15 @@ def fetch_de(season: int, de: list[dict]) -> list[list]:
             {
                 "date_from": (start - dt.timedelta(days=1)).strftime("%Y-%m-%d"),
                 "time_from": 1,
-                "date_to": (end + dt.timedelta(days=1)).strftime("%Y-%m-%d"),
+                "date_to": last_day(end).strftime("%Y-%m-%d"),
                 "time_to": 24,
                 "component": component,
                 "scope": UBA_HOURLY,
             }
         )
         reply = get_json(f"{UBA}/measures/json?{query}")
+        if reply and isinstance(reply.get("data"), dict) and not reply["data"]:
+            print(f"UBA {season} {formula}: empty data, {query}", file=sys.stderr)
         if not reply or not isinstance(reply.get("data"), dict):
             print(f"UBA {season} {formula}: {json.dumps(reply)[:400]}", file=sys.stderr)
             continue
@@ -170,6 +178,8 @@ def fetch_de(season: int, de: list[dict]) -> list[list]:
                 if start <= utc <= end:
                     rows.append(["de", sid, formula, utc.strftime("%Y-%m-%d %H:%M:%S"), value])
         time.sleep(1)
+    if not rows:
+        print(f"UBA {season}: no rows, from {start} to {end}", file=sys.stderr)
     series = len({(r[1], r[2]) for r in rows})
     say(f"| Umweltbundesamt | {season} | {len(rows):,} | {series} series from {len(de)} stations |")
     return rows
@@ -183,7 +193,7 @@ def fetch_wind(season: int) -> list[list]:
             "stns": "ALL",
             "vars": "DD:FF",
             "start": start.strftime("%Y%m%d") + "01",
-            "end": end.strftime("%Y%m%d") + "24",
+            "end": last_day(end).strftime("%Y%m%d") + "24",
         }
     ).encode()
     text = (get(KNMI, data=form) or b"").decode("latin-1")
@@ -212,7 +222,12 @@ def fetch_wind(season: int) -> list[list]:
             ]
         )
     if not rows:
-        print(f"KNMI {season}: {text[:600]}", file=sys.stderr)
+        data_lines = [ln for ln in text.splitlines() if ln and not ln.startswith("#")]
+        print(
+            f"KNMI {season}: no rows; {len(text)} bytes, {len(data_lines)} non-comment lines:"
+            f" {' | '.join(data_lines[:4])[:500]}",
+            file=sys.stderr,
+        )
     say(f"| KNMI | {season} | {len(rows):,} | {len({r[0] for r in rows})} stations |")
     return rows
 
