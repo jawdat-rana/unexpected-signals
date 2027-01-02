@@ -167,11 +167,8 @@ def fetch_nl_bulk(seasons: list[int]) -> tuple[dict[int, list], set]:
             if kept is None:
                 kept_dec = read_bulk(f"Actueel-jaar/{year}_12_{name}.csv", rows, "current")
                 kept_jan = read_bulk(f"Actueel-jaar/{year}_01_{name}.csv", rows, "current")
-                if kept_dec is not None:
-                    covered.add((year, 12, formula))
-                if kept_jan is not None:
-                    covered.add((year, 1, formula))
-                source = f"current months: dec={kept_dec} jan={kept_jan}"
+                # Monthly files can be partial; fetch_nl tops them up from the API.
+                source = f"current months (partial?): dec={kept_dec} jan={kept_jan}"
                 kept = (kept_dec or 0) + (kept_jan or 0)
             else:
                 covered |= {(year, 12, formula), (year, 1, formula)}
@@ -234,17 +231,30 @@ def fetch_nl(out: Path, seasons: list[int]) -> list[list]:
     manifest = []
     for season in seasons:
         for formula in FORMULAS:
-            missing = []
+            parts = []
             if (season, 12, formula) not in covered:
-                missing.append("dec")
+                parts.append("dec")
             if (season + 1, 1, formula) not in covered:
-                missing.append("jan")
-            if not missing:
+                parts.append("jan")
+            if not parts:
                 continue
-            # Ask only stations that reported this formula the season before.
+            # RIVM's monthly "current" files can hold only part of the network
+            # (January 2026 had 21 of 51 PM2.5 stations). So ask the API for every
+            # station that measured this formula the season before, or that is in
+            # the bulk rows, and has no rows yet in this part of the week.
             before = read_rows(out / "nl" / f"{season - 1}.csv") or rows.get(season - 1, [])
-            stations = sorted({r[0] for r in before if r[1] == formula})
-            for part in missing:
+            expected = {r[0] for r in before if r[1] == formula}
+            expected |= {r[0] for r in rows.get(season, []) if r[1] == formula}
+            for part in parts:
+                month = "12" if part == "dec" else "01"
+                have = {
+                    r[0] for r in rows.get(season, []) if r[1] == formula and r[2][5:7] == month
+                }
+                stations = sorted(expected - have)
+                print(
+                    f"| gap | {season} {formula} {part} | {len(have)} stations in bulk, "
+                    f"{len(stations)} to ask the API |"
+                )
                 rows[season] += fetch_nl_api(season, formula, stations, part)
     for season in seasons:
         data = sorted(rows.get(season, []))
