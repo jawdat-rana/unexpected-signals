@@ -227,6 +227,20 @@ def fetch_wind(season: int) -> list[list]:
             ]
         )
     if not rows:
+        probe = urllib.parse.urlencode(
+            {
+                "stns": "260",
+                "vars": "DD:FF",
+                "start": (start - dt.timedelta(days=10)).strftime("%Y%m%d") + "01",
+                "end": NOW.strftime("%Y%m%d") + "24",
+            }
+        ).encode()
+        tail = [
+            ln
+            for ln in (get(KNMI, data=probe) or b"").decode("latin-1").splitlines()
+            if ln and not ln.startswith("#")
+        ][-2:]
+        print(f"KNMI latest available (De Bilt): {tail}", file=sys.stderr)
         data_lines = [ln for ln in text.splitlines() if ln and not ln.startswith("#")]
         print(
             f"KNMI {season}: no rows; {len(text)} bytes, {len(data_lines)} non-comment lines:"
