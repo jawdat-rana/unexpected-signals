@@ -4,12 +4,12 @@ Press play and watch New Year's night roll through the air, from noon on 31 Dece
 
 ## What to look for
 
-- **⟨Headline: did the Dutch midnight flash disappear, shrink, or stay? One sentence with the typical Dutch station at 00:00 in 2026/27 against 135 µg/m³ of PM2.5 in 2025/26.⟩**
+- **The Dutch midnight flash shrank by about four-fifths, but didn't vanish.** In the hour from midnight, the typical Dutch station measured 28 µg/m³ of PM2.5 this year, against 135 last year. For PM10 it was 32 against 135. The highest hour at any Dutch station was 99 µg/m³ of PM2.5 (Enschede) and 199 of PM10 (Eindhoven), against 530 and 1,848 a year earlier.
 - **Last year, the whole map lit up at once.** In the hour from midnight on 1 January 2026, the typical Dutch station measured 135 µg/m³ of PM2.5, five times the hour before. The typical German station in the map measured 61. Both were back below 30 by 02:00, on a windy night (8 m/s on average across KNMI's stations).
 - **The worst spots are streets, not regions.** Utrecht's Constant Erzeijstraat station recorded 1,848 µg/m³ of PM10 in that hour, and Veldhoven's Europalaan 530 µg/m³ of PM2.5. In Germany the highest was Essen's Steeler Straße, with 282 µg/m³ of PM2.5.
 - **⟨Germany as the control: did the German side look like last year? One sentence with the typical German station at 00:00 in 2026/27 against 61.⟩**
 - **⟨The border: does the smoke stop at the border, or blow across it? Mention the wind direction and speed that night.⟩**
-- **⟨Before midnight: did the evening build-up (people starting early) disappear too?⟩**
+- **The evening build-up is gone too.** Last year the typical Dutch station climbed from 4 µg/m³ of PM2.5 at noon to 28 by 21:00, as people started early. This year it stayed between 3 and 7 all evening. Then came midnight, and an hour later the dust was back to 17, and to 7 by 02:00.
 
 ## How it was made
 
