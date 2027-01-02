@@ -1,13 +1,13 @@
 # Story metadata. The build reads this file; it is not published.
 
 title = "The first quiet New Year?"
-dek = "The Netherlands banned consumer fireworks this New Year. Fourteen years of hourly air measurements show what the ban did to the midnight smoke, why the wind matters as much as the fireworks, and why the climate never noticed."
+dek = "The Netherlands banned consumer fireworks this New Year. Fifteen New Years of hourly air measurements show what the ban did to the midnight smoke, why the wind matters as much as the fireworks, and why the climate never noticed."
 date = 2027-01-04
 section = "Air"
 series = ""
 status = "draft"
 # Filled in from the fetch run on 3 January 2027 (gh workflow run fetch -f name=fireworks).
-open = ["Add the 2026/27 night: run the fireworks fetch on 3 Jan, rerun prepare.py, fill the ⟨…⟩ marks"]
+open = ["Add KNMI wind for 31 Dec 2026 (and Germany) when published: rerun the fetch, then prepare.py, then update the wind chart text"]
 after = ""
 tags = ["rivm", "knmi", "air-quality", "fireworks", "new-year"]
 image = ""

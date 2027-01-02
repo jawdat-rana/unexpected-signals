@@ -200,7 +200,7 @@ def main(raw: Path, out: Path) -> None:
                         ),
                         "max_peak": r(top["peak"]),
                         "max_peak_station": names.get(top_station, {}).get("name", top_station),
-                        "wind_ms": w if country == "NL" else "",
+                        "wind_ms": w if country == "NL" and w is not None else "",
                     }
                 )
                 # Hour-by-hour median over stations, 31 Dec 12:00 to 1 Jan 12:00 UTC.

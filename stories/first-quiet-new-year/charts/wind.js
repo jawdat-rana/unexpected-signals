@@ -9,7 +9,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
   const height = narrow ? 300 : 360;
   const m = { top: 20, right: 16, bottom: 36, left: 40 };
   const rows = data.filter((d) => d.country === "NL" && d.formula === "PM25" && d.wind_ms != null);
-  const newest = rows.at(-1).season;
+  const newest = data.filter((d) => d.country === "NL" && d.formula === "PM25").at(-1).season;
   const sold = rows.filter((d) => d.status === "sold" && d.median_excess > 0);
   // log(excess) = a + b * wind, the same fit as prepare.py
   const mx = d3.mean(sold, (d) => d.wind_ms), my = d3.mean(sold, (d) => Math.log(d.median_excess));

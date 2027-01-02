@@ -16,7 +16,7 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
 
   const svg = d3.create("svg").attr("viewBox", [0, 0, width, height]).attr("width", width)
     .attr("role", "img")
-    .attr("aria-label", "Line chart of the median fine dust (PM2.5) at Dutch stations from 18:00 on New Year's Eve to 08:00 on New Year's Day, one line per year. Every year with fireworks on sale jumps in the first hour after midnight. The two covid-ban years jump much less at midnight.");
+    .attr("aria-label", "Line chart of the median fine dust (PM2.5) at Dutch stations from 18:00 on New Year's Eve to 08:00 on New Year's Day, one line per year. Every year with fireworks on sale jumps in the first hour after midnight. The covid-ban years and the newest year, the first under the national ban, jump much less at midnight.");
 
   svg.append("g").selectAll("line").data(y.ticks(4)).join("line")
     .attr("x1", m.left).attr("x2", width - m.right).attr("y1", y).attr("y2", y).attr("stroke", theme.grid);
@@ -48,7 +48,8 @@ export default function draw({ data, width, d3, theme, tooltip, table }) {
     note.append("text").attr("x", x(2) + 6).attr("y", y(d.median)).attr("dy", "0.32em")
       .attr("fill", color).attr("paint-order", "stroke").attr("stroke", theme.paper).attr("stroke-width", 3).text(text);
   };
-  label(newest, newest, theme.signal);
+  label(newest, narrow ? "2026/27 ban" : `${newest}, national ban`, theme.signal);
+  label(seasons.at(-2)[0], seasons.at(-2)[0], theme.ink2);
   label("2020/21", narrow ? "2020/21 ban" : "2020/21, covid ban", theme.ink2);
   if (!narrow) label("2021/22", "2021/22, covid ban", theme.ink2);
   note.append("text").attr("x", x(0)).attr("y", m.top - 8).attr("text-anchor", "middle").attr("fill", theme.ink2)
