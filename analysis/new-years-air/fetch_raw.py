@@ -160,8 +160,13 @@ def fetch_de(season: int, de: list[dict]) -> list[list]:
             }
         )
         reply = get_json(f"{UBA}/measures/json?{query}")
-        if reply and isinstance(reply.get("data"), dict) and not reply["data"]:
-            print(f"UBA {season} {formula}: empty data, {query}", file=sys.stderr)
+        if reply and isinstance(reply.get("data"), dict):
+            first = next(iter(reply["data"].items()), None)
+            print(
+                f"UBA {season} {formula}: {len(reply['data'])} stations; first: "
+                f"{json.dumps(first)[:300]}; {query}",
+                file=sys.stderr,
+            )
         if not reply or not isinstance(reply.get("data"), dict):
             print(f"UBA {season} {formula}: {json.dumps(reply)[:400]}", file=sys.stderr)
             continue
@@ -232,6 +237,13 @@ def fetch_wind(season: int) -> list[list]:
     return rows
 
 
+def read_rows(path: Path) -> list[list]:
+    if not path.exists():
+        return []
+    with open(path, newline="") as handle:
+        return list(csv.reader(handle))[1:]
+
+
 def write(path: Path, header: list[str], rows: list) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", newline="") as handle:
@@ -263,7 +275,15 @@ def main(out: Path, seasons: list[int]) -> None:
     ]:
         say(line)
     for season in seasons:
-        rows = fetch_nl(season, nl)
+        # Keep Dutch rows that are already complete (the API is slow and rate-limited).
+        have = read_rows(out / "air" / f"{season}.csv")
+        have_nl = [r for r in have if r[0] == "nl"]
+        done = have_nl and max(r[3] for r in have_nl) >= f"{window(season)[1]:%Y-%m-%d %H:%M:%S}"
+        if done:
+            say(f"| Luchtmeetnet | {season} | {len(have_nl):,} | kept from an earlier run |")
+            rows = have_nl
+        else:
+            rows = fetch_nl(season, nl)
         try:
             rows += fetch_de(season, de)
         except Exception as error:  # noqa: BLE001 - keep the Dutch data if UBA fails
