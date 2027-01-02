@@ -1,0 +1,5 @@
+# Change this file (any edit) to make the fetch workflow run again,
+# for example on the morning of 1 January to add the night that just passed.
+# Last bumped: 2026-12-18, first fetch of 2025/26.
+# Bumped 2027-01-01 for the 2026/27 night.
+# Bumped 2027-01-02 to add KNMI wind and Germany.

@@ -1,0 +1,35 @@
+# Replay metadata. Same fields as a story; the build puts it under /replays/.
+
+title = "The night the smoke stopped at the border?"
+dek = "Hour by hour, every fine dust station in the Netherlands and western Germany, noon to noon: the last New Year with Dutch consumer fireworks next to the first one under the ban, with Germany, which still sells them, across the border."
+date = 2027-01-06
+section = "Air"
+status = "draft"
+# Filled in from the fetch on the morning of 1 January 2027 (edit
+# analysis/new-years-air/seasons.txt or gh workflow run fetch -f name=new-years-air).
+open = ["Add the 2026/27 night: fetch on 1 Jan, rerun prepare.py, fill the ⟨…⟩ marks, check the title"]
+# The fireworks story (4 January) explains the ban and the wind; go live after it.
+after = "first-quiet-new-year"
+tags = ["rivm", "umweltbundesamt", "knmi", "air-quality", "fireworks", "new-year", "replay", "maps"]
+image = ""
+analysis = "analysis/new-years-air"
+
+[[sources]]
+name = "RIVM Luchtmeetnet open API: hourly PM2.5 and PM10 per station"
+url = "https://api-docs.luchtmeetnet.nl/"
+licence = "Open data (bron: RIVM Luchtmeetnet)"
+
+[[sources]]
+name = "Umweltbundesamt air data API: hourly PM2.5 and PM10 per station"
+url = "https://www.umweltbundesamt.de/daten/luft/luftdaten"
+licence = "Open data (Quelle: Umweltbundesamt)"
+
+[[sources]]
+name = "KNMI hourly observations (uurgegevens): wind"
+url = "https://www.daggegevens.knmi.nl/"
+licence = "CC0 (bron: KNMI)"
+
+[[sources]]
+name = "Natural Earth: country and lake outlines"
+url = "https://www.naturalearthdata.com/"
+licence = "Public domain"
